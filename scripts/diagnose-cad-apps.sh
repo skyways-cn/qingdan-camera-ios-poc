@@ -1,1 +1,41 @@
-IyEvYmluL2Jhc2gKIyDnnJ/mnLror4rmlq3vvJrmib7lh7rmiYvmnLrkuIrog73miZPlvIAgRFdHL0RYRiDnmoQgYXBw77yM5Lul5Y+K5ZCEIE1JTUUgKyBVUkkg57uE5ZCI5a6e6ZmF5Yy56YWN5Yiw6LCB44CCCiMg5YWz6ZSu77yaQ0FEIGFwcCDlpJrnlKggcGF0aFBhdHRlcm4gKyAqLyog5rOo5YaM77yM5Y+q5pyJIFVSSSDluKYgLmR3ZyDlkI7nvIDmiY3og73lkb3kuK3jgIIKIyDnlKjms5XvvJrmiYvmnLogVVNCIOiwg+ivlei/nuS4iuWQju+8jEFnZW50IOebtOaOpei/kOihjOacrOiEmuacrOOAggoKQURCPSJFOi9BUFAv5bel56iL566h55CG55u45py6Ly53b3JrYnVkZHkvdG1wL3NldHVwL2FuZHJvaWQtc2RrL3BsYXRmb3JtLXRvb2xzL2FkYi5leGUiClRFU1RfVVJJPSJmaWxlOi8vL3NkY2FyZC9Eb3dubG9hZC9fX3Byb2JlLmR3ZyIKCmVjaG8gIj09PT09PT09PT09PT09PT09PT09IDEuIOW3sui/nuaOpeiuvuWkhyA9PT09PT09PT09PT09PT09PT09PSIKIiRBREIiIGRldmljZXMgLWwKCmVjaG8gIiIKZWNobyAiPT09PT09PT09PT09PT09PT09PT0gMi4g6K6+5aSH5Z+65pys5L+h5oGvID09PT09PT09PT09PT09PT09PT09IgplY2hvIC1uICLlnovlj7c6ICI7ICIkQURCIiBzaGVsbCBnZXRwcm9wIHJvLnByb2R1Y3QubW9kZWwKZWNobyAtbiAiQW5kcm9pZDogIjsgIiRBREIiIHNoZWxsIGdldHByb3Agcm8uYnVpbGQudmVyc2lvbi5yZWxlYXNlCmVjaG8gLW4gIlNESzogIjsgIiRBREIiIHNoZWxsIGdldHByb3Agcm8uYnVpbGQudmVyc2lvbi5zZGsKCmVjaG8gIiIKZWNobyAiPT09PT09PT09PT09PT09PT09PT0gMy4g56ys5LiJ5pa55bqU55So5YyF5ZCN77yIQ0FEL+Wbvue6uC/ljovnvKkv5paH5Lu2L1dQU++8iSA9PT09PT09PT09PT09PT09PT09PSIKIiRBREIiIHNoZWxsIHBtIGxpc3QgcGFja2FnZXMgLTMgfCBzZWQgJ3MvXnBhY2thZ2U6Ly8nIHwgZ3JlcCAtaUUgImNhZHxkd2d8ZHhmfGF1dG9jYWR8Z3N0YXJ85Zu+57q4fOeci+Wbvnx6YXJjaGl2ZXJ8cmFyfHppcHxmaWxlfHdwc3xvZmZpY2V8ZG9jdW1lbnQiIHwgc29ydCAtdQoKZWNobyAiIgplY2hvICI9PT09PT09PT09PT09PT09PT09PSA0LiDluKYgLmR3ZyDlkI7nvIAgVVJJIOeahOWMuemFje+8iOWFs+mUru+8jOa1iyBwYXRoUGF0dGVybu+8iSA9PT09PT09PT09PT09PT09PT09PSIKZWNobyAi5rWL6K+VIFVSSTogJFRFU1RfVVJJIgpmb3IgbWltZSBpbiAiYXBwbGljYXRpb24vYWNhZCIgImFwcGxpY2F0aW9uL3gtYWNhZCIgImFwcGxpY2F0aW9uL2R3ZyIgImFwcGxpY2F0aW9uL3gtZHdnIiAiYXBwbGljYXRpb24vYXV0b2NhZF9kd2ciICJhcHBsaWNhdGlvbi9keGYiICJpbWFnZS92bmQuZHdnIiAiaW1hZ2Uvdm5kLmR4ZiIgImFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbSI7IGRvCiAgbGluZT0kKCIkQURCIiBzaGVsbCBjbWQgcGFja2FnZSByZXNvbHZlLWFjdGl2aXR5IC0tYnJpZWYgLWEgYW5kcm9pZC5pbnRlbnQuYWN0aW9uLlZJRVcgLWQgIiRURVNUX1VSSSIgLXQgIiRtaW1lIiAyPiYxIHwgZ3JlcCAtdkUgIl4kIiB8IGhlYWQgLTEpCiAgZWNobyAiICAkbWltZSAgPT4gICR7bGluZTotPOaXoOWMuemFjT59Igpkb25lCgplY2hvICIiCmVjaG8gIj09PT09PT09PT09PT09PT09PT09IDUuIOS4jeaMh+WumiBNSU1F44CB5LuFIFVSSSDlkI7nvIDnmoTljLnphY0gPT09PT09PT09PT09PT09PT09PT0iCiIkQURCIiBzaGVsbCBjbWQgcGFja2FnZSByZXNvbHZlLWFjdGl2aXR5IC0tYnJpZWYgLWEgYW5kcm9pZC5pbnRlbnQuYWN0aW9uLlZJRVcgLWQgIiRURVNUX1VSSSIgMj4mMSB8IGdyZXAgLXZFICJeJCIgfCBoZWFkIC04CgplY2hvICIiCmVjaG8gIj09PT09PT09PT09PT09PT09PT09IDYuIOWIl+WHuuaJgOacieiDveWkhOeQhiBWSUVXK2R3ZyBVUkkg55qEIGFwcO+8iOWQq+mHjeWkje+8iSA9PT09PT09PT09PT09PT09PT09PSIKIiRBREIiIHNoZWxsIGNtZCBwYWNrYWdlIHF1ZXJ5LWFjdGl2aXRpZXMgLS1icmllZiAtYSBhbmRyb2lkLmludGVudC5hY3Rpb24uVklFVyAtZCAiJFRFU1RfVVJJIiAyPiYxIHwgZ3JlcCAtdkUgIl4kIiB8IGhlYWQgLTMwCgplY2hvICIiCmVjaG8gIj09PT09PT09PT09PT09PT09PT09IDcuIOafpeeci+afkOS4quWAmemAiSBhcHAg55qEIGludGVudC1maWx0ZXIgPT09PT09PT09PT09PT09PT09PT0iCmVjaG8gIuaJi+WKqOi/kOihjDogYWRiIHNoZWxsIGR1bXBzeXMgcGFja2FnZSA85YyF5ZCNPiB8IGdyZXAgLUE2MCAnQWN0aXZpdHkgZmlsdGVycyciCmVjaG8gIuekuuS+izogICAgIGFkYiBzaGVsbCBkdW1wc3lzIHBhY2thZ2UgPOWMheWQjT4gfCBncmVwIC1pRSAnZHdnfG1pbWVUeXBlfHBhdGhQYXR0ZXJufHNjaGVtZSciCg==
+#!/bin/bash
+# 真机诊断：找出手机上能打开 DWG/DXF 的 app，以及各 MIME + URI 组合实际匹配到谁。
+# 关键：CAD app 多用 pathPattern + */* 注册，只有 URI 带 .dwg 后缀才能命中。
+# 用法：手机 USB 调试连上后，Agent 直接运行本脚本。
+
+ADB="E:/APP/工程管理相机/.workbuddy/tmp/setup/android-sdk/platform-tools/adb.exe"
+TEST_URI="file:///sdcard/Download/__probe.dwg"
+
+echo "==================== 1. 已连接设备 ===================="
+"$ADB" devices -l
+
+echo ""
+echo "==================== 2. 设备基本信息 ===================="
+echo -n "型号: "; "$ADB" shell getprop ro.product.model
+echo -n "Android: "; "$ADB" shell getprop ro.build.version.release
+echo -n "SDK: "; "$ADB" shell getprop ro.build.version.sdk
+
+echo ""
+echo "==================== 3. 第三方应用包名（CAD/图纸/压缩/文件/WPS） ===================="
+"$ADB" shell pm list packages -3 | sed 's/^package://' | grep -iE "cad|dwg|dxf|autocad|gstar|图纸|看图|zarchiver|rar|zip|file|wps|office|document" | sort -u
+
+echo ""
+echo "==================== 4. 带 .dwg 后缀 URI 的匹配（关键，测 pathPattern） ===================="
+echo "测试 URI: $TEST_URI"
+for mime in "application/acad" "application/x-acad" "application/dwg" "application/x-dwg" "application/autocad_dwg" "application/dxf" "image/vnd.dwg" "image/vnd.dxf" "application/octet-stream"; do
+  line=$("$ADB" shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d "$TEST_URI" -t "$mime" 2>&1 | grep -vE "^$" | head -1)
+  echo "  $mime  =>  ${line:-<无匹配>}"
+done
+
+echo ""
+echo "==================== 5. 不指定 MIME、仅 URI 后缀的匹配 ===================="
+"$ADB" shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d "$TEST_URI" 2>&1 | grep -vE "^$" | head -8
+
+echo ""
+echo "==================== 6. 列出所有能处理 VIEW+dwg URI 的 app（含重复） ===================="
+"$ADB" shell cmd package query-activities --brief -a android.intent.action.VIEW -d "$TEST_URI" 2>&1 | grep -vE "^$" | head -30
+
+echo ""
+echo "==================== 7. 查看某个候选 app 的 intent-filter ===================="
+echo "手动运行: adb shell dumpsys package <包名> | grep -A60 'Activity filters'"
+echo "示例:     adb shell dumpsys package <包名> | grep -iE 'dwg|mimeType|pathPattern|scheme'"

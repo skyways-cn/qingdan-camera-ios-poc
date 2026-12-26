@@ -1,1 +1,8 @@
-PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0ndXRmLTgnPz4NCjxyZXNvdXJjZXM+DQogICAgPHN0cmluZyBuYW1lPSJhcHBfbmFtZSI+5riF5Y2V55u45py6PC9zdHJpbmc+DQogICAgPHN0cmluZyBuYW1lPSJ0aXRsZV9hY3Rpdml0eV9tYWluIj7muIXljZXnm7jmnLo8L3N0cmluZz4NCiAgICA8c3RyaW5nIG5hbWU9InBhY2thZ2VfbmFtZSI+Y29tLmdjeGMucHJvPC9zdHJpbmc+DQogICAgPHN0cmluZyBuYW1lPSJjdXN0b21fdXJsX3NjaGVtZSI+Y29tLmdjeGMucHJvPC9zdHJpbmc+DQogICAgPHN0cmluZyBuYW1lPSJvcGVuX3dpdGhfaW1wb3J0X2xhYmVsIj7lr7zlhaXliLDmuIXljZXnm7jmnLo8L3N0cmluZz4NCjwvcmVzb3VyY2VzPg0K
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">清单相机</string>
+    <string name="title_activity_main">清单相机</string>
+    <string name="package_name">com.gcxc.pro</string>
+    <string name="custom_url_scheme">com.gcxc.pro</string>
+    <string name="open_with_import_label">导入到清单相机</string>
+</resources>

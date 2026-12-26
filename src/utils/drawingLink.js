@@ -1,1 +1,137 @@
-Ly8g5Zu+57q46Ieq5Yqo5YWz6IGU5Yiw5riF5Y2V6aG577yaCi8vIC0g5Y2V5L2N5bel56iL5Zu+57q477yIdW5pdElk77yJ4oaSIOivpeWNleS9jeW3peeoi+S4i+aJgOaciea4heWNlemhue+8iOWUr+S4gOS8muiHquWKqOWFs+iBlOeahOWbvue6uOexu+Wei++8iQovLyAtIOWNlemhueW3peeoi+Wbvue6uO+8iOS7heaciSBzaW5nbGVJZO+8ieKGkiDkuI3oh6rliqjlhbPogZTvvIjlm77nurjlvZLlm77nurjliJfooajnrqHnkIbvvIzmuIXljZXpobnmjInpnIDmiYvliqjlhbPogZTvvIkKLy8gLSDlt6XnqIvnuqflm77nurjvvIjkuKTogIXnmobnqbrvvInihpIg5LiN6Ieq5Yqo5YWz6IGU5Yiw5riF5Y2V6aG5Ci8vIOWFs+iBlOS7pei/veWKoOaWueW8j+WGmeWFpSBpdGVtLmRyYXdpbmdJZHPvvIzljrvph43jgIHkuI3opobnm5bnlKjmiLflt7LmnInnmoTmiYvliqjlhbPogZTjgIIKLy8g5Y6G5Y+y6KGl5YWz6IGU77ya5LuF6KGl5Y2V5L2N5bel56iL5Zu+57q477yb5Y6G5Y+y5Y2V6aG55Zu+57q45bey5YWz6IGU55qE5L+d5oyB5LiN5Yqo77yI5LiN5riF55CG5pen5pWw5o2u77yJ44CCCmltcG9ydCB7IFByZWZlcmVuY2VzIH0gZnJvbSAnQGNhcGFjaXRvci9wcmVmZXJlbmNlcycKaW1wb3J0IHsgZ2V0UHJvamVjdCwgc2F2ZVByb2plY3QsIGdldEFsbFByb2plY3RzLCBnZXRBbGxEcmF3aW5ncyB9IGZyb20gJ0AvdXRpbHMvZGInCgpjb25zdCBCQUNLRklMTF9LRVkgPSAnZ2N4Y191bml0X2RyYXdpbmdfYmFja2ZpbGxfdjEnCgovKiog5oyJ6IyD5Zu06YGN5Y6G5bel56iL5LiL5riF5Y2V6aG577yM5a+55q+P6aG56LCD55SoIG11dGF0Ze+8m+i/lOWbnuaYr+WQpuacieWPmOabtCAqLwpmdW5jdGlvbiB2aXNpdEl0ZW1zKHByb2plY3QsIHNjb3BlLCBtdXRhdGUpIHsKICBsZXQgY2hhbmdlZCA9IGZhbHNlCiAgZm9yIChjb25zdCBzcCBvZiAocHJvamVjdC5zaW5nbGVzIHx8IFtdKSkgewogICAgaWYgKHNjb3BlLnNpbmdsZUlkICYmIHNwLmlkICE9PSBzY29wZS5zaW5nbGVJZCkgY29udGludWUKICAgIGZvciAoY29uc3QgdSBvZiAoc3AudW5pdHMgfHwgW10pKSB7CiAgICAgIGlmIChzY29wZS51bml0SWQgJiYgdS5pZCAhPT0gc2NvcGUudW5pdElkKSBjb250aW51ZQogICAgICBmb3IgKGNvbnN0IHMgb2YgKHUuc2VjdGlvbnMgfHwgW10pKSB7CiAgICAgICAgZm9yIChjb25zdCBpdCBvZiAocy5pdGVtcyB8fCBbXSkpIHsKICAgICAgICAgIGlmIChtdXRhdGUoaXQpKSBjaGFuZ2VkID0gdHJ1ZQogICAgICAgIH0KICAgICAgfQogICAgfQogIH0KICByZXR1cm4gY2hhbmdlZAp9CgovKiog5oqK5Zu+57q4IGlkIOi/veWKoOWIsOa4heWNlemhuSBkcmF3aW5nSWRz77yI5Y676YeN77yJICovCmZ1bmN0aW9uIGFkZExpbmsoaXRlbSwgZHJhd2luZ0lkKSB7CiAgaWYgKCFBcnJheS5pc0FycmF5KGl0ZW0uZHJhd2luZ0lkcykpIGl0ZW0uZHJhd2luZ0lkcyA9IFtdCiAgaWYgKGl0ZW0uZHJhd2luZ0lkcy5pbmNsdWRlcyhkcmF3aW5nSWQpKSByZXR1cm4gZmFsc2UKICBpdGVtLmRyYXdpbmdJZHMucHVzaChkcmF3aW5nSWQpCiAgcmV0dXJuIHRydWUKfQoKLyoqIOeUseWbvue6uCBtZXRhIOW+l+WIsOWFs+iBlOiMg+WbtO+8m+S7heWNleS9jeW3peeoi+Wbvue6uOiHquWKqOWFs+iBlO+8jOWNlemhuS/lt6XnqIvnuqfov5Tlm54gbnVsbCAqLwpmdW5jdGlvbiBzY29wZU9mKGQpIHsKICBpZiAoZC51bml0SWQpIHJldHVybiB7IHVuaXRJZDogZC51bml0SWQgfQogIHJldHVybiBudWxsCn0KCi8qKgogKiDlr7zlhaXlm77nurjlkI7oh6rliqjlhbPogZTvvJrmjIkgbWV0YSDlvZLlsZ7mib7liLDnm67moIfmuIXljZXpobnvvIzov73liqDlm77nurggaWQg5bm26JC95bqT44CCCiAqIOi3qOWxgue6p+W8leeUqOWIsOWNleS9jeW3peeoi+aXtuS8muS8oOWFpeW4piB1bml0SWQg55qEIG1ldGHvvIzlkIzmoLfmjInljZXkvY3lt6XnqIvojIPlm7Toh6rliqjlhbPogZTjgIIKICogQHJldHVybnMge1Byb21pc2U8bnVtYmVyPn0g5YWz6IGU5Yiw55qE5riF5Y2V6aG55pWw6YePCiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gYXV0b0xpbmtEcmF3aW5nVG9JdGVtcyhtZXRhKSB7CiAgaWYgKCFtZXRhIHx8ICFtZXRhLnByb2plY3RJZCkgcmV0dXJuIDAKICBjb25zdCBzY29wZSA9IHNjb3BlT2YobWV0YSkKICBpZiAoIXNjb3BlKSByZXR1cm4gMAogIGNvbnN0IHByb2plY3QgPSBhd2FpdCBnZXRQcm9qZWN0KG1ldGEucHJvamVjdElkKQogIGlmICghcHJvamVjdCkgcmV0dXJuIDAKICBsZXQgY291bnQgPSAwCiAgY29uc3QgY2hhbmdlZCA9IHZpc2l0SXRlbXMocHJvamVjdCwgc2NvcGUsIChpdCkgPT4gewogICAgaWYgKGFkZExpbmsoaXQsIG1ldGEuaWQpKSB7IGNvdW50Kys7IHJldHVybiB0cnVlIH0KICAgIHJldHVybiBmYWxzZQogIH0pCiAgaWYgKGNoYW5nZWQpIGF3YWl0IHNhdmVQcm9qZWN0KHByb2plY3QpCiAgcmV0dXJuIGNvdW50Cn0KCi8qKgogKiDliKDpmaTlm77nurjml7bvvJrku47miYDmnInlt6XnqIvnmoTmiYDmnInmuIXljZXpobnnp7vpmaTor6Xlm77nurggaWTvvIjpgb/lhY3lpLHmlYjlvJXnlKjvvInjgIIKICog5rOo5oSP6ZyA5ZyoIGRlbGV0ZURyYXdpbmcg5LmL5ZCO6LCD55So77yI5q2k5aSE5LuF5riF55CG5bel56iL5pWw5o2u77yM5LiN5Yig5Zu+57q45pys6Lqr77yJ44CCCiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gdW5saW5rRHJhd2luZ0Zyb21BbGxJdGVtcyhwcm9qZWN0SWQsIGRyYXdpbmdJZCkgewogIGNvbnN0IHByb2plY3QgPSBhd2FpdCBnZXRQcm9qZWN0KHByb2plY3RJZCkKICBpZiAoIXByb2plY3QpIHJldHVybgogIGNvbnN0IGNoYW5nZWQgPSB2aXNpdEl0ZW1zKHByb2plY3QsIHt9LCAoaXQpID0+IHsKICAgIGlmIChBcnJheS5pc0FycmF5KGl0LmRyYXdpbmdJZHMpICYmIGl0LmRyYXdpbmdJZHMuaW5jbHVkZXMoZHJhd2luZ0lkKSkgewogICAgICBpdC5kcmF3aW5nSWRzID0gaXQuZHJhd2luZ0lkcy5maWx0ZXIoeCA9PiB4ICE9PSBkcmF3aW5nSWQpCiAgICAgIHJldHVybiB0cnVlCiAgICB9CiAgICByZXR1cm4gZmFsc2UKICB9KQogIGlmIChjaGFuZ2VkKSBhd2FpdCBzYXZlUHJvamVjdChwcm9qZWN0KQp9CgovKioKICog5Y+W5raI5p+Q5bGC57qn5a+55Zu+57q455qE5byV55So5pe277ya5Y+q56e76Zmk6K+l5bGC57qn6IyD5Zu05YaF5riF5Y2V6aG56YeM55qE5Zu+57q4IGlk44CCCiAqIOebruWJjeS7heWNleS9jeW3peeoi+W8leeUqOS8muinpuWPkeiHquWKqOWFs+iBlO+8jOaVheWPquaMiSB1bml0SWQg6IyD5Zu05riF55CG77yM6YG/5YWN5b2x5ZON5YW25a6D5Y2V5L2N5bel56iL55qE5omL5Yqo5YWz6IGU44CCCiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gdW5saW5rRHJhd2luZ0Zyb21TY29wZShwcm9qZWN0SWQsIGRyYXdpbmdJZCwgc2NvcGUgPSB7fSkgewogIGlmICghcHJvamVjdElkIHx8ICFzY29wZS51bml0SWQpIHJldHVybgogIGNvbnN0IHByb2plY3QgPSBhd2FpdCBnZXRQcm9qZWN0KHByb2plY3RJZCkKICBpZiAoIXByb2plY3QpIHJldHVybgogIGNvbnN0IGNoYW5nZWQgPSB2aXNpdEl0ZW1zKHByb2plY3QsIHsgdW5pdElkOiBzY29wZS51bml0SWQgfSwgKGl0KSA9PiB7CiAgICBpZiAoQXJyYXkuaXNBcnJheShpdC5kcmF3aW5nSWRzKSAmJiBpdC5kcmF3aW5nSWRzLmluY2x1ZGVzKGRyYXdpbmdJZCkpIHsKICAgICAgaXQuZHJhd2luZ0lkcyA9IGl0LmRyYXdpbmdJZHMuZmlsdGVyKHggPT4geCAhPT0gZHJhd2luZ0lkKQogICAgICByZXR1cm4gdHJ1ZQogICAgfQogICAgcmV0dXJuIGZhbHNlCiAgfSkKICBpZiAoY2hhbmdlZCkgYXdhaXQgc2F2ZVByb2plY3QocHJvamVjdCkKfQoKLyoqCiAqIOWOhuWPsuWbvue6uOS4gOasoeaAp+ihpeWFs+iBlO+8iOWNh+e6p+WQjummluasoeWQr+WKqOaJp+ihjO+8ie+8mgogKiAtIOWNleS9jeW3peeoi+Wbvue6uCDihpIg6K+l5Y2V5L2N5bel56iL5LiL5omA5pyJ5riF5Y2V6aG5CiAqIC0g5Y2V6aG5IC8g5bel56iL57qn5Zu+57q4IOKGkiDot7Pov4fvvIjkuI3lho3oh6rliqjlhbPogZTvvIkKICog55SoIFByZWZlcmVuY2VzIOagh+iusOWPquaJp+ihjOS4gOasoe+8m+i/veWKoOWOu+mHje+8jOmHjeWkjeiwg+eUqOWuieWFqOOAggogKiDms6jvvJrmoIforrDlt7LokL3lupPnmoTljoblj7LljZXpobnlm77nurjlhbPogZTkv53mjIHljp/moLfvvIzkuI3kuLvliqjmuIXnkIbjgIIKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBiYWNrZmlsbFVuaXREcmF3aW5nTGlua3MoKSB7CiAgdHJ5IHsKICAgIGNvbnN0IHsgdmFsdWUgfSA9IGF3YWl0IFByZWZlcmVuY2VzLmdldCh7IGtleTogQkFDS0ZJTExfS0VZIH0pCiAgICBpZiAodmFsdWUgPT09ICcxJykgcmV0dXJuIHsgZG9uZTogdHJ1ZSwgZHJhd2luZ3M6IDAsIHNraXBwZWQ6IHRydWUgfQogICAgY29uc3QgZHJhd2luZ3MgPSBhd2FpdCBnZXRBbGxEcmF3aW5ncygpCiAgICBjb25zdCBwcm9qZWN0cyA9IGF3YWl0IGdldEFsbFByb2plY3RzKCkKICAgIC8vIOaMieW3peeoi+WIhue7hOWbvue6uO+8jOavj+S4quW3peeoi+WPquS/neWtmOS4gOasoQogICAgY29uc3QgYnlQcm9qZWN0ID0gbmV3IE1hcCgpCiAgICBmb3IgKGNvbnN0IGQgb2YgZHJhd2luZ3MpIHsKICAgICAgY29uc3Qgc2NvcGUgPSBzY29wZU9mKGQpCiAgICAgIGlmICghc2NvcGUgfHwgIWQucHJvamVjdElkKSBjb250aW51ZQogICAgICBpZiAoIWJ5UHJvamVjdC5oYXMoZC5wcm9qZWN0SWQpKSBieVByb2plY3Quc2V0KGQucHJvamVjdElkLCBbXSkKICAgICAgYnlQcm9qZWN0LmdldChkLnByb2plY3RJZCkucHVzaCh7IGlkOiBkLmlkLCBzY29wZSB9KQogICAgfQogICAgbGV0IGxpbmtlZERyYXdpbmdzID0gMAogICAgZm9yIChjb25zdCBwcm9qZWN0IG9mIHByb2plY3RzKSB7CiAgICAgIGNvbnN0IGxpc3QgPSBieVByb2plY3QuZ2V0KHByb2plY3QuaWQpCiAgICAgIGlmICghbGlzdCB8fCAhbGlzdC5sZW5ndGgpIGNvbnRpbnVlCiAgICAgIGxldCBjaGFuZ2VkID0gZmFsc2UKICAgICAgZm9yIChjb25zdCB7IGlkLCBzY29wZSB9IG9mIGxpc3QpIHsKICAgICAgICBpZiAodmlzaXRJdGVtcyhwcm9qZWN0LCBzY29wZSwgKGl0KSA9PiBhZGRMaW5rKGl0LCBpZCkpKSB7CiAgICAgICAgICBjaGFuZ2VkID0gdHJ1ZQogICAgICAgICAgbGlua2VkRHJhd2luZ3MrKwogICAgICAgIH0KICAgICAgfQogICAgICBpZiAoY2hhbmdlZCkgYXdhaXQgc2F2ZVByb2plY3QocHJvamVjdCkKICAgIH0KICAgIGF3YWl0IFByZWZlcmVuY2VzLnNldCh7IGtleTogQkFDS0ZJTExfS0VZLCB2YWx1ZTogJzEnIH0pCiAgICByZXR1cm4geyBkb25lOiB0cnVlLCBkcmF3aW5nczogbGlua2VkRHJhd2luZ3MsIHNraXBwZWQ6IGZhbHNlIH0KICB9IGNhdGNoIChlKSB7CiAgICByZXR1cm4geyBkb25lOiBmYWxzZSwgZXJyb3I6IChlICYmIGUubWVzc2FnZSkgfHwgU3RyaW5nKGUpIH0KICB9Cn0K
+// 图纸自动关联到清单项：
+// - 单位工程图纸（unitId）→ 该单位工程下所有清单项（唯一会自动关联的图纸类型）
+// - 单项工程图纸（仅有 singleId）→ 不自动关联（图纸归图纸列表管理，清单项按需手动关联）
+// - 工程级图纸（两者皆空）→ 不自动关联到清单项
+// 关联以追加方式写入 item.drawingIds，去重、不覆盖用户已有的手动关联。
+// 历史补关联：仅补单位工程图纸；历史单项图纸已关联的保持不动（不清理旧数据）。
+import { Preferences } from '@capacitor/preferences'
+import { getProject, saveProject, getAllProjects, getAllDrawings } from '@/utils/db'
+
+const BACKFILL_KEY = 'gcxc_unit_drawing_backfill_v1'
+
+/** 按范围遍历工程下清单项，对每项调用 mutate；返回是否有变更 */
+function visitItems(project, scope, mutate) {
+  let changed = false
+  for (const sp of (project.singles || [])) {
+    if (scope.singleId && sp.id !== scope.singleId) continue
+    for (const u of (sp.units || [])) {
+      if (scope.unitId && u.id !== scope.unitId) continue
+      for (const s of (u.sections || [])) {
+        for (const it of (s.items || [])) {
+          if (mutate(it)) changed = true
+        }
+      }
+    }
+  }
+  return changed
+}
+
+/** 把图纸 id 追加到清单项 drawingIds（去重） */
+function addLink(item, drawingId) {
+  if (!Array.isArray(item.drawingIds)) item.drawingIds = []
+  if (item.drawingIds.includes(drawingId)) return false
+  item.drawingIds.push(drawingId)
+  return true
+}
+
+/** 由图纸 meta 得到关联范围；仅单位工程图纸自动关联，单项/工程级返回 null */
+function scopeOf(d) {
+  if (d.unitId) return { unitId: d.unitId }
+  return null
+}
+
+/**
+ * 导入图纸后自动关联：按 meta 归属找到目标清单项，追加图纸 id 并落库。
+ * 跨层级引用到单位工程时会传入带 unitId 的 meta，同样按单位工程范围自动关联。
+ * @returns {Promise<number>} 关联到的清单项数量
+ */
+export async function autoLinkDrawingToItems(meta) {
+  if (!meta || !meta.projectId) return 0
+  const scope = scopeOf(meta)
+  if (!scope) return 0
+  const project = await getProject(meta.projectId)
+  if (!project) return 0
+  let count = 0
+  const changed = visitItems(project, scope, (it) => {
+    if (addLink(it, meta.id)) { count++; return true }
+    return false
+  })
+  if (changed) await saveProject(project)
+  return count
+}
+
+/**
+ * 删除图纸时：从所有工程的所有清单项移除该图纸 id（避免失效引用）。
+ * 注意需在 deleteDrawing 之后调用（此处仅清理工程数据，不删图纸本身）。
+ */
+export async function unlinkDrawingFromAllItems(projectId, drawingId) {
+  const project = await getProject(projectId)
+  if (!project) return
+  const changed = visitItems(project, {}, (it) => {
+    if (Array.isArray(it.drawingIds) && it.drawingIds.includes(drawingId)) {
+      it.drawingIds = it.drawingIds.filter(x => x !== drawingId)
+      return true
+    }
+    return false
+  })
+  if (changed) await saveProject(project)
+}
+
+/**
+ * 取消某层级对图纸的引用时：只移除该层级范围内清单项里的图纸 id。
+ * 目前仅单位工程引用会触发自动关联，故只按 unitId 范围清理，避免影响其它单位工程的手动关联。
+ */
+export async function unlinkDrawingFromScope(projectId, drawingId, scope = {}) {
+  if (!projectId || !scope.unitId) return
+  const project = await getProject(projectId)
+  if (!project) return
+  const changed = visitItems(project, { unitId: scope.unitId }, (it) => {
+    if (Array.isArray(it.drawingIds) && it.drawingIds.includes(drawingId)) {
+      it.drawingIds = it.drawingIds.filter(x => x !== drawingId)
+      return true
+    }
+    return false
+  })
+  if (changed) await saveProject(project)
+}
+
+/**
+ * 历史图纸一次性补关联（升级后首次启动执行）：
+ * - 单位工程图纸 → 该单位工程下所有清单项
+ * - 单项 / 工程级图纸 → 跳过（不再自动关联）
+ * 用 Preferences 标记只执行一次；追加去重，重复调用安全。
+ * 注：标记已落库的历史单项图纸关联保持原样，不主动清理。
+ */
+export async function backfillUnitDrawingLinks() {
+  try {
+    const { value } = await Preferences.get({ key: BACKFILL_KEY })
+    if (value === '1') return { done: true, drawings: 0, skipped: true }
+    const drawings = await getAllDrawings()
+    const projects = await getAllProjects()
+    // 按工程分组图纸，每个工程只保存一次
+    const byProject = new Map()
+    for (const d of drawings) {
+      const scope = scopeOf(d)
+      if (!scope || !d.projectId) continue
+      if (!byProject.has(d.projectId)) byProject.set(d.projectId, [])
+      byProject.get(d.projectId).push({ id: d.id, scope })
+    }
+    let linkedDrawings = 0
+    for (const project of projects) {
+      const list = byProject.get(project.id)
+      if (!list || !list.length) continue
+      let changed = false
+      for (const { id, scope } of list) {
+        if (visitItems(project, scope, (it) => addLink(it, id))) {
+          changed = true
+          linkedDrawings++
+        }
+      }
+      if (changed) await saveProject(project)
+    }
+    await Preferences.set({ key: BACKFILL_KEY, value: '1' })
+    return { done: true, drawings: linkedDrawings, skipped: false }
+  } catch (e) {
+    return { done: false, error: (e && e.message) || String(e) }
+  }
+}

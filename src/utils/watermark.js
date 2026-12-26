@@ -1,1 +1,131 @@
-aW1wb3J0IGRheWpzIGZyb20gJ2RheWpzJwoKLyoqCiAqIOWcqOWbvueJh+S4iue7mOWItuawtOWNsAogKiBAcGFyYW0ge3N0cmluZ30gZGF0YVVybCDljp/lp4vlm77niYcgZGF0YVVSTAogKiBAcGFyYW0ge29iamVjdH0gbWV0YSDmsLTljbDlhYPmlbDmja4ge3Byb2plY3ROYW1lLCBkaXZpc2lvbk5hbWUsIHNlY3Rpb25OYW1lLCBpdGVtTmFtZSwgaXRlbUNvZGUsIGdwcywgbm90ZX0KICogQHBhcmFtIHtvYmplY3R9IGNvbmZpZyDmsLTljbDphY3nva4KICogQHJldHVybnMge1Byb21pc2U8c3RyaW5nPn0g5Yqg5rC05Y2w5ZCO55qEIGRhdGFVUkwKICovCmV4cG9ydCBmdW5jdGlvbiBhcHBseVdhdGVybWFyayhkYXRhVXJsLCBtZXRhLCBjb25maWcgPSB7fSkgewogIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7CiAgICBjb25zdCBpbWcgPSBuZXcgSW1hZ2UoKQogICAgaW1nLm9ubG9hZCA9ICgpID0+IHsKICAgICAgdHJ5IHsKICAgICAgICBjb25zdCBjYW52YXMgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdjYW52YXMnKQogICAgICAgIGNvbnN0IHNjYWxlID0gTWF0aC5taW4oMSwgMjQwMCAvIE1hdGgubWF4KGltZy53aWR0aCwgaW1nLmhlaWdodCkpCiAgICAgICAgY29uc3QgdyA9IE1hdGgucm91bmQoaW1nLndpZHRoICogc2NhbGUpCiAgICAgICAgY29uc3QgaCA9IE1hdGgucm91bmQoaW1nLmhlaWdodCAqIHNjYWxlKQogICAgICAgIGNhbnZhcy53aWR0aCA9IHcKICAgICAgICBjYW52YXMuaGVpZ2h0ID0gaAogICAgICAgIGNvbnN0IGN0eCA9IGNhbnZhcy5nZXRDb250ZXh0KCcyZCcpCiAgICAgICAgY3R4LmRyYXdJbWFnZShpbWcsIDAsIDAsIHcsIGgpCgogICAgICAgIGNvbnN0IGZvbnRTaXplID0gTWF0aC5tYXgoMTgsIE1hdGgucm91bmQoKGNvbmZpZy5mb250U2l6ZSB8fCAyOCkgKiAodyAvIDEyMDApKSkKICAgICAgICBjb25zdCBwYWQgPSBNYXRoLnJvdW5kKGZvbnRTaXplICogMC42KQogICAgICAgIGNvbnN0IGxpbmVIZWlnaHQgPSBNYXRoLnJvdW5kKGZvbnRTaXplICogMS40NSkKICAgICAgICBjb25zdCBmaWVsZE1hcCA9IHsKICAgICAgICAgIHByb2plY3ROYW1lOiBtZXRhLnByb2plY3ROYW1lID8gYOW3peeoi++8miR7bWV0YS5wcm9qZWN0TmFtZX1gIDogJycsCiAgICAgICAgICBkaXZpc2lvbk5hbWU6IG1ldGEuZGl2aXNpb25OYW1lID8gYOWNleS9jeW3peeoi++8miR7bWV0YS5kaXZpc2lvbk5hbWV9YCA6ICcnLAogICAgICAgICAgLy8g5YW85a655pen6YWN572u5a2X5q615ZCNIHVuaXROYW1lCiAgICAgICAgICB1bml0TmFtZTogbWV0YS5kaXZpc2lvbk5hbWUgPyBg5Y2V5L2N5bel56iL77yaJHttZXRhLmRpdmlzaW9uTmFtZX1gIDogJycsCiAgICAgICAgICBzZWN0aW9uTmFtZTogbWV0YS5zZWN0aW9uTmFtZSA/IGDliIbpg6jliIbpobnvvJoke21ldGEuc2VjdGlvbk5hbWV9YCA6ICcnLAogICAgICAgICAgaXRlbU5hbWU6IG1ldGEuaXRlbU5hbWUgPyBg5riF5Y2V6aG577yaJHttZXRhLml0ZW1OYW1lfSR7bWV0YS5pdGVtQ29kZSA/IGDvvIgke21ldGEuaXRlbUNvZGV977yJYCA6ICcnfWAgOiAnJywKICAgICAgICAgIHRpbWU6IGDml7bpl7TvvJoke2RheWpzKCkuZm9ybWF0KCdZWVlZLU1NLUREIEhIOm1tOnNzJyl9YCwKICAgICAgICAgIGdwczogY29uZmlnLnNob3dHcHMgJiYgbWV0YS5ncHMgPyBg5L2N572u77yaJHttZXRhLmdwc31gIDogJycsCiAgICAgICAgICBjdXN0b206IGNvbmZpZy5jdXN0b21UZXh0IHx8ICcnCiAgICAgICAgfQogICAgICAgIGNvbnN0IGtleXMgPSAoY29uZmlnLmZpZWxkcyB8fCBbJ3Byb2plY3ROYW1lJywgJ2RpdmlzaW9uTmFtZScsICdpdGVtTmFtZScsICd0aW1lJ10pLnNsaWNlKCkKICAgICAgICAvLyDkvY3nva7kv6Hmga/jgIHoh6rlrprkuYnmloflrZfni6znq4vkuo7igJzmmL7npLrlrZfmrrXigJ3lpI3pgInnu4TvvIzlvIDlkK/lkI7lp4vnu4jpmYTliqDliLDmsLTljbAKICAgICAgICBpZiAoY29uZmlnLnNob3dHcHMgJiYgbWV0YS5ncHMgJiYgIWtleXMuaW5jbHVkZXMoJ2dwcycpKSBrZXlzLnB1c2goJ2dwcycpCiAgICAgICAgaWYgKGNvbmZpZy5jdXN0b21UZXh0ICYmICFrZXlzLmluY2x1ZGVzKCdjdXN0b20nKSkga2V5cy5wdXNoKCdjdXN0b20nKQogICAgICAgIGNvbnN0IHJhd0xpbmVzID0ga2V5cy5tYXAoayA9PiBmaWVsZE1hcFtrXSkuZmlsdGVyKEJvb2xlYW4pCgogICAgICAgIGlmICghcmF3TGluZXMubGVuZ3RoKSB7IHJlc29sdmUoY2FudmFzLnRvRGF0YVVSTCgnaW1hZ2UvanBlZycsIDAuODgpKTsgcmV0dXJuIH0KCiAgICAgICAgY3R4LmZvbnQgPSBgJHtmb250U2l6ZX1weCAtYXBwbGUtc3lzdGVtLCAiTWljcm9zb2Z0IFlhSGVpIiwgc2Fucy1zZXJpZmAKICAgICAgICBjdHgudGV4dEJhc2VsaW5lID0gJ3RvcCcKICAgICAgICAvLyDplb/mlofmnKzvvIjlpoLlnLDlnYAv54m55b6B5o+P6L+w77yJ5oyJ55S75biD5a695bqm6Ieq5Yqo5o2i6KGM77yM6YG/5YWN6LaF5Ye654Wn54mH6L6555WMCiAgICAgICAgY29uc3QgbWF4VGV4dFcgPSBNYXRoLm1heChmb250U2l6ZSAqIDQsIHcgLSBwYWQgKiA0KQogICAgICAgIGNvbnN0IGxpbmVzID0gW10KICAgICAgICByYXdMaW5lcy5mb3JFYWNoKHJhdyA9PiB7CiAgICAgICAgICBpZiAoY3R4Lm1lYXN1cmVUZXh0KHJhdykud2lkdGggPD0gbWF4VGV4dFcpIHsgbGluZXMucHVzaChyYXcpOyByZXR1cm4gfQogICAgICAgICAgbGV0IGN1ciA9ICcnCiAgICAgICAgICBmb3IgKGNvbnN0IGNoIG9mIHJhdykgewogICAgICAgICAgICBpZiAoY3VyICYmIGN0eC5tZWFzdXJlVGV4dChjdXIgKyBjaCkud2lkdGggPiBtYXhUZXh0VykgewogICAgICAgICAgICAgIGxpbmVzLnB1c2goY3VyKQogICAgICAgICAgICAgIGN1ciA9IGNoCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgY3VyICs9IGNoCiAgICAgICAgICAgIH0KICAgICAgICAgIH0KICAgICAgICAgIGlmIChjdXIpIGxpbmVzLnB1c2goY3VyKQogICAgICAgIH0pCiAgICAgICAgbGV0IG1heFcgPSAwCiAgICAgICAgbGluZXMuZm9yRWFjaChsID0+IHsgbWF4VyA9IE1hdGgubWF4KG1heFcsIGN0eC5tZWFzdXJlVGV4dChsKS53aWR0aCkgfSkKICAgICAgICBjb25zdCBib3hXID0gTWF0aC5taW4odyAtIHBhZCAqIDIsIG1heFcgKyBwYWQgKiAyKQogICAgICAgIGNvbnN0IGJveEggPSBsaW5lcy5sZW5ndGggKiBsaW5lSGVpZ2h0ICsgcGFkICogMS42CgogICAgICAgIGNvbnN0IHBvcyA9IGNvbmZpZy5wb3NpdGlvbiB8fCAnYm90dG9tJwogICAgICAgIGxldCB4ID0gcGFkCiAgICAgICAgbGV0IHkgPSBoIC0gYm94SCAtIHBhZAogICAgICAgIGlmIChwb3MgPT09ICd0b3AnKSB5ID0gcGFkCiAgICAgICAgZWxzZSBpZiAocG9zID09PSAndG9wLXJpZ2h0JykgeyB4ID0gdyAtIGJveFcgLSBwYWQ7IHkgPSBwYWQgfQogICAgICAgIGVsc2UgaWYgKHBvcyA9PT0gJ2JvdHRvbS1yaWdodCcpIHsgeCA9IHcgLSBib3hXIC0gcGFkOyB5ID0gaCAtIGJveEggLSBwYWQgfQogICAgICAgIGVsc2UgaWYgKHBvcyA9PT0gJ2NlbnRlcicpIHsgeCA9ICh3IC0gYm94VykgLyAyOyB5ID0gKGggLSBib3hIKSAvIDIgfQoKICAgICAgICBjdHguZmlsbFN0eWxlID0gY29uZmlnLmJnQ29sb3IgfHwgJ3JnYmEoMCwwLDAsMC41NSknCiAgICAgICAgcm91bmRSZWN0KGN0eCwgeCwgeSwgYm94VywgYm94SCwgTWF0aC5yb3VuZChmb250U2l6ZSAqIDAuMzUpKQogICAgICAgIGN0eC5maWxsKCkKCiAgICAgICAgY3R4LmZpbGxTdHlsZSA9IGNvbmZpZy5jb2xvciB8fCAnI0ZGRkZGRicKICAgICAgICBsaW5lcy5mb3JFYWNoKChsaW5lLCBpKSA9PiB7CiAgICAgICAgICBjdHguZmlsbFRleHQobGluZSwgeCArIHBhZCwgeSArIHBhZCAqIDAuOCArIGkgKiBsaW5lSGVpZ2h0KQogICAgICAgIH0pCgogICAgICAgIHJlc29sdmUoY2FudmFzLnRvRGF0YVVSTCgnaW1hZ2UvanBlZycsIDAuODgpKQogICAgICB9IGNhdGNoIChlcnIpIHsKICAgICAgICByZWplY3QoZXJyKQogICAgICB9CiAgICB9CiAgICBpbWcub25lcnJvciA9IHJlamVjdAogICAgaW1nLnNyYyA9IGRhdGFVcmwKICB9KQp9CgpmdW5jdGlvbiByb3VuZFJlY3QoY3R4LCB4LCB5LCB3LCBoLCByKSB7CiAgY3R4LmJlZ2luUGF0aCgpCiAgY3R4Lm1vdmVUbyh4ICsgciwgeSkKICBjdHguYXJjVG8oeCArIHcsIHksIHggKyB3LCB5ICsgaCwgcikKICBjdHguYXJjVG8oeCArIHcsIHkgKyBoLCB4LCB5ICsgaCwgcikKICBjdHguYXJjVG8oeCwgeSArIGgsIHgsIHksIHIpCiAgY3R4LmFyY1RvKHgsIHksIHggKyB3LCB5LCByKQogIGN0eC5jbG9zZVBhdGgoKQp9CgovKiog55Sf5oiQ57yp55Wl5Zu+ICovCmV4cG9ydCBmdW5jdGlvbiBtYWtlVGh1bWJuYWlsKGRhdGFVcmwsIG1heFNpemUgPSAyNDApIHsKICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgY29uc3QgaW1nID0gbmV3IEltYWdlKCkKICAgIGltZy5vbmxvYWQgPSAoKSA9PiB7CiAgICAgIGNvbnN0IGNhbnZhcyA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ2NhbnZhcycpCiAgICAgIGNvbnN0IHNjYWxlID0gTWF0aC5taW4oMSwgbWF4U2l6ZSAvIE1hdGgubWF4KGltZy53aWR0aCwgaW1nLmhlaWdodCkpCiAgICAgIGNhbnZhcy53aWR0aCA9IE1hdGgucm91bmQoaW1nLndpZHRoICogc2NhbGUpCiAgICAgIGNhbnZhcy5oZWlnaHQgPSBNYXRoLnJvdW5kKGltZy5oZWlnaHQgKiBzY2FsZSkKICAgICAgY2FudmFzLmdldENvbnRleHQoJzJkJykuZHJhd0ltYWdlKGltZywgMCwgMCwgY2FudmFzLndpZHRoLCBjYW52YXMuaGVpZ2h0KQogICAgICByZXNvbHZlKGNhbnZhcy50b0RhdGFVUkwoJ2ltYWdlL2pwZWcnLCAwLjcpKQogICAgfQogICAgaW1nLm9uZXJyb3IgPSByZWplY3QKICAgIGltZy5zcmMgPSBkYXRhVXJsCiAgfSkKfQoKLyoqIOS7jiBkYXRhVVJMIOiOt+WPluWwuuWvuCAqLwpleHBvcnQgZnVuY3Rpb24gZ2V0SW1hZ2VTaXplKGRhdGFVcmwpIHsKICByZXR1cm4gbmV3IFByb21pc2UocmVzb2x2ZSA9PiB7CiAgICBjb25zdCBpbWcgPSBuZXcgSW1hZ2UoKQogICAgaW1nLm9ubG9hZCA9ICgpID0+IHJlc29sdmUoeyB3aWR0aDogaW1nLndpZHRoLCBoZWlnaHQ6IGltZy5oZWlnaHQgfSkKICAgIGltZy5vbmVycm9yID0gKCkgPT4gcmVzb2x2ZSh7IHdpZHRoOiAwLCBoZWlnaHQ6IDAgfSkKICAgIGltZy5zcmMgPSBkYXRhVXJsCiAgfSkKfQo=
+import dayjs from 'dayjs'
+
+/**
+ * 在图片上绘制水印
+ * @param {string} dataUrl 原始图片 dataURL
+ * @param {object} meta 水印元数据 {projectName, divisionName, sectionName, itemName, itemCode, gps, note}
+ * @param {object} config 水印配置
+ * @returns {Promise<string>} 加水印后的 dataURL
+ */
+export function applyWatermark(dataUrl, meta, config = {}) {
+  return new Promise((resolve, reject) => {
+    const img = new Image()
+    img.onload = () => {
+      try {
+        const canvas = document.createElement('canvas')
+        const scale = Math.min(1, 2400 / Math.max(img.width, img.height))
+        const w = Math.round(img.width * scale)
+        const h = Math.round(img.height * scale)
+        canvas.width = w
+        canvas.height = h
+        const ctx = canvas.getContext('2d')
+        ctx.drawImage(img, 0, 0, w, h)
+
+        const fontSize = Math.max(18, Math.round((config.fontSize || 28) * (w / 1200)))
+        const pad = Math.round(fontSize * 0.6)
+        const lineHeight = Math.round(fontSize * 1.45)
+        const fieldMap = {
+          projectName: meta.projectName ? `工程：${meta.projectName}` : '',
+          divisionName: meta.divisionName ? `单位工程：${meta.divisionName}` : '',
+          // 兼容旧配置字段名 unitName
+          unitName: meta.divisionName ? `单位工程：${meta.divisionName}` : '',
+          sectionName: meta.sectionName ? `分部分项：${meta.sectionName}` : '',
+          itemName: meta.itemName ? `清单项：${meta.itemName}${meta.itemCode ? `（${meta.itemCode}）` : ''}` : '',
+          time: `时间：${dayjs().format('YYYY-MM-DD HH:mm:ss')}`,
+          gps: config.showGps && meta.gps ? `位置：${meta.gps}` : '',
+          custom: config.customText || ''
+        }
+        const keys = (config.fields || ['projectName', 'divisionName', 'itemName', 'time']).slice()
+        // 位置信息、自定义文字独立于“显示字段”复选组，开启后始终附加到水印
+        if (config.showGps && meta.gps && !keys.includes('gps')) keys.push('gps')
+        if (config.customText && !keys.includes('custom')) keys.push('custom')
+        const rawLines = keys.map(k => fieldMap[k]).filter(Boolean)
+
+        if (!rawLines.length) { resolve(canvas.toDataURL('image/jpeg', 0.88)); return }
+
+        ctx.font = `${fontSize}px -apple-system, "Microsoft YaHei", sans-serif`
+        ctx.textBaseline = 'top'
+        // 长文本（如地址/特征描述）按画布宽度自动换行，避免超出照片边界
+        const maxTextW = Math.max(fontSize * 4, w - pad * 4)
+        const lines = []
+        rawLines.forEach(raw => {
+          if (ctx.measureText(raw).width <= maxTextW) { lines.push(raw); return }
+          let cur = ''
+          for (const ch of raw) {
+            if (cur && ctx.measureText(cur + ch).width > maxTextW) {
+              lines.push(cur)
+              cur = ch
+            } else {
+              cur += ch
+            }
+          }
+          if (cur) lines.push(cur)
+        })
+        let maxW = 0
+        lines.forEach(l => { maxW = Math.max(maxW, ctx.measureText(l).width) })
+        const boxW = Math.min(w - pad * 2, maxW + pad * 2)
+        const boxH = lines.length * lineHeight + pad * 1.6
+
+        const pos = config.position || 'bottom'
+        let x = pad
+        let y = h - boxH - pad
+        if (pos === 'top') y = pad
+        else if (pos === 'top-right') { x = w - boxW - pad; y = pad }
+        else if (pos === 'bottom-right') { x = w - boxW - pad; y = h - boxH - pad }
+        else if (pos === 'center') { x = (w - boxW) / 2; y = (h - boxH) / 2 }
+
+        ctx.fillStyle = config.bgColor || 'rgba(0,0,0,0.55)'
+        roundRect(ctx, x, y, boxW, boxH, Math.round(fontSize * 0.35))
+        ctx.fill()
+
+        ctx.fillStyle = config.color || '#FFFFFF'
+        lines.forEach((line, i) => {
+          ctx.fillText(line, x + pad, y + pad * 0.8 + i * lineHeight)
+        })
+
+        resolve(canvas.toDataURL('image/jpeg', 0.88))
+      } catch (err) {
+        reject(err)
+      }
+    }
+    img.onerror = reject
+    img.src = dataUrl
+  })
+}
+
+function roundRect(ctx, x, y, w, h, r) {
+  ctx.beginPath()
+  ctx.moveTo(x + r, y)
+  ctx.arcTo(x + w, y, x + w, y + h, r)
+  ctx.arcTo(x + w, y + h, x, y + h, r)
+  ctx.arcTo(x, y + h, x, y, r)
+  ctx.arcTo(x, y, x + w, y, r)
+  ctx.closePath()
+}
+
+/** 生成缩略图 */
+export function makeThumbnail(dataUrl, maxSize = 240) {
+  return new Promise((resolve, reject) => {
+    const img = new Image()
+    img.onload = () => {
+      const canvas = document.createElement('canvas')
+      const scale = Math.min(1, maxSize / Math.max(img.width, img.height))
+      canvas.width = Math.round(img.width * scale)
+      canvas.height = Math.round(img.height * scale)
+      canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height)
+      resolve(canvas.toDataURL('image/jpeg', 0.7))
+    }
+    img.onerror = reject
+    img.src = dataUrl
+  })
+}
+
+/** 从 dataURL 获取尺寸 */
+export function getImageSize(dataUrl) {
+  return new Promise(resolve => {
+    const img = new Image()
+    img.onload = () => resolve({ width: img.width, height: img.height })
+    img.onerror = () => resolve({ width: 0, height: 0 })
+    img.src = dataUrl
+  })
+}

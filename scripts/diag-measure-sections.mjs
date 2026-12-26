@@ -1,1 +1,18 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgRElSID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpjb25zdCBmID0gcmVhZGRpclN5bmMoRElSKS5maW5kKHggPT4geC5pbmNsdWRlcygn6L+U5Lmh5Yib5Lia5ZutJykpCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7RElSfS8ke2Z9YCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUsIHZlcmJvc2l0eTogMCB9KS5wcm9taXNlCmNvbnN0IHJvd3MgPSBbXQpmb3IgKGxldCBpID0gMTsgaSA8PSBwZGYubnVtUGFnZXM7IGkrKykgewogIHRyeSB7IGNvbnN0IGMgPSBhd2FpdCAoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCk7IHJvd3MucHVzaCguLi5pbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykubWFwKHIgPT4gKHsgLi4uciwgcGFnZTogaSB9KSkpIH0gY2F0Y2gge30KfQpjb25zdCBwYXJzZWQgPSBpbXAucGFyc2VQZGZTZW1hbnRpY1YyKHJvd3MsIGYpCmZvciAoY29uc3Qgc3Agb2YgcGFyc2VkLnNpbmdsZVByb2plY3RzKSBmb3IgKGNvbnN0IHUgb2Ygc3AudW5pdHMpIHsKICBjb25zb2xlLmxvZyhgXG4jIyMg5Y2V5L2NOiAke3UubmFtZX0gIOWIhumDqOaVsD0ke3Uuc2VjdGlvbnMubGVuZ3RofWApCiAgZm9yIChjb25zdCBzIG9mIHUuc2VjdGlvbnMpIGNvbnNvbGUubG9nKGAgICBbJHtzLm5hbWV9XSBjb2RlPSR7cy5jb2RlfHwnJ30gbj0ke3MuaXRlbXMubGVuZ3RofSBmaXJzdENvZGU9JHtzLml0ZW1zWzBdPy5jb2RlfHwnJ30gZmlyc3Q9JHsocy5pdGVtc1swXT8ubmFtZXx8JycpLnNsaWNlKDAsMjApfWApCn0K
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const f = readdirSync(DIR).find(x => x.includes('返乡创业园'))
+const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {}
+}
+const parsed = imp.parsePdfSemanticV2(rows, f)
+for (const sp of parsed.singleProjects) for (const u of sp.units) {
+  console.log(`\n### 单位: ${u.name}  分部数=${u.sections.length}`)
+  for (const s of u.sections) console.log(`   [${s.name}] code=${s.code||''} n=${s.items.length} firstCode=${s.items[0]?.code||''} first=${(s.items[0]?.name||'').slice(0,20)}`)
+}

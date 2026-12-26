@@ -1,1 +1,55 @@
-LyoqCiAqIExpYnJlRFdHIHdhc20g5LqM6L+b5Yi26aKE5Yqg6L2977yI5Li757q/56iL77yJCiAqCiAqIOiDjOaZr++8mkNhcGFjaXRvciDnmoQgV2ViVmlld0NsaWVudC5zaG91bGRJbnRlcmNlcHRSZXF1ZXN0IOWcqOmDqOWIhiBBbmRyb2lkIOeJiOacrOS4igogKiDkuI3mi6bmiKogV2ViIFdvcmtlciDlhoXpg6jlj5HotbfnmoQgZmV0Y2gg6K+35rGC77yM5a+86Ie0IFdvcmtlciDph4wgZmV0Y2ggJy93YXNtL2xpYnJlZHdnLXdlYi53YXNtJwogKiDmi7/liLDnqbrlk43lupTkvZPvvIxXZWJBc3NlbWJseS5pbnN0YW50aWF0ZSDmiqUgIkJ1ZmZlclNvdXJjZSBhcmd1bWVudCBpcyBlbXB0eSLjgIIKICoKICog6Kej5Yaz77ya5Zyo5Li757q/56iL77yI6K+35rGC5Lya6KKrIENhcGFjaXRvciDmraPluLjmi6bmiKrvvInpooTliqDovb0gd2FzbSBBcnJheUJ1ZmZlciDlubbnvJPlrZjvvIwKICog6YCa6L+HIHBvc3RNZXNzYWdlIHRyYW5zZmVyYWJsZSDkvKDnu5kgV29ya2Vy77ybV29ya2VyIHBhdGNoIHNlbGYuZmV0Y2gg6L+U5Zue6K+lIGJ1ZmZlcuOAggogKgogKiB3YXNtIOaWh+S7tuS9jeS6jiBwdWJsaWMvd2FzbS/vvIjmnoTlu7rlkI7pmo8gZGlzdCDpg6jnvbLliLAgYXNzZXRzL3B1YmxpYy93YXNtL++8ie+8jAogKiDkuLvnur/nqIvku6UgaHR0cHM6Ly9sb2NhbGhvc3Qvd2FzbS9saWJyZWR3Zy13ZWIud2FzbSDorr/pl67jgIIKICovCgpsZXQgX3dhc21VOCA9IG51bGwKbGV0IF9sb2FkaW5nID0gbnVsbAoKLyoqIOmihOWKoOi9vSB3YXNtIOW5tui/lOWbniBVaW50OEFycmF577yI57yT5a2Y5YaF5a2Y77yM5ZCO57ut6LCD55So6Zu25byA6ZSA5aSN55So77yJICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBsb2FkV2FzbUJ5dGVzKCkgewogIGlmIChfd2FzbVU4KSByZXR1cm4gX3dhc21VOAogIGlmIChfbG9hZGluZykgcmV0dXJuIF9sb2FkaW5nCiAgX2xvYWRpbmcgPSAoYXN5bmMgKCkgPT4gewogICAgLy8g5LyY5YWI55So55u45a+56Lev5b6E77yI5YW85a65IGRldiAvIENhcGFjaXRvciAvIOmdmeaAgeaJmOeuoe+8ie+8mwogICAgLy8gQ2FwYWNpdG9yIOS4iyBvcmlnaW4g5Li6IGh0dHBzOi8vbG9jYWxob3N077yM57ud5a+56Lev5b6EIC93YXNtLyDkuZ/lj6/ooqvmi6bmiKrjgIIKICAgIGNvbnN0IGNhbmRpZGF0ZXMgPSBbCiAgICAgICd3YXNtL2xpYnJlZHdnLXdlYi53YXNtJywKICAgICAgJy93YXNtL2xpYnJlZHdnLXdlYi53YXNtJwogICAgXQogICAgbGV0IGxhc3RFcnIgPSBudWxsCiAgICBmb3IgKGNvbnN0IHVybCBvZiBjYW5kaWRhdGVzKSB7CiAgICAgIHRyeSB7CiAgICAgICAgY29uc3QgcmVzcCA9IGF3YWl0IGZldGNoKHVybCwgeyBjcmVkZW50aWFsczogJ3NhbWUtb3JpZ2luJyB9KQogICAgICAgIGlmICghcmVzcCB8fCAhcmVzcC5vaykgeyBsYXN0RXJyID0gbmV3IEVycm9yKCd3YXNtIOivt+axgui/lOWbniAnICsgKHJlc3AgPyByZXNwLnN0YXR1cyA6ICfml6Dlk43lupQnKSk7IGNvbnRpbnVlIH0KICAgICAgICBjb25zdCBhYiA9IGF3YWl0IHJlc3AuYXJyYXlCdWZmZXIoKQogICAgICAgIGlmICghYWIgfHwgYWIuYnl0ZUxlbmd0aCA8IDEwMjQpIHsgbGFzdEVyciA9IG5ldyBFcnJvcignd2FzbSDlk43lupTkvZPov4flsI/vvJonICsgKGFiID8gYWIuYnl0ZUxlbmd0aCA6IDApKTsgY29udGludWUgfQogICAgICAgIF93YXNtVTggPSBuZXcgVWludDhBcnJheShhYikKICAgICAgICByZXR1cm4gX3dhc21VOAogICAgICB9IGNhdGNoIChlKSB7IGxhc3RFcnIgPSBlIH0KICAgIH0KICAgIHRocm93IGxhc3RFcnIgfHwgbmV3IEVycm9yKCfml6Dms5XliqDovb0gTGlicmVEV0cgd2FzbSDmlofku7YnKQogIH0pKCkKICB0cnkgewogICAgcmV0dXJuIGF3YWl0IF9sb2FkaW5nCiAgfSBmaW5hbGx5IHsKICAgIF9sb2FkaW5nID0gbnVsbAogIH0KfQoKLyoqIOi/lOWbniB3YXNtIOeahOWPr+i9rOenu+WJr+acrO+8iEFycmF5QnVmZmVy77yJ77yM5Li757q/56iL5Y6f5aeL5pWw5o2u5L+d55WZICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiB3YXNtVHJhbnNmZXJDb3B5KCkgewogIGNvbnN0IHU4ID0gYXdhaXQgbG9hZFdhc21CeXRlcygpCiAgLy8gc2xpY2Ug5aSN5Yi277yMdHJhbnNmZXIg5Ymv5pys77yM5Li757q/56iLIHU4IOS4jeWPl+W9seWTjQogIGNvbnN0IGNvcHkgPSB1OC5zbGljZSgpCiAgcmV0dXJuIGNvcHkuYnVmZmVyCn0K
+/**
+ * LibreDWG wasm 二进制预加载（主线程）
+ *
+ * 背景：Capacitor 的 WebViewClient.shouldInterceptRequest 在部分 Android 版本上
+ * 不拦截 Web Worker 内部发起的 fetch 请求，导致 Worker 里 fetch '/wasm/libredwg-web.wasm'
+ * 拿到空响应体，WebAssembly.instantiate 报 "BufferSource argument is empty"。
+ *
+ * 解决：在主线程（请求会被 Capacitor 正常拦截）预加载 wasm ArrayBuffer 并缓存，
+ * 通过 postMessage transferable 传给 Worker；Worker patch self.fetch 返回该 buffer。
+ *
+ * wasm 文件位于 public/wasm/（构建后随 dist 部署到 assets/public/wasm/），
+ * 主线程以 https://localhost/wasm/libredwg-web.wasm 访问。
+ */
+
+let _wasmU8 = null
+let _loading = null
+
+/** 预加载 wasm 并返回 Uint8Array（缓存内存，后续调用零开销复用） */
+export async function loadWasmBytes() {
+  if (_wasmU8) return _wasmU8
+  if (_loading) return _loading
+  _loading = (async () => {
+    // 优先用相对路径（兼容 dev / Capacitor / 静态托管）；
+    // Capacitor 下 origin 为 https://localhost，绝对路径 /wasm/ 也可被拦截。
+    const candidates = [
+      'wasm/libredwg-web.wasm',
+      '/wasm/libredwg-web.wasm'
+    ]
+    let lastErr = null
+    for (const url of candidates) {
+      try {
+        const resp = await fetch(url, { credentials: 'same-origin' })
+        if (!resp || !resp.ok) { lastErr = new Error('wasm 请求返回 ' + (resp ? resp.status : '无响应')); continue }
+        const ab = await resp.arrayBuffer()
+        if (!ab || ab.byteLength < 1024) { lastErr = new Error('wasm 响应体过小：' + (ab ? ab.byteLength : 0)); continue }
+        _wasmU8 = new Uint8Array(ab)
+        return _wasmU8
+      } catch (e) { lastErr = e }
+    }
+    throw lastErr || new Error('无法加载 LibreDWG wasm 文件')
+  })()
+  try {
+    return await _loading
+  } finally {
+    _loading = null
+  }
+}
+
+/** 返回 wasm 的可转移副本（ArrayBuffer），主线程原始数据保留 */
+export async function wasmTransferCopy() {
+  const u8 = await loadWasmBytes()
+  // slice 复制，transfer 副本，主线程 u8 不受影响
+  const copy = u8.slice()
+  return copy.buffer
+}

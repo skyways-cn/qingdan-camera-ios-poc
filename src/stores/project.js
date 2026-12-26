@@ -1,1 +1,97 @@
-aW1wb3J0IHsgZGVmaW5lU3RvcmUgfSBmcm9tICdwaW5pYScKaW1wb3J0IHsgcmVmLCBjb21wdXRlZCB9IGZyb20gJ3Z1ZScKaW1wb3J0IHsKICBnZXRBbGxQcm9qZWN0cywgZ2V0UHJvamVjdCwgc2F2ZVByb2plY3QsIGRlbGV0ZVByb2plY3QsCiAgc2F2ZVBob3RvLCBnZXRQaG90b3NCeVByb2plY3QsIGdldFBob3Rvc0J5SXRlbSwgZ2V0QWxsUGhvdG9zLAogIGRlbGV0ZVBob3RvLCBnZXRTZXR0aW5nLCBzZXRTZXR0aW5nLCBERUZBVUxUX1dBVEVSTUFSSywgdWlkCn0gZnJvbSAnQC91dGlscy9kYicKCmV4cG9ydCBjb25zdCB1c2VQcm9qZWN0U3RvcmUgPSBkZWZpbmVTdG9yZSgncHJvamVjdCcsICgpID0+IHsKICBjb25zdCBwcm9qZWN0cyA9IHJlZihbXSkKICBjb25zdCBjdXJyZW50ID0gcmVmKG51bGwpCiAgY29uc3QgbG9hZGluZyA9IHJlZihmYWxzZSkKICBjb25zdCB3YXRlcm1hcmtDb25maWcgPSByZWYoeyAuLi5ERUZBVUxUX1dBVEVSTUFSSyB9KQogIC8vIOS4suihjOWMluWGmeWFpe+8mumBv+WFjeS4iuS4gOmhteiHquWKqOS/neWtmOWwmuacquiQveW6k+aXtuS4i+S4gOmhteeri+WNs+ivu+WPluWIsOaXp+aVsOaNrgogIGxldCBwZW5kaW5nU2F2ZSA9IFByb21pc2UucmVzb2x2ZSgpCgogIGNvbnN0IHRvdGFsUHJvamVjdHMgPSBjb21wdXRlZCgoKSA9PiBwcm9qZWN0cy52YWx1ZS5sZW5ndGgpCgogIGFzeW5jIGZ1bmN0aW9uIGxvYWRQcm9qZWN0cygpIHsKICAgIGxvYWRpbmcudmFsdWUgPSB0cnVlCiAgICB0cnkgewogICAgICBwcm9qZWN0cy52YWx1ZSA9IGF3YWl0IGdldEFsbFByb2plY3RzKCkKICAgIH0gZmluYWxseSB7CiAgICAgIGxvYWRpbmcudmFsdWUgPSBmYWxzZQogICAgfQogIH0KCiAgYXN5bmMgZnVuY3Rpb24gbG9hZFByb2plY3QoaWQpIHsKICAgIHRyeSB7IGF3YWl0IHBlbmRpbmdTYXZlIH0gY2F0Y2ggKGUpIHsgLyogaWdub3JlICovIH0KICAgIGN1cnJlbnQudmFsdWUgPSBhd2FpdCBnZXRQcm9qZWN0KGlkKSB8fCBudWxsCiAgICByZXR1cm4gY3VycmVudC52YWx1ZQogIH0KCiAgYXN5bmMgZnVuY3Rpb24gYWRkUHJvamVjdChwcm9qZWN0KSB7CiAgICBhd2FpdCBzYXZlUHJvamVjdChwcm9qZWN0KQogICAgYXdhaXQgbG9hZFByb2plY3RzKCkKICAgIHJldHVybiBwcm9qZWN0CiAgfQoKICBhc3luYyBmdW5jdGlvbiB1cGRhdGVQcm9qZWN0KHByb2plY3QpIHsKICAgIGNvbnN0IHRhc2sgPSAoYXN5bmMgKCkgPT4gewogICAgICBhd2FpdCBzYXZlUHJvamVjdChwcm9qZWN0KQogICAgICBpZiAoY3VycmVudC52YWx1ZSAmJiBjdXJyZW50LnZhbHVlLmlkID09PSBwcm9qZWN0LmlkKSB7CiAgICAgICAgLy8g5L+d5oyB5ZCM5LiA5ZON5bqU5byP5a+56LGh5byV55So77yM6YG/5YWN5q2j5Zyo57yW6L6R55qE6aG16Z2iL+WtkOiKgueCueW8leeUqOWkseaViAogICAgICAgIGN1cnJlbnQudmFsdWUudXBkYXRlZEF0ID0gcHJvamVjdC51cGRhdGVkQXQKICAgICAgfQogICAgICBhd2FpdCBsb2FkUHJvamVjdHMoKQogICAgfSkoKQogICAgcGVuZGluZ1NhdmUgPSB0YXNrLnRoZW4oKCkgPT4ge30sICgpID0+IHt9KQogICAgcmV0dXJuIHRhc2sKICB9CgogIGFzeW5jIGZ1bmN0aW9uIHJlbW92ZVByb2plY3QoaWQpIHsKICAgIGF3YWl0IGRlbGV0ZVByb2plY3QoaWQpCiAgICBpZiAoY3VycmVudC52YWx1ZT8uaWQgPT09IGlkKSBjdXJyZW50LnZhbHVlID0gbnVsbAogICAgYXdhaXQgbG9hZFByb2plY3RzKCkKICB9CgogIGFzeW5jIGZ1bmN0aW9uIGFkZFBob3RvKHBob3RvKSB7CiAgICBhd2FpdCBzYXZlUGhvdG8ocGhvdG8pCiAgfQoKICBhc3luYyBmdW5jdGlvbiBnZXRQcm9qZWN0UGhvdG9zKHByb2plY3RJZCkgewogICAgcmV0dXJuIGdldFBob3Rvc0J5UHJvamVjdChwcm9qZWN0SWQpCiAgfQoKICBhc3luYyBmdW5jdGlvbiBnZXRJdGVtUGhvdG9zKGl0ZW1JZCkgewogICAgcmV0dXJuIGdldFBob3Rvc0J5SXRlbShpdGVtSWQpCiAgfQoKICBhc3luYyBmdW5jdGlvbiByZW1vdmVQaG90byhpZCkgewogICAgYXdhaXQgZGVsZXRlUGhvdG8oaWQpCiAgfQoKICBhc3luYyBmdW5jdGlvbiBsb2FkU2V0dGluZ3MoKSB7CiAgICBjb25zdCBzYXZlZCA9IGF3YWl0IGdldFNldHRpbmcoJ3dhdGVybWFyaycsIG51bGwpCiAgICBpZiAoc2F2ZWQpIHdhdGVybWFya0NvbmZpZy52YWx1ZSA9IHsgLi4uREVGQVVMVF9XQVRFUk1BUkssIC4uLnNhdmVkIH0KICB9CgogIGFzeW5jIGZ1bmN0aW9uIHNhdmVXYXRlcm1hcmsoY29uZmlnKSB7CiAgICB3YXRlcm1hcmtDb25maWcudmFsdWUgPSB7IC4uLkRFRkFVTFRfV0FURVJNQVJLLCAuLi5jb25maWcgfQogICAgYXdhaXQgc2V0U2V0dGluZygnd2F0ZXJtYXJrJywgd2F0ZXJtYXJrQ29uZmlnLnZhbHVlKQogIH0KCiAgLyoqIOe7n+iuoeW3peeoi+eFp+eJh+aVsOmHjyAqLwogIGFzeW5jIGZ1bmN0aW9uIHByb2plY3RQaG90b0NvdW50KHByb2plY3RJZCkgewogICAgY29uc3QgcGhvdG9zID0gYXdhaXQgZ2V0UGhvdG9zQnlQcm9qZWN0KHByb2plY3RJZCkKICAgIHJldHVybiBwaG90b3MubGVuZ3RoCiAgfQoKICByZXR1cm4gewogICAgcHJvamVjdHMsIGN1cnJlbnQsIGxvYWRpbmcsIHdhdGVybWFya0NvbmZpZywgdG90YWxQcm9qZWN0cywKICAgIGxvYWRQcm9qZWN0cywgbG9hZFByb2plY3QsIGFkZFByb2plY3QsIHVwZGF0ZVByb2plY3QsIHJlbW92ZVByb2plY3QsCiAgICBhZGRQaG90bywgZ2V0UHJvamVjdFBob3RvcywgZ2V0SXRlbVBob3RvcywgcmVtb3ZlUGhvdG8sCiAgICBsb2FkU2V0dGluZ3MsIHNhdmVXYXRlcm1hcmssIHByb2plY3RQaG90b0NvdW50CiAgfQp9KQo=
+import { defineStore } from 'pinia'
+import { ref, computed } from 'vue'
+import {
+  getAllProjects, getProject, saveProject, deleteProject,
+  savePhoto, getPhotosByProject, getPhotosByItem, getAllPhotos,
+  deletePhoto, getSetting, setSetting, DEFAULT_WATERMARK, uid
+} from '@/utils/db'
+
+export const useProjectStore = defineStore('project', () => {
+  const projects = ref([])
+  const current = ref(null)
+  const loading = ref(false)
+  const watermarkConfig = ref({ ...DEFAULT_WATERMARK })
+  // 串行化写入：避免上一页自动保存尚未落库时下一页立即读取到旧数据
+  let pendingSave = Promise.resolve()
+
+  const totalProjects = computed(() => projects.value.length)
+
+  async function loadProjects() {
+    loading.value = true
+    try {
+      projects.value = await getAllProjects()
+    } finally {
+      loading.value = false
+    }
+  }
+
+  async function loadProject(id) {
+    try { await pendingSave } catch (e) { /* ignore */ }
+    current.value = await getProject(id) || null
+    return current.value
+  }
+
+  async function addProject(project) {
+    await saveProject(project)
+    await loadProjects()
+    return project
+  }
+
+  async function updateProject(project) {
+    const task = (async () => {
+      await saveProject(project)
+      if (current.value && current.value.id === project.id) {
+        // 保持同一响应式对象引用，避免正在编辑的页面/子节点引用失效
+        current.value.updatedAt = project.updatedAt
+      }
+      await loadProjects()
+    })()
+    pendingSave = task.then(() => {}, () => {})
+    return task
+  }
+
+  async function removeProject(id) {
+    await deleteProject(id)
+    if (current.value?.id === id) current.value = null
+    await loadProjects()
+  }
+
+  async function addPhoto(photo) {
+    await savePhoto(photo)
+  }
+
+  async function getProjectPhotos(projectId) {
+    return getPhotosByProject(projectId)
+  }
+
+  async function getItemPhotos(itemId) {
+    return getPhotosByItem(itemId)
+  }
+
+  async function removePhoto(id) {
+    await deletePhoto(id)
+  }
+
+  async function loadSettings() {
+    const saved = await getSetting('watermark', null)
+    if (saved) watermarkConfig.value = { ...DEFAULT_WATERMARK, ...saved }
+  }
+
+  async function saveWatermark(config) {
+    watermarkConfig.value = { ...DEFAULT_WATERMARK, ...config }
+    await setSetting('watermark', watermarkConfig.value)
+  }
+
+  /** 统计工程照片数量 */
+  async function projectPhotoCount(projectId) {
+    const photos = await getPhotosByProject(projectId)
+    return photos.length
+  }
+
+  return {
+    projects, current, loading, watermarkConfig, totalProjects,
+    loadProjects, loadProject, addProject, updateProject, removeProject,
+    addPhoto, getProjectPhotos, getItemPhotos, removePhoto,
+    loadSettings, saveWatermark, projectPhotoCount
+  }
+})

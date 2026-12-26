@@ -1,1 +1,103 @@
-LyoqCiAqIHBhdGNoLXdhc20tbWVtb3J5Lm1qcwogKgogKiDkv67mlLkgTGlicmVEV0cgd2FzbSDkuozov5vliLbnmoQgbWVtb3J5IHNlY3Rpb27vvIzmiorliJ3lp4vlhoXlrZjku47nvJbor5Hpu5jorqTnmoQgMUdCIOmZjeWIsCAzMk1C77yMCiAqIG1heGltdW0g5LuOIDRHQiDpmY3liLAgNTEyTULjgIIKICoKICog6IOM5pmv77yaQG1saWdodGNhZC9saWJyZWR3Zy13ZWIg57yW6K+R55qEIHdhc20g6buY6K6kIElOSVRJQUxfTUVNT1JZPTFHQu+8iDEwMjRNQu+8ie+8jAogKiBBbmRyb2lkIFdlYlZpZXcg6L+b56iL5YaF5a2Y5LiK6ZmQ6YCa5bi4IDI1Ni01MTJNQu+8jOi/nuWNleS4qiB3YXNtIOWunuS+i+mDveWunuS+i+WMluWksei0pQogKiDvvIhXZWJBc3NlbWJseS5pbnN0YW50aWF0ZSgpOiBPdXQgb2YgbWVtb3J5OiBDYW5ub3QgYWxsb2NhdGUgV2FzbSBtZW1vcnkgZm9yIG5ldyBpbnN0YW5jZe+8ieOAggogKiDlrp7mtYsgZGF0YSBzZWdtZW50IOS7hSAxTULvvIwzMk1CIOWIneWni+WGheWtmOe7sOe7sOacieS9me+8m0FMTE9XX01FTU9SWV9HUk9XVEgg5byA5ZCv77yMCiAqIOi/kOihjOaXtuaMiemcgOWinumVv+WIsCAxMDAtMjAwTULvvIjop6PmnpDlpKflm77vvInvvIxBbmRyb2lkIOiDveWIhumFjeOAggogKgogKiDkvZXml7bov5DooYzvvJoKICogICAtIOmmluasoemDqOe9suaIluS7jiBub2RlX21vZHVsZXMg6YeN5paw5aSN5Yi2IHdhc20g5YiwIHB1YmxpYy93YXNtLyDlkI4KICogICAtIEBtbGlnaHRjYWQvbGlicmVkd2ctd2ViIOWNh+e6p+WQju+8iOaWsCB3YXNtIOWPiOaYryAxR0Ig5Yid5aeL5YaF5a2Y77yJCiAqCiAqIOeUqOazle+8mm5vZGUgc2NyaXB0cy9wYXRjaC13YXNtLW1lbW9yeS5tanMKICovCmltcG9ydCBmcyBmcm9tICdmcycKaW1wb3J0IHBhdGggZnJvbSAncGF0aCcKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ3VybCcKCmNvbnN0IF9fZGlybmFtZSA9IHBhdGguZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpCmNvbnN0IHdhc21QYXRoID0gcGF0aC5yZXNvbHZlKF9fZGlybmFtZSwgJy4uL3B1YmxpYy93YXNtL2xpYnJlZHdnLXdlYi53YXNtJykKCmNvbnN0IE5FV19JTklUX1BBR0VTID0gNTEyICAgLy8gMzJNQu+8iDUxMiAqIDY0S0LvvIkKY29uc3QgTkVXX01BWF9QQUdFUyA9IDgxOTIgICAvLyA1MTJNQu+8iDgxOTIgKiA2NEtC77yJCgpmdW5jdGlvbiByZWFkTEVCKHUsIG8pIHsKICBsZXQgciA9IDAsIHMgPSAwCiAgZm9yICg7OykgewogICAgY29uc3QgYiA9IHVbbysrXQogICAgciB8PSAoYiAmIDB4N2YpIDw8IHMKICAgIHMgKz0gNwogICAgaWYgKCEoYiAmIDB4ODApKSBicmVhawogIH0KICByZXR1cm4gW3IgPj4+IDAsIG9dCn0KZnVuY3Rpb24gZW5jb2RlTEVCKHZhbHVlKSB7CiAgY29uc3QgYnl0ZXMgPSBbXQogIGRvIHsKICAgIGxldCBiID0gdmFsdWUgJiAweDdmCiAgICB2YWx1ZSA9IHZhbHVlID4+PiA3CiAgICBpZiAodmFsdWUgIT09IDApIGIgfD0gMHg4MAogICAgYnl0ZXMucHVzaChiKQogIH0gd2hpbGUgKHZhbHVlICE9PSAwKQogIHJldHVybiBCdWZmZXIuZnJvbShieXRlcykKfQoKY29uc3QgYnVmID0gZnMucmVhZEZpbGVTeW5jKHdhc21QYXRoKQoKLy8g5om+IG1lbW9yeSBzZWN0aW9uIChpZD01KQpsZXQgb2ZmID0gOApsZXQgbWVtU2VjU3RhcnQgPSAtMSwgbWVtU2VjRW5kID0gLTEKd2hpbGUgKG9mZiA8IGJ1Zi5sZW5ndGgpIHsKICBjb25zdCBzZWNTdGFydCA9IG9mZgogIGNvbnN0IGlkID0gYnVmW29mZisrXQogIGNvbnN0IFtzaXplLCBzaXplRW5kXSA9IHJlYWRMRUIoYnVmLCBvZmYpCiAgb2ZmID0gc2l6ZUVuZCArIHNpemUKICBpZiAoaWQgPT09IDUpIHsgbWVtU2VjU3RhcnQgPSBzZWNTdGFydDsgbWVtU2VjRW5kID0gb2ZmOyBicmVhazsgfQp9CmlmIChtZW1TZWNTdGFydCA8IDApIHsKICBjb25zb2xlLmVycm9yKCfmnKrmib7liLAgbWVtb3J5IHNlY3Rpb24gKGlkPTUp77yMd2FzbSDmlofku7blj6/og73lt7Lkv67mlLnmiJbmoLzlvI/kuI3nrKYnKQogIHByb2Nlc3MuZXhpdCgxKQp9CgovLyDop6PmnpDljp/lgLwKbGV0IHAgPSBtZW1TZWNTdGFydCArIDEKY29uc3QgWywgc2l6ZUVuZF0gPSByZWFkTEVCKGJ1ZiwgcCk7IHAgPSBzaXplRW5kCmNvbnN0IFtjb3VudF0gPSByZWFkTEVCKGJ1ZiwgcCk7IHAgKz0gY291bnQgPCAxMjggPyAxIDogMgpjb25zdCBmbGFnID0gYnVmW3ArK10KY29uc3QgW2luaXRQLCBwMl0gPSByZWFkTEVCKGJ1ZiwgcCk7IHAgPSBwMgpsZXQgbWF4UCA9IC0xCmlmIChmbGFnID09PSAxKSB7IGNvbnN0IFttcCwgcDNdID0gcmVhZExFQihidWYsIHApOyBtYXhQID0gbXA7IH0KCmNvbnNvbGUubG9nKGDljp8gbWVtb3J5OiBpbml0aWFsPSR7aW5pdFB9IHBhZ2VzICgkeyhpbml0UCAqIDY0IC8gMTAyNCkudG9GaXhlZCgwKX1NQikgbWF4aW11bT0ke21heFB9IHBhZ2VzICgkeyhtYXhQICogNjQgLyAxMDI0KS50b0ZpeGVkKDApfU1CKWApCgppZiAoaW5pdFAgPD0gTkVXX0lOSVRfUEFHRVMpIHsKICBjb25zb2xlLmxvZyhg5b2T5YmNIGluaXRpYWwg5beyIDw9ICR7TkVXX0lOSVRfUEFHRVN9IHBhZ2Vz77yM5Y+v6IO95beyIHBhdGNoIOi/h++8jOi3s+i/h2ApCiAgcHJvY2Vzcy5leGl0KDApCn0KCi8vIOaehOmAoOaWsCBtZW1vcnkgc2VjdGlvbgpjb25zdCBwYXlsb2FkID0gQnVmZmVyLmNvbmNhdChbZW5jb2RlTEVCKDEpLCBCdWZmZXIuZnJvbShbMHgwMV0pLCBlbmNvZGVMRUIoTkVXX0lOSVRfUEFHRVMpLCBlbmNvZGVMRUIoTkVXX01BWF9QQUdFUyldKQpjb25zdCBuZXdTZWN0aW9uID0gQnVmZmVyLmNvbmNhdChbQnVmZmVyLmZyb20oWzVdKSwgZW5jb2RlTEVCKHBheWxvYWQubGVuZ3RoKSwgcGF5bG9hZF0pCmNvbnNvbGUubG9nKGDmlrAgbWVtb3J5OiBpbml0aWFsPSR7TkVXX0lOSVRfUEFHRVN9IHBhZ2VzICgkeyhORVdfSU5JVF9QQUdFUyAqIDY0IC8gMTAyNCkudG9GaXhlZCgwKX1NQikgbWF4aW11bT0ke05FV19NQVhfUEFHRVN9IHBhZ2VzICgkeyhORVdfTUFYX1BBR0VTICogNjQgLyAxMDI0KS50b0ZpeGVkKDApfU1CKWApCgovLyDph43lu7ogd2FzbQpjb25zdCBuZXdXYXNtID0gQnVmZmVyLmNvbmNhdChbYnVmLnNsaWNlKDAsIG1lbVNlY1N0YXJ0KSwgbmV3U2VjdGlvbiwgYnVmLnNsaWNlKG1lbVNlY0VuZCldKQoKLy8g6aqM6K+BCmNvbnN0IHZhbGlkID0gV2ViQXNzZW1ibHkudmFsaWRhdGUobmV3V2FzbSkKY29uc29sZS5sb2coYFdlYkFzc2VtYmx5LnZhbGlkYXRlOiAke3ZhbGlkfWApCmlmICghdmFsaWQpIHsKICBjb25zb2xlLmVycm9yKCfpqozor4HlpLHotKXvvIHkuI3lhpnlhaXjgIInKQogIHByb2Nlc3MuZXhpdCgxKQp9CgovLyDlpIfku73lubblhpnlhaUKZnMud3JpdGVGaWxlU3luYyh3YXNtUGF0aCArICcuYmFrJywgYnVmKQpmcy53cml0ZUZpbGVTeW5jKHdhc21QYXRoLCBuZXdXYXNtKQpjb25zb2xlLmxvZyhg5bey5YaZ5YWl44CC5Y6fICR7YnVmLmxlbmd0aH0gYnl0ZXMg4oaSIOaWsCAke25ld1dhc20ubGVuZ3RofSBieXRlc2ApCmNvbnNvbGUubG9nKGDlpIfku706ICR7d2FzbVBhdGh9LmJha2ApCg==
+/**
+ * patch-wasm-memory.mjs
+ *
+ * 修改 LibreDWG wasm 二进制的 memory section，把初始内存从编译默认的 1GB 降到 32MB，
+ * maximum 从 4GB 降到 512MB。
+ *
+ * 背景：@mlightcad/libredwg-web 编译的 wasm 默认 INITIAL_MEMORY=1GB（1024MB），
+ * Android WebView 进程内存上限通常 256-512MB，连单个 wasm 实例都实例化失败
+ * （WebAssembly.instantiate(): Out of memory: Cannot allocate Wasm memory for new instance）。
+ * 实测 data segment 仅 1MB，32MB 初始内存绰绰有余；ALLOW_MEMORY_GROWTH 开启，
+ * 运行时按需增长到 100-200MB（解析大图），Android 能分配。
+ *
+ * 何时运行：
+ *   - 首次部署或从 node_modules 重新复制 wasm 到 public/wasm/ 后
+ *   - @mlightcad/libredwg-web 升级后（新 wasm 又是 1GB 初始内存）
+ *
+ * 用法：node scripts/patch-wasm-memory.mjs
+ */
+import fs from 'fs'
+import path from 'path'
+import { fileURLToPath } from 'url'
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url))
+const wasmPath = path.resolve(__dirname, '../public/wasm/libredwg-web.wasm')
+
+const NEW_INIT_PAGES = 512   // 32MB（512 * 64KB）
+const NEW_MAX_PAGES = 8192   // 512MB（8192 * 64KB）
+
+function readLEB(u, o) {
+  let r = 0, s = 0
+  for (;;) {
+    const b = u[o++]
+    r |= (b & 0x7f) << s
+    s += 7
+    if (!(b & 0x80)) break
+  }
+  return [r >>> 0, o]
+}
+function encodeLEB(value) {
+  const bytes = []
+  do {
+    let b = value & 0x7f
+    value = value >>> 7
+    if (value !== 0) b |= 0x80
+    bytes.push(b)
+  } while (value !== 0)
+  return Buffer.from(bytes)
+}
+
+const buf = fs.readFileSync(wasmPath)
+
+// 找 memory section (id=5)
+let off = 8
+let memSecStart = -1, memSecEnd = -1
+while (off < buf.length) {
+  const secStart = off
+  const id = buf[off++]
+  const [size, sizeEnd] = readLEB(buf, off)
+  off = sizeEnd + size
+  if (id === 5) { memSecStart = secStart; memSecEnd = off; break; }
+}
+if (memSecStart < 0) {
+  console.error('未找到 memory section (id=5)，wasm 文件可能已修改或格式不符')
+  process.exit(1)
+}
+
+// 解析原值
+let p = memSecStart + 1
+const [, sizeEnd] = readLEB(buf, p); p = sizeEnd
+const [count] = readLEB(buf, p); p += count < 128 ? 1 : 2
+const flag = buf[p++]
+const [initP, p2] = readLEB(buf, p); p = p2
+let maxP = -1
+if (flag === 1) { const [mp, p3] = readLEB(buf, p); maxP = mp; }
+
+console.log(`原 memory: initial=${initP} pages (${(initP * 64 / 1024).toFixed(0)}MB) maximum=${maxP} pages (${(maxP * 64 / 1024).toFixed(0)}MB)`)
+
+if (initP <= NEW_INIT_PAGES) {
+  console.log(`当前 initial 已 <= ${NEW_INIT_PAGES} pages，可能已 patch 过，跳过`)
+  process.exit(0)
+}
+
+// 构造新 memory section
+const payload = Buffer.concat([encodeLEB(1), Buffer.from([0x01]), encodeLEB(NEW_INIT_PAGES), encodeLEB(NEW_MAX_PAGES)])
+const newSection = Buffer.concat([Buffer.from([5]), encodeLEB(payload.length), payload])
+console.log(`新 memory: initial=${NEW_INIT_PAGES} pages (${(NEW_INIT_PAGES * 64 / 1024).toFixed(0)}MB) maximum=${NEW_MAX_PAGES} pages (${(NEW_MAX_PAGES * 64 / 1024).toFixed(0)}MB)`)
+
+// 重建 wasm
+const newWasm = Buffer.concat([buf.slice(0, memSecStart), newSection, buf.slice(memSecEnd)])
+
+// 验证
+const valid = WebAssembly.validate(newWasm)
+console.log(`WebAssembly.validate: ${valid}`)
+if (!valid) {
+  console.error('验证失败！不写入。')
+  process.exit(1)
+}
+
+// 备份并写入
+fs.writeFileSync(wasmPath + '.bak', buf)
+fs.writeFileSync(wasmPath, newWasm)
+console.log(`已写入。原 ${buf.length} bytes → 新 ${newWasm.length} bytes`)
+console.log(`备份: ${wasmPath}.bak`)

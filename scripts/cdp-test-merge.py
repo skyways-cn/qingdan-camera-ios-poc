@@ -1,1 +1,102 @@
-aW1wb3J0IGFzeW5jaW8sIGpzb24sIHN1YnByb2Nlc3MsIHVybGxpYi5yZXF1ZXN0LCB3ZWJzb2NrZXRzCkFEQiA9IHIiRTovQVBQL+W3peeoi+euoeeQhuebuOacui8ud29ya2J1ZGR5L3RtcC9zZXR1cC9hbmRyb2lkLXNkay9wbGF0Zm9ybS10b29scy9hZGIuZXhlIgpwaWQgPSBzdWJwcm9jZXNzLnJ1bihbQURCLCJzaGVsbCIsInBpZG9mIiwiY29tLmdjeGMucHJvIl0sY2FwdHVyZV9vdXRwdXQ9VHJ1ZSx0ZXh0PVRydWUpLnN0ZG91dC5zdHJpcCgpCnN1YnByb2Nlc3MucnVuKFtBREIsImZvcndhcmQiLCJ0Y3A6OTIyMiIsImxvY2FsYWJzdHJhY3Q6d2Vidmlld19kZXZ0b29sc19yZW1vdGVfIitwaWRdLGNhcHR1cmVfb3V0cHV0PVRydWUpCnRhYnMgPSBqc29uLmxvYWQodXJsbGliLnJlcXVlc3QudXJsb3BlbigiaHR0cDovLzEyNy4wLjAuMTo5MjIyL2pzb24vbGlzdCIpKQp3cyA9IG5leHQodCBmb3IgdCBpbiB0YWJzIGlmIHQuZ2V0KCJ0eXBlIik9PSJwYWdlIilbIndlYlNvY2tldERlYnVnZ2VyVXJsIl0KCmpzID0gcicnJyhhc3luYygpPT57CiBjb25zdCBzbGVlcD1tcz0+bmV3IFByb21pc2Uocj0+c2V0VGltZW91dChyLG1zKSk7CiBjb25zdCByZXE9aW5kZXhlZERCLm9wZW4oJ0VuZ2luZWVyaW5nQ2FtZXJhREInKTsKIGNvbnN0IGRiPWF3YWl0IG5ldyBQcm9taXNlKChyZXMscmVqKT0+e3JlcS5vbnN1Y2Nlc3M9KCk9PnJlcyhyZXEucmVzdWx0KTtyZXEub25lcnJvcj0oKT0+cmVqKHJlcS5lcnJvcil9KTsKIGNvbnN0IGFsbD1hd2FpdCBuZXcgUHJvbWlzZSgocmVzLHJlaik9Pntjb25zdCBxPWRiLnRyYW5zYWN0aW9uKCdwcm9qZWN0cycsJ3JlYWRvbmx5Jykub2JqZWN0U3RvcmUoJ3Byb2plY3RzJykuZ2V0QWxsKCk7cS5vbnN1Y2Nlc3M9KCk9PnJlcyhxLnJlc3VsdCk7cS5vbmVycm9yPSgpPT5yZWoocS5lcnJvcil9KTsKIGNvbnN0IHNyYz1hbGwuZmluZCh4PT54Lm5hbWU9PT0n5LiK6aW25p+Q5Y2V5L2N5YGl6Lqr5oi/5pS56YCgJyk7CiBpZighc3JjKSByZXR1cm4ge2Vycm9yOifmupDlt6XnqIvkuI3lrZjlnKgnfTsKIGNvbnN0IHNwPXNyYy5zaW5nbGVzWzBdOwogY29uc3QgdW5pdHM9c3AudW5pdHM7CiBpZih1bml0cy5sZW5ndGg8MykgcmV0dXJuIHtlcnJvcjon5Y2V5L2N5LiN6LazM+S4qicsdW5pdHM6dW5pdHMubGVuZ3RofTsKIGNvbnN0IGNsb25lPW89PkpTT04ucGFyc2UoSlNPTi5zdHJpbmdpZnkobykpOwogY29uc3QgbWtLYz0odXMpPT57CiAgIGNvbnN0IHByPWNsb25lKHNyYyk7IHByLm5hbWU9J+WQiOW5tua1i+ivleW3peeoiyc7IHByLmlkPSdTUkNfUCc7CiAgIHByLnNpbmdsZXM9W3suLi5jbG9uZShzcCksIGlkOidTUkNfUycsIHVuaXRzOmNsb25lKHVzKX1dOwogICByZXR1cm4ge2Zvcm1hdDonR0NYQ19LQycsdmVyc2lvbjoxLHNjb3BlOnt0eXBlOidzaW5nbGUnLHByb2plY3ROYW1lOiflkIjlubbmtYvor5Xlt6XnqIsnfSxwcm9qZWN0OnByLHBob3RvczpbXSxkcmF3aW5nczpbXX07CiB9OwogLy8ga2NBOiDljZXkvY0w44CB5Y2V5L2NMe+8m2tjQjog5Y2V5L2NMe+8iOmHjeWPoO+8ieOAgeWNleS9jTIKIGNvbnN0IGtjQT1ta0tjKHVuaXRzLnNsaWNlKDAsMikpOwogY29uc3Qga2NCPW1rS2ModW5pdHMuc2xpY2UoMSwzKSk7CiAvLyDlnKgga2NBIOWNleS9jTAg56ys5LiA5Liq5riF5Y2V6aG55oyCIDIg5byg54Wn54mH77yI5YW25LitIDEg5byg5LiOIGtjQiDph43lpI3vvIkKIGNvbnN0IGZpbmRGaXJzdEl0ZW09KGtjKT0+ewogICBmb3IoY29uc3QgcyBvZiBrYy5wcm9qZWN0LnNpbmdsZXMpIGZvcihjb25zdCB1IG9mIHMudW5pdHMpIGZvcihjb25zdCBzZWMgb2YgdS5zZWN0aW9ucykgaWYoKHNlYy5pdGVtc3x8W10pLmxlbmd0aCkgcmV0dXJuIHtzLHUsc2VjLGl0OnNlYy5pdGVtc1swXX07CiB9OwogY29uc3QgbG9jQT1maW5kRmlyc3RJdGVtKGtjQSksIGxvY0I9ZmluZEZpcnN0SXRlbShrY0IpOwogY29uc3QgcGhBMT17aWQ6J1BBMScscHJvamVjdElkOidTUkNfUCcsc2luZ2xlSWQ6bG9jQS5zLmlkLGRpdmlzaW9uSWQ6bG9jQS51LmlkLHNlY3Rpb25JZDpsb2NBLnNlYy5pZCxpdGVtSWQ6bG9jQS5pdC5pZCxkYXRhVXJsOidkYXRhOmltYWdlL2pwZWc7YmFzZTY0LEFBQScsY3JlYXRlZEF0OjF9OwogY29uc3QgcGhBMj17aWQ6J1BBMicscHJvamVjdElkOidTUkNfUCcsc2luZ2xlSWQ6bG9jQS5zLmlkLGRpdmlzaW9uSWQ6bG9jQS51LmlkLHNlY3Rpb25JZDpsb2NBLnNlYy5pZCxpdGVtSWQ6bG9jQS5pdC5pZCxkYXRhVXJsOidkYXRhOmltYWdlL2pwZWc7YmFzZTY0LEJCQicsY3JlYXRlZEF0OjJ9Owoga2NBLnBob3Rvcy5wdXNoKHBoQTEscGhBMik7CiAvLyBrY0Ig6YeM5ZCM5riF5Y2V6aG577yI5Y2V5L2NMSDnrKzkuIDkuKrpobnvvInmjILph43lpI3nhafniYcgKyDmlrDnhafniYcKIGtjQi5waG90b3MucHVzaCh7aWQ6J1BCMScscHJvamVjdElkOidTUkNfUCcsc2luZ2xlSWQ6bG9jQi5zLmlkLGRpdmlzaW9uSWQ6bG9jQi51LmlkLHNlY3Rpb25JZDpsb2NCLnNlYy5pZCxpdGVtSWQ6bG9jQi5pdC5pZCxkYXRhVXJsOidkYXRhOmltYWdlL2pwZWc7YmFzZTY0LEJCQicsY3JlYXRlZEF0OjN9KTsKIC8vIOWbvue6uO+8muS4pOS7vSBLQyDlkKvlkIzlhoXlrrnlm77nurjvvIzkvYblj6/op4HntKLlvJXkuI3lkIzvvIhrY0Eg5byV5Y2V5L2NMO+8jGtjQiDlvJXljZXkvY0y77yJCiBjb25zdCBkd2c9e2lkOidEMScscHJvamVjdElkOidTUkNfUCcsc2luZ2xlSWQ6J1NSQ19TJyx1bml0SWQ6Jycsc2luZ2xlSWRzOlsnU1JDX1MnXSx1bml0SWRzOltdLG5hbWU6J+a1i+ivleWbvue6uC5kd2cnLGV4dDonZHdnJyxkYXRhOidCQVNFNjRURVNUREFUQScsc2l6ZToxMH07CiBrY0EuZHJhd2luZ3MucHVzaChjbG9uZShkd2cpKTsga2NBLmRyYXdpbmdzWzBdLnVuaXRJZHM9W3VuaXRzWzBdLmlkXTsKIGtjQi5kcmF3aW5ncy5wdXNoKGNsb25lKGR3ZykpOyBrY0IuZHJhd2luZ3NbMF0udW5pdElkcz1bdW5pdHNbMl0uaWRdOwoKIGxvY2F0aW9uLmhhc2g9JyMvaW1wb3J0JzsKIGF3YWl0IHNsZWVwKDEwMDApOwogY29uc3QgaW5wdXQ9ZG9jdW1lbnQucXVlcnlTZWxlY3RvcignaW5wdXRbdHlwZT1maWxlXVttdWx0aXBsZV0nKTsKIGNvbnN0IGR0PW5ldyBEYXRhVHJhbnNmZXIoKTsKIGR0Lml0ZW1zLmFkZChuZXcgRmlsZShbSlNPTi5zdHJpbmdpZnkoa2NBKV0sJ0Eua2MnLHt0eXBlOidhcHBsaWNhdGlvbi9vY3RldC1zdHJlYW0nfSkpOwogZHQuaXRlbXMuYWRkKG5ldyBGaWxlKFtKU09OLnN0cmluZ2lmeShrY0IpXSwnQi5rYycse3R5cGU6J2FwcGxpY2F0aW9uL29jdGV0LXN0cmVhbSd9KSk7CiBpbnB1dC5maWxlcz1kdC5maWxlczsKIGlucHV0LmRpc3BhdGNoRXZlbnQobmV3IEV2ZW50KCdjaGFuZ2UnLHtidWJibGVzOnRydWV9KSk7CiBhd2FpdCBzbGVlcCgxNTAwKTsKIGNvbnN0IGl0ZW1zPVsuLi5kb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKCcubWVyZ2UtaXRlbScpXS5tYXAoZT0+ZS5xdWVyeVNlbGVjdG9yKCcubWVyZ2UtaXRlbS1uYW1lJyk/LnRleHRDb250ZW50KTsKIGNvbnN0IHN1bW1hcnk9Wy4uLmRvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoJy5tZXJnZS1jYXJkIC5zdW1tYXJ5ID4gZGl2JyldLm1hcChlPT5lLnF1ZXJ5U2VsZWN0b3IoJ3N0cm9uZycpPy50ZXh0Q29udGVudCsnOicrZS5xdWVyeVNlbGVjdG9yKCdzcGFuJyk/LnRleHRDb250ZW50KTsKIGNvbnN0IGRlZHVwPWRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoJy5tZXJnZS1kZWR1cCcpPy50ZXh0Q29udGVudHx8Jyc7CiBjb25zdCBidG49Wy4uLmRvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoJy5tZXJnZS1jYXJkIGJ1dHRvbicpXS5maW5kKGI9PmIudGV4dENvbnRlbnQuaW5jbHVkZXMoJ+ehruiupOWQiOW5ticpKTsKIGNvbnN0IGJ0blRleHQ9YnRuPy50ZXh0Q29udGVudHx8Jyc7CiByZXR1cm4ge2l0ZW1zLHN1bW1hcnksZGVkdXAsYnRuVGV4dCxzcmNVbml0czp1bml0cy5sZW5ndGgsCiAgICAgICAgIGV4cGVjdFVuaXRzOjMsIGV4cGVjdFNlY3Rpb25zOnNyYy5zaW5nbGVzWzBdLnVuaXRzLnJlZHVjZSgobix1KT0+bisodS5zZWN0aW9uc3x8W10pLmxlbmd0aCwwKSwKICAgICAgICAgZXhwZWN0SXRlbXM6c3JjLnNpbmdsZXNbMF0udW5pdHMucmVkdWNlKChuLHUpPT5uKyh1LnNlY3Rpb25zfHxbXSkucmVkdWNlKChtLHMpPT5tKyhzLml0ZW1zfHxbXSkubGVuZ3RoLDApLDApfTsKfSkoKScnJwoKYXN5bmMgZGVmIG1haW4oKToKICBhc3luYyB3aXRoIHdlYnNvY2tldHMuY29ubmVjdCh3cywgbWF4X3NpemU9ODAqMTAyNCoxMDI0KSBhcyBjOgogICAgYXdhaXQgYy5zZW5kKGpzb24uZHVtcHMoeyJpZCI6MSwibWV0aG9kIjoiUnVudGltZS5ldmFsdWF0ZSIsInBhcmFtcyI6eyJleHByZXNzaW9uIjpqcywiYXdhaXRQcm9taXNlIjpUcnVlLCJyZXR1cm5CeVZhbHVlIjpUcnVlfX0pKQogICAgd2hpbGUgVHJ1ZToKICAgICAgcj1qc29uLmxvYWRzKGF3YWl0IGMucmVjdigpKQogICAgICBpZiByLmdldCgiaWQiKT09MToKICAgICAgICByZXM9ci5nZXQoInJlc3VsdCIse30pCiAgICAgICAgaWYgImV4Y2VwdGlvbkRldGFpbHMiIGluIHJlczogcHJpbnQoIkVYQyIsIGpzb24uZHVtcHMocmVzWyJleGNlcHRpb25EZXRhaWxzIl0sZW5zdXJlX2FzY2lpPUZhbHNlKVs6ODAwXSk7IHJldHVybgogICAgICAgIHByaW50KCJQUkVWSUVXOiIsIGpzb24uZHVtcHMocmVzWyJyZXN1bHQiXS5nZXQoInZhbHVlIiksZW5zdXJlX2FzY2lpPUZhbHNlLGluZGVudD0yKSkKICAgICAgICBicmVhawogICAgIyDngrnlh7vnoa7orqTlkIjlubYKICAgIGpzMj1yJycnKGFzeW5jKCk9PnsKICAgICAgY29uc3Qgc2xlZXA9bXM9Pm5ldyBQcm9taXNlKHI9PnNldFRpbWVvdXQocixtcykpOwogICAgICBjb25zdCBidG49Wy4uLmRvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoJy5tZXJnZS1jYXJkIGJ1dHRvbicpXS5maW5kKGI9PmIudGV4dENvbnRlbnQuaW5jbHVkZXMoJ+ehruiupOWQiOW5ticpKTsKICAgICAgaWYoIWJ0bikgcmV0dXJuIHtlcnJvcjon56Gu6K6k5ZCI5bm25oyJ6ZKu5LiN5a2Y5ZyoJ307CiAgICAgIGJ0bi5jbGljaygpOwogICAgICBhd2FpdCBzbGVlcCgyMDAwKTsKICAgICAgY29uc3QgcmVxPWluZGV4ZWREQi5vcGVuKCdFbmdpbmVlcmluZ0NhbWVyYURCJyk7CiAgICAgIGNvbnN0IGRiPWF3YWl0IG5ldyBQcm9taXNlKChyZXMscmVqKT0+e3JlcS5vbnN1Y2Nlc3M9KCk9PnJlcyhyZXEucmVzdWx0KTtyZXEub25lcnJvcj0oKT0+cmVqKHJlcS5lcnJvcil9KTsKICAgICAgY29uc3QgYWxsPWF3YWl0IG5ldyBQcm9taXNlKChyZXMscmVqKT0+e2NvbnN0IHE9ZGIudHJhbnNhY3Rpb24oJ3Byb2plY3RzJywncmVhZG9ubHknKS5vYmplY3RTdG9yZSgncHJvamVjdHMnKS5nZXRBbGwoKTtxLm9uc3VjY2Vzcz0oKT0+cmVzKHEucmVzdWx0KTtxLm9uZXJyb3I9KCk9PnJlaihxLmVycm9yKX0pOwogICAgICBjb25zdCBwPWFsbC5maW5kKHg9PngubmFtZT09PSflkIjlubbmtYvor5Xlt6XnqIsnKTsKICAgICAgaWYoIXApIHJldHVybiB7ZXJyb3I6J+WQiOW5tuWQjuW3peeoi+acquaJvuWIsCcsaGFzaDpsb2NhdGlvbi5oYXNofTsKICAgICAgY29uc3QgcGhvdG9zPWF3YWl0IG5ldyBQcm9taXNlKChyZXMscmVqKT0+e2NvbnN0IHE9ZGIudHJhbnNhY3Rpb24oJ3Bob3RvcycsJ3JlYWRvbmx5Jykub2JqZWN0U3RvcmUoJ3Bob3RvcycpLmdldEFsbCgpO3Eub25zdWNjZXNzPSgpPT5yZXMocS5yZXN1bHQpO3Eub25lcnJvcj0oKT0+cmVqKHEuZXJyb3IpfSk7CiAgICAgIGNvbnN0IGRyYXdpbmdzPWF3YWl0IG5ldyBQcm9taXNlKChyZXMscmVqKT0+e2NvbnN0IHE9ZGIudHJhbnNhY3Rpb24oJ2RyYXdpbmdzJywncmVhZG9ubHknKS5vYmplY3RTdG9yZSgnZHJhd2luZ3MnKS5nZXRBbGwoKTtxLm9uc3VjY2Vzcz0oKT0+cmVzKHEucmVzdWx0KTtxLm9uZXJyb3I9KCk9PnJlaihxLmVycm9yKX0pOwogICAgICBjb25zdCBwcD1waG90b3MuZmlsdGVyKHg9PngucHJvamVjdElkPT09cC5pZCksIGRkPWRyYXdpbmdzLmZpbHRlcih4PT54LnByb2plY3RJZD09PXAuaWQpOwogICAgICBjb25zdCBpdGVtSWRzPW5ldyBTZXQoKSwgc2VjSWRzPW5ldyBTZXQoKTsKICAgICAgbGV0IHVuaXRzPTAsc2VjdGlvbnM9MCxpdGVtcz0wOwogICAgICBmb3IoY29uc3Qgc3Agb2YgcC5zaW5nbGVzfHxbXSkgZm9yKGNvbnN0IHUgb2Ygc3AudW5pdHN8fFtdKXt1bml0cysrOyBmb3IoY29uc3QgcyBvZiB1LnNlY3Rpb25zfHxbXSl7c2VjdGlvbnMrKztzZWNJZHMuYWRkKHMuaWQpOyBmb3IoY29uc3QgaXQgb2Ygcy5pdGVtc3x8W10pe2l0ZW1zKys7aXRlbUlkcy5hZGQoaXQuaWQpfX19CiAgICAgIHJldHVybiB7aWQ6cC5pZCxoYXNoOmxvY2F0aW9uLmhhc2gsdW5pdHMsc2VjdGlvbnMsaXRlbXMsCiAgICAgICAgICAgICAgcGhvdG9Db3VudDpwcC5sZW5ndGgscGhvdG9JdGVtc1ZhbGlkOnBwLmV2ZXJ5KHg9Pml0ZW1JZHMuaGFzKHguaXRlbUlkKSksCiAgICAgICAgICAgICAgZHJhd2luZ0NvdW50OmRkLmxlbmd0aCxkcmF3aW5nVW5pdElkczpkZFswXT8udW5pdElkc3x8W10sCiAgICAgICAgICAgICAgaW52YWxpZFVuaXRJZHM6KGRkWzBdPy51bml0SWRzfHxbXSkuZmlsdGVyKGlkPT4hWy4uLnNlY0lkc10uaW5jbHVkZXMoaWQpKX07CiAgICB9KSgpJycnCiAgICBhd2FpdCBjLnNlbmQoanNvbi5kdW1wcyh7ImlkIjoyLCJtZXRob2QiOiJSdW50aW1lLmV2YWx1YXRlIiwicGFyYW1zIjp7ImV4cHJlc3Npb24iOmpzMiwiYXdhaXRQcm9taXNlIjpUcnVlLCJyZXR1cm5CeVZhbHVlIjpUcnVlfX0pKQogICAgd2hpbGUgVHJ1ZToKICAgICAgcj1qc29uLmxvYWRzKGF3YWl0IGMucmVjdigpKQogICAgICBpZiByLmdldCgiaWQiKT09MjoKICAgICAgICByZXM9ci5nZXQoInJlc3VsdCIse30pCiAgICAgICAgaWYgImV4Y2VwdGlvbkRldGFpbHMiIGluIHJlczogcHJpbnQoIkVYQzIiLCBqc29uLmR1bXBzKHJlc1siZXhjZXB0aW9uRGV0YWlscyJdLGVuc3VyZV9hc2NpaT1GYWxzZSlbOjgwMF0pOyByZXR1cm4KICAgICAgICBwcmludCgiTUVSR0VEOiIsIGpzb24uZHVtcHMocmVzWyJyZXN1bHQiXS5nZXQoInZhbHVlIiksZW5zdXJlX2FzY2lpPUZhbHNlLGluZGVudD0yKSkKICAgICAgICByZXR1cm4KYXN5bmNpby5ydW4obWFpbigpKQo=
+import asyncio, json, subprocess, urllib.request, websockets
+ADB = r"E:/APP/工程管理相机/.workbuddy/tmp/setup/android-sdk/platform-tools/adb.exe"
+pid = subprocess.run([ADB,"shell","pidof","com.gcxc.pro"],capture_output=True,text=True).stdout.strip()
+subprocess.run([ADB,"forward","tcp:9222","localabstract:webview_devtools_remote_"+pid],capture_output=True)
+tabs = json.load(urllib.request.urlopen("http://127.0.0.1:9222/json/list"))
+ws = next(t for t in tabs if t.get("type")=="page")["webSocketDebuggerUrl"]
+
+js = r'''(async()=>{
+ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+ const req=indexedDB.open('EngineeringCameraDB');
+ const db=await new Promise((res,rej)=>{req.onsuccess=()=>res(req.result);req.onerror=()=>rej(req.error)});
+ const all=await new Promise((res,rej)=>{const q=db.transaction('projects','readonly').objectStore('projects').getAll();q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error)});
+ const src=all.find(x=>x.name==='上饶某单位健身房改造');
+ if(!src) return {error:'源工程不存在'};
+ const sp=src.singles[0];
+ const units=sp.units;
+ if(units.length<3) return {error:'单位不足3个',units:units.length};
+ const clone=o=>JSON.parse(JSON.stringify(o));
+ const mkKc=(us)=>{
+   const pr=clone(src); pr.name='合并测试工程'; pr.id='SRC_P';
+   pr.singles=[{...clone(sp), id:'SRC_S', units:clone(us)}];
+   return {format:'GCXC_KC',version:1,scope:{type:'single',projectName:'合并测试工程'},project:pr,photos:[],drawings:[]};
+ };
+ // kcA: 单位0、单位1；kcB: 单位1（重叠）、单位2
+ const kcA=mkKc(units.slice(0,2));
+ const kcB=mkKc(units.slice(1,3));
+ // 在 kcA 单位0 第一个清单项挂 2 张照片（其中 1 张与 kcB 重复）
+ const findFirstItem=(kc)=>{
+   for(const s of kc.project.singles) for(const u of s.units) for(const sec of u.sections) if((sec.items||[]).length) return {s,u,sec,it:sec.items[0]};
+ };
+ const locA=findFirstItem(kcA), locB=findFirstItem(kcB);
+ const phA1={id:'PA1',projectId:'SRC_P',singleId:locA.s.id,divisionId:locA.u.id,sectionId:locA.sec.id,itemId:locA.it.id,dataUrl:'data:image/jpeg;base64,AAA',createdAt:1};
+ const phA2={id:'PA2',projectId:'SRC_P',singleId:locA.s.id,divisionId:locA.u.id,sectionId:locA.sec.id,itemId:locA.it.id,dataUrl:'data:image/jpeg;base64,BBB',createdAt:2};
+ kcA.photos.push(phA1,phA2);
+ // kcB 里同清单项（单位1 第一个项）挂重复照片 + 新照片
+ kcB.photos.push({id:'PB1',projectId:'SRC_P',singleId:locB.s.id,divisionId:locB.u.id,sectionId:locB.sec.id,itemId:locB.it.id,dataUrl:'data:image/jpeg;base64,BBB',createdAt:3});
+ // 图纸：两份 KC 含同内容图纸，但可见索引不同（kcA 引单位0，kcB 引单位2）
+ const dwg={id:'D1',projectId:'SRC_P',singleId:'SRC_S',unitId:'',singleIds:['SRC_S'],unitIds:[],name:'测试图纸.dwg',ext:'dwg',data:'BASE64TESTDATA',size:10};
+ kcA.drawings.push(clone(dwg)); kcA.drawings[0].unitIds=[units[0].id];
+ kcB.drawings.push(clone(dwg)); kcB.drawings[0].unitIds=[units[2].id];
+
+ location.hash='#/import';
+ await sleep(1000);
+ const input=document.querySelector('input[type=file][multiple]');
+ const dt=new DataTransfer();
+ dt.items.add(new File([JSON.stringify(kcA)],'A.kc',{type:'application/octet-stream'}));
+ dt.items.add(new File([JSON.stringify(kcB)],'B.kc',{type:'application/octet-stream'}));
+ input.files=dt.files;
+ input.dispatchEvent(new Event('change',{bubbles:true}));
+ await sleep(1500);
+ const items=[...document.querySelectorAll('.merge-item')].map(e=>e.querySelector('.merge-item-name')?.textContent);
+ const summary=[...document.querySelectorAll('.merge-card .summary > div')].map(e=>e.querySelector('strong')?.textContent+':'+e.querySelector('span')?.textContent);
+ const dedup=document.querySelector('.merge-dedup')?.textContent||'';
+ const btn=[...document.querySelectorAll('.merge-card button')].find(b=>b.textContent.includes('确认合并'));
+ const btnText=btn?.textContent||'';
+ return {items,summary,dedup,btnText,srcUnits:units.length,
+         expectUnits:3, expectSections:src.singles[0].units.reduce((n,u)=>n+(u.sections||[]).length,0),
+         expectItems:src.singles[0].units.reduce((n,u)=>n+(u.sections||[]).reduce((m,s)=>m+(s.items||[]).length,0),0)};
+})()'''
+
+async def main():
+  async with websockets.connect(ws, max_size=80*1024*1024) as c:
+    await c.send(json.dumps({"id":1,"method":"Runtime.evaluate","params":{"expression":js,"awaitPromise":True,"returnByValue":True}}))
+    while True:
+      r=json.loads(await c.recv())
+      if r.get("id")==1:
+        res=r.get("result",{})
+        if "exceptionDetails" in res: print("EXC", json.dumps(res["exceptionDetails"],ensure_ascii=False)[:800]); return
+        print("PREVIEW:", json.dumps(res["result"].get("value"),ensure_ascii=False,indent=2))
+        break
+    # 点击确认合并
+    js2=r'''(async()=>{
+      const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+      const btn=[...document.querySelectorAll('.merge-card button')].find(b=>b.textContent.includes('确认合并'));
+      if(!btn) return {error:'确认合并按钮不存在'};
+      btn.click();
+      await sleep(2000);
+      const req=indexedDB.open('EngineeringCameraDB');
+      const db=await new Promise((res,rej)=>{req.onsuccess=()=>res(req.result);req.onerror=()=>rej(req.error)});
+      const all=await new Promise((res,rej)=>{const q=db.transaction('projects','readonly').objectStore('projects').getAll();q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error)});
+      const p=all.find(x=>x.name==='合并测试工程');
+      if(!p) return {error:'合并后工程未找到',hash:location.hash};
+      const photos=await new Promise((res,rej)=>{const q=db.transaction('photos','readonly').objectStore('photos').getAll();q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error)});
+      const drawings=await new Promise((res,rej)=>{const q=db.transaction('drawings','readonly').objectStore('drawings').getAll();q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error)});
+      const pp=photos.filter(x=>x.projectId===p.id), dd=drawings.filter(x=>x.projectId===p.id);
+      const itemIds=new Set(), secIds=new Set();
+      let units=0,sections=0,items=0;
+      for(const sp of p.singles||[]) for(const u of sp.units||[]){units++; for(const s of u.sections||[]){sections++;secIds.add(s.id); for(const it of s.items||[]){items++;itemIds.add(it.id)}}}
+      return {id:p.id,hash:location.hash,units,sections,items,
+              photoCount:pp.length,photoItemsValid:pp.every(x=>itemIds.has(x.itemId)),
+              drawingCount:dd.length,drawingUnitIds:dd[0]?.unitIds||[],
+              invalidUnitIds:(dd[0]?.unitIds||[]).filter(id=>![...secIds].includes(id))};
+    })()'''
+    await c.send(json.dumps({"id":2,"method":"Runtime.evaluate","params":{"expression":js2,"awaitPromise":True,"returnByValue":True}}))
+    while True:
+      r=json.loads(await c.recv())
+      if r.get("id")==2:
+        res=r.get("result",{})
+        if "exceptionDetails" in res: print("EXC2", json.dumps(res["exceptionDetails"],ensure_ascii=False)[:800]); return
+        print("MERGED:", json.dumps(res["result"].get("value"),ensure_ascii=False,indent=2))
+        return
+asyncio.run(main())

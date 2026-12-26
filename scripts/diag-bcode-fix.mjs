@@ -1,1 +1,30 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFkZGlyU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgdGJsID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL3BkZlRhYmxlLmpzYCkuaHJlZikKY29uc3QgRElSID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpjb25zdCBGID0gc3ViID0+IHJlYWRkaXJTeW5jKERJUikuZmluZChmID0+IGYuaW5jbHVkZXMoc3ViKSkKYXN5bmMgZnVuY3Rpb24gbG9hZChzdWIpIHsKICBjb25zdCBmID0gRihzdWIpCiAgY29uc3QgZGF0YSA9IG5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhgJHtESVJ9LyR7Zn1gKSkKICBjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlLCB2ZXJib3NpdHk6IDAgfSkucHJvbWlzZQogIGNvbnN0IHJvd3MgPSBbXQogIGZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgICB0cnkgeyBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpOyByb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyID0+ICh7IC4uLnIsIHBhZ2U6IGkgfSkpKSB9IGNhdGNoIHt9CiAgfQogIHJldHVybiB7IGYsIHJvd3MsIG1vZGVsOiB0YmwuYnVpbGRUYWJsZU1vZGVsKHJvd3MpLCBwYXJzZWQ6IGltcC5wYXJzZVBkZlNlbWFudGljVjIocm93cywgZikgfQp9CmNvbnN0IHsgcGFyc2VkIH0gPSBhd2FpdCBsb2FkKCcxLua7qOaxnycpCmxldCBiY29kZXMgPSBbXQpmb3IgKGNvbnN0IHNwIG9mIHBhcnNlZC5zaW5nbGVQcm9qZWN0cykgZm9yIChjb25zdCB1IG9mIHNwLnVuaXRzKSBmb3IgKGNvbnN0IHMgb2YgdS5zZWN0aW9ucykgZm9yIChjb25zdCBpdCBvZiBzLml0ZW1zKSB7CiAgaWYgKC9eQjAwXGQkLy50ZXN0KGl0LmNvZGUpKSBiY29kZXMucHVzaCh7IGNvZGU6IGl0LmNvZGUsIG5hbWU6IGl0Lm5hbWUsIHNlYzogcy5uYW1lLCB0b3RhbDogaXQudG90YWxQcmljZSwgY29uZjogaXQuY29uZmlkZW5jZSB9KQp9CmNvbnNvbGUubG9nKCfor4bliKvliLDnmoQgQjAweCDooaXlhYXnoIE6JywgYmNvZGVzLmxlbmd0aCkKYmNvZGVzLmZvckVhY2goeCA9PiBjb25zb2xlLmxvZyhgICAke3guY29kZX0gfCAke3gubmFtZX0gfCDliIbpg6g9JHt4LnNlY30gfCDlkIjku7c9JHt4LnRvdGFsfSB8ICR7eC5jb25mfWApKQpjb25zb2xlLmxvZygnQueggeWQiOiuoTonLCBiY29kZXMucmVkdWNlKChzLHgpPT5zK3gudG90YWwsMCkudG9GaXhlZCgyKSkKLy8g5oC76aG55pWw44CB5oC75Lu3CmxldCB0b3RhbD0wLCBwcmljZT0wCmZvciAoY29uc3Qgc3Agb2YgcGFyc2VkLnNpbmdsZVByb2plY3RzKSBmb3IgKGNvbnN0IHUgb2Ygc3AudW5pdHMpIGZvciAoY29uc3QgcyBvZiB1LnNlY3Rpb25zKSBmb3IgKGNvbnN0IGl0IG9mIHMuaXRlbXMpIHsgdG90YWwrKzsgcHJpY2UgKz0gaXQudG90YWxQcmljZXx8MCB9CmNvbnNvbGUubG9nKCfmgLvpobnmlbA6JywgdG90YWwsICfmgLvku7c6JywgcHJpY2UudG9GaXhlZCgyKSkK
+import { readFileSync, readdirSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const F = sub => readdirSync(DIR).find(f => f.includes(sub))
+async function load(sub) {
+  const f = F(sub)
+  const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+  const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+  const rows = []
+  for (let i = 1; i <= pdf.numPages; i++) {
+    try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {}
+  }
+  return { f, rows, model: tbl.buildTableModel(rows), parsed: imp.parsePdfSemanticV2(rows, f) }
+}
+const { parsed } = await load('1.滨江')
+let bcodes = []
+for (const sp of parsed.singleProjects) for (const u of sp.units) for (const s of u.sections) for (const it of s.items) {
+  if (/^B00\d$/.test(it.code)) bcodes.push({ code: it.code, name: it.name, sec: s.name, total: it.totalPrice, conf: it.confidence })
+}
+console.log('识别到的 B00x 补充码:', bcodes.length)
+bcodes.forEach(x => console.log(`  ${x.code} | ${x.name} | 分部=${x.sec} | 合价=${x.total} | ${x.conf}`))
+console.log('B码合计:', bcodes.reduce((s,x)=>s+x.total,0).toFixed(2))
+// 总项数、总价
+let total=0, price=0
+for (const sp of parsed.singleProjects) for (const u of sp.units) for (const s of u.sections) for (const it of s.items) { total++; price += it.totalPrice||0 }
+console.log('总项数:', total, '总价:', price.toFixed(2))

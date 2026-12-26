@@ -1,1 +1,31 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCB0YmwgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBwID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGL+i/lOS5oeWIm+S4muWbrS3mlrDog73mupDmoLjlv4Ppm7bpg6jku7bkuqfkuJrlm61B5Yy65bu66K6+6aG555uuLee7k+eul++8iOaMiei0ouWuoeS7t+iwg+aVtOaxh+aAuzIwMjQuNi4yN++8iS5wZGYnCmltcG9ydCB7IHJlYWRkaXJTeW5jIH0gZnJvbSAnbm9kZTpmcycKY29uc3QgZGlyPSdFOi9BUFAv5bel56iL566h55CG55u45py6L+aJuemHj+a1i+ivleeUqFBERicKY29uc3QgcmVhbEZpbGU9cmVhZGRpclN5bmMoZGlyKS5maW5kKGY9PmYuaW5jbHVkZXMoJ+i/lOS5oeWIm+S4muWbrScpKQpjb25zb2xlLmxvZygn5paH5Lu2OicscmVhbEZpbGUpCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7ZGlyfS8ke3JlYWxGaWxlfWApKQpjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7ZGF0YSx1c2VTeXN0ZW1Gb250czp0cnVlLHZlcmJvc2l0eTowfSkucHJvbWlzZQpjb25zdCByb3dzPVtdCmZvcihsZXQgaT0xO2k8PXBkZi5udW1QYWdlcztpKyspe3RyeXtjb25zdCBjPWF3YWl0KGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpO3Jvd3MucHVzaCguLi5pbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykubWFwKHI9Pih7Li4ucixwYWdlOml9KSkpfWNhdGNoe319CmNvbnN0IG09dGJsLmJ1aWxkVGFibGVNb2RlbChyb3dzKQpjb25zb2xlLmxvZygnTU9ERUwnLEpTT04uc3RyaW5naWZ5KHtjb2RlWDptLmNvZGVYLGNvZGVDb2xzOm0uY29kZUNvbHMsbmFtZVg6bS5uYW1lWCxkZXNjWDptLmRlc2NYLHVuaXRYOm0udW5pdFgsZGF0YVJvd3M6bS5kYXRhUm93cy5zaXplfSkpCi8vIOaJviAwMTA1MTUwMDEwMDUg6KGMCmZvcihsZXQgaT0wO2k8cm93cy5sZW5ndGg7aSsrKXsKICBjb25zdCBsPShyb3dzW2ldLmNlbGxzfHxbXSkubWFwKGM9PmMucykuam9pbignJykKICBpZigvMDEwNTE1MDAxMDA1Ly50ZXN0KGwpKXsKICAgIGNvbnNvbGUubG9nKGAtLS0g5ZG95LitIFAke3Jvd3NbaV0ucGFnZX0gIyR7aX0gLS0tYCkKICAgIGZvcihsZXQgaj1NYXRoLm1heCgwLGktNCk7ajw9TWF0aC5taW4ocm93cy5sZW5ndGgtMSxpKzYpO2orKyl7CiAgICAgIGNvbnN0IHI9cm93c1tqXQogICAgICBjb25zb2xlLmxvZyhgUCR7ci5wYWdlfSAjJHtqfSAke20uZGF0YVJvd3MuaGFzKGopPydbRF0nOicgICAnfSAkeyhyLmNlbGxzfHxbXSkubWFwKGM9PmAke2Muc31AJHtNYXRoLnJvdW5kKGMueCl9YCkuam9pbignIHwgJyl9YCkKICAgIH0KICAgIGNvbnN0IHBhcnNlZD10YmwucGFyc2VSb3dDZWxscyhyb3dzLGksbSkKICAgIGNvbnNvbGUubG9nKCfop6PmnpDnu5Pmnpw6JyxKU09OLnN0cmluZ2lmeShwYXJzZWQpKQogICAgYnJlYWsKICB9Cn0K
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const p = 'E:/APP/工程管理相机/批量测试用PDF/返乡创业园-新能源核心零部件产业园A区建设项目-结算（按财审价调整汇总2024.6.27）.pdf'
+import { readdirSync } from 'node:fs'
+const dir='E:/APP/工程管理相机/批量测试用PDF'
+const realFile=readdirSync(dir).find(f=>f.includes('返乡创业园'))
+console.log('文件:',realFile)
+const data = new Uint8Array(readFileSync(`${dir}/${realFile}`))
+const pdf = await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+const rows=[]
+for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+const m=tbl.buildTableModel(rows)
+console.log('MODEL',JSON.stringify({codeX:m.codeX,codeCols:m.codeCols,nameX:m.nameX,descX:m.descX,unitX:m.unitX,dataRows:m.dataRows.size}))
+// 找 010515001005 行
+for(let i=0;i<rows.length;i++){
+  const l=(rows[i].cells||[]).map(c=>c.s).join('')
+  if(/010515001005/.test(l)){
+    console.log(`--- 命中 P${rows[i].page} #${i} ---`)
+    for(let j=Math.max(0,i-4);j<=Math.min(rows.length-1,i+6);j++){
+      const r=rows[j]
+      console.log(`P${r.page} #${j} ${m.dataRows.has(j)?'[D]':'   '} ${(r.cells||[]).map(c=>`${c.s}@${Math.round(c.x)}`).join(' | ')}`)
+    }
+    const parsed=tbl.parseRowCells(rows,i,m)
+    console.log('解析结果:',JSON.stringify(parsed))
+    break
+  }
+}

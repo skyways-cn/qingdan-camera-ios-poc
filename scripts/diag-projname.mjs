@@ -1,1 +1,13 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUgfSkucHJvbWlzZQpjb25zdCByb3dzID0gW10KZm9yIChsZXQgaSA9IDE7IGkgPD0gcGRmLm51bVBhZ2VzOyBpKyspIHsgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKTsgcm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKSkgfQpjb25zb2xlLmxvZygncHJvamVjdE5hbWU6JywgSlNPTi5zdHJpbmdpZnkoaW1wLmV4dHJhY3RQcm9qZWN0TmFtZShyb3dzKSkpCmNvbnNvbGUubG9nKCdzaW5nbGVQcm9qZWN0czonLCBKU09OLnN0cmluZ2lmeShpbXAuZXh0cmFjdFNpbmdsZVByb2plY3RzKHJvd3MpKSkKY29uc29sZS5sb2coJ3VuaXRUaXRsZXM6JywgSlNPTi5zdHJpbmdpZnkoaW1wLmV4dHJhY3RVbml0VGl0bGVzKHJvd3MpKSkK
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const p = process.argv[2]
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items)) }
+console.log('projectName:', JSON.stringify(imp.extractProjectName(rows)))
+console.log('singleProjects:', JSON.stringify(imp.extractSingleProjects(rows)))
+console.log('unitTitles:', JSON.stringify(imp.extractUnitTitles(rows)))

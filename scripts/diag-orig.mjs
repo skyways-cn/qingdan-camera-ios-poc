@@ -1,1 +1,17 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgcHQgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBESVIgPSAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/mibnph4/mtYvor5XnlKhQREYnCmNvbnN0IGYgPSByZWFkZGlyU3luYyhESVIpLmZpbmQoeD0+eC5pbmNsdWRlcygn6L+U5Lmh5Yib5Lia5ZutJykpCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7RElSfS8ke2Z9YCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUsIHZlcmJvc2l0eTogMCB9KS5wcm9taXNlCmNvbnN0IHJvd3M9W10KZm9yKGxldCBpPTE7aTw9cGRmLm51bVBhZ2VzO2krKyl7dHJ5e2NvbnN0IGM9YXdhaXQoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCk7cm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKS5tYXAocj0+KHsuLi5yLHBhZ2U6aX0pKSl9Y2F0Y2h7fX0KY29uc3QgbW9kZWwgPSBwdC5idWlsZFRhYmxlTW9kZWwocm93cykKZm9yKGNvbnN0IGQgb2YgWzM5OSw0MDQsNDA5LDg1NCw4NTgsODczLDg3N10pewogIGNvbnN0IGl0PXB0LnBhcnNlUm93Q2VsbHMocm93cyxkLG1vZGVsKQogIGNvbnNvbGUubG9nKGBpPSR7ZH0gbmFtZT1bJHtpdD8ubmFtZX1dIGRlc2M9WyR7KGl0Py5kZXNjcmlwdGlvbnx8JycpLnNsaWNlKDAsNDUpfV1gKQp9Cg==
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pt = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const f = readdirSync(DIR).find(x=>x.includes('返乡创业园'))
+const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+const rows=[]
+for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+const model = pt.buildTableModel(rows)
+for(const d of [399,404,409,854,858,873,877]){
+  const it=pt.parseRowCells(rows,d,model)
+  console.log(`i=${d} name=[${it?.name}] desc=[${(it?.description||'').slice(0,45)}]`)
+}

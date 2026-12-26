@@ -1,1 +1,25 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwZGZQYXRoID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGL+i/lOS5oeWIm+S4muWbrS3mlrDog73mupDmoLjlv4Ppm7bpg6jku7bkuqfkuJrlm61B5Yy65bu66K6+6aG555uuLee7k+eul++8iOaMiei0ouWuoeS7t+iwg+aVtOaxh+aAuzIwMjQuNy4yMO+8iS3miZPljbDniYgucGRmJwpjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKHBkZlBhdGgpKQpjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlIH0pLnByb21pc2UKY29uc3Qgcm93cyA9IFtdCmZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKQogIGZvciAoY29uc3QgciBvZiBpbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykpIHJvd3MucHVzaCh7IC4uLnIsIHBhZ2U6IGkgfSkKfQpjb25zdCBwYXJzZWQgPSBpbXAucGFyc2VQZGZTZW1hbnRpY1YyKHJvd3MsICd4LnBkZicpCmxldCBvZGQ9MCwgc2FtcGxlcz1bXQpmb3IgKGNvbnN0IHNwIG9mIHBhcnNlZC5zaW5nbGVQcm9qZWN0cykgZm9yIChjb25zdCB1IG9mIHNwLnVuaXRzKSBmb3IgKGNvbnN0IHMgb2YgdS5zZWN0aW9ucykgZm9yIChjb25zdCBpdCBvZiBzLml0ZW1zKSB7CiAgY29uc3Qgbm0gPSBpdC5uYW1lfHwnJwogIC8vIOeWkeS8vOS4suWQjS/mrovniYfvvJrku6UiMW3pkqLmlK/mkpEv5pKRL+avj+WinuWKoC/mr4/otoXov4ci5byA5aS077yM5oiW5ZCN56ew5ZCrIumSouaUr+aSkSLlkI7ntKfot5/liKvnmoTpobnnm67lkI0KICBpZiAoL14oMW3pkqLmlK/mkpF85pKRfOavj+WinuWKoHzmr4/otoXov4d8MW186ZKi5pSv5pKRKS8udGVzdChubSkgfHwgL+avjyjlop7liqB86LaF6L+HKTFt6ZKi5pSv5pKRLioo55S15qKv5LqV5aOBfOebtOW9ouWimXzlnIjmooF85pyJ5qKB5p2/fOW5s+adv3zmooHmlK/mkpF85p2/5pSv5pKRfOafseaUr+aSkSkvLnRlc3Qobm0pKSB7CiAgICBvZGQrKwogICAgaWYoc2FtcGxlcy5sZW5ndGg8NDApIHNhbXBsZXMucHVzaChgJHtpdC5jb2RlfSBbJHtubX1dIGRlc2M9WyR7KGl0LmRlc2NyaXB0aW9ufHwnJykuc2xpY2UoMCwzMCl9XSAke3MubmFtZX1gKQogIH0KfQpjb25zb2xlLmxvZygn55aR5Ly85Liy5ZCNL+aui+eJh+mhueaVsCcsIG9kZCkKc2FtcGxlcy5mb3JFYWNoKHM9PmNvbnNvbGUubG9nKCcgJywgcykpCg==
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pdfPath = 'E:/APP/工程管理相机/批量测试用PDF/返乡创业园-新能源核心零部件产业园A区建设项目-结算（按财审价调整汇总2024.7.20）-打印版.pdf'
+const data = new Uint8Array(readFileSync(pdfPath))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  const c = await (await pdf.getPage(i)).getTextContent()
+  for (const r of imp.pdfItemsToRows(c.items)) rows.push({ ...r, page: i })
+}
+const parsed = imp.parsePdfSemanticV2(rows, 'x.pdf')
+let odd=0, samples=[]
+for (const sp of parsed.singleProjects) for (const u of sp.units) for (const s of u.sections) for (const it of s.items) {
+  const nm = it.name||''
+  // 疑似串名/残片：以"1m钢支撑/撑/每增加/每超过"开头，或名称含"钢支撑"后紧跟别的项目名
+  if (/^(1m钢支撑|撑|每增加|每超过|1m|钢支撑)/.test(nm) || /每(增加|超过)1m钢支撑.*(电梯井壁|直形墙|圈梁|有梁板|平板|梁支撑|板支撑|柱支撑)/.test(nm)) {
+    odd++
+    if(samples.length<40) samples.push(`${it.code} [${nm}] desc=[${(it.description||'').slice(0,30)}] ${s.name}`)
+  }
+}
+console.log('疑似串名/残片项数', odd)
+samples.forEach(s=>console.log(' ', s))

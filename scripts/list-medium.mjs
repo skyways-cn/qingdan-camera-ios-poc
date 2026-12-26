@@ -1,1 +1,36 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFkZGlyU3luYywgd3JpdGVGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgY3MgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvY29kZVNlbWFudGljcy5qc2ApLmhyZWYpCmNvbnN0IGRpciA9IHByb2Nlc3MuYXJndlsyXQpjb25zdCBvdXRGaWxlID0gcHJvY2Vzcy5hcmd2WzNdIHx8ICdzY3JpcHRzL19tZWRpdW1faXRlbXMuanNvbicKY29uc3QgZmlsZXMgPSByZWFkZGlyU3luYyhkaXIpLmZpbHRlcihmID0+IC9cLihwZGZ8UERGKSQvLnRlc3QoZikpLnNvcnQoKQpjb25zdCBhbGwgPSBbXQpmb3IgKGNvbnN0IGYgb2YgZmlsZXMpIHsKICBjb25zdCB0MCA9IERhdGUubm93KCkKICBjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKGAke2Rpcn0vJHtmfWApKQogIGxldCBwZGYKICB0cnkgeyBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlIH0pLnByb21pc2UgfQogIGNhdGNoIChlKSB7IGNvbnNvbGUubG9nKCdFUlInLCBmLCBlLm1lc3NhZ2UpOyBjb250aW51ZSB9CiAgY29uc3Qgcm93cyA9IFtdCiAgZm9yIChsZXQgaSA9IDE7IGkgPD0gcGRmLm51bVBhZ2VzOyBpKyspIHsKICAgIHRyeSB7IGNvbnN0IGMgPSBhd2FpdCAoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCk7IHJvd3MucHVzaCguLi5pbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykubWFwKHIgPT4gKHsgLi4uciwgcGFnZTogaSB9KSkpIH0gY2F0Y2gge30KICB9CiAgbGV0IHBhcnNlZAogIHRyeSB7IHBhcnNlZCA9IGltcC5wYXJzZVBkZlNlbWFudGljVjIocm93cywgZikgfQogIGNhdGNoIChlKSB7IGNvbnNvbGUubG9nKCdFUlIgcGFyc2UnLCBmLCBlLm1lc3NhZ2UpOyBjb250aW51ZSB9CiAgY29uc3QgbWVkaXVtcyA9IFtdCiAgZm9yIChjb25zdCBzcCBvZiBwYXJzZWQuc2luZ2xlUHJvamVjdHMpIGZvciAoY29uc3QgdSBvZiBzcC51bml0cykgZm9yIChjb25zdCBzIG9mIHUuc2VjdGlvbnMpIGZvciAoY29uc3QgaXQgb2Ygcy5pdGVtcykgewogICAgaWYgKGl0LmNvbmZpZGVuY2UgIT09ICdtZWRpdW0nKSBjb250aW51ZQogICAgY29uc3QgYyA9IGNzLmNsYXNzaWZ5Q29kZShpdC5jb2RlLCBpdC5zdXBwbGVtZW50QnlDb250ZXh0KQogICAgbWVkaXVtcy5wdXNoKHsgY29kZTogaXQuY29kZSwgbmFtZTogaXQubmFtZSwgZGVzY3JpcHRpb246IChpdC5kZXNjcmlwdGlvbiB8fCAnJykuc2xpY2UoMCwgNjApLCB1bml0OiBpdC51bml0LAogICAgICBxdWFudGl0eTogaXQucXVhbnRpdHksIHVuaXRQcmljZTogaXQudW5pdFByaWNlLCB0b3RhbFByaWNlOiBpdC50b3RhbFByaWNlLCB3YWdlOiBpdC53YWdlLAogICAgICBzaW5nbGU6IHNwLm5hbWUsIHVuaXROYW1lOiB1Lm5hbWUsIHNlY3Rpb246IHMubmFtZSwgcGFnZTogaXQucGFnZSwgY29kZVR5cGU6IGMudHlwZSB9KQogIH0KICBhbGwucHVzaCh7IGZpbGU6IGYsIHBhZ2VzOiBwZGYubnVtUGFnZXMsIG1lZGl1bUNvdW50OiBtZWRpdW1zLmxlbmd0aCwgbWVkaXVtcyB9KQogIGNvbnNvbGUubG9nKGAke2Z9IHwg5Lit572u5L+hICR7bWVkaXVtcy5sZW5ndGh9IHwgJHtEYXRlLm5vdygpIC0gdDB9bXNgKQogIHdyaXRlRmlsZVN5bmMob3V0RmlsZSwgSlNPTi5zdHJpbmdpZnkoYWxsLCBudWxsLCAyKSkKfQpjb25zb2xlLmxvZygnRE9ORSAtPicsIG91dEZpbGUsICd0b3RhbCcsIGFsbC5yZWR1Y2UoKGEsIGIpID0+IGEgKyBiLm1lZGl1bUNvdW50LCAwKSkK
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const cs = await import(pathToFileURL(`${ROOT}/src/utils/codeSemantics.js`).href)
+const dir = process.argv[2]
+const outFile = process.argv[3] || 'scripts/_medium_items.json'
+const files = readdirSync(dir).filter(f => /\.(pdf|PDF)$/.test(f)).sort()
+const all = []
+for (const f of files) {
+  const t0 = Date.now()
+  const data = new Uint8Array(readFileSync(`${dir}/${f}`))
+  let pdf
+  try { pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise }
+  catch (e) { console.log('ERR', f, e.message); continue }
+  const rows = []
+  for (let i = 1; i <= pdf.numPages; i++) {
+    try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {}
+  }
+  let parsed
+  try { parsed = imp.parsePdfSemanticV2(rows, f) }
+  catch (e) { console.log('ERR parse', f, e.message); continue }
+  const mediums = []
+  for (const sp of parsed.singleProjects) for (const u of sp.units) for (const s of u.sections) for (const it of s.items) {
+    if (it.confidence !== 'medium') continue
+    const c = cs.classifyCode(it.code, it.supplementByContext)
+    mediums.push({ code: it.code, name: it.name, description: (it.description || '').slice(0, 60), unit: it.unit,
+      quantity: it.quantity, unitPrice: it.unitPrice, totalPrice: it.totalPrice, wage: it.wage,
+      single: sp.name, unitName: u.name, section: s.name, page: it.page, codeType: c.type })
+  }
+  all.push({ file: f, pages: pdf.numPages, mediumCount: mediums.length, mediums })
+  console.log(`${f} | 中置信 ${mediums.length} | ${Date.now() - t0}ms`)
+  writeFileSync(outFile, JSON.stringify(all, null, 2))
+}
+console.log('DONE ->', outFile, 'total', all.reduce((a, b) => a + b.mediumCount, 0))

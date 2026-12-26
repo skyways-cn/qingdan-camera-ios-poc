@@ -1,1 +1,23 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAndml0ZScNCmltcG9ydCB2dWUgZnJvbSAnQHZpdGVqcy9wbHVnaW4tdnVlJw0KaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCwgVVJMIH0gZnJvbSAnbm9kZTp1cmwnDQoNCmV4cG9ydCBkZWZhdWx0IGRlZmluZUNvbmZpZyh7DQogIHBsdWdpbnM6IFt2dWUoKV0sDQogIC8vIGFjYWQtdHPvvIhEV0cg6Kej5p6Q77yJ5YaF6YOo5oyJ57G75ZCN77yIY29uc3RydWN0b3IubmFtZe+8ieafpeaJviBEWEYg5YWD5pWw5o2u77yMDQogIC8vIOWOi+e8qeaXtuW/hemhu+S/neeVmeexu+WQje+8jOWQpuWImeS8muaKpSDigJx4eHggaXMgbm90IGEgRFhGIHN1YmNsYXNz4oCdDQogIGVzYnVpbGQ6IHsNCiAgICBrZWVwTmFtZXM6IHRydWUNCiAgfSwNCiAgYmFzZTogJy4vJywNCiAgcmVzb2x2ZTogew0KICAgIGFsaWFzOiB7DQogICAgICAnQCc6IGZpbGVVUkxUb1BhdGgobmV3IFVSTCgnLi9zcmMnLCBpbXBvcnQubWV0YS51cmwpKQ0KICAgIH0NCiAgfSwNCiAgYnVpbGQ6IHsNCiAgICB0YXJnZXQ6ICdlczIwMTcnLA0KICAgIG91dERpcjogJ2Rpc3QnLA0KICAgIGNodW5rU2l6ZVdhcm5pbmdMaW1pdDogMjUwMA0KICB9DQp9KQ0K
+import { defineConfig } from 'vite'
+import vue from '@vitejs/plugin-vue'
+import { fileURLToPath, URL } from 'node:url'
+
+export default defineConfig({
+  plugins: [vue()],
+  // acad-ts（DWG 解析）内部按类名（constructor.name）查找 DXF 元数据，
+  // 压缩时必须保留类名，否则会报 “xxx is not a DXF subclass”
+  esbuild: {
+    keepNames: true
+  },
+  base: './',
+  resolve: {
+    alias: {
+      '@': fileURLToPath(new URL('./src', import.meta.url))
+    }
+  },
+  build: {
+    target: 'es2017',
+    outDir: 'dist',
+    chunkSizeWarningLimit: 2500
+  }
+})

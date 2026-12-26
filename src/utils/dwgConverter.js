@@ -1,1 +1,139 @@
-LyoqCiAqIERXRyAvIERYRiDihpIgRFhGIOi9rOaNou+8iOe6r+WJjeerr+emu+e6v++8jE1JVCDorrjlj6/vvIkKICoKICog5L2/55SoIEBub2RlLXByb2plY3RzL2FjYWQtdHPvvIhNSVTvvIxBQ2FkU2hhcnAg55qEIFR5cGVTY3JpcHQg56e75qSN77yJ6Kej5p6QIERXR++8jAogKiDlho3nlKjlhbYgRHhmV3JpdGVyIOi+k+WHuiBEWEYg5paH5pys77yM5Lqk57uZ5YaF572uIG1saWdodGNhZCDmn6XnnIvlmajmuLLmn5PjgIIKICog55u45q+UIEdQTCDnmoQgTGlicmVEV0cgV0FTTe+8muaXoCBHUEwg5Lyg5p+T6aOO6Zmp44CB5peg6ZyA6aKd5aSWIFdBU00g6LWE5rqQ44CB5ZCv5Yqo5pu05b+r44CB5YaF5a2Y5pu05L2O44CCCiAqCiAqIOivpeaooeWdl+aXouWPr+iiqyBkd2cud29ya2VyLmpzIOW8leWFpeWcqOeLrOeri+e6v+eoi+i/kOihjO+8jOS5n+WPr+eUseS4u+e6v+eoi+aMiemcgOWKqOaAgeWvvOWFpeWFnOW6leOAggogKi8KaW1wb3J0IHsgQUNhZFZlcnNpb24sIER3Z1JlYWRlciwgRHhmUmVhZGVyLCBEeGZXcml0ZXIgfSBmcm9tICdAbm9kZS1wcm9qZWN0cy9hY2FkLXRzJwoKLy8gUjIwMDcoQUMxMDIxKSDotbcgRFhGIOe7n+S4gOS9v+eUqCBVVEYtOO+8jOS/neivgeS4reaWh+aWh+Wtl+OAgeWbvuWxguWQjeS4jeS5seeggQpjb25zdCBUQVJHRVRfVkVSU0lPTiA9IEFDYWRWZXJzaW9uLkFDMTAyMQoKZnVuY3Rpb24gcmVhZEhlYWQoYnl0ZXMpIHsKICBsZXQgcyA9ICcnCiAgY29uc3QgbiA9IE1hdGgubWluKGJ5dGVzLmxlbmd0aCwgNikKICBmb3IgKGxldCBpID0gMDsgaSA8IG47IGkrKykgcyArPSBTdHJpbmcuZnJvbUNoYXJDb2RlKGJ5dGVzW2ldKQogIHJldHVybiBzLnRyaW0oKQp9CgpleHBvcnQgZnVuY3Rpb24gZnJpZW5kbHlFcnJvcihlLCBwcmVmaXgpIHsKICBjb25zdCByYXcgPSBTdHJpbmcoKGUgJiYgZS5tZXNzYWdlKSB8fCBlIHx8ICcnKS50cmltKCkKICBsZXQgbXNnID0gcmF3CiAgaWYgKC9wYXNzd29yZHxlbmNyeXB0L2kudGVzdChyYXcpKSB7CiAgICBtc2cgPSAn5Zu+57q45bey5Yqg5a+G77yI5Y+X5a+G56CB5L+d5oqk77yJ77yM5pqC5LiN5pSv5oyB5Zyo5bqU55So5YaF5omT5byA77yM6K+355So5aSW6YOoIENBRCDlupTnlKjmiZPlvIAnCiAgfSBlbHNlIGlmICgvbm90IGEgKHZhbGlkICk/ZHdnfGludmFsaWQgKGZpbGV8c2lnbmF0dXJlfGhlYWRlcil8dW5leHBlY3RlZCBlbmR8dHJ1bmNhdGVkL2kudGVzdChyYXcpKSB7CiAgICBtc2cgPSAn5Zu+57q45paH5Lu25bey5o2f5Z2P5oiW5LiN5piv5pyJ5pWI55qEIERXRyDmlofku7YnCiAgfSBlbHNlIGlmICgvbm90IHN1cHBvcnRlZHx1bnN1cHBvcnRlZHx2ZXJzaW9uL2kudGVzdChyYXcpICYmIC9BQzEwfHZlcnNpb258RFdHL2kudGVzdChyYXcpKSB7CiAgICBtc2cgPSBg5pqC5LiN5pSv5oyB6K+lIERXRyDniYjmnKzvvJoke3Jhd31gCiAgfSBlbHNlIGlmICgvY2Fubm90IHJlYWR8aXMgbm90IGEgZnVuY3Rpb258aXMgbm90IGRlZmluZWR8b2YgdW5kZWZpbmVkfG9mIG51bGwvaS50ZXN0KHJhdykpIHsKICAgIC8vIOino+aekOWZqOmBh+WIsOW8guW4uOaVsOaNruaXtuaKm+WHuueahOeoi+W6j+mUmeivr++8muWvueeUqOaIt+adpeivtOetieWQjOS6juaWh+S7tuaNn+WdjwogICAgbXNnID0gJ+Wbvue6uOaWh+S7tuW3suaNn+Wdj+aIluagvOW8j+aXoOazleivhuWIq++8jOivt+eUqOWklumDqCBDQUQg5bqU55So5omT5byAJwogIH0KICBpZiAoIW1zZykgbXNnID0gJ+acquefpemUmeivrycKICBpZiAocHJlZml4ICYmICFtc2cuc3RhcnRzV2l0aChwcmVmaXgpKSBtc2cgPSBwcmVmaXggKyBtc2cKICByZXR1cm4gbmV3IEVycm9yKG1zZy5sZW5ndGggPiAxNjAgPyBtc2cuc2xpY2UoMCwgMTYwKSArICfigKYnIDogbXNnKQp9CgovKiog5oqKIENhZERvY3VtZW50IOWGmeWHuuS4uiBVVEYtOCDnvJbnoIHnmoQgRFhGIOWtl+iKgu+8iEFycmF5QnVmZmVy77yJICovCmZ1bmN0aW9uIHdyaXRlRHhmQnVmZmVyKGRvYykgewogIC8vIOS9jueJiOacrOWbvue6uOWNh+e6p+WIsCBBQzEwMjHvvIzpgb/lhY3ml6fku6PnoIHpobXvvIhHQksg562J77yJ5ZyoIERYRiDph4zkubHnoIHvvJsKICAvLyDmjIkgUjIwMDcrIOinhOiMg++8jFVURi04IERYRiDnmoQgJERXR0NPREVQQUdFIOWbuuWumuWGmSBBTlNJXzEyNTIKICB0cnkgewogICAgaWYgKGRvYyAmJiBkb2MuaGVhZGVyICYmIHR5cGVvZiBkb2MuaGVhZGVyLnZlcnNpb24gPT09ICdudW1iZXInICYmIGRvYy5oZWFkZXIudmVyc2lvbiA8IFRBUkdFVF9WRVJTSU9OKSB7CiAgICAgIGRvYy5oZWFkZXIudmVyc2lvbiA9IFRBUkdFVF9WRVJTSU9OCiAgICAgIGRvYy5oZWFkZXIuY29kZVBhZ2UgPSAnQU5TSV8xMjUyJwogICAgfQogIH0gY2F0Y2ggKGUpIHsgLyogaWdub3JlICovIH0KCiAgY29uc3QgZW5jb2RlciA9IG5ldyBUZXh0RW5jb2RlcigpCiAgY29uc3QgcGFydHMgPSBbXQogIGxldCBwZW5kaW5nID0gW10KICBsZXQgcGVuZGluZ0xlbiA9IDAKCiAgY29uc3QgZmx1c2ggPSAoKSA9PiB7CiAgICBpZiAoIXBlbmRpbmcubGVuZ3RoKSByZXR1cm4KICAgIGNvbnN0IHRleHQgPSBwZW5kaW5nLmpvaW4oJycpCiAgICBwZW5kaW5nID0gW10KICAgIHBlbmRpbmdMZW4gPSAwCiAgICBpZiAodGV4dCkgcGFydHMucHVzaChlbmNvZGVyLmVuY29kZSh0ZXh0KSkKICB9CgogIC8vIOaWh+acrOa1geW8j+aUtumbhu+8mue0r+enr+WIsOe6piAyNTZLIOWtl+espuWGjee7n+S4gOe8luegge+8jOmBv+WFjeeUn+aIkOS4gOS4qui2heWkp+Wtl+espuS4sgogIGNvbnN0IHNpbmsgPSB7CiAgICB3cml0ZShjaHVuaykgewogICAgICBwZW5kaW5nLnB1c2goU3RyaW5nKGNodW5rKSkKICAgICAgcGVuZGluZ0xlbiArPSBjaHVuay5sZW5ndGgKICAgICAgaWYgKHBlbmRpbmdMZW4gPj0gMjYyMTQ0KSBmbHVzaCgpCiAgICB9LAogICAgZmx1c2gsCiAgICBjbG9zZTogZmx1c2gKICB9CgogIER4ZldyaXRlci53cml0ZVRvU3RyZWFtKHNpbmssIGRvYywgZmFsc2UpCiAgZmx1c2goKQoKICBsZXQgdG90YWwgPSAwCiAgZm9yIChjb25zdCBwIG9mIHBhcnRzKSB0b3RhbCArPSBwLmxlbmd0aAogIGNvbnN0IG91dCA9IG5ldyBVaW50OEFycmF5KHRvdGFsKQogIGxldCBvZmZzZXQgPSAwCiAgZm9yIChjb25zdCBwIG9mIHBhcnRzKSB7CiAgICBvdXQuc2V0KHAsIG9mZnNldCkKICAgIG9mZnNldCArPSBwLmxlbmd0aAogIH0KICByZXR1cm4gb3V0LmJ1ZmZlcgp9CgovKiogRFdHIOWtl+iKgiDihpIgRFhGIOWtl+iKgu+8iFVURi0477yJICovCmV4cG9ydCBmdW5jdGlvbiBjb252ZXJ0RHdnQnVmZmVyKGlucHV0KSB7CiAgY29uc3QgYnVmZmVyID0gaW5wdXQgaW5zdGFuY2VvZiBBcnJheUJ1ZmZlcgogICAgPyBpbnB1dAogICAgOiAoaW5wdXQgJiYgaW5wdXQuYnVmZmVyIGluc3RhbmNlb2YgQXJyYXlCdWZmZXIKICAgICAgPyBpbnB1dC5idWZmZXIuc2xpY2UoaW5wdXQuYnl0ZU9mZnNldCB8fCAwLCAoaW5wdXQuYnl0ZU9mZnNldCB8fCAwKSArIChpbnB1dC5ieXRlTGVuZ3RoIHx8IDApKQogICAgICA6IG51bGwpCiAgaWYgKCFidWZmZXIgfHwgYnVmZmVyLmJ5dGVMZW5ndGggPCA2KSB0aHJvdyBuZXcgRXJyb3IoJ+Wbvue6uOaWh+S7tuWGheWuueS4uuepuuaIluW3suaNn+WdjycpCiAgY29uc3QgYnl0ZXMgPSBuZXcgVWludDhBcnJheShidWZmZXIpCiAgY29uc3QgaGVhZCA9IHJlYWRIZWFkKGJ5dGVzKQogIGlmICgvXkFDMTAvLnRlc3QoaGVhZCkpIHsKICAgIGNvbnN0IG9sZCA9IFsnQUMxMDAyJywgJ0FDMTAwMycsICdBQzEwMDQnLCAnQUMxMDA2J10KICAgIGlmIChvbGQuaW5jbHVkZXMoaGVhZCkpIHsKICAgICAgdGhyb3cgbmV3IEVycm9yKGDmmoLkuI3mlK/mjIEgJHtoZWFkfe+8iEF1dG9DQUQgUjEwIOWPiuabtOaXqeeJiOacrO+8ieeahCBEV0cg5Zu+57q477yM6K+355So5aSW6YOoIENBRCDlupTnlKjmiZPlvIBgKQogICAgfQogIH0KCiAgbGV0IGRvYwogIHRyeSB7CiAgICBkb2MgPSBEd2dSZWFkZXIucmVhZEZyb21TdHJlYW0oYnVmZmVyLCAoKSA9PiB7fSkKICB9IGNhdGNoIChlKSB7CiAgICB0aHJvdyBmcmllbmRseUVycm9yKGUsICdEV0cg6Kej5p6Q5aSx6LSl77yaJykKICB9CiAgaWYgKCFkb2MpIHRocm93IG5ldyBFcnJvcignRFdHIOino+aekOWksei0pe+8muacquiDveivu+WPluWbvue6uOaVsOaNricpCgogIHRyeSB7CiAgICByZXR1cm4gd3JpdGVEeGZCdWZmZXIoZG9jKQogIH0gY2F0Y2ggKGUpIHsKICAgIHRocm93IGZyaWVuZGx5RXJyb3IoZSwgJ0RXRyDovazmjaLlpLHotKXvvJonKQogIH0KfQoKLyoqIERYRiDlrZfoioIg4oaSIOinhOiMg+WMliBVVEYtOCBEWEYg5a2X6IqC77yI55So5LqO5YaF572u6Kej5p6Q5Zmo5omT5byA5aSx6LSl5pe255qE5YWc5bqV6YeN57yW56CB77yJICovCmV4cG9ydCBmdW5jdGlvbiBjb252ZXJ0RHhmQnVmZmVyKGlucHV0KSB7CiAgY29uc3QgYnl0ZXMgPSBpbnB1dCBpbnN0YW5jZW9mIFVpbnQ4QXJyYXkKICAgID8gaW5wdXQKICAgIDogbmV3IFVpbnQ4QXJyYXkoaW5wdXQgaW5zdGFuY2VvZiBBcnJheUJ1ZmZlciA/IGlucHV0IDogKGlucHV0ICYmIGlucHV0LmJ1ZmZlcikgfHwgMCkKICBpZiAoIWJ5dGVzIHx8IGJ5dGVzLmJ5dGVMZW5ndGggPCA4KSB0aHJvdyBuZXcgRXJyb3IoJ+Wbvue6uOaWh+S7tuWGheWuueS4uuepuuaIluW3suaNn+WdjycpCiAgbGV0IGRvYwogIHRyeSB7CiAgICBkb2MgPSBEeGZSZWFkZXIucmVhZEZyb21TdHJlYW0oYnl0ZXMsICgpID0+IHt9KQogIH0gY2F0Y2ggKGUpIHsKICAgIHRocm93IGZyaWVuZGx5RXJyb3IoZSwgJ0RYRiDop6PmnpDlpLHotKXvvJonKQogIH0KICBpZiAoIWRvYykgdGhyb3cgbmV3IEVycm9yKCdEWEYg6Kej5p6Q5aSx6LSl77ya5pyq6IO96K+75Y+W5Zu+57q45pWw5o2uJykKICB0cnkgewogICAgcmV0dXJuIHdyaXRlRHhmQnVmZmVyKGRvYykKICB9IGNhdGNoIChlKSB7CiAgICB0aHJvdyBmcmllbmRseUVycm9yKGUsICdEWEYg6L2s5o2i5aSx6LSl77yaJykKICB9Cn0K
+/**
+ * DWG / DXF → DXF 转换（纯前端离线，MIT 许可）
+ *
+ * 使用 @node-projects/acad-ts（MIT，ACadSharp 的 TypeScript 移植）解析 DWG，
+ * 再用其 DxfWriter 输出 DXF 文本，交给内置 mlightcad 查看器渲染。
+ * 相比 GPL 的 LibreDWG WASM：无 GPL 传染风险、无需额外 WASM 资源、启动更快、内存更低。
+ *
+ * 该模块既可被 dwg.worker.js 引入在独立线程运行，也可由主线程按需动态导入兜底。
+ */
+import { ACadVersion, DwgReader, DxfReader, DxfWriter } from '@node-projects/acad-ts'
+
+// R2007(AC1021) 起 DXF 统一使用 UTF-8，保证中文文字、图层名不乱码
+const TARGET_VERSION = ACadVersion.AC1021
+
+function readHead(bytes) {
+  let s = ''
+  const n = Math.min(bytes.length, 6)
+  for (let i = 0; i < n; i++) s += String.fromCharCode(bytes[i])
+  return s.trim()
+}
+
+export function friendlyError(e, prefix) {
+  const raw = String((e && e.message) || e || '').trim()
+  let msg = raw
+  if (/password|encrypt/i.test(raw)) {
+    msg = '图纸已加密（受密码保护），暂不支持在应用内打开，请用外部 CAD 应用打开'
+  } else if (/not a (valid )?dwg|invalid (file|signature|header)|unexpected end|truncated/i.test(raw)) {
+    msg = '图纸文件已损坏或不是有效的 DWG 文件'
+  } else if (/not supported|unsupported|version/i.test(raw) && /AC10|version|DWG/i.test(raw)) {
+    msg = `暂不支持该 DWG 版本：${raw}`
+  } else if (/cannot read|is not a function|is not defined|of undefined|of null/i.test(raw)) {
+    // 解析器遇到异常数据时抛出的程序错误：对用户来说等同于文件损坏
+    msg = '图纸文件已损坏或格式无法识别，请用外部 CAD 应用打开'
+  }
+  if (!msg) msg = '未知错误'
+  if (prefix && !msg.startsWith(prefix)) msg = prefix + msg
+  return new Error(msg.length > 160 ? msg.slice(0, 160) + '…' : msg)
+}
+
+/** 把 CadDocument 写出为 UTF-8 编码的 DXF 字节（ArrayBuffer） */
+function writeDxfBuffer(doc) {
+  // 低版本图纸升级到 AC1021，避免旧代码页（GBK 等）在 DXF 里乱码；
+  // 按 R2007+ 规范，UTF-8 DXF 的 $DWGCODEPAGE 固定写 ANSI_1252
+  try {
+    if (doc && doc.header && typeof doc.header.version === 'number' && doc.header.version < TARGET_VERSION) {
+      doc.header.version = TARGET_VERSION
+      doc.header.codePage = 'ANSI_1252'
+    }
+  } catch (e) { /* ignore */ }
+
+  const encoder = new TextEncoder()
+  const parts = []
+  let pending = []
+  let pendingLen = 0
+
+  const flush = () => {
+    if (!pending.length) return
+    const text = pending.join('')
+    pending = []
+    pendingLen = 0
+    if (text) parts.push(encoder.encode(text))
+  }
+
+  // 文本流式收集：累积到约 256K 字符再统一编码，避免生成一个超大字符串
+  const sink = {
+    write(chunk) {
+      pending.push(String(chunk))
+      pendingLen += chunk.length
+      if (pendingLen >= 262144) flush()
+    },
+    flush,
+    close: flush
+  }
+
+  DxfWriter.writeToStream(sink, doc, false)
+  flush()
+
+  let total = 0
+  for (const p of parts) total += p.length
+  const out = new Uint8Array(total)
+  let offset = 0
+  for (const p of parts) {
+    out.set(p, offset)
+    offset += p.length
+  }
+  return out.buffer
+}
+
+/** DWG 字节 → DXF 字节（UTF-8） */
+export function convertDwgBuffer(input) {
+  const buffer = input instanceof ArrayBuffer
+    ? input
+    : (input && input.buffer instanceof ArrayBuffer
+      ? input.buffer.slice(input.byteOffset || 0, (input.byteOffset || 0) + (input.byteLength || 0))
+      : null)
+  if (!buffer || buffer.byteLength < 6) throw new Error('图纸文件内容为空或已损坏')
+  const bytes = new Uint8Array(buffer)
+  const head = readHead(bytes)
+  if (/^AC10/.test(head)) {
+    const old = ['AC1002', 'AC1003', 'AC1004', 'AC1006']
+    if (old.includes(head)) {
+      throw new Error(`暂不支持 ${head}（AutoCAD R10 及更早版本）的 DWG 图纸，请用外部 CAD 应用打开`)
+    }
+  }
+
+  let doc
+  try {
+    doc = DwgReader.readFromStream(buffer, () => {})
+  } catch (e) {
+    throw friendlyError(e, 'DWG 解析失败：')
+  }
+  if (!doc) throw new Error('DWG 解析失败：未能读取图纸数据')
+
+  try {
+    return writeDxfBuffer(doc)
+  } catch (e) {
+    throw friendlyError(e, 'DWG 转换失败：')
+  }
+}
+
+/** DXF 字节 → 规范化 UTF-8 DXF 字节（用于内置解析器打开失败时的兜底重编码） */
+export function convertDxfBuffer(input) {
+  const bytes = input instanceof Uint8Array
+    ? input
+    : new Uint8Array(input instanceof ArrayBuffer ? input : (input && input.buffer) || 0)
+  if (!bytes || bytes.byteLength < 8) throw new Error('图纸文件内容为空或已损坏')
+  let doc
+  try {
+    doc = DxfReader.readFromStream(bytes, () => {})
+  } catch (e) {
+    throw friendlyError(e, 'DXF 解析失败：')
+  }
+  if (!doc) throw new Error('DXF 解析失败：未能读取图纸数据')
+  try {
+    return writeDxfBuffer(doc)
+  } catch (e) {
+    throw friendlyError(e, 'DXF 转换失败：')
+  }
+}

@@ -1,1 +1,17 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVD1wcm9jZXNzLmN3ZCgpCmNvbnN0IGltcD1hd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwdD1hd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBESVI9J0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpjb25zdCBmPXJlYWRkaXJTeW5jKERJUikuZmluZCh4PT54LmluY2x1ZGVzKCfov5TkuaHliJvkuJrlm60nKSkKY29uc3QgZGF0YT1uZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7RElSfS8ke2Z9YCkpCmNvbnN0IHBkZj1hd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7ZGF0YSx1c2VTeXN0ZW1Gb250czp0cnVlLHZlcmJvc2l0eTowfSkucHJvbWlzZQpjb25zdCByb3dzPVtdCmZvcihsZXQgaT0xO2k8PXBkZi5udW1QYWdlcztpKyspe3RyeXtjb25zdCBjPWF3YWl0KGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpO3Jvd3MucHVzaCguLi5pbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykubWFwKHI9Pih7Li4ucixwYWdlOml9KSkpfWNhdGNoe319CmNvbnN0IG1vZGVsPXB0LmJ1aWxkVGFibGVNb2RlbChyb3dzKQpjb25zb2xlLmxvZygnU0VRX0lOQ09NUExFVEVfUkUgdGVzdCDmnb/mlK/mkpHpq5jluqbotoXov4czLjZt77yMOicsIC8o5q+P5aKe5YqgfOavj+i2hei/h3zmr4/lop585q+P6LaFfOi2hei/h1tcZC5dK1xzKm1b77yMLF0/KSQvLnRlc3QoJ+adv+aUr+aSkemrmOW6pui2hei/hzMuNm3vvIwnKSkKY29uc29sZS5sb2coJ3NlcUluZGV4IDg3Ny0+JywgbW9kZWwuc2VxSW5kZXg/LnJvd1NlcS5nZXQoODc3KSwgJzg4MC0+JywgbW9kZWwuc2VxSW5kZXg/LnJvd1NlcS5nZXQoODgwKSkKY29uc29sZS5sb2coJ2RhdGFJZHgg55u46YK7OicsIG1vZGVsLnNlcUluZGV4Py5kYXRhSWR4LmZpbHRlcihkPT5kPj04NzMmJmQ8PTg4MCkpCmZvcihsZXQgaj04Nzc7ajw9ODgwO2orKykgY29uc29sZS5sb2coYCAgJHtqfTogJHtyb3dzW2pdLmNlbGxzLm1hcCh6PT5gJHt6LngudG9GaXhlZCgxKX06JHt6LnN9YCkuam9pbignIHwgJyl9YCkK
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT=process.cwd()
+const imp=await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pt=await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const DIR='E:/APP/工程管理相机/批量测试用PDF'
+const f=readdirSync(DIR).find(x=>x.includes('返乡创业园'))
+const data=new Uint8Array(readFileSync(`${DIR}/${f}`))
+const pdf=await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+const rows=[]
+for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+const model=pt.buildTableModel(rows)
+console.log('SEQ_INCOMPLETE_RE test 板支撑高度超过3.6m，:', /(每增加|每超过|每增|每超|超过[\d.]+\s*m[，,]?)$/.test('板支撑高度超过3.6m，'))
+console.log('seqIndex 877->', model.seqIndex?.rowSeq.get(877), '880->', model.seqIndex?.rowSeq.get(880))
+console.log('dataIdx 相邻:', model.seqIndex?.dataIdx.filter(d=>d>=873&&d<=880))
+for(let j=877;j<=880;j++) console.log(`  ${j}: ${rows[j].cells.map(z=>`${z.x.toFixed(1)}:${z.s}`).join(' | ')}`)

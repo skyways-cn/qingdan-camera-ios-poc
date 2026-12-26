@@ -1,1 +1,35 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwZGZQYXRoID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGL+i/lOS5oeWIm+S4muWbrS3mlrDog73mupDmoLjlv4Ppm7bpg6jku7bkuqfkuJrlm61B5Yy65bu66K6+6aG555uuLee7k+eul++8iOaMiei0ouWuoeS7t+iwg+aVtOaxh+aAuzIwMjQuNy4yMO+8iS3miZPljbDniYgucGRmJwpjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKHBkZlBhdGgpKQpjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlIH0pLnByb21pc2UKY29uc3Qgcm93cyA9IFtdCmZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKQogIGNvbnN0IHJzID0gaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpCiAgZm9yIChjb25zdCByIG9mIHJzKSByb3dzLnB1c2goeyAuLi5yLCBwYWdlOiBpIH0pCn0KY29uc3QgcGF0Q29kZU5vdGUgPSAvXlwoP+e8lueggVs677yaXT9cZHszLDZ9XCk/JHxeXGR7Myw2fVwpJC8KY29uc3QgcGF0NiA9IC9eMFxkezV9JC8KbGV0IG5vdGVSb3dzID0gW10sIGNvZGU2VGl0bGUgPSBbXSwgc1RhYmxlID0gMApmb3IgKGxldCBpID0gMDsgaSA8IHJvd3MubGVuZ3RoOyBpKyspIHsKICBmb3IgKGNvbnN0IGMgb2Ygcm93c1tpXS5jZWxscykgewogICAgaWYgKHBhdENvZGVOb3RlLnRlc3QoYy5zLnRyaW0oKSkpIG5vdGVSb3dzLnB1c2goeyBpLCBwYWdlOiByb3dzW2ldLnBhZ2UsIHg6IGMueC50b0ZpeGVkKDEpLCBzOiBjLnMudHJpbSgpIH0pCiAgICBpZiAocGF0Ni50ZXN0KGMucy50cmltKCkpICYmIE1hdGguYWJzKGMueCAtIDg1LjgpIDwgMjApIGNvZGU2VGl0bGUucHVzaCh7IGksIHBhZ2U6IHJvd3NbaV0ucGFnZSwgeDogYy54LnRvRml4ZWQoMSksIGxpbmU6IHJvd3NbaV0uY2VsbHMubWFwKHo9Pnoucykuam9pbignIHwgJykgfSkKICB9CiAgY29uc3QgZnVsbCA9IHJvd3NbaV0uY2VsbHMubWFwKGM9PmMucykuam9pbignJykKICBpZiAoL17ooahTXC5cZCskLy50ZXN0KGZ1bGwudHJpbSgpKSkgc1RhYmxlKysKfQpjb25zb2xlLmxvZygn57yW56CB5qCH5rOo6KGMKOWNleeLrGNlbGwp5pWwJywgbm90ZVJvd3MubGVuZ3RoLCAn5qC35L6LJywgbm90ZVJvd3Muc2xpY2UoMCwxMikpCmNvbnNvbGUubG9nKCc25L2N5YiG6YOo56CBQDg1Ljgg6KGM5pWwJywgY29kZTZUaXRsZS5sZW5ndGgsICfmoLfkvosnLCBjb2RlNlRpdGxlLnNsaWNlKDAsMTUpKQpjb25zb2xlLmxvZygn6KGoUy54IOihjOaVsCcsIHNUYWJsZSkKLy8g57uf6K6h5b2T5YmN6K+G5Yir6YeM5ZCN56ew5ZCrICIo57yW56CBIiDmiJYg57qvNuS9jeeggeagh+azqOeahOmhuQpjb25zdCBwYXJzZWQgPSBpbXAucGFyc2VQZGZTZW1hbnRpY1YyKHJvd3MsICd4LnBkZicpCmxldCBiYWROYW1lID0gMCwgc2FtcGxlcyA9IFtdCmZvciAoY29uc3Qgc3Agb2YgcGFyc2VkLnNpbmdsZVByb2plY3RzKSBmb3IgKGNvbnN0IHUgb2Ygc3AudW5pdHMpIGZvciAoY29uc3QgcyBvZiB1LnNlY3Rpb25zKSBmb3IgKGNvbnN0IGl0IG9mIHMuaXRlbXMpIHsKICBpZiAoL+e8lueggVs677yaXXxeXChcZHszLDZ9XCkvLnRlc3QoaXQubmFtZSkpIHsgYmFkTmFtZSsrOyBpZiAoc2FtcGxlcy5sZW5ndGg8MTUpIHNhbXBsZXMucHVzaCh7Y29kZTppdC5jb2RlLG5hbWU6aXQubmFtZSxzZWM6cy5uYW1lfSkgfQp9CmNvbnNvbGUubG9nKCflvZPliY3lkI3np7DlkKvnvJbnoIHmoIfms6jnmoTpobnmlbAnLCBiYWROYW1lLCBzYW1wbGVzKQo=
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pdfPath = 'E:/APP/工程管理相机/批量测试用PDF/返乡创业园-新能源核心零部件产业园A区建设项目-结算（按财审价调整汇总2024.7.20）-打印版.pdf'
+const data = new Uint8Array(readFileSync(pdfPath))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  const c = await (await pdf.getPage(i)).getTextContent()
+  const rs = imp.pdfItemsToRows(c.items)
+  for (const r of rs) rows.push({ ...r, page: i })
+}
+const patCodeNote = /^\(?编码[:：]?\d{3,6}\)?$|^\d{3,6}\)$/
+const pat6 = /^0\d{5}$/
+let noteRows = [], code6Title = [], sTable = 0
+for (let i = 0; i < rows.length; i++) {
+  for (const c of rows[i].cells) {
+    if (patCodeNote.test(c.s.trim())) noteRows.push({ i, page: rows[i].page, x: c.x.toFixed(1), s: c.s.trim() })
+    if (pat6.test(c.s.trim()) && Math.abs(c.x - 85.8) < 20) code6Title.push({ i, page: rows[i].page, x: c.x.toFixed(1), line: rows[i].cells.map(z=>z.s).join(' | ') })
+  }
+  const full = rows[i].cells.map(c=>c.s).join('')
+  if (/^表S\.\d+$/.test(full.trim())) sTable++
+}
+console.log('编码标注行(单独cell)数', noteRows.length, '样例', noteRows.slice(0,12))
+console.log('6位分部码@85.8 行数', code6Title.length, '样例', code6Title.slice(0,15))
+console.log('表S.x 行数', sTable)
+// 统计当前识别里名称含 "(编码" 或 纯6位码标注的项
+const parsed = imp.parsePdfSemanticV2(rows, 'x.pdf')
+let badName = 0, samples = []
+for (const sp of parsed.singleProjects) for (const u of sp.units) for (const s of u.sections) for (const it of s.items) {
+  if (/编码[:：]|^\(\d{3,6}\)/.test(it.name)) { badName++; if (samples.length<15) samples.push({code:it.code,name:it.name,sec:s.name}) }
+}
+console.log('当前名称含编码标注的项数', badName, samples)

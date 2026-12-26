@@ -1,1 +1,40 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwdCA9IGF3YWl0IGltcG9ydChwYXRoVG9GaWxlVVJMKGAke1JPT1R9L3NyYy91dGlscy9wZGZUYWJsZS5qc2ApLmhyZWYpCmNvbnN0IFBERiA9ICdFOi9BUFAv5bel56iL566h55CG55u45py6L+aJuemHj+a1i+ivleeUqFBERi/ov5TkuaHliJvkuJrlm60t5paw6IO95rqQ5qC45b+D6Zu26YOo5Lu25Lqn5Lia5ZutQeWMuuW7uuiuvumhueebri3nu5PnrpfvvIjmjInotKLlrqHku7fosIPmlbTmsYfmgLsyMDI0LjcuMjDvvIkt5omT5Y2w54mILnBkZicKY29uc3QgZGF0YSA9IG5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhQREYpKQpjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlIH0pLnByb21pc2UKY29uc3Qgcm93cyA9IFtdCmZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKQogIGZvciAoY29uc3QgciBvZiBpbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykpIHJvd3MucHVzaCh7IC4uLnIsIHBhZ2U6IGkgfSkKfQpjb25zdCBtb2RlbCA9IHB0LmJ1aWxkVGFibGVNb2RlbChyb3dzKQpjb25zdCBzZXFPZiA9IG1vZGVsLnNlcUluZGV4LnJvd1NlcQpjb25zdCBkYXRhSWR4ID0gbW9kZWwuc2VxSW5kZXguZGF0YUlkeApjb25zdCBpbk5hbWUgPSBjID0+IE1hdGguYWJzKGMueCAtIG1vZGVsLm5hbWVYKSA8IG1vZGVsLm5hbWVUb2wKY29uc3QgaW5EZXNjID0gYyA9PiBtb2RlbC5kZXNjWCAhPSBudWxsICYmIE1hdGguYWJzKGMueCAtIG1vZGVsLmRlc2NYKSA8IG1vZGVsLmRlc2NUb2wKY29uc3QgbmFtZVRleHQgPSBjID0+IHsgY29uc3Qgcz1wdC5jbGVhbihjLnMpOyBpZighc3x8cHQuaXNVbml0Q2VsbChzKXx8cHQuaXNOdW1DZWxsKHMpKSByZXR1cm4gJyc7IHJldHVybiAvW1x1NGUwMC1cdTlmYTVdLy50ZXN0KHMpP3M6JycgfQoKLy8g5om+5Ye65omA5pyJ44CM6Z2e5pWw5o2u6KGM77yM5ZCM5pe25pyJ5ZCN56ew5YiX5paH5a2X5LiO54m55b6B5YiX5paH5a2X44CN55qE6KGMCmxldCBjbnQgPSAwCmNvbnN0IHNhbXBsZXMgPSBbXQpmb3IgKGxldCBqID0gMDsgaiA8IHJvd3MubGVuZ3RoOyBqKyspIHsKICBpZiAobW9kZWwuZGF0YVJvd3MuaGFzKGopKSBjb250aW51ZQogIGNvbnN0IGNzID0gcm93c1tqXS5jZWxscyB8fCBbXQogIGNvbnN0IG4gPSBjcy5maWx0ZXIoYz0+aW5OYW1lKGMpJiZuYW1lVGV4dChjKSkubWFwKG5hbWVUZXh0KS5qb2luKCcnKQogIGNvbnN0IGQgPSBjcy5maWx0ZXIoYz0+aW5EZXNjKGMpJiZuYW1lVGV4dChjKSkubWFwKG5hbWVUZXh0KS5qb2luKCcnKQogIGlmIChuICYmIGQpIHsKICAgIGNudCsrCiAgICBjb25zdCBwcmV2ID0gZGF0YUlkeC5maWx0ZXIoeD0+eDxqKS5zbGljZSgtMSlbMF0KICAgIGNvbnN0IG5leHQgPSBkYXRhSWR4LmZpbHRlcih4PT54PmopWzBdCiAgICBzYW1wbGVzLnB1c2goe2osIHA6cm93c1tqXS5wYWdlLCBwcmV2LCBwcmV2U2VxOnNlcU9mLmdldChwcmV2KSwgbmV4dCwgbmV4dFNlcTpzZXFPZi5nZXQobmV4dCksIG4sIGR9KQogIH0KfQpjb25zb2xlLmxvZygn5ZCM6KGM5ZCr5ZCN56ew5YiXK+eJueW+geWIl+aWh+Wtl+eahOmdnuaVsOaNruihjOaAu+aVsDonLCBjbnQpCmZvciAoY29uc3QgcyBvZiBzYW1wbGVzLnNsaWNlKDAsIDQwKSkgewogIGNvbnNvbGUubG9nKGAgIGo9JHtzLmp9IHA9JHtzLnB9IOWJjUQ9JHtzLnByZXZ9KHNlcSR7cy5wcmV2U2VxfSkg5ZCORD0ke3MubmV4dH0oc2VxJHtzLm5leHRTZXF9KSB8IOWQjeOAjCR7cy5ufeOAjSB8IOeJueOAjCR7cy5kLnNsaWNlKDAsNTApfeOAjWApCn0K
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pt = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const PDF = 'E:/APP/工程管理相机/批量测试用PDF/返乡创业园-新能源核心零部件产业园A区建设项目-结算（按财审价调整汇总2024.7.20）-打印版.pdf'
+const data = new Uint8Array(readFileSync(PDF))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  const c = await (await pdf.getPage(i)).getTextContent()
+  for (const r of imp.pdfItemsToRows(c.items)) rows.push({ ...r, page: i })
+}
+const model = pt.buildTableModel(rows)
+const seqOf = model.seqIndex.rowSeq
+const dataIdx = model.seqIndex.dataIdx
+const inName = c => Math.abs(c.x - model.nameX) < model.nameTol
+const inDesc = c => model.descX != null && Math.abs(c.x - model.descX) < model.descTol
+const nameText = c => { const s=pt.clean(c.s); if(!s||pt.isUnitCell(s)||pt.isNumCell(s)) return ''; return /[\u4e00-\u9fa5]/.test(s)?s:'' }
+
+// 找出所有「非数据行，同时有名称列文字与特征列文字」的行
+let cnt = 0
+const samples = []
+for (let j = 0; j < rows.length; j++) {
+  if (model.dataRows.has(j)) continue
+  const cs = rows[j].cells || []
+  const n = cs.filter(c=>inName(c)&&nameText(c)).map(nameText).join('')
+  const d = cs.filter(c=>inDesc(c)&&nameText(c)).map(nameText).join('')
+  if (n && d) {
+    cnt++
+    const prev = dataIdx.filter(x=>x<j).slice(-1)[0]
+    const next = dataIdx.filter(x=>x>j)[0]
+    samples.push({j, p:rows[j].page, prev, prevSeq:seqOf.get(prev), next, nextSeq:seqOf.get(next), n, d})
+  }
+}
+console.log('同行含名称列+特征列文字的非数据行总数:', cnt)
+for (const s of samples.slice(0, 40)) {
+  console.log(`  j=${s.j} p=${s.p} 前D=${s.prev}(seq${s.prevSeq}) 后D=${s.next}(seq${s.nextSeq}) | 名「${s.n}」 | 特「${s.d.slice(0,50)}」`)
+}

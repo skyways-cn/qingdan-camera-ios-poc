@@ -1,1 +1,20 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgRElSID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpjb25zdCBmID0gcmVhZGRpclN5bmMoRElSKS5maW5kKHggPT4geC5pbmNsdWRlcygn6L+U5Lmh5Yib5Lia5ZutJykpCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7RElSfS8ke2Z9YCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUsIHZlcmJvc2l0eTogMCB9KS5wcm9taXNlCmNvbnN0IHJvd3MgPSBbXQpmb3IgKGxldCBpID0gMTsgaSA8PSBwZGYubnVtUGFnZXM7IGkrKykgewogIHRyeSB7IGNvbnN0IGMgPSBhd2FpdCAoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCk7IHJvd3MucHVzaCguLi5pbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykubWFwKHIgPT4gKHsgLi4uciwgcGFnZTogaSB9KSkpIH0gY2F0Y2gge30KfQpjb25zb2xlLmxvZygnPT09IOWQqyDmjqrmlr0gLyDooahTIOeahOihjCA9PT0nKQpmb3IgKGxldCBpID0gMDsgaSA8IHJvd3MubGVuZ3RoOyBpKyspIHsKICBjb25zdCBmdWxsID0gcm93c1tpXS5jZWxscy5tYXAoYyA9PiBjLnMpLmpvaW4oJycpCiAgaWYgKC/ljZXku7fmjqrmlr3pobnnm67otLl85o6q5pa96aG555uufF5ccyrooahTL2kudGVzdChmdWxsKSB8fCAvXuihqFNcLlxkKyQvLnRlc3QoZnVsbC50cmltKCkpKSB7CiAgICBjb25zb2xlLmxvZyhgaT0ke2l9IHA9JHtyb3dzW2ldLnBhZ2V9OiAke3Jvd3NbaV0uY2VsbHMubWFwKHo9PmAke3oueC50b0ZpeGVkKDEpfToke3ouc31gKS5qb2luKCcgfCAnKX1gKQogIH0KfQo=
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const f = readdirSync(DIR).find(x => x.includes('返乡创业园'))
+const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {}
+}
+console.log('=== 含 措施 / 表S 的行 ===')
+for (let i = 0; i < rows.length; i++) {
+  const full = rows[i].cells.map(c => c.s).join('')
+  if (/单价措施项目费|措施项目|^\s*表S/i.test(full) || /^表S\.\d+$/.test(full.trim())) {
+    console.log(`i=${i} p=${rows[i].page}: ${rows[i].cells.map(z=>`${z.x.toFixed(1)}:${z.s}`).join(' | ')}`)
+  }
+}

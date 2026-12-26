@@ -1,1 +1,174 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwdCA9IGF3YWl0IGltcG9ydChwYXRoVG9GaWxlVVJMKGAke1JPT1R9L3NyYy91dGlscy9wZGZUYWJsZS5qc2ApLmhyZWYpCgpmdW5jdGlvbiBsY3NTdWIoYSwgYikgewogIGEgPSAoYXx8JycpLnJlcGxhY2UoL1xzL2csJycpOyBiID0gKGJ8fCcnKS5yZXBsYWNlKC9ccy9nLCcnKQogIGlmICghYSB8fCAhYikgcmV0dXJuIDAKICBsZXQgYmVzdCA9IDAKICBjb25zdCBkcCA9IG5ldyBBcnJheShiLmxlbmd0aCArIDEpLmZpbGwoMCkKICBmb3IgKGxldCBpID0gMTsgaSA8PSBhLmxlbmd0aDsgaSsrKSB7CiAgICBsZXQgcHJldiA9IDAKICAgIGZvciAobGV0IGogPSAxOyBqIDw9IGIubGVuZ3RoOyBqKyspIHsKICAgICAgY29uc3QgdG1wID0gZHBbal0KICAgICAgaWYgKGFbaS0xXSA9PT0gYltqLTFdKSB7IGRwW2pdID0gcHJldiArIDE7IGlmIChkcFtqXSA+IGJlc3QpIGJlc3QgPSBkcFtqXSB9CiAgICAgIGVsc2UgZHBbal0gPSAwCiAgICAgIHByZXYgPSB0bXAKICAgIH0KICB9CiAgcmV0dXJuIGJlc3QKfQoKZXhwb3J0IGZ1bmN0aW9uIGNvbXB1dGVCeVNlcShhbGxSb3dzLCBtb2RlbCkgewogIC8vIDEpIOW6j+WPt+WIl++8mue8lueggeWIl+W3puS+p+WvhuW6puacgOmrmOeahOe6r+ato+aVtOaVsOewhwogIGNvbnN0IHNlcVhzID0gW10KICBmb3IgKGNvbnN0IGkgb2YgbW9kZWwuZGF0YVJvd3MpIGZvciAoY29uc3QgYyBvZiBhbGxSb3dzW2ldLmNlbGxzKSB7CiAgICBpZiAoL15cZHsxLDR9JC8udGVzdChjLnMudHJpbSgpKSAmJiBjLnggPCBtb2RlbC5jb2RlWCAtIDgpIHNlcVhzLnB1c2goYy54KQogIH0KICBpZiAoc2VxWHMubGVuZ3RoIDwgTWF0aC5tYXgoNiwgbW9kZWwuZGF0YVJvd3Muc2l6ZSAqIDAuMykpIHJldHVybiBudWxsCiAgY29uc3QgY250ID0ge30KICBmb3IgKGNvbnN0IHggb2Ygc2VxWHMpIHsgY29uc3QgayA9IChNYXRoLnJvdW5kKHgqMTApLzEwKS50b0ZpeGVkKDEpOyBjbnRba109KGNudFtrXXx8MCkrMSB9CiAgY29uc3Qgc2VxWCA9IHBhcnNlRmxvYXQoT2JqZWN0LmVudHJpZXMoY250KS5zb3J0KChhLGIpPT5iWzFdLWFbMV0pWzBdWzBdKQogIGNvbnN0IHNlcVRvbCA9IDEyCiAgY29uc3QgZGF0YUlkeCA9IFsuLi5tb2RlbC5kYXRhUm93c10uc29ydCgoYSxiKT0+YS1iKQogIGNvbnN0IHJvd1NlcSA9IG5ldyBNYXAoKQogIGZvciAoY29uc3QgaSBvZiBkYXRhSWR4KSB7CiAgICBjb25zdCBjID0gYWxsUm93c1tpXS5jZWxscy5maW5kKGM9Pi9eXGR7MSw0fSQvLnRlc3QoYy5zLnRyaW0oKSkgJiYgTWF0aC5hYnMoYy54LXNlcVgpPHNlcVRvbCkKICAgIGlmIChjKSByb3dTZXEuc2V0KGksICtjLnMudHJpbSgpKQogIH0KICBpZiAocm93U2VxLnNpemUgPCBNYXRoLm1heCg2LCBkYXRhSWR4Lmxlbmd0aCAqIDAuMykpIHJldHVybiBudWxsCgogIGNvbnN0IG5hbWVDb2wgPSBjID0+IE1hdGguYWJzKGMueCAtIG1vZGVsLm5hbWVYKSA8IG1vZGVsLm5hbWVUb2wKICBjb25zdCBkZXNjQ29sID0gYyA9PiBtb2RlbC5kZXNjWCAhPSBudWxsICYmIE1hdGguYWJzKGMueCAtIG1vZGVsLmRlc2NYKSA8IG1vZGVsLmRlc2NUb2wKICBjb25zdCBub2lzZSA9IC/msYfmgLvooah86K6h5Lu36KGofOa4heWNlXzms6jvvJp85bCP6K6hfOWQiOiuoXznrKxccypcZCtccyrpobV86YCg5Lu36L2v5Lu2fOacrOmhteWQiOiuoXzmnKzpobXlsI/orqEvCiAgY29uc3QgaGVhZGluZ0FtdCA9IHJvdyA9PiB7CiAgICBjb25zdCBjZWxscz0ocm93JiZyb3cuY2VsbHMpfHxbXQogICAgaWYoIWNlbGxzLmxlbmd0aCB8fCBjZWxscy5zb21lKGM9PnB0LmlzQ29kZUNlbGwoYy5zKSkpIHJldHVybiBmYWxzZQogICAgcmV0dXJuIGNlbGxzLnNvbWUoYz0+cHQuaXNOdW1DZWxsKGMucykgJiYgTWF0aC5hYnMoYy54LW1vZGVsLnRvdGFsWCk8PTQ1ICYmIHBhcnNlRmxvYXQoYy5zKSE9MCkKICB9CiAgY29uc3Qgc3RyaXBDb2RlTm90ZSA9IHMgPT4gewogICAgbGV0IHQgPSBTdHJpbmcocykucmVwbGFjZSgvXHMrL2csJycpLnRyaW0oKQogICAgaWYgKC9eXCg/57yW56CBWzrvvJpdP1xkezAsNn1cKT8kLy50ZXN0KHQpIHx8IC9eXGR7Myw2fVwpJC8udGVzdCh0KSkgcmV0dXJuICcnCiAgICByZXR1cm4gdC5yZXBsYWNlKC9cKD/nvJbnoIFbOu+8ml0/XGR7MCw2fVwpPyQvLCcnKS5yZXBsYWNlKC9cKFxkezMsNn1cKSQvLCcnKQogIH0KICBjb25zdCBuYW1lVGV4dCA9IGMgPT4gewogICAgY29uc3QgcyA9IHN0cmlwQ29kZU5vdGUoYy5zKQogICAgaWYgKCFzIHx8IHB0LmlzVW5pdENlbGwocykgfHwgcHQuaXNOdW1DZWxsKHMpIHx8IC/luo/lj7d86aG555uu57yW56CBfOa4heWNlee8luWPt3zlrprpop3nvJblj7d86aG555uu5ZCN56ewfOmhueebrueJueW+gXznibnlvoHmj4/ov7B86KeE5qC85Z6L5Y+3fOiuoemHj+WNleS9jXzlt6XnqIvph49857u85ZCI5Y2V5Lu3fOe7vOWQiOWQiOS7t3zljZXku7d85ZCI5Lu3fOmHkeminXzorqHnrpfln7rnoYB86LS5546HfOWkh+azqC8udGVzdChzKSkgcmV0dXJuICcnCiAgICBpZiAoL1tcdTRlMDAtXHU5ZmE1XS8udGVzdChzKSkgcmV0dXJuIHMKICAgIGlmICgvXltBLVphLXpdezIsfVtBLVphLXowLTkoKVwtXC9dKiQvLnRlc3QocykpIHJldHVybiBzCiAgICByZXR1cm4gJycKICB9CiAgY29uc3QgZGVzY1RleHQgPSBjID0+IHsKICAgIGNvbnN0IHMgPSBTdHJpbmcoYy5zfHwnJykudHJpbSgpCiAgICBpZiAoIXMgfHwgcHQuaXNOdW1DZWxsKHMpIHx8IC/luo/lj7d86aG555uu57yW56CBfOmhueebruWQjeensHzpobnnm67nibnlvoF86K6h6YeP5Y2V5L2NfOW3peeoi+mHj3znu7zlkIjljZXku7d857u85ZCI5ZCI5Lu3fOWNleS7t3zlkIjku7d86YeR6aKdLy50ZXN0KHMpKSByZXR1cm4gJycKICAgIGlmICgvXijmnKzpobXlsI/orqF85pys6aG15ZCI6K6hfOWwj+iuoXzlkIjorqF856ysXHMqXGQrXHMq6aG1fOWFsVxzKlxkK1xzKumhtSkkLy50ZXN0KHMpKSByZXR1cm4gJycKICAgIHJldHVybiBzCiAgfQoKICAvLyAyKSDnibnlvoHliJfmloflrZfooYwgLT4g5bCx6L+R5b2S5bGe5bqP5Y+35pWw5o2u6KGMCiAgY29uc3QgZGVzY1Jvd3MgPSBbXSAvLyB7aWR4LCBzZXEsIHRleHR9CiAgZm9yIChsZXQgaiA9IDA7IGogPCBhbGxSb3dzLmxlbmd0aDsgaisrKSB7CiAgICBpZiAobW9kZWwuZGF0YVJvd3MuaGFzKGopKSBjb250aW51ZQogICAgY29uc3QgY2VsbHMgPSBhbGxSb3dzW2pdLmNlbGxzIHx8IFtdCiAgICBpZiAoIWNlbGxzLmxlbmd0aCB8fCBoZWFkaW5nQW10KGFsbFJvd3Nbal0pKSBjb250aW51ZQogICAgY29uc3QgbGluZSA9IGNlbGxzLm1hcChjPT5TdHJpbmcoYy5zfHwnJykpLmpvaW4oJycpLnJlcGxhY2UoL1xzL2csJycpCiAgICBpZiAocHQuX19pc0hlYWRlclJvdyA/IHB0Ll9faXNIZWFkZXJSb3coY2VsbHMpIDogKGNlbGxzLmZpbHRlcihjPT4v5bqP5Y+3fOmhueebrue8lueggXzpobnnm67lkI3np7B86aG555uu54m55b6BfOiuoemHj+WNleS9jXzlt6XnqIvph49857u85ZCI5Y2V5Lu3fOWQiOS7ty8udGVzdChTdHJpbmcoYy5zKSkpLmxlbmd0aD49MikgfHwgbm9pc2UudGVzdChsaW5lKSkgY29udGludWUKICAgIGNvbnN0IHQgPSBjZWxscy5maWx0ZXIoZGVzY0NvbCkubWFwKGRlc2NUZXh0KS5maWx0ZXIoQm9vbGVhbikuam9pbignICcpCiAgICBpZiAoIXQpIGNvbnRpbnVlCiAgICAvLyDmnIDov5HnmoTmlbDmja7ooYwKICAgIGxldCBiZXN0RD0tMSwgYmVzdERpc3Q9SW5maW5pdHkKICAgIGZvciAoY29uc3QgZCBvZiBkYXRhSWR4KSB7IGNvbnN0IGRpc3Q9TWF0aC5hYnMoZC1qKTsgaWYoZGlzdDxiZXN0RGlzdCl7YmVzdERpc3Q9ZGlzdDtiZXN0RD1kfSB9CiAgICBpZiAoYmVzdEQ8MCB8fCAhcm93U2VxLmhhcyhiZXN0RCkpIGNvbnRpbnVlCiAgICBkZXNjUm93cy5wdXNoKHsgaWR4OmosIHNlcTpyb3dTZXEuZ2V0KGJlc3REKSwgZGF0YUlkeDpiZXN0RCwgdGV4dDp0IH0pCiAgfQogIC8vIOeJueW+geWdl+aWh+WtlyBieSBzZXEgKOWQjOW6j+WPt+WPr+iDveWkmuS4quS4jei/nue7reaVsOaNruihjO+8jOeUqCBkYXRhSWR4IOiBmuWQiCkKICBjb25zdCBkZXNjQnlEYXRhID0gbmV3IE1hcCgpCiAgZm9yIChjb25zdCBkciBvZiBkZXNjUm93cykgewogICAgaWYoIWRlc2NCeURhdGEuaGFzKGRyLmRhdGFJZHgpKSBkZXNjQnlEYXRhLnNldChkci5kYXRhSWR4LCBbXSkKICAgIGRlc2NCeURhdGEuZ2V0KGRyLmRhdGFJZHgpLnB1c2goZHIpCiAgfQogIGNvbnN0IGRlc2NCbG9ja1RleHQgPSBkID0+IChkZXNjQnlEYXRhLmdldChkKXx8W10pLm1hcCh4PT54LnRleHQpLmpvaW4oJyAnKQoKICAvLyAzKSDlkI3np7DliJfmloflrZfooYzvvIjlkKvmlbDmja7ooYzoh6rouqvvvInlvZLlsZ7luo/lj7cKICBjb25zdCBuYW1lTGluZXMgPSBbXSAvLyB7aWR4LCBpc0RhdGEsIHNlcT8sIHRleHR9CiAgZm9yIChsZXQgaiA9IDA7IGogPCBhbGxSb3dzLmxlbmd0aDsgaisrKSB7CiAgICBjb25zdCBjZWxscyA9IGFsbFJvd3Nbal0uY2VsbHMgfHwgW10KICAgIGlmICghY2VsbHMubGVuZ3RoKSBjb250aW51ZQogICAgY29uc3QgaXNEYXRhID0gbW9kZWwuZGF0YVJvd3MuaGFzKGopCiAgICBpZiAoIWlzRGF0YSAmJiBoZWFkaW5nQW10KGFsbFJvd3Nbal0pKSBjb250aW51ZQogICAgY29uc3QgbGluZSA9IGNlbGxzLm1hcChjPT5TdHJpbmcoYy5zfHwnJykpLmpvaW4oJycpLnJlcGxhY2UoL1xzL2csJycpCiAgICBpZiAoIWlzRGF0YSAmJiAoKGNlbGxzLmZpbHRlcihjPT4v5bqP5Y+3fOmhueebrue8lueggXzpobnnm67lkI3np7B86aG555uu54m55b6BfOiuoemHj+WNleS9jXzlt6XnqIvph49857u85ZCI5Y2V5Lu3fOWQiOS7ty8udGVzdChTdHJpbmcoYy5zKSkpLmxlbmd0aD49MikgfHwgbm9pc2UudGVzdChsaW5lKSkpIGNvbnRpbnVlCiAgICBjb25zdCB0ID0gY2VsbHMuZmlsdGVyKG5hbWVDb2wpLm1hcChuYW1lVGV4dCkuZmlsdGVyKEJvb2xlYW4pLmpvaW4oJycpCiAgICBpZiAoIXQpIGNvbnRpbnVlCiAgICBpZiAoaXNEYXRhKSB7CiAgICAgIC8vIOaVsOaNruihjOiHqui6q+WQjeensO+8muaJvuWug+eahOW6j+WPtwogICAgICBsZXQgc2VxID0gcm93U2VxLmdldChqKQogICAgICBpZiAoc2VxPT1udWxsKSB7IC8vIOaXoOW6j+WPt+aVsOaNruihjO+8jOWwsei/keWPlgogICAgICAgIGxldCBiZXN0RD0tMSxiZXN0RGlzdD1JbmZpbml0eQogICAgICAgIGZvcihjb25zdCBkIG9mIGRhdGFJZHgpe2NvbnN0IGRpc3Q9TWF0aC5hYnMoZC1qKTtpZihkaXN0PGJlc3REaXN0KXtiZXN0RGlzdD1kaXN0O2Jlc3REPWR9fQogICAgICAgIHNlcSA9IGJlc3REPj0wID8gcm93U2VxLmdldChiZXN0RCkgOiBudWxsCiAgICAgIH0KICAgICAgbmFtZUxpbmVzLnB1c2goe2lkeDpqLCBpc0RhdGE6dHJ1ZSwgc2VxLCBkYXRhSWR4OmosIHRleHQ6dH0pCiAgICB9IGVsc2UgewogICAgICAvLyDlkIzooYzmnInnibnlvoHliJfmloflrZcgLT4g55u05o6l6Lef54m55b6B6KGM5b2S5bGeCiAgICAgIGNvbnN0IGRlc2NTYW1lID0gZGVzY1Jvd3MuZmluZChkcj0+ZHIuaWR4PT09aikKICAgICAgbGV0IHNlcSwgZGF0YUlkeAogICAgICBpZiAoZGVzY1NhbWUpIHsgc2VxPWRlc2NTYW1lLnNlcTsgZGF0YUlkeD1kZXNjU2FtZS5kYXRhSWR4IH0KICAgICAgZWxzZSB7CiAgICAgICAgY29uc3QgcHJldiA9IFsuLi5kZXNjUm93c10ucmV2ZXJzZSgpLmZpbmQoZHI9PmRyLmlkeDxqKQogICAgICAgIGNvbnN0IG5leHQgPSBkZXNjUm93cy5maW5kKGRyPT5kci5pZHg+aikKICAgICAgICBpZiAocHJldiAmJiBuZXh0KSB7CiAgICAgICAgICBpZiAocHJldi5zZXE9PT1uZXh0LnNlcSkgeyBzZXE9cHJldi5zZXE7IGRhdGFJZHg9cHJldi5kYXRhSWR4IH0KICAgICAgICAgIGVsc2UgewogICAgICAgICAgICBjb25zdCBzUD1sY3NTdWIodCwgZGVzY0Jsb2NrVGV4dChwcmV2LmRhdGFJZHgpKSwgc049bGNzU3ViKHQsIGRlc2NCbG9ja1RleHQobmV4dC5kYXRhSWR4KSkKICAgICAgICAgICAgaWYgKHNOPnNQKSB7IHNlcT1uZXh0LnNlcTsgZGF0YUlkeD1uZXh0LmRhdGFJZHggfSBlbHNlIHsgc2VxPXByZXYuc2VxOyBkYXRhSWR4PXByZXYuZGF0YUlkeCB9CiAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIGlmIChwcmV2KSB7IHNlcT1wcmV2LnNlcTsgZGF0YUlkeD1wcmV2LmRhdGFJZHggfQogICAgICAgIGVsc2UgaWYgKG5leHQpIHsgc2VxPW5leHQuc2VxOyBkYXRhSWR4PW5leHQuZGF0YUlkeCB9CiAgICAgICAgZWxzZSB7CiAgICAgICAgICBsZXQgYmVzdEQ9LTEsYmVzdERpc3Q9SW5maW5pdHkKICAgICAgICAgIGZvcihjb25zdCBkIG9mIGRhdGFJZHgpe2NvbnN0IGRpc3Q9TWF0aC5hYnMoZC1qKTtpZihkaXN0PGJlc3REaXN0KXtiZXN0RGlzdD1kaXN0O2Jlc3REPWR9fQogICAgICAgICAgc2VxPWJlc3REPj0wP3Jvd1NlcS5nZXQoYmVzdEQpOm51bGw7IGRhdGFJZHg9YmVzdEQKICAgICAgICB9CiAgICAgIH0KICAgICAgbmFtZUxpbmVzLnB1c2goe2lkeDpqLCBpc0RhdGE6ZmFsc2UsIHNlcSwgZGF0YUlkeCwgdGV4dDp0fSkKICAgIH0KICB9CiAgLy8g5oyJIGRhdGFJZHgg6IGa5ZCI5ZCN56ew6KGM77yM5oyJIGlkeCDmjpLluo/mi7zmjqUKICBjb25zdCBuYW1lQnlEYXRhID0gbmV3IE1hcCgpCiAgZm9yIChjb25zdCBubCBvZiBuYW1lTGluZXMpIHsKICAgIGlmIChubC5kYXRhSWR4PT1udWxsKSBjb250aW51ZQogICAgaWYoIW5hbWVCeURhdGEuaGFzKG5sLmRhdGFJZHgpKSBuYW1lQnlEYXRhLnNldChubC5kYXRhSWR4LCBbXSkKICAgIG5hbWVCeURhdGEuZ2V0KG5sLmRhdGFJZHgpLnB1c2gobmwpCiAgfQogIGNvbnN0IHJlc3VsdCA9IG5ldyBNYXAoKQogIGZvciAoY29uc3QgW2QsIGxpc3RdIG9mIG5hbWVCeURhdGEpIHsKICAgIGxpc3Quc29ydCgoYSxiKT0+YS5pZHgtYi5pZHgpCiAgICByZXN1bHQuc2V0KGQsIHsgbmFtZTpsaXN0Lm1hcCh4PT54LnRleHQpLmpvaW4oJycpLnJlcGxhY2UoL1xzL2csJycpLAogICAgICAgICAgICAgICAgICAgIGRlc2NyaXB0aW9uOihkZXNjQnlEYXRhLmdldChkKXx8W10pLm1hcCh4PT54LnRleHQpLmpvaW4oJyAnKS50cmltKCkgfSkKICB9CiAgcmV0dXJuIHsgcmVzdWx0LCBzZXFYLCByb3dTZXEgfQp9Cgpjb25zdCBwZGZQYXRoID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGL+i/lOS5oeWIm+S4muWbrS3mlrDog73mupDmoLjlv4Ppm7bpg6jku7bkuqfkuJrlm61B5Yy65bu66K6+6aG555uuLee7k+eul++8iOaMiei0ouWuoeS7t+iwg+aVtOaxh+aAuzIwMjQuNy4yMO+8iS3miZPljbDniYgucGRmJwpjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKHBkZlBhdGgpKQpjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlIH0pLnByb21pc2UKY29uc3Qgcm93cyA9IFtdCmZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKQogIGZvciAoY29uc3QgciBvZiBpbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykpIHJvd3MucHVzaCh7IC4uLnIsIHBhZ2U6IGkgfSkKfQpjb25zdCBtb2RlbCA9IHB0LmJ1aWxkVGFibGVNb2RlbChyb3dzKQpjb25zdCBieVNlcSA9IGNvbXB1dGVCeVNlcShyb3dzLCBtb2RlbCkKY29uc29sZS5sb2coJ3NlcVgnLCBieVNlcS5zZXFYLCAn5pyJ5bqP5Y+35pWw5o2u6KGMJywgYnlTZXEucm93U2VxLnNpemUsICflkI3np7DogZrlkIjmlbDmja7ooYzmlbAnLCBieVNlcS5yZXN1bHQuc2l6ZSkKLy8g5a+55q+U5bqP5Y+3IDk4Lzk5LzEwMi8xMDMgCmZvciAoY29uc3QgZCBvZiBbODU0LDg1OCw4NzMsODc3LDg4MF0pIHsKICBjb25zdCBjdXIgPSBwdC5wYXJzZVJvd0NlbGxzKHJvd3MsIGQsIG1vZGVsKQogIGNvbnN0IHIgPSBieVNlcS5yZXN1bHQuZ2V0KGQpCiAgY29uc29sZS5sb2coYFxuaT0ke2R9IHNlcT0ke2J5U2VxLnJvd1NlcS5nZXQoZCl9YCkKICBjb25zb2xlLmxvZygnICDml6cgbmFtZT0nLCBjdXI/Lm5hbWUsICd8IGRlc2M9JywgKGN1cj8uZGVzY3JpcHRpb258fCcnKS5zbGljZSgwLDYwKSkKICBjb25zb2xlLmxvZygnICDmlrAgbmFtZT0nLCByPy5uYW1lLCAnfCBkZXNjPScsIChyPy5kZXNjcmlwdGlvbnx8JycpLnNsaWNlKDAsNjApKQp9Cg==
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pt = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+
+function lcsSub(a, b) {
+  a = (a||'').replace(/\s/g,''); b = (b||'').replace(/\s/g,'')
+  if (!a || !b) return 0
+  let best = 0
+  const dp = new Array(b.length + 1).fill(0)
+  for (let i = 1; i <= a.length; i++) {
+    let prev = 0
+    for (let j = 1; j <= b.length; j++) {
+      const tmp = dp[j]
+      if (a[i-1] === b[j-1]) { dp[j] = prev + 1; if (dp[j] > best) best = dp[j] }
+      else dp[j] = 0
+      prev = tmp
+    }
+  }
+  return best
+}
+
+export function computeBySeq(allRows, model) {
+  // 1) 序号列：编码列左侧密度最高的纯正整数簇
+  const seqXs = []
+  for (const i of model.dataRows) for (const c of allRows[i].cells) {
+    if (/^\d{1,4}$/.test(c.s.trim()) && c.x < model.codeX - 8) seqXs.push(c.x)
+  }
+  if (seqXs.length < Math.max(6, model.dataRows.size * 0.3)) return null
+  const cnt = {}
+  for (const x of seqXs) { const k = (Math.round(x*10)/10).toFixed(1); cnt[k]=(cnt[k]||0)+1 }
+  const seqX = parseFloat(Object.entries(cnt).sort((a,b)=>b[1]-a[1])[0][0])
+  const seqTol = 12
+  const dataIdx = [...model.dataRows].sort((a,b)=>a-b)
+  const rowSeq = new Map()
+  for (const i of dataIdx) {
+    const c = allRows[i].cells.find(c=>/^\d{1,4}$/.test(c.s.trim()) && Math.abs(c.x-seqX)<seqTol)
+    if (c) rowSeq.set(i, +c.s.trim())
+  }
+  if (rowSeq.size < Math.max(6, dataIdx.length * 0.3)) return null
+
+  const nameCol = c => Math.abs(c.x - model.nameX) < model.nameTol
+  const descCol = c => model.descX != null && Math.abs(c.x - model.descX) < model.descTol
+  const noise = /汇总表|计价表|清单|注：|小计|合计|第\s*\d+\s*页|造价软件|本页合计|本页小计/
+  const headingAmt = row => {
+    const cells=(row&&row.cells)||[]
+    if(!cells.length || cells.some(c=>pt.isCodeCell(c.s))) return false
+    return cells.some(c=>pt.isNumCell(c.s) && Math.abs(c.x-model.totalX)<=45 && parseFloat(c.s)!=0)
+  }
+  const stripCodeNote = s => {
+    let t = String(s).replace(/\s+/g,'').trim()
+    if (/^\(?编码[:：]?\d{0,6}\)?$/.test(t) || /^\d{3,6}\)$/.test(t)) return ''
+    return t.replace(/\(?编码[:：]?\d{0,6}\)?$/,'').replace(/\(\d{3,6}\)$/,'')
+  }
+  const nameText = c => {
+    const s = stripCodeNote(c.s)
+    if (!s || pt.isUnitCell(s) || pt.isNumCell(s) || /序号|项目编码|清单编号|定额编号|项目名称|项目特征|特征描述|规格型号|计量单位|工程量|综合单价|综合合价|单价|合价|金额|计算基础|费率|备注/.test(s)) return ''
+    if (/[\u4e00-\u9fa5]/.test(s)) return s
+    if (/^[A-Za-z]{2,}[A-Za-z0-9()\-\/]*$/.test(s)) return s
+    return ''
+  }
+  const descText = c => {
+    const s = String(c.s||'').trim()
+    if (!s || pt.isNumCell(s) || /序号|项目编码|项目名称|项目特征|计量单位|工程量|综合单价|综合合价|单价|合价|金额/.test(s)) return ''
+    if (/^(本页小计|本页合计|小计|合计|第\s*\d+\s*页|共\s*\d+\s*页)$/.test(s)) return ''
+    return s
+  }
+
+  // 2) 特征列文字行 -> 就近归属序号数据行
+  const descRows = [] // {idx, seq, text}
+  for (let j = 0; j < allRows.length; j++) {
+    if (model.dataRows.has(j)) continue
+    const cells = allRows[j].cells || []
+    if (!cells.length || headingAmt(allRows[j])) continue
+    const line = cells.map(c=>String(c.s||'')).join('').replace(/\s/g,'')
+    if (pt.__isHeaderRow ? pt.__isHeaderRow(cells) : (cells.filter(c=>/序号|项目编码|项目名称|项目特征|计量单位|工程量|综合单价|合价/.test(String(c.s))).length>=2) || noise.test(line)) continue
+    const t = cells.filter(descCol).map(descText).filter(Boolean).join(' ')
+    if (!t) continue
+    // 最近的数据行
+    let bestD=-1, bestDist=Infinity
+    for (const d of dataIdx) { const dist=Math.abs(d-j); if(dist<bestDist){bestDist=dist;bestD=d} }
+    if (bestD<0 || !rowSeq.has(bestD)) continue
+    descRows.push({ idx:j, seq:rowSeq.get(bestD), dataIdx:bestD, text:t })
+  }
+  // 特征块文字 by seq (同序号可能多个不连续数据行，用 dataIdx 聚合)
+  const descByData = new Map()
+  for (const dr of descRows) {
+    if(!descByData.has(dr.dataIdx)) descByData.set(dr.dataIdx, [])
+    descByData.get(dr.dataIdx).push(dr)
+  }
+  const descBlockText = d => (descByData.get(d)||[]).map(x=>x.text).join(' ')
+
+  // 3) 名称列文字行（含数据行自身）归属序号
+  const nameLines = [] // {idx, isData, seq?, text}
+  for (let j = 0; j < allRows.length; j++) {
+    const cells = allRows[j].cells || []
+    if (!cells.length) continue
+    const isData = model.dataRows.has(j)
+    if (!isData && headingAmt(allRows[j])) continue
+    const line = cells.map(c=>String(c.s||'')).join('').replace(/\s/g,'')
+    if (!isData && ((cells.filter(c=>/序号|项目编码|项目名称|项目特征|计量单位|工程量|综合单价|合价/.test(String(c.s))).length>=2) || noise.test(line))) continue
+    const t = cells.filter(nameCol).map(nameText).filter(Boolean).join('')
+    if (!t) continue
+    if (isData) {
+      // 数据行自身名称：找它的序号
+      let seq = rowSeq.get(j)
+      if (seq==null) { // 无序号数据行，就近取
+        let bestD=-1,bestDist=Infinity
+        for(const d of dataIdx){const dist=Math.abs(d-j);if(dist<bestDist){bestDist=dist;bestD=d}}
+        seq = bestD>=0 ? rowSeq.get(bestD) : null
+      }
+      nameLines.push({idx:j, isData:true, seq, dataIdx:j, text:t})
+    } else {
+      // 同行有特征列文字 -> 直接跟特征行归属
+      const descSame = descRows.find(dr=>dr.idx===j)
+      let seq, dataIdx
+      if (descSame) { seq=descSame.seq; dataIdx=descSame.dataIdx }
+      else {
+        const prev = [...descRows].reverse().find(dr=>dr.idx<j)
+        const next = descRows.find(dr=>dr.idx>j)
+        if (prev && next) {
+          if (prev.seq===next.seq) { seq=prev.seq; dataIdx=prev.dataIdx }
+          else {
+            const sP=lcsSub(t, descBlockText(prev.dataIdx)), sN=lcsSub(t, descBlockText(next.dataIdx))
+            if (sN>sP) { seq=next.seq; dataIdx=next.dataIdx } else { seq=prev.seq; dataIdx=prev.dataIdx }
+          }
+        } else if (prev) { seq=prev.seq; dataIdx=prev.dataIdx }
+        else if (next) { seq=next.seq; dataIdx=next.dataIdx }
+        else {
+          let bestD=-1,bestDist=Infinity
+          for(const d of dataIdx){const dist=Math.abs(d-j);if(dist<bestDist){bestDist=dist;bestD=d}}
+          seq=bestD>=0?rowSeq.get(bestD):null; dataIdx=bestD
+        }
+      }
+      nameLines.push({idx:j, isData:false, seq, dataIdx, text:t})
+    }
+  }
+  // 按 dataIdx 聚合名称行，按 idx 排序拼接
+  const nameByData = new Map()
+  for (const nl of nameLines) {
+    if (nl.dataIdx==null) continue
+    if(!nameByData.has(nl.dataIdx)) nameByData.set(nl.dataIdx, [])
+    nameByData.get(nl.dataIdx).push(nl)
+  }
+  const result = new Map()
+  for (const [d, list] of nameByData) {
+    list.sort((a,b)=>a.idx-b.idx)
+    result.set(d, { name:list.map(x=>x.text).join('').replace(/\s/g,''),
+                    description:(descByData.get(d)||[]).map(x=>x.text).join(' ').trim() })
+  }
+  return { result, seqX, rowSeq }
+}
+
+const pdfPath = 'E:/APP/工程管理相机/批量测试用PDF/返乡创业园-新能源核心零部件产业园A区建设项目-结算（按财审价调整汇总2024.7.20）-打印版.pdf'
+const data = new Uint8Array(readFileSync(pdfPath))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  const c = await (await pdf.getPage(i)).getTextContent()
+  for (const r of imp.pdfItemsToRows(c.items)) rows.push({ ...r, page: i })
+}
+const model = pt.buildTableModel(rows)
+const bySeq = computeBySeq(rows, model)
+console.log('seqX', bySeq.seqX, '有序号数据行', bySeq.rowSeq.size, '名称聚合数据行数', bySeq.result.size)
+// 对比序号 98/99/102/103 
+for (const d of [854,858,873,877,880]) {
+  const cur = pt.parseRowCells(rows, d, model)
+  const r = bySeq.result.get(d)
+  console.log(`\ni=${d} seq=${bySeq.rowSeq.get(d)}`)
+  console.log('  旧 name=', cur?.name, '| desc=', (cur?.description||'').slice(0,60))
+  console.log('  新 name=', r?.name, '| desc=', (r?.description||'').slice(0,60))
+}

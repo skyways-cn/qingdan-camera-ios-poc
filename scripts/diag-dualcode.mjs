@@ -1,1 +1,22 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCB0YmwgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBwID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHtkYXRhLHVzZVN5c3RlbUZvbnRzOnRydWUsdmVyYm9zaXR5OjB9KS5wcm9taXNlCmNvbnN0IHJvd3M9W10KZm9yKGxldCBpPTE7aTw9cGRmLm51bVBhZ2VzO2krKyl7dHJ5e2NvbnN0IGM9YXdhaXQoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCk7cm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKS5tYXAocj0+KHsuLi5yLHBhZ2U6aX0pKSl9Y2F0Y2h7fX0KY29uc3QgbT10YmwuYnVpbGRUYWJsZU1vZGVsKHJvd3MpCmNvbnN0IENPREU9L15cZHs5fSR8XlxkezEyfSR8XlxkezJ9W0EtWmEtel17MSwyfVxkezIsNH0kfF5bQS1aYS16XXsyLDZ9XGR7MSw1fSQvCi8vIOe7n+iuoeS4peagvOe8lueggWNlbGwgeOiBmuexuwpjb25zdCB4cz1bXQpmb3IobGV0IGk9MDtpPHJvd3MubGVuZ3RoO2krKylmb3IoY29uc3QgYyBvZiAocm93c1tpXS5jZWxsc3x8W10pKWlmKENPREUudGVzdCh0YmwuY2xlYW4oYy5zKSkpeHMucHVzaCh7eDpjLngsczp0YmwuY2xlYW4oYy5zKSxpfSkKY29uc3QgYnlYPXt9CmZvcihjb25zdCBvIG9mIHhzKXtjb25zdCBrPU1hdGgucm91bmQoby54LzEwKSoxMDsoYnlYW2tdPWJ5WFtrXXx8W10pLnB1c2goby5zKX0KY29uc29sZS5sb2coJ+e8lueggWNlbGwgeOWIhuW4gzonLE9iamVjdC5lbnRyaWVzKGJ5WCkuc29ydCgoYSxiKT0+YlsxXS5sZW5ndGgtYVsxXS5sZW5ndGgpLm1hcCgoW2ssdl0pPT5gJHtrfToke3YubGVuZ3RofSgke3Yuc2xpY2UoMCw0KS5qb2luKCcsJyl9KWApLmpvaW4oJyB8ICcpKQovLyDnnIvnrKzkuoznvJbnoIHliJfkuIrnmoTmoLfmnKzooYwKbGV0IHNob3duPTAKZm9yKGNvbnN0IG8gb2YgeHMpe2lmKE1hdGguYWJzKG8ueC0yMTEpPDMwJiZzaG93bjw2KXtjb25zb2xlLmxvZyhgUCR7cm93c1tvLmldLnBhZ2V9ICMke28uaX0g56ys5LqM5YiX57yW56CBOiR7by5zfTpgLChyb3dzW28uaV0uY2VsbHN8fFtdKS5tYXAoYz0+YCR7Yy5zfUAke01hdGgucm91bmQoYy54KX1gKS5qb2luKCcgfCAnKSk7c2hvd24rK319Cg==
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const p = process.argv[2]
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+const rows=[]
+for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+const m=tbl.buildTableModel(rows)
+const CODE=/^\d{9}$|^\d{12}$|^\d{2}[A-Za-z]{1,2}\d{2,4}$|^[A-Za-z]{2,6}\d{1,5}$/
+// 统计严格编码cell x聚类
+const xs=[]
+for(let i=0;i<rows.length;i++)for(const c of (rows[i].cells||[]))if(CODE.test(tbl.clean(c.s)))xs.push({x:c.x,s:tbl.clean(c.s),i})
+const byX={}
+for(const o of xs){const k=Math.round(o.x/10)*10;(byX[k]=byX[k]||[]).push(o.s)}
+console.log('编码cell x分布:',Object.entries(byX).sort((a,b)=>b[1].length-a[1].length).map(([k,v])=>`${k}:${v.length}(${v.slice(0,4).join(',')})`).join(' | '))
+// 看第二编码列上的样本行
+let shown=0
+for(const o of xs){if(Math.abs(o.x-211)<30&&shown<6){console.log(`P${rows[o.i].page} #${o.i} 第二列编码:${o.s}:`,(rows[o.i].cells||[]).map(c=>`${c.s}@${Math.round(c.x)}`).join(' | '));shown++}}

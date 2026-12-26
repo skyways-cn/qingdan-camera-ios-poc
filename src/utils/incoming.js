@@ -1,1 +1,134 @@
-aW1wb3J0IHsgcmVhY3RpdmUgfSBmcm9tICd2dWUnCmltcG9ydCB7IEZpbGVzeXN0ZW0sIERpcmVjdG9yeSB9IGZyb20gJ0BjYXBhY2l0b3IvZmlsZXN5c3RlbScKaW1wb3J0IHsgaXNOYXRpdmUgfSBmcm9tICcuL2NhbWVyYScKCi8vID09PT09PT09PT09PT09PT09PT09IOWklumDqOaWh+S7tuaJk+W8gO+8iOW+ruS/oSAvIFFR44CM55So5YW25LuW5bqU55So5omT5byA44CN77yJID09PT09PT09PT09PT09PT09PT09Ci8vIOWOn+eUn+WxguaKiuaUtuWIsOeahOaWh+S7tuWGheWuueWkjeWItuWIsOW6lOeUqCBjYWNoZS9pbmNvbWluZy/vvIzov5nph4zor7vlj5blkI7ov5jljp/kuLogRmlsZSDlr7nosaHvvIwKLy8g5Lqk57uZ5a+85YWl6aG16Ieq5Yqo5oyJ44CM5a+85YWl44CN5aSE55CG77ybRFdHL0RYRiDlm77nurjliJnovazlhaXlm77nurjlvZLlsZ7pgInmi6npobXjgIIKCmV4cG9ydCBjb25zdCBpbmNvbWluZ1N0YXRlID0gcmVhY3RpdmUoewogIHNlcTogMCwgLy8g6YCS5aKe5bqP5Y+377ya5q+P5qyh5pS25Yiw5paw5paH5Lu2ICsx77yM6aG16Z2i6YCa6L+HIHdhdGNoIOaEn+efpQogIGZpbGU6IG51bGwsCiAgbmFtZTogJycKfSkKCmxldCBhY3RpdmVSb3V0ZXIgPSBudWxsCmxldCBoYW5kbGluZyA9IGZhbHNlCmxldCBxdWV1ZWQgPSBmYWxzZQoKLyoqIGJhc2U2NCDihpIgVWludDhBcnJhee+8iOWIhuWdl+ino+egge+8jOmBv+WFjeWkp+aWh+S7tuS4gOasoeaAp+WNoOeUqOi/h+WkmuWGheWtmO+8iSAqLwpmdW5jdGlvbiBkZWNvZGVCYXNlNjQoYmFzZTY0KSB7CiAgY29uc3QgY2xlYW4gPSBTdHJpbmcoYmFzZTY0IHx8ICcnKS5yZXBsYWNlKC9bXkEtWmEtejAtOSsvPV0vZywgJycpCiAgY29uc3QgY2h1bmsgPSA0ICogMTAyNCAqIDEwMjQgLy8gNE1CIOWtl+espu+8jOW/hemhu+S4uiA0IOeahOWAjeaVsAogIGNvbnN0IHBhcnRzID0gW10KICBsZXQgdG90YWwgPSAwCiAgZm9yIChsZXQgaSA9IDA7IGkgPCBjbGVhbi5sZW5ndGg7IGkgKz0gY2h1bmspIHsKICAgIGNvbnN0IGJpbiA9IGF0b2IoY2xlYW4uc2xpY2UoaSwgaSArIGNodW5rKSkKICAgIGNvbnN0IGFyciA9IG5ldyBVaW50OEFycmF5KGJpbi5sZW5ndGgpCiAgICBmb3IgKGxldCBqID0gMDsgaiA8IGJpbi5sZW5ndGg7IGorKykgYXJyW2pdID0gYmluLmNoYXJDb2RlQXQoaikKICAgIHBhcnRzLnB1c2goYXJyKQogICAgdG90YWwgKz0gYXJyLmxlbmd0aAogIH0KICBjb25zdCBvdXQgPSBuZXcgVWludDhBcnJheSh0b3RhbCkKICBsZXQgb2Zmc2V0ID0gMAogIGZvciAoY29uc3QgcCBvZiBwYXJ0cykgewogICAgb3V0LnNldChwLCBvZmZzZXQpCiAgICBvZmZzZXQgKz0gcC5sZW5ndGgKICB9CiAgcmV0dXJuIG91dAp9CgpmdW5jdGlvbiBieXRlc1RvRmlsZShieXRlcywgbmFtZSwgbWltZSkgewogIGNvbnN0IHR5cGUgPSBtaW1lICYmIG1pbWUgIT09ICdhcHBsaWNhdGlvbi9vY3RldC1zdHJlYW0nID8gbWltZSA6ICcnCiAgdHJ5IHsKICAgIHJldHVybiBuZXcgRmlsZShbYnl0ZXNdLCBuYW1lLCB7IHR5cGU6IHR5cGUgfHwgJ2FwcGxpY2F0aW9uL29jdGV0LXN0cmVhbScgfSkKICB9IGNhdGNoIChlKSB7CiAgICAvLyDmnoHogIEgV2ViVmlldyDlhZzlupXvvJrnlKggQmxvYiDlubbooaUgbmFtZSDlsZ7mgKfvvIhGaWxlUmVhZGVyIOS7jeWPr+ivu+WPlu+8iQogICAgY29uc3QgYmxvYiA9IG5ldyBCbG9iKFtieXRlc10sIHsgdHlwZTogdHlwZSB8fCAnYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtJyB9KQogICAgdHJ5IHsgT2JqZWN0LmRlZmluZVByb3BlcnR5KGJsb2IsICduYW1lJywgeyB2YWx1ZTogbmFtZSB9KSB9IGNhdGNoIChlcnIpIHsgLyogaWdub3JlICovIH0KICAgIHJldHVybiBibG9iCiAgfQp9CgpmdW5jdGlvbiBsb29rc0xpa2VEd2coYnl0ZXMpIHsKICAvLyBEV0cg5paH5Lu25aS077yaQUMxMHh477yI5aaCIEFDMTAxNSAvIEFDMTAzMu+8iQogIGlmICghYnl0ZXMgfHwgYnl0ZXMubGVuZ3RoIDwgNikgcmV0dXJuIGZhbHNlCiAgcmV0dXJuIGJ5dGVzWzBdID09PSAweDQxICYmIGJ5dGVzWzFdID09PSAweDQzICYmIGJ5dGVzWzJdID09PSAweDMxICYmIGJ5dGVzWzNdID09PSAweDMwCn0KCi8qKgogKiDmo4Dmn6Xljp/nlJ/lsYLmmK/lkKbmnInlvoXlpITnkIbnmoTlpJbpg6jmlofku7bvvJvmnInliJnor7vlj5blubbot7PovazliLDlr7zlhaXmtYHnqIvjgIIKICogQHJldHVybnMge1Byb21pc2U8Ym9vbGVhbj59IOaYr+WQpuWkhOeQhuS6huWklumDqOaWh+S7tgogKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGNoZWNrSW5jb21pbmdGaWxlKHJvdXRlcikgewogIGlmIChyb3V0ZXIpIGFjdGl2ZVJvdXRlciA9IHJvdXRlcgogIGlmICghaXNOYXRpdmUgfHwgIXdpbmRvdy5HY05hdGl2ZSB8fCB0eXBlb2Ygd2luZG93LkdjTmF0aXZlLnBlZWtJbmNvbWluZ0ZpbGUgIT09ICdmdW5jdGlvbicpIHJldHVybiBmYWxzZQogIGlmICghYWN0aXZlUm91dGVyKSByZXR1cm4gZmFsc2UKICBpZiAoaGFuZGxpbmcpIHsgcXVldWVkID0gdHJ1ZTsgcmV0dXJuIHRydWUgfQoKICBsZXQgaW5mbyA9IG51bGwKICB0cnkgewogICAgY29uc3QgcmF3ID0gd2luZG93LkdjTmF0aXZlLnBlZWtJbmNvbWluZ0ZpbGUoKQogICAgaWYgKCFyYXcpIHJldHVybiBmYWxzZQogICAgaW5mbyA9IEpTT04ucGFyc2UocmF3KQogIH0gY2F0Y2ggKGUpIHsKICAgIHJldHVybiBmYWxzZQogIH0KICBpZiAoIWluZm8gfHwgIWluZm8ucGF0aCkgcmV0dXJuIGZhbHNlCgogIGhhbmRsaW5nID0gdHJ1ZQogIHRyeSB7CiAgICB0cnkgewogICAgICBpZiAodHlwZW9mIHdpbmRvdy5HY05hdGl2ZS5jbGVhckluY29taW5nRmlsZSA9PT0gJ2Z1bmN0aW9uJykgd2luZG93LkdjTmF0aXZlLmNsZWFySW5jb21pbmdGaWxlKCkKICAgIH0gY2F0Y2ggKGUpIHsgLyogaWdub3JlICovIH0KCiAgICBsZXQgYnl0ZXMKICAgIGlmIChpbmZvLnBhdGggJiYgL15odHRwcz86XC9cLy9pLnRlc3QoaW5mby5wYXRoKSkgewogICAgICAvLyDpuL/okpkgTkVYVO+8muWOn+eUn+W3suaKiuWklumDqOaWh+S7tuWkjeWItuWIsOaymeeuseW5tue7jyBXZWIg5oum5oiq5pig5bCE5Li66Jma5oufIFVSTO+8jOebtOaOpSBmZXRjaCDkuozov5vliLYKICAgICAgY29uc3QgcmVzcCA9IGF3YWl0IGZldGNoKGluZm8ucGF0aCkKICAgICAgaWYgKCFyZXNwIHx8ICFyZXNwLm9rKSB0aHJvdyBuZXcgRXJyb3IoJ+ivu+WPluWvvOWFpeaWh+S7tuWksei0pe+8iEhUVFAgJyArIChyZXNwICYmIHJlc3Auc3RhdHVzKSArICfvvIknKQogICAgICBjb25zdCBhYiA9IGF3YWl0IHJlc3AuYXJyYXlCdWZmZXIoKQogICAgICBieXRlcyA9IG5ldyBVaW50OEFycmF5KGFiKQogICAgfSBlbHNlIHsKICAgICAgLy8g5a6J5Y2T77ya5Y6f55Sf5oqK5paH5Lu25aSN5Yi25YiwIGNhY2hlL2luY29taW5nL++8jOe7jyBDYXBhY2l0b3IgRmlsZXN5c3RlbSDor7vlj5YgYmFzZTY0CiAgICAgIGNvbnN0IHJlcyA9IGF3YWl0IEZpbGVzeXN0ZW0ucmVhZEZpbGUoeyBwYXRoOiBpbmZvLnBhdGgsIGRpcmVjdG9yeTogRGlyZWN0b3J5LkNhY2hlIH0pCiAgICAgIGxldCBkYXRhID0gcmVzICYmIHJlcy5kYXRhCiAgICAgIGlmIChkYXRhICYmIHR5cGVvZiBkYXRhICE9PSAnc3RyaW5nJykgewogICAgICAgIGRhdGEgPSB0eXBlb2YgZGF0YS50ZXh0ID09PSAnZnVuY3Rpb24nID8gYXdhaXQgZGF0YS50ZXh0KCkgOiAnJwogICAgICB9CiAgICAgIGlmICghZGF0YSkgdGhyb3cgbmV3IEVycm9yKCfor7vlj5bmlofku7blhoXlrrnlpLHotKUnKQogICAgICBieXRlcyA9IGRlY29kZUJhc2U2NChkYXRhKQogICAgfQogICAgaWYgKCFieXRlcy5sZW5ndGgpIHRocm93IG5ldyBFcnJvcign5paH5Lu25YaF5a655Li656m6JykKICAgIGNvbnN0IG5hbWUgPSBTdHJpbmcoaW5mby5uYW1lIHx8ICflr7zlhaXmlofku7YnKQogICAgY29uc3QgbWltZSA9IFN0cmluZyhpbmZvLm1pbWUgfHwgJ2FwcGxpY2F0aW9uL29jdGV0LXN0cmVhbScpCiAgICBjb25zdCBmaWxlID0gYnl0ZXNUb0ZpbGUoYnl0ZXMsIG5hbWUsIG1pbWUpCgogICAgaW5jb21pbmdTdGF0ZS5maWxlID0gZmlsZQogICAgaW5jb21pbmdTdGF0ZS5uYW1lID0gbmFtZQogICAgaW5jb21pbmdTdGF0ZS5zZXEgKz0gMQoKICAgIGNvbnN0IGxvd2VyID0gbmFtZS50b0xvd2VyQ2FzZSgpCiAgICBjb25zdCBpc0RyYXdpbmcgPSAvXC4oZHdnfGR4ZikkLy50ZXN0KGxvd2VyKSB8fCBsb29rc0xpa2VEd2coYnl0ZXMpCiAgICBpZiAoaXNEcmF3aW5nKSBhd2FpdCBhY3RpdmVSb3V0ZXIucHVzaCh7IHBhdGg6ICcvZHJhd2luZy1pbXBvcnQnIH0pCiAgICBlbHNlIGF3YWl0IGFjdGl2ZVJvdXRlci5wdXNoKHsgcGF0aDogJy9pbXBvcnQnIH0pCiAgICByZXR1cm4gdHJ1ZQogIH0gY2F0Y2ggKGUpIHsKICAgIGNvbnNvbGUuZXJyb3IoJ1tpbmNvbWluZ10g5aSE55CG5aSW6YOo5omT5byA5paH5Lu25aSx6LSlJywgZSkKICAgIHJldHVybiBmYWxzZQogIH0gZmluYWxseSB7CiAgICBoYW5kbGluZyA9IGZhbHNlCiAgICBpZiAocXVldWVkKSB7CiAgICAgIHF1ZXVlZCA9IGZhbHNlCiAgICAgIHNldFRpbWVvdXQoKCkgPT4geyBjaGVja0luY29taW5nRmlsZSgpIH0sIDYwKQogICAgfQogIH0KfQoKLyoqIOazqOWGjOWOn+eUn+S6i+S7tu+8muW6lOeUqOi/kOihjOacn+mXtOWGjeaUtuWIsOWklumDqOaWh+S7tuaXtueUsSBNYWluQWN0aXZpdHkg6Kem5Y+RICovCmV4cG9ydCBmdW5jdGlvbiBpbml0SW5jb21pbmdGaWxlKHJvdXRlcikgewogIGlmIChyb3V0ZXIpIGFjdGl2ZVJvdXRlciA9IHJvdXRlcgogIGlmICh0eXBlb2Ygd2luZG93ICE9PSAndW5kZWZpbmVkJykgewogICAgd2luZG93Ll9fZ2NPbkluY29taW5nRmlsZSA9ICgpID0+IHsgY2hlY2tJbmNvbWluZ0ZpbGUoKSB9CiAgfQp9Cg==
+import { reactive } from 'vue'
+import { Filesystem, Directory } from '@capacitor/filesystem'
+import { isNative } from './camera'
+
+// ==================== 外部文件打开（微信 / QQ「用其他应用打开」） ====================
+// 原生层把收到的文件内容复制到应用 cache/incoming/，这里读取后还原为 File 对象，
+// 交给导入页自动按「导入」处理；DWG/DXF 图纸则转入图纸归属选择页。
+
+export const incomingState = reactive({
+  seq: 0, // 递增序号：每次收到新文件 +1，页面通过 watch 感知
+  file: null,
+  name: ''
+})
+
+let activeRouter = null
+let handling = false
+let queued = false
+
+/** base64 → Uint8Array（分块解码，避免大文件一次性占用过多内存） */
+function decodeBase64(base64) {
+  const clean = String(base64 || '').replace(/[^A-Za-z0-9+/=]/g, '')
+  const chunk = 4 * 1024 * 1024 // 4MB 字符，必须为 4 的倍数
+  const parts = []
+  let total = 0
+  for (let i = 0; i < clean.length; i += chunk) {
+    const bin = atob(clean.slice(i, i + chunk))
+    const arr = new Uint8Array(bin.length)
+    for (let j = 0; j < bin.length; j++) arr[j] = bin.charCodeAt(j)
+    parts.push(arr)
+    total += arr.length
+  }
+  const out = new Uint8Array(total)
+  let offset = 0
+  for (const p of parts) {
+    out.set(p, offset)
+    offset += p.length
+  }
+  return out
+}
+
+function bytesToFile(bytes, name, mime) {
+  const type = mime && mime !== 'application/octet-stream' ? mime : ''
+  try {
+    return new File([bytes], name, { type: type || 'application/octet-stream' })
+  } catch (e) {
+    // 极老 WebView 兜底：用 Blob 并补 name 属性（FileReader 仍可读取）
+    const blob = new Blob([bytes], { type: type || 'application/octet-stream' })
+    try { Object.defineProperty(blob, 'name', { value: name }) } catch (err) { /* ignore */ }
+    return blob
+  }
+}
+
+function looksLikeDwg(bytes) {
+  // DWG 文件头：AC10xx（如 AC1015 / AC1032）
+  if (!bytes || bytes.length < 6) return false
+  return bytes[0] === 0x41 && bytes[1] === 0x43 && bytes[2] === 0x31 && bytes[3] === 0x30
+}
+
+/**
+ * 检查原生层是否有待处理的外部文件；有则读取并跳转到导入流程。
+ * @returns {Promise<boolean>} 是否处理了外部文件
+ */
+export async function checkIncomingFile(router) {
+  if (router) activeRouter = router
+  if (!isNative || !window.GcNative || typeof window.GcNative.peekIncomingFile !== 'function') return false
+  if (!activeRouter) return false
+  if (handling) { queued = true; return true }
+
+  let info = null
+  try {
+    const raw = window.GcNative.peekIncomingFile()
+    if (!raw) return false
+    info = JSON.parse(raw)
+  } catch (e) {
+    return false
+  }
+  if (!info || !info.path) return false
+
+  handling = true
+  try {
+    try {
+      if (typeof window.GcNative.clearIncomingFile === 'function') window.GcNative.clearIncomingFile()
+    } catch (e) { /* ignore */ }
+
+    let bytes
+    if (info.path && /^https?:\/\//i.test(info.path)) {
+      // 鸿蒙 NEXT：原生已把外部文件复制到沙箱并经 Web 拦截映射为虚拟 URL，直接 fetch 二进制
+      const resp = await fetch(info.path)
+      if (!resp || !resp.ok) throw new Error('读取导入文件失败（HTTP ' + (resp && resp.status) + '）')
+      const ab = await resp.arrayBuffer()
+      bytes = new Uint8Array(ab)
+    } else {
+      // 安卓：原生把文件复制到 cache/incoming/，经 Capacitor Filesystem 读取 base64
+      const res = await Filesystem.readFile({ path: info.path, directory: Directory.Cache })
+      let data = res && res.data
+      if (data && typeof data !== 'string') {
+        data = typeof data.text === 'function' ? await data.text() : ''
+      }
+      if (!data) throw new Error('读取文件内容失败')
+      bytes = decodeBase64(data)
+    }
+    if (!bytes.length) throw new Error('文件内容为空')
+    const name = String(info.name || '导入文件')
+    const mime = String(info.mime || 'application/octet-stream')
+    const file = bytesToFile(bytes, name, mime)
+
+    incomingState.file = file
+    incomingState.name = name
+    incomingState.seq += 1
+
+    const lower = name.toLowerCase()
+    const isDrawing = /\.(dwg|dxf)$/.test(lower) || looksLikeDwg(bytes)
+    if (isDrawing) await activeRouter.push({ path: '/drawing-import' })
+    else await activeRouter.push({ path: '/import' })
+    return true
+  } catch (e) {
+    console.error('[incoming] 处理外部打开文件失败', e)
+    return false
+  } finally {
+    handling = false
+    if (queued) {
+      queued = false
+      setTimeout(() => { checkIncomingFile() }, 60)
+    }
+  }
+}
+
+/** 注册原生事件：应用运行期间再收到外部文件时由 MainActivity 触发 */
+export function initIncomingFile(router) {
+  if (router) activeRouter = router
+  if (typeof window !== 'undefined') {
+    window.__gcOnIncomingFile = () => { checkIncomingFile() }
+  }
+}

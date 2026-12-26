@@ -1,1 +1,311 @@
-LyoqCiAqIOWumumineiuoeS7t+ihqOivhuWIq+Wxgu+8iOW3peeoi+mihO+8iOe7k++8ieeul+ihqCAvIOihqC0wMSDnsbvvvIkKICog5LiO5riF5Y2V6K6h5Lu377yIR0I1MDUwMCDlm73moIfnoIHvvInkuI3lkIzvvIzlrprpop3orqHku7fmjInjgIzlt6XnqIsgPiDljZXkvY3lt6XnqIsgPiDnq6DoioIgPiDlrprpop3pobnjgI3nu4Tnu4fvvJoKICogICAtIOWumuminemhueayoeacieOAjOmhueebrueJueW+geOAje+8jOaMieOAjOWumuminee8luWPtyAvIOmhueebruWQjeensCAvIOWNleS9jSAvIOWNleS7tyAvIOW3pei1hOOAjeivhuWIqwogKiAgIC0g5YW45Z6L5YiX77ya5bqP5Y+3IHwg5a6a6aKd57yW5Y+3IHwg6aG555uu5ZCN56ewIHwgKOinhOagvCkgfCDljZXkvY0gfCDmlbDph48gfCDljZXku7cgfCDlt6XotYQgfCDmgLvku7cgfCDlt6XotYQKICogICAtIOmHkemineWPo+W+hO+8mnVuaXRQcmljZSA9IOWNleS7t+WIl++8jHRvdGFsUHJpY2UgPSDmgLvku7fliJfvvIjlkIjku7fvvInvvIzlt6XotYTliJfkvZzliKTlrprkvp3mja4KICoKICog5a+55aSW5Y+q5L6d6LWWIGFsbFJvd3PvvIhwZGZJdGVtc1RvUm93cyDnmoTovpPlh7rvvInvvIzkuI4gaW1wb3J0ZXIg6Kej6ICm44CCCiAqIOajgOa1i+adoeS7tuS4peagvO+8muW/hemhu+WQjOaXtuWHuueOsOOAjOWumuminee8luWPt+OAjeihqOWktOS4juOAjOW3pei1hOOAjeWIl++8jOS4lOWtmOWcqOi2s+mHj+OAjOW6j+WPtyvlrprpop3nvJblj7fjgI3mlbDmja7ooYzvvIwKICog6YG/5YWN5oqK5riF5Y2V6K6h5Lu3IFBERiDor6/liKTkuLrlrprpop3orqHku7fjgIIKICovCgpjb25zdCBVTklUX1dPUkRTID0gJ+WPsOasoXzkurrmrKF85bel5pelfOWPsOePrXwxMDDlhYN8MTDkuKp85bmz5pa557GzfOeri+aWueexs3zljYPlhYt85YWs5pakfGttfGtnfOOOoXxtM3xtwrN8bTJ8MTAwMG0zfDEwMDBtMnwxMDAwbXwxMDBtM3wxMDBtMnwxMDBtfDEwbTN8MTBtMnwxMG18dHzlj7B85aWXfOS4qnznsbN8bXzku7Z85qC5fOadoXzlnZd85pSvfOaJuXzns7vnu5986aG5fOmDqHzlpIR85Y+qfOWvuXzmiop857uEfOW6p3zlvKB85Y23fOWQqHznm4986Z2ifOaomHzmiYd85YWs6YeMfOermXznq6/lj6N86LevfOaIt3zngrl8a3fCt2h8a1doJwpjb25zdCBVTklUX1JFID0gbmV3IFJlZ0V4cCgnXignICsgVU5JVF9XT1JEUyArICcpJCcsICdpJykKY29uc3QgaXNVbml0Q2VsbCA9IChzKSA9PiBVTklUX1JFLnRlc3QoU3RyaW5nKHMgfHwgJycpLnJlcGxhY2UoL1xzKy9nLCAnJykudHJpbSgpKQpjb25zdCBjbGVhbiA9ICh2KSA9PiB2ID09IG51bGwgPyAnJyA6IFN0cmluZyh2KS5yZXBsYWNlKC9ccysvZywgJyAnKS50cmltKCkKY29uc3QgdG9OdW0gPSAodikgPT4gewogIGlmICh2ID09IG51bGwgfHwgdiA9PT0gJycpIHJldHVybiAwCiAgaWYgKHR5cGVvZiB2ID09PSAnbnVtYmVyJykgcmV0dXJuIHYKICBjb25zdCBuID0gcGFyc2VGbG9hdChTdHJpbmcodikucmVwbGFjZSgvLC9nLCAnJykucmVwbGFjZSgvW15cZC5cLV0vZywgJycpKQogIHJldHVybiBpc05hTihuKSA/IDAgOiBuCn0KY29uc3QgaXNOdW1DZWxsID0gKHMpID0+IC9eLT9bXGQsXSsoXC5cZCspPyQvLnRlc3QoY2xlYW4ocykpCgovKiog5a6a6aKd57yW5Y+35qC35byP77ya5ZCr5pWw5a2X5LiU5ZCr5a2X5q+NL+aNoi/Dly/ov57lrZfnrKYv54K577yM5LiN5ZCr5Lit5paH77yI5o6S6Zmk44CM5YW25Lit77ya5Lq65bel6LS544CN562J77yJICovCmNvbnN0IFFVT1RBX0NPREVfUkUgPSAvXltBLVphLXowLTldW0EtWmEtejAtOS5cLe+8jeKAlMOXeFjmjaJdezAsMTN9JC8KZXhwb3J0IGZ1bmN0aW9uIGlzUXVvdGFDb2RlKHMpIHsKICBzID0gY2xlYW4ocykKICBpZiAoIXMgfHwgcy5sZW5ndGggPiAxNCkgcmV0dXJuIGZhbHNlCiAgaWYgKCEvXGQvLnRlc3QocykpIHJldHVybiBmYWxzZQogIGlmICghL1tBLVphLXrmjaLDl3hYXC3vvI3igJQuXS8udGVzdChzKSkgcmV0dXJuIGZhbHNlCiAgcmV0dXJuIFFVT1RBX0NPREVfUkUudGVzdChzKQp9CgpmdW5jdGlvbiBtZWRpYW4oYXJyKSB7CiAgaWYgKCFhcnIubGVuZ3RoKSByZXR1cm4gMAogIGNvbnN0IGEgPSBbLi4uYXJyXS5zb3J0KCh4LCB5KSA9PiB4IC0geSkKICByZXR1cm4gYVtNYXRoLmZsb29yKGEubGVuZ3RoIC8gMildCn0KZnVuY3Rpb24gY2x1c3RlclgoeHMsIHRvbCkgewogIGNvbnN0IHNvcnRlZCA9IFsuLi54c10uc29ydCgoYSwgYikgPT4gYSAtIGIpCiAgaWYgKCFzb3J0ZWQubGVuZ3RoKSByZXR1cm4gW10KICBjb25zdCBncm91cHMgPSBbXQogIGxldCBjdXIgPSBbc29ydGVkWzBdXQogIGZvciAobGV0IGkgPSAxOyBpIDwgc29ydGVkLmxlbmd0aDsgaSsrKSB7CiAgICBpZiAoc29ydGVkW2ldIC0gY3VyW2N1ci5sZW5ndGggLSAxXSA8PSB0b2wpIGN1ci5wdXNoKHNvcnRlZFtpXSkKICAgIGVsc2UgeyBncm91cHMucHVzaChjdXIpOyBjdXIgPSBbc29ydGVkW2ldXSB9CiAgfQogIGdyb3Vwcy5wdXNoKGN1cikKICByZXR1cm4gZ3JvdXBzLm1hcChnID0+ICh7IHg6IG1lZGlhbihnKSwgY291bnQ6IGcubGVuZ3RoIH0pKQp9CgovKiog5a6a6aKd6KGo6KGo5aS077ya5ZCr44CM57yW5Y+344CN5LiU5ZCr44CM5bel6LWE44CNICovCmZ1bmN0aW9uIGlzUXVvdGFIZWFkZXJSb3coY2VsbHMpIHsKICBjb25zdCBzID0gY2VsbHMubWFwKGMgPT4gY2xlYW4oYy5zKSkuam9pbignfCcpCiAgcmV0dXJuIC/nvJblj7cvLnRlc3QocykgJiYgL+W3pei1hC8udGVzdChzKQp9Ci8qKiDmuIXljZXooajlpLTvvIjnlKjkuo7nu5PmnZ/lrprpop3ooajljLrpl7TvvIkgKi8KZnVuY3Rpb24gaXNCaWxsSGVhZGVyUm93KGNlbGxzKSB7CiAgY29uc3QgcyA9IGNlbGxzLm1hcChjID0+IGNsZWFuKGMucykpLmpvaW4oJycpCiAgcmV0dXJuIC/liIbpg6jliIbpobkuKijmuIXljZV86K6h5Lu3KeihqC8udGVzdChzKSB8fCAv6KGoWy3igJTvvI1dMCo4Ly50ZXN0KHMpCn0KLyoqIOWumumineaVsOaNruihjO+8muW6j+WPt+WIlygxfjPkvY3mlbTmlbApICsg5a6a6aKd57yW5Y+35YiXKOWQq+Wtl+avjS/mjaIvw5cpIOWQjOihjCAqLwpmdW5jdGlvbiBpc1F1b3RhRGF0YVJvdyhjZWxscywgY29kZVgsIHNlcVgpIHsKICBjb25zdCBzZXEgPSBjZWxscy5maW5kKGMgPT4gTWF0aC5hYnMoYy54IC0gc2VxWCkgPD0gMTAgJiYgL15cZHsxLDN9JC8udGVzdChjbGVhbihjLnMpKSkKICBpZiAoIXNlcSkgcmV0dXJuIGZhbHNlCiAgY29uc3QgY29kZSA9IGNlbGxzLmZpbmQoYyA9PiBNYXRoLmFicyhjLnggLSBjb2RlWCkgPD0gMTYgJiYgaXNRdW90YUNvZGUoYy5zKSkKICByZXR1cm4gISFjb2RlCn0KCi8qKiDlu7rnq4vlrprpop3liJfmqKHlnovjgILov5Tlm54gbnVsbCDooajnpLrmsqHmnInlj6/or4bliKvnmoTlrprpop3ooajjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGJ1aWxkUXVvdGFNb2RlbChhbGxSb3dzKSB7CiAgLy8gMSkg55So44CM57yW5Y+3K+W3pei1hOOAjeihqOWktOmUmuWumuWumumineihqOWMuumXtO+8muihqOWktOWHuueOsCAtPiDov5vlhaXlrprpop3ljLrvvJvmuIXljZXooajlpLTlh7rnjrAgLT4g6YCA5Ye6CiAgY29uc3QgcXVvdGFab25lID0gbmV3IFVpbnQ4QXJyYXkoYWxsUm93cy5sZW5ndGgpCiAgbGV0IGluWm9uZSA9IGZhbHNlLCBoZWFkZXJDb3VudCA9IDAKICBmb3IgKGxldCBpID0gMDsgaSA8IGFsbFJvd3MubGVuZ3RoOyBpKyspIHsKICAgIGNvbnN0IGNlbGxzID0gYWxsUm93c1tpXS5jZWxscyB8fCBbXQogICAgaWYgKGlzUXVvdGFIZWFkZXJSb3coY2VsbHMpKSB7IGluWm9uZSA9IHRydWU7IGhlYWRlckNvdW50Kys7IGNvbnRpbnVlIH0KICAgIGlmIChpc0JpbGxIZWFkZXJSb3coY2VsbHMpKSB7IGluWm9uZSA9IGZhbHNlOyBjb250aW51ZSB9CiAgICBpZiAoaW5ab25lKSBxdW90YVpvbmVbaV0gPSAxCiAgfQogIGlmICghaGVhZGVyQ291bnQpIHJldHVybiBudWxsCgogIC8vIDIpIOWumumineWMuumXtOWGheaUtumbhuWAmemAieOAjOW6j+WPtyArIOWumuminee8luWPt+OAjeaVsOaNruihjO+8jOeUqOWumuminee8luWPtyB4IOiBmuexu+WumuS9jeS4u+e8lueggeWIlwogIGNvbnN0IGNvZGVYcyA9IFtdLCBzZXFYcyA9IFtdCiAgZm9yIChsZXQgaSA9IDA7IGkgPCBhbGxSb3dzLmxlbmd0aDsgaSsrKSB7CiAgICBpZiAoIXF1b3RhWm9uZVtpXSkgY29udGludWUKICAgIGNvbnN0IGNlbGxzID0gYWxsUm93c1tpXS5jZWxscyB8fCBbXQogICAgaWYgKCFjZWxscy5sZW5ndGggfHwgaXNRdW90YUhlYWRlclJvdyhjZWxscykpIGNvbnRpbnVlCiAgICBjb25zdCBjb2RlID0gY2VsbHMuZmluZChjID0+IGMueCA+PSA2OCAmJiBjLnggPD0gMTA1ICYmIGlzUXVvdGFDb2RlKGMucykpCiAgICBjb25zdCBzZXEgPSBjZWxscy5maW5kKGMgPT4gYy54ID49IDQ4ICYmIGMueCA8PSA3MiAmJiAvXlxkezEsM30kLy50ZXN0KGNsZWFuKGMucykpKQogICAgaWYgKGNvZGUgJiYgc2VxKSB7IGNvZGVYcy5wdXNoKGNvZGUueCk7IHNlcVhzLnB1c2goc2VxLngpIH0KICB9CiAgaWYgKGNvZGVYcy5sZW5ndGggPCAyMCkgcmV0dXJuIG51bGwKICBjb25zdCBjb2RlQ2x1c3RlcnMgPSBjbHVzdGVyWChjb2RlWHMsIDIwKS5zb3J0KChhLCBiKSA9PiBiLmNvdW50IC0gYS5jb3VudCkKICBjb25zdCBjb2RlWCA9IGNvZGVDbHVzdGVyc1swXS54CiAgY29uc3Qgc2VxWCA9IG1lZGlhbihzZXFYcykKCiAgLy8gMykg57K+56Gu5pWw5o2u6KGM6ZuG5ZCI77yI5a6a6aKd5Yy66Ze0ICsg56Gu56uL55qE57yW56CB5YiX77yJCiAgY29uc3QgZGF0YVJvd3MgPSBuZXcgU2V0KCkKICBjb25zdCB1bml0WHMgPSBbXSwgbmFtZVhzID0gW10sIG51bVhzID0gW10KICBmb3IgKGxldCBpID0gMDsgaSA8IGFsbFJvd3MubGVuZ3RoOyBpKyspIHsKICAgIGlmICghcXVvdGFab25lW2ldKSBjb250aW51ZQogICAgY29uc3QgY2VsbHMgPSBhbGxSb3dzW2ldLmNlbGxzIHx8IFtdCiAgICBpZiAoIWNlbGxzLmxlbmd0aCB8fCBpc1F1b3RhSGVhZGVyUm93KGNlbGxzKSkgY29udGludWUKICAgIGlmICghaXNRdW90YURhdGFSb3coY2VsbHMsIGNvZGVYLCBzZXFYKSkgY29udGludWUKICAgIGRhdGFSb3dzLmFkZChpKQogICAgZm9yIChjb25zdCBjIG9mIGNlbGxzKSB7CiAgICAgIGlmIChjLnggPiBjb2RlWCArIDIwICYmIGMueCA8PSAzMjApIHsKICAgICAgICBpZiAoaXNVbml0Q2VsbChjLnMpKSB1bml0WHMucHVzaChjLngpCiAgICAgICAgZWxzZSBpZiAoL1tcdTRlMDAtXHU5ZmE1QS1aYS16XS8udGVzdChjLnMpKSBuYW1lWHMucHVzaChjLngpCiAgICAgIH0KICAgICAgaWYgKGMueCA+IDI4MCAmJiBjLnggPD0gNDkwICYmIGlzTnVtQ2VsbChjLnMpICYmIHRvTnVtKGMucykgIT09IDApIG51bVhzLnB1c2goYy54KQogICAgfQogIH0KICBpZiAoZGF0YVJvd3Muc2l6ZSA8IDIwKSByZXR1cm4gbnVsbAogIGNvbnN0IHVuaXRYID0gdW5pdFhzLmxlbmd0aCA/IG1lZGlhbih1bml0WHMpIDogY29kZVggKyAyMDUKICAvLyDlkI3np7DliJfvvJrljZXkvY3lt6bkvqfjgIHnvJbnoIHlj7PkvqfnmoTkuK3mlofnsIfvvIzlj5bmnIDpnaDlt6bnmoTnnJ/lrp7nsIfvvIjmu6TmjonmnoHlsJHmlbDlmarlo7DnsIfvvIkKICBjb25zdCBuYW1lQ2x1c3RlcnMgPSBjbHVzdGVyWChuYW1lWHMuZmlsdGVyKHggPT4geCA+IGNvZGVYICsgMjAgJiYgeCA8IHVuaXRYIC0gOCksIDI0KQogICAgLmZpbHRlcihjID0+IGMuY291bnQgPj0gOCkuc29ydCgoYSwgYikgPT4gYS54IC0gYi54KQogIGNvbnN0IG5hbWVYID0gbmFtZUNsdXN0ZXJzLmxlbmd0aCA/IG5hbWVDbHVzdGVyc1swXS54IDogY29kZVggKyAzNwoKICAvLyDmlbDlgLzliJfvvJrmlbDph48v5Y2V5Lu3L+W3pei1hC/mgLvku7cv5bel6LWEIOeUseW3puiHs+WPs+eahOeos+Wumuewh++8iOWIl+mXtOi3nSB+MzUtNDDvvIx0b2wg6ZyA5bCP5LqO6Ze06Led77yJCiAgY29uc3QgbnVtQ2x1c3RlcnMgPSBjbHVzdGVyWChudW1YcywgMTIpLmZpbHRlcihjID0+IGMuY291bnQgPj0gMTIpLnNvcnQoKGEsIGIpID0+IGEueCAtIGIueCkKICBjb25zdCByaWdodE51bXMgPSBudW1DbHVzdGVycy5tYXAoYyA9PiBjLngpLmZpbHRlcih4ID0+IHggPiB1bml0WCAtIDMwKQogIC8vIOWFuOWeiyA1IOWIlyBb5pWw6YePLCDljZXku7csIOW3pei1hCwg5oC75Lu3LCDlt6XotYRd77yb5bCR5LqOIDUg5YiX5pe25YWc5bqV5oyJ5bqP5o6o5a+8CiAgY29uc3QgcXR5WCA9IHJpZ2h0TnVtc1swXSA/PyAodW5pdFggKyAzMSkKICBjb25zdCBwcmljZVggPSByaWdodE51bXNbMV0gPz8gKHF0eVggKyAzNCkKICBjb25zdCB0b3RhbFggPSByaWdodE51bXMubGVuZ3RoID49IDUgPyByaWdodE51bXNbM10gOiAocmlnaHROdW1zLmxlbmd0aCA+PSA0ID8gcmlnaHROdW1zWzJdIDogKHJpZ2h0TnVtc1syXSA/PyAocHJpY2VYICsgNzYpKSkKICBjb25zdCB3YWdlWCA9IHJpZ2h0TnVtcy5sZW5ndGggPj0gNSA/IHJpZ2h0TnVtc1s0XSA6IChyaWdodE51bXMubGVuZ3RoID49IDQgPyByaWdodE51bXNbM10gOiAodG90YWxYICsgNDApKQoKICByZXR1cm4gewogICAgY29kZVgsIHNlcVgsIG5hbWVYLCB1bml0WCwgcXR5WCwgcHJpY2VYLCB0b3RhbFgsIHdhZ2VYLAogICAgbmFtZVRvbDogMjYsIHVuaXRUb2w6IDMwLAogICAgZGF0YVJvd3MKICB9Cn0KCmNvbnN0IGluTmFtZUNvbCA9IChjLCBtb2RlbCkgPT4gTWF0aC5hYnMoYy54IC0gbW9kZWwubmFtZVgpIDw9IG1vZGVsLm5hbWVUb2wKZnVuY3Rpb24gbmFtZVRleHQoYykgewogIGNvbnN0IHMgPSBjbGVhbihjLnMpCiAgaWYgKCFzIHx8IGlzVW5pdENlbGwocykgfHwgaXNOdW1DZWxsKHMpIHx8IGlzUXVvdGFDb2RlKHMpKSByZXR1cm4gJycKICBpZiAoL1tcdTRlMDAtXHU5ZmE1QS1aYS16XS8udGVzdChzKSkgcmV0dXJuIHMKICByZXR1cm4gJycKfQovKiog56ug6IqC5qCH6aKY6KGM77ya44CM56ysWOeroOOAgVhYWOOAje+8iOWQjeensOWIlyBAbmFtZVgg6ZmE6L+R77yJICovCmZ1bmN0aW9uIGNoYXB0ZXJOYW1lKGNlbGxzLCBtb2RlbCkgewogIGZvciAoY29uc3QgYyBvZiBjZWxscykgewogICAgaWYgKE1hdGguYWJzKGMueCAtIG1vZGVsLm5hbWVYKSA8PSAzMCAmJiAvXuesrFvkuIDkuozkuInlm5vkupTlha3kuIPlhavkuZ3ljYHnmb5cZF0rW+eroOiKgl0vLnRlc3QoY2xlYW4oYy5zKSkpIHsKICAgICAgcmV0dXJuIGNsZWFuKGMucykKICAgIH0KICB9CiAgcmV0dXJuICcnCn0KLyoqIOWumumineihqOmhteecieOAjOW3peeoi+WQjeensO+8mlhYWOOAje+8iOWQjOihjOWQq+OAjOW7uuetkemdouenr+OAjeS7peWMuuWIq+S6jua4heWNlemhteecieeahOOAjOagh+auteOAje+8iSAqLwpmdW5jdGlvbiBxdW90YVVuaXROYW1lKGNlbGxzKSB7CiAgY29uc3QgYzAgPSBjZWxsc1swXQogIGlmICghYzAgfHwgIS9e5bel56iL5ZCN56ew77yaLy50ZXN0KGNsZWFuKGMwLnMpKSkgcmV0dXJuICcnCiAgY29uc3QgbGluZSA9IGNlbGxzLm1hcCh4ID0+IGNsZWFuKHgucykpLmpvaW4oJ3wnKQogIGlmICghL+W7uuetkemdouenry8udGVzdChsaW5lKSkgcmV0dXJuICcnCiAgcmV0dXJuIGNsZWFuKGMwLnMpLnJlcGxhY2UoL17lt6XnqIvlkI3np7DvvJovLCAnJykudHJpbSgpCn0KCi8qKiDop6PmnpDljZXmnaHlrprpop3pobkgKi8KZXhwb3J0IGZ1bmN0aW9uIHBhcnNlUXVvdGFSb3coYWxsUm93cywgcm93SWR4LCBtb2RlbCkgewogIGNvbnN0IGNlbGxzID0gYWxsUm93c1tyb3dJZHhdLmNlbGxzIHx8IFtdCiAgY29uc3Qgc2VxID0gY2VsbHMuZmluZChjID0+IE1hdGguYWJzKGMueCAtIG1vZGVsLnNlcVgpIDw9IDEwICYmIC9eXGR7MSwzfSQvLnRlc3QoY2xlYW4oYy5zKSkpCiAgY29uc3QgY29kZUNlbGwgPSBjZWxscy5maW5kKGMgPT4gTWF0aC5hYnMoYy54IC0gbW9kZWwuY29kZVgpIDw9IDE2ICYmIGlzUXVvdGFDb2RlKGMucykpCiAgaWYgKCFzZXEgfHwgIWNvZGVDZWxsKSByZXR1cm4gbnVsbAoKICAvLyDljZXkvY3vvJrlkIzooYzmiJbntKfpgrvkuIrkuIvooYznmoTljZXkvY3or43vvIjlj5bmnIDpnaDov5EgdW5pdFjvvIkKICBsZXQgdW5pdCA9ICcnLCBiZXN0ID0gSW5maW5pdHkKICBmb3IgKGxldCBqID0gcm93SWR4IC0gMjsgaiA8PSByb3dJZHggKyAyOyBqKyspIHsKICAgIGlmIChqIDwgMCB8fCBqID49IGFsbFJvd3MubGVuZ3RoKSBjb250aW51ZQogICAgaWYgKG1vZGVsLmRhdGFSb3dzLmhhcyhqKSkgY29udGludWUKICAgIGZvciAoY29uc3QgYyBvZiAoYWxsUm93c1tqXS5jZWxscyB8fCBbXSkpIHsKICAgICAgaWYgKCFpc1VuaXRDZWxsKGMucykpIGNvbnRpbnVlCiAgICAgIGNvbnN0IGQgPSBNYXRoLmFicyhjLnggLSBtb2RlbC51bml0WCkgKyBNYXRoLmFicyhqIC0gcm93SWR4KSAqIDgKICAgICAgaWYgKGQgPCBiZXN0ICYmIGQgPCBtb2RlbC51bml0VG9sICsgMTYpIHsgYmVzdCA9IGQ7IHVuaXQgPSBjbGVhbihjLnMpIH0KICAgIH0KICB9CiAgaWYgKCF1bml0KSBmb3IgKGNvbnN0IGMgb2YgY2VsbHMpIHsKICAgIGlmIChpc1VuaXRDZWxsKGMucykgJiYgTWF0aC5hYnMoYy54IC0gbW9kZWwudW5pdFgpIDw9IG1vZGVsLnVuaXRUb2wgKyAxNikgeyB1bml0ID0gY2xlYW4oYy5zKTsgYnJlYWsgfQogIH0KCiAgLy8g5ZCN56ew77ya5ZCM6KGM5ZCN56ew5YiXICsg5ZCR5LiKL+WQkeS4i+e0p+mCu+eahOWQjeensOWIl+e7reihjO+8iOmBh+WIsOWQjeensOWIl+S5i+WkluaWh+acrOaIluaVsOaNruihjOWNs+WBnO+8iQogIGNvbnN0IG5hbWVPZiA9IChqYykgPT4gKGFsbFJvd3NbamNdLmNlbGxzIHx8IFtdKS5maWx0ZXIoYyA9PiBpbk5hbWVDb2woYywgbW9kZWwpKS5tYXAobmFtZVRleHQpLmZpbHRlcihCb29sZWFuKS5qb2luKCcnKQogIGNvbnN0IGhhc1VuaXQgPSAoamMpID0+IChhbGxSb3dzW2pjXS5jZWxscyB8fCBbXSkuc29tZShjID0+IGlzVW5pdENlbGwoYy5zKSAmJiBNYXRoLmFicyhjLnggLSBtb2RlbC51bml0WCkgPD0gMjYpCiAgY29uc3QgaXNCb3VuZGFyeSA9IChqYykgPT4gewogICAgY29uc3QgcmMgPSBhbGxSb3dzW2pjXS5jZWxscyB8fCBbXQogICAgaWYgKCFyYy5sZW5ndGggfHwgbW9kZWwuZGF0YVJvd3MuaGFzKGpjKSB8fCBjaGFwdGVyTmFtZShyYywgbW9kZWwpKSByZXR1cm4gdHJ1ZQogICAgaWYgKHF1b3RhVW5pdE5hbWUocmMpIHx8IGlzUXVvdGFIZWFkZXJSb3cocmMpIHx8IGlzQmlsbEhlYWRlclJvdyhyYykpIHJldHVybiB0cnVlCiAgICByZXR1cm4gZmFsc2UKICB9CiAgY29uc3Qgc2FtZSA9IGNlbGxzLmZpbHRlcihjID0+IGluTmFtZUNvbChjLCBtb2RlbCkpLm1hcChuYW1lVGV4dCkuZmlsdGVyKEJvb2xlYW4pLmpvaW4oJycpCiAgLy8g5a6a6aKd6KGo5ZCN56ew6Leo6KGM6KeE5YiZ77ya5Y+q5Y+W5pyA6L+R55qEIDEg5Liq44CM5ZCN56ew5byV5a+86KGM44CN77yI5ZCN56ew5YiX5pyJ5paH5pys55qE6Z2e5pWw5o2u6KGM77yJ77yMCiAgLy8g6YG/5YWN6L+e57ut5Zue5rqv5oqK55u46YK75a6a6aKd6aG555qE5ZCN56ew54mH5q615ou85Zyo5LiA6LW377yb5ZCM6KGM5ZCN56ew5Li656m65pe25omN5ZCR5LiL6KGlIDEg5Liq5bC+5be06KGM44CCCiAgbGV0IGFib3ZlID0gJycsIGJlbG93ID0gJycKICBmb3IgKGxldCBqID0gcm93SWR4IC0gMTsgaiA+PSBNYXRoLm1heCgwLCByb3dJZHggLSAyKTsgai0tKSB7CiAgICBpZiAoaXNCb3VuZGFyeShqKSkgYnJlYWsKICAgIGNvbnN0IHQgPSBuYW1lT2YoaikKICAgIGlmICh0KSB7IGFib3ZlID0gdDsgYnJlYWsgfQogIH0KICBpZiAoIXNhbWUpIHsKICAgIGZvciAobGV0IGogPSByb3dJZHggKyAxOyBqIDw9IE1hdGgubWluKGFsbFJvd3MubGVuZ3RoIC0gMSwgcm93SWR4ICsgMik7IGorKykgewogICAgICBpZiAoaXNCb3VuZGFyeShqKSkgYnJlYWsKICAgICAgY29uc3QgdCA9IG5hbWVPZihqKQogICAgICBpZiAodCkgeyBiZWxvdyA9IHQ7IGJyZWFrIH0KICAgIH0KICB9CiAgbGV0IG5hbWUgPSAoYWJvdmUgKyBzYW1lICsgYmVsb3cpLnJlcGxhY2UoL1xzL2csICcnKQogIC8vIOWOu+mZpOmHjeWkjeeJh+aute+8mlBERiDluLjmiorlkIzkuIDlkI3np7DlnKjlkI3np7DliJfkuI7op4TmoLzliJflkITljbDkuIDpgY3vvIjlpoLjgIxYWFhe5rO16YCB5ZWG5ZOB5re35Yed5ZyfKOeijuefsylYWFhe5rO16YCB5ZWG5ZOB5re35Yed5ZyfKOeijuefsynjgI3vvIkKICBpZiAobmFtZS5sZW5ndGggPj0gOCkgewogICAgY29uc3QgaGFsZiA9IE1hdGguY2VpbChuYW1lLmxlbmd0aCAvIDIpCiAgICBpZiAobmFtZS5zbGljZSgwLCBoYWxmKSA9PT0gbmFtZS5zbGljZShoYWxmKSkgbmFtZSA9IG5hbWUuc2xpY2UoMCwgaGFsZikKICB9CgogIGNvbnN0IG5lYXIgPSAoeCwgdGFyZ2V0LCB0b2wgPSAxOCkgPT4gTWF0aC5hYnMoeCAtIHRhcmdldCkgPD0gdG9sCiAgY29uc3QgbnVtQXQgPSAodGFyZ2V0LCB0b2wgPSAxOCkgPT4gewogICAgY29uc3QgYyA9IGNlbGxzLmZpbmQoeCA9PiBuZWFyKHgueCwgdGFyZ2V0LCB0b2wpICYmIGlzTnVtQ2VsbCh4LnMpKQogICAgcmV0dXJuIGMgPyB0b051bShjLnMpIDogMAogIH0KICBjb25zdCBxdWFudGl0eSA9IG51bUF0KG1vZGVsLnF0eVgpCiAgY29uc3QgdW5pdFByaWNlID0gbnVtQXQobW9kZWwucHJpY2VYKQogIGNvbnN0IHRvdGFsUHJpY2UgPSBudW1BdChtb2RlbC50b3RhbFgsIDIyKQogIGNvbnN0IHdhZ2UgPSBudW1BdChtb2RlbC53YWdlWCwgMjIpCgogIC8vIOWIpOWumuS6lOimgee0oO+8muWumuminee8luWPtyArIOmhueebruWQjeensCArIOWNleS9jSArIOWNleS7tyArIOW3pei1hO+8iOW3pei1hOWIl+WPr+S9nOWIpOaNru+8jOmHkemineWPluaAu+S7t++8iQogIHJldHVybiB7CiAgICBjb2RlOiBjbGVhbihjb2RlQ2VsbC5zKSwKICAgIG5hbWUsCiAgICBkZXNjcmlwdGlvbjogJycsIC8vIOWumuminemhueayoeaciemhueebrueJueW+gQogICAgdW5pdCwKICAgIHF1YW50aXR5LAogICAgdW5pdFByaWNlLAogICAgdG90YWxQcmljZSwKICAgIHdhZ2UsCiAgICBzZXE6IE51bWJlcihjbGVhbihzZXEucykpLAogICAgLy8g5a6a6aKd6aG55oyJ5a6a6aKd57yW5Y+3K+WQjeensOehruWumuaAp+ivhuWIq++8m+S7heWQjeensOe8uuWkseaIlue8luWPt+W8guW4uOaXtuaghyBtZWRpdW0g5L6b5qC45a+5CiAgICBjb25maWRlbmNlOiAobmFtZSAmJiBuYW1lLmxlbmd0aCA+PSAyKSA/ICdoaWdoJyA6ICdtZWRpdW0nCiAgfQp9CgovKioKICog6Kej5p6Q5a6a6aKd6K6h5Lu36YOo5YiG77yM6L6T5Ye65LiOIHBhcnNlUGRmU2VtYW50aWNWMiDlhbzlrrnnmoQgc2luZ2xlUHJvamVjdHMg57uT5p6E44CCCiAqIOWxgue6p++8mjEg5Liq5Y2V6aG55bel56iL77yI6aG555uu5ZCN77yJID4g5Y2V5L2N5bel56iL77yI5bel56iL5ZCN56ew6KGM77yJID4g56ug6IqC77yI56ysWOeroOihjO+8iSA+IOWumuminemhuQogKiDlkIzml7bov5Tlm54gZGF0YVJvd3PvvIjlt7Looqvlrprpop3or4bliKvmtojotLnnmoTooYzlj7fvvInvvIzkvpvmuIXljZXor4bliKvmjpLpmaTvvIzpgb/lhY3ph43lpI3jgIIKICovCmV4cG9ydCBmdW5jdGlvbiBwYXJzZVF1b3RhU2VjdGlvbnMoYWxsUm93cywgcHJvamVjdE5hbWUgPSAnJykgewogIGNvbnN0IG1vZGVsID0gYnVpbGRRdW90YU1vZGVsKGFsbFJvd3MpCiAgaWYgKCFtb2RlbCkgcmV0dXJuIG51bGwKICAvLyDpooTntKLlvJXvvJrlt6XnqIvlkI3np7DooYzjgIHnq6DoioLooYwKICBjb25zdCBlbmdJZHggPSBbXQogIGZvciAobGV0IGkgPSAwOyBpIDwgYWxsUm93cy5sZW5ndGg7IGkrKykgewogICAgY29uc3QgdSA9IHF1b3RhVW5pdE5hbWUoYWxsUm93c1tpXS5jZWxscyB8fCBbXSkKICAgIGlmICh1KSBlbmdJZHgucHVzaCh7IGksIG5hbWU6IHUgfSkKICB9CiAgY29uc3Qgcm9vdCA9IHsgbmFtZTogcHJvamVjdE5hbWUgfHwgJ+WumumineiuoeS7t+W3peeoiycsIGNvZGU6ICcnLCB1bml0czogW10gfQogIGNvbnN0IHVuaXRNYXAgPSBuZXcgTWFwKCkKICBsZXQgY3VyVW5pdCA9IG51bGwsIGN1clNlY3Rpb24gPSBudWxsLCBjdXJTZWN0aW9uS2V5ID0gJycKICBsZXQgc2VxT3JkZXIgPSAwCgogIGZvciAobGV0IGkgPSAwOyBpIDwgYWxsUm93cy5sZW5ndGg7IGkrKykgewogICAgY29uc3QgY2VsbHMgPSBhbGxSb3dzW2ldLmNlbGxzIHx8IFtdCiAgICBpZiAoIWNlbGxzLmxlbmd0aCkgY29udGludWUKICAgIGlmIChtb2RlbC5kYXRhUm93cy5oYXMoaSkpIHsKICAgICAgY29uc3QgaXRlbSA9IHBhcnNlUXVvdGFSb3coYWxsUm93cywgaSwgbW9kZWwpCiAgICAgIGlmICghaXRlbSB8fCAhaXRlbS5jb2RlKSBjb250aW51ZQogICAgICAvLyDlvZLlsZ7mnIDov5HljZXkvY3lt6XnqIvkuI7nq6DoioIKICAgICAgbGV0IGV1ID0gbnVsbAogICAgICBmb3IgKGNvbnN0IHggb2YgZW5nSWR4KSB7IGlmICh4LmkgPiBpKSBicmVhazsgZXUgPSB4IH0KICAgICAgY29uc3QgdW5pdE5hbWUgPSBldSA/IGV1Lm5hbWUgOiAocHJvamVjdE5hbWUgfHwgJ+WumumineiuoeS7t+W3peeoiycpCiAgICAgIGxldCB1bml0ID0gdW5pdE1hcC5nZXQodW5pdE5hbWUpCiAgICAgIGlmICghdW5pdCkgewogICAgICAgIHVuaXQgPSB7IG5hbWU6IHVuaXROYW1lLCBjb2RlOiAnJywgX2xpc3Q6IFtdLCBfbWFwOiBuZXcgTWFwKCkgfQogICAgICAgIHVuaXRNYXAuc2V0KHVuaXROYW1lLCB1bml0KQogICAgICAgIHJvb3QudW5pdHMucHVzaCh1bml0KQogICAgICAgIGN1clVuaXQgPSB1bml0OyBjdXJTZWN0aW9uID0gbnVsbDsgY3VyU2VjdGlvbktleSA9ICcnCiAgICAgIH0gZWxzZSBpZiAoY3VyVW5pdCAhPT0gdW5pdCkgewogICAgICAgIGN1clVuaXQgPSB1bml0OyBjdXJTZWN0aW9uID0gbnVsbDsgY3VyU2VjdGlvbktleSA9ICcnCiAgICAgIH0KICAgICAgLy8g5om+6K+l5Y2V5L2N5bel56iL5YaF44CB5pyA6L+R56ug6IqCCiAgICAgIGxldCBjaCA9ICcnLCBjaElkeCA9IC0xCiAgICAgIGNvbnN0IGV1SWR4ID0gZXUgPyBldS5pIDogMAogICAgICBmb3IgKGxldCBqID0gaSAtIDE7IGogPj0gZXVJZHg7IGotLSkgewogICAgICAgIGNvbnN0IGNuID0gY2hhcHRlck5hbWUoYWxsUm93c1tqXS5jZWxscyB8fCBbXSwgbW9kZWwpCiAgICAgICAgaWYgKGNuKSB7IGNoID0gY247IGNoSWR4ID0gajsgYnJlYWsgfQogICAgICB9CiAgICAgIC8vIOeroOiKguWQjeS9nOS4uuW9kuWxnumUru+8m+eUqOOAjOWNleS9jeW3peeoiyvnq6DoioIr56ug6IqC6KGM5Y+344CN6YG/5YWN5ZCM5ZCN56ug6IqC6KKr6Leo5q615ZCI5bm2CiAgICAgIGNvbnN0IHNlY0tleSA9IGNoID8gKGNoICsgJ0AnICsgY2hJZHgpIDogKHVuaXROYW1lICsgJ0BERUZBVUxUJykKICAgICAgaWYgKHNlY0tleSAhPT0gY3VyU2VjdGlvbktleSkgewogICAgICAgIGxldCBzZWMgPSB1bml0Ll9tYXAuZ2V0KHNlY0tleSkKICAgICAgICBpZiAoIXNlYykgewogICAgICAgICAgc2VjID0geyBuYW1lOiBjaCB8fCB1bml0TmFtZSwgY29kZTogJycsIGl0ZW1zOiBbXSwgX2hvcmRlcjogKytzZXFPcmRlciB9CiAgICAgICAgICB1bml0Ll9tYXAuc2V0KHNlY0tleSwgc2VjKQogICAgICAgICAgdW5pdC5fbGlzdC5wdXNoKHNlYykKICAgICAgICB9CiAgICAgICAgY3VyU2VjdGlvbiA9IHNlYzsgY3VyU2VjdGlvbktleSA9IHNlY0tleQogICAgICB9CiAgICAgIGN1clNlY3Rpb24uaXRlbXMucHVzaChpdGVtKQogICAgfQogIH0KICAvLyDoo4XphY3vvJrnq6DoioLmjIkgUERGIOWHuueOsOmhuuW6j++8iF9ob3JkZXLvvInvvIzov4fmu6TnqbrljZXkvY0v56m656ug6IqCCiAgZm9yIChjb25zdCB1IG9mIHJvb3QudW5pdHMpIHsKICAgIHUuc2VjdGlvbnMgPSB1Ll9saXN0LnNvcnQoKGEsIGIpID0+IGEuX2hvcmRlciAtIGIuX2hvcmRlcikKICAgICAgLmZpbHRlcihzID0+IHMuaXRlbXMubGVuZ3RoKS5tYXAocyA9PiAoeyBuYW1lOiBzLm5hbWUsIGNvZGU6IHMuY29kZSwgaXRlbXM6IHMuaXRlbXMgfSkpCiAgICBkZWxldGUgdS5fbGlzdDsgZGVsZXRlIHUuX21hcAogIH0KICByb290LnVuaXRzID0gcm9vdC51bml0cy5maWx0ZXIodSA9PiB1LnNlY3Rpb25zLmxlbmd0aCkKICByZXR1cm4gcm9vdC51bml0cy5sZW5ndGggPyB7IHNpbmdsZVByb2plY3RzOiBbcm9vdF0sIGRhdGFSb3dzOiBtb2RlbC5kYXRhUm93cyB9IDogbnVsbAp9Cg==
+/**
+ * 定额计价表识别层（工程预（结）算表 / 表-01 类）
+ * 与清单计价（GB50500 国标码）不同，定额计价按「工程 > 单位工程 > 章节 > 定额项」组织：
+ *   - 定额项没有「项目特征」，按「定额编号 / 项目名称 / 单位 / 单价 / 工资」识别
+ *   - 典型列：序号 | 定额编号 | 项目名称 | (规格) | 单位 | 数量 | 单价 | 工资 | 总价 | 工资
+ *   - 金额口径：unitPrice = 单价列，totalPrice = 总价列（合价），工资列作判定依据
+ *
+ * 对外只依赖 allRows（pdfItemsToRows 的输出），与 importer 解耦。
+ * 检测条件严格：必须同时出现「定额编号」表头与「工资」列，且存在足量「序号+定额编号」数据行，
+ * 避免把清单计价 PDF 误判为定额计价。
+ */
+
+const UNIT_WORDS = '台次|人次|工日|台班|100元|10个|平方米|立方米|千克|公斤|km|kg|㎡|m3|m³|m2|1000m3|1000m2|1000m|100m3|100m2|100m|10m3|10m2|10m|t|台|套|个|米|m|件|根|条|块|支|批|系统|项|部|处|只|对|把|组|座|张|卷|吨|盏|面|樘|扇|公里|站|端口|路|户|点|kw·h|kWh'
+const UNIT_RE = new RegExp('^(' + UNIT_WORDS + ')$', 'i')
+const isUnitCell = (s) => UNIT_RE.test(String(s || '').replace(/\s+/g, '').trim())
+const clean = (v) => v == null ? '' : String(v).replace(/\s+/g, ' ').trim()
+const toNum = (v) => {
+  if (v == null || v === '') return 0
+  if (typeof v === 'number') return v
+  const n = parseFloat(String(v).replace(/,/g, '').replace(/[^\d.\-]/g, ''))
+  return isNaN(n) ? 0 : n
+}
+const isNumCell = (s) => /^-?[\d,]+(\.\d+)?$/.test(clean(s))
+
+/** 定额编号样式：含数字且含字母/换/×/连字符/点，不含中文（排除「其中：人工费」等） */
+const QUOTA_CODE_RE = /^[A-Za-z0-9][A-Za-z0-9.\-－—×xX换]{0,13}$/
+export function isQuotaCode(s) {
+  s = clean(s)
+  if (!s || s.length > 14) return false
+  if (!/\d/.test(s)) return false
+  if (!/[A-Za-z换×xX\-－—.]/.test(s)) return false
+  return QUOTA_CODE_RE.test(s)
+}
+
+function median(arr) {
+  if (!arr.length) return 0
+  const a = [...arr].sort((x, y) => x - y)
+  return a[Math.floor(a.length / 2)]
+}
+function clusterX(xs, tol) {
+  const sorted = [...xs].sort((a, b) => a - b)
+  if (!sorted.length) return []
+  const groups = []
+  let cur = [sorted[0]]
+  for (let i = 1; i < sorted.length; i++) {
+    if (sorted[i] - cur[cur.length - 1] <= tol) cur.push(sorted[i])
+    else { groups.push(cur); cur = [sorted[i]] }
+  }
+  groups.push(cur)
+  return groups.map(g => ({ x: median(g), count: g.length }))
+}
+
+/** 定额表表头：含「编号」且含「工资」 */
+function isQuotaHeaderRow(cells) {
+  const s = cells.map(c => clean(c.s)).join('|')
+  return /编号/.test(s) && /工资/.test(s)
+}
+/** 清单表头（用于结束定额表区间） */
+function isBillHeaderRow(cells) {
+  const s = cells.map(c => clean(c.s)).join('')
+  return /分部分项.*(清单|计价)表/.test(s) || /表[-—－]0*8/.test(s)
+}
+/** 定额数据行：序号列(1~3位整数) + 定额编号列(含字母/换/×) 同行 */
+function isQuotaDataRow(cells, codeX, seqX) {
+  const seq = cells.find(c => Math.abs(c.x - seqX) <= 10 && /^\d{1,3}$/.test(clean(c.s)))
+  if (!seq) return false
+  const code = cells.find(c => Math.abs(c.x - codeX) <= 16 && isQuotaCode(c.s))
+  return !!code
+}
+
+/** 建立定额列模型。返回 null 表示没有可识别的定额表。 */
+export function buildQuotaModel(allRows) {
+  // 1) 用「编号+工资」表头锚定定额表区间：表头出现 -> 进入定额区；清单表头出现 -> 退出
+  const quotaZone = new Uint8Array(allRows.length)
+  let inZone = false, headerCount = 0
+  for (let i = 0; i < allRows.length; i++) {
+    const cells = allRows[i].cells || []
+    if (isQuotaHeaderRow(cells)) { inZone = true; headerCount++; continue }
+    if (isBillHeaderRow(cells)) { inZone = false; continue }
+    if (inZone) quotaZone[i] = 1
+  }
+  if (!headerCount) return null
+
+  // 2) 定额区间内收集候选「序号 + 定额编号」数据行，用定额编号 x 聚类定位主编码列
+  const codeXs = [], seqXs = []
+  for (let i = 0; i < allRows.length; i++) {
+    if (!quotaZone[i]) continue
+    const cells = allRows[i].cells || []
+    if (!cells.length || isQuotaHeaderRow(cells)) continue
+    const code = cells.find(c => c.x >= 68 && c.x <= 105 && isQuotaCode(c.s))
+    const seq = cells.find(c => c.x >= 48 && c.x <= 72 && /^\d{1,3}$/.test(clean(c.s)))
+    if (code && seq) { codeXs.push(code.x); seqXs.push(seq.x) }
+  }
+  if (codeXs.length < 20) return null
+  const codeClusters = clusterX(codeXs, 20).sort((a, b) => b.count - a.count)
+  const codeX = codeClusters[0].x
+  const seqX = median(seqXs)
+
+  // 3) 精确数据行集合（定额区间 + 确立的编码列）
+  const dataRows = new Set()
+  const unitXs = [], nameXs = [], numXs = []
+  for (let i = 0; i < allRows.length; i++) {
+    if (!quotaZone[i]) continue
+    const cells = allRows[i].cells || []
+    if (!cells.length || isQuotaHeaderRow(cells)) continue
+    if (!isQuotaDataRow(cells, codeX, seqX)) continue
+    dataRows.add(i)
+    for (const c of cells) {
+      if (c.x > codeX + 20 && c.x <= 320) {
+        if (isUnitCell(c.s)) unitXs.push(c.x)
+        else if (/[\u4e00-\u9fa5A-Za-z]/.test(c.s)) nameXs.push(c.x)
+      }
+      if (c.x > 280 && c.x <= 490 && isNumCell(c.s) && toNum(c.s) !== 0) numXs.push(c.x)
+    }
+  }
+  if (dataRows.size < 20) return null
+  const unitX = unitXs.length ? median(unitXs) : codeX + 205
+  // 名称列：单位左侧、编码右侧的中文簇，取最靠左的真实簇（滤掉极少数噪声簇）
+  const nameClusters = clusterX(nameXs.filter(x => x > codeX + 20 && x < unitX - 8), 24)
+    .filter(c => c.count >= 8).sort((a, b) => a.x - b.x)
+  const nameX = nameClusters.length ? nameClusters[0].x : codeX + 37
+
+  // 数值列：数量/单价/工资/总价/工资 由左至右的稳定簇（列间距 ~35-40，tol 需小于间距）
+  const numClusters = clusterX(numXs, 12).filter(c => c.count >= 12).sort((a, b) => a.x - b.x)
+  const rightNums = numClusters.map(c => c.x).filter(x => x > unitX - 30)
+  // 典型 5 列 [数量, 单价, 工资, 总价, 工资]；少于 5 列时兜底按序推导
+  const qtyX = rightNums[0] ?? (unitX + 31)
+  const priceX = rightNums[1] ?? (qtyX + 34)
+  const totalX = rightNums.length >= 5 ? rightNums[3] : (rightNums.length >= 4 ? rightNums[2] : (rightNums[2] ?? (priceX + 76)))
+  const wageX = rightNums.length >= 5 ? rightNums[4] : (rightNums.length >= 4 ? rightNums[3] : (totalX + 40))
+
+  return {
+    codeX, seqX, nameX, unitX, qtyX, priceX, totalX, wageX,
+    nameTol: 26, unitTol: 30,
+    dataRows
+  }
+}
+
+const inNameCol = (c, model) => Math.abs(c.x - model.nameX) <= model.nameTol
+function nameText(c) {
+  const s = clean(c.s)
+  if (!s || isUnitCell(s) || isNumCell(s) || isQuotaCode(s)) return ''
+  if (/[\u4e00-\u9fa5A-Za-z]/.test(s)) return s
+  return ''
+}
+/** 章节标题行：「第X章、XXX」（名称列 @nameX 附近） */
+function chapterName(cells, model) {
+  for (const c of cells) {
+    if (Math.abs(c.x - model.nameX) <= 30 && /^第[一二三四五六七八九十百\d]+[章节]/.test(clean(c.s))) {
+      return clean(c.s)
+    }
+  }
+  return ''
+}
+/** 定额表页眉「工程名称：XXX」（同行含「建筑面积」以区别于清单页眉的「标段」） */
+function quotaUnitName(cells) {
+  const c0 = cells[0]
+  if (!c0 || !/^工程名称：/.test(clean(c0.s))) return ''
+  const line = cells.map(x => clean(x.s)).join('|')
+  if (!/建筑面积/.test(line)) return ''
+  return clean(c0.s).replace(/^工程名称：/, '').trim()
+}
+
+/** 解析单条定额项 */
+export function parseQuotaRow(allRows, rowIdx, model) {
+  const cells = allRows[rowIdx].cells || []
+  const seq = cells.find(c => Math.abs(c.x - model.seqX) <= 10 && /^\d{1,3}$/.test(clean(c.s)))
+  const codeCell = cells.find(c => Math.abs(c.x - model.codeX) <= 16 && isQuotaCode(c.s))
+  if (!seq || !codeCell) return null
+
+  // 单位：同行或紧邻上下行的单位词（取最靠近 unitX）
+  let unit = '', best = Infinity
+  for (let j = rowIdx - 2; j <= rowIdx + 2; j++) {
+    if (j < 0 || j >= allRows.length) continue
+    if (model.dataRows.has(j)) continue
+    for (const c of (allRows[j].cells || [])) {
+      if (!isUnitCell(c.s)) continue
+      const d = Math.abs(c.x - model.unitX) + Math.abs(j - rowIdx) * 8
+      if (d < best && d < model.unitTol + 16) { best = d; unit = clean(c.s) }
+    }
+  }
+  if (!unit) for (const c of cells) {
+    if (isUnitCell(c.s) && Math.abs(c.x - model.unitX) <= model.unitTol + 16) { unit = clean(c.s); break }
+  }
+
+  // 名称：同行名称列 + 向上/向下紧邻的名称列续行（遇到名称列之外文本或数据行即停）
+  const nameOf = (jc) => (allRows[jc].cells || []).filter(c => inNameCol(c, model)).map(nameText).filter(Boolean).join('')
+  const hasUnit = (jc) => (allRows[jc].cells || []).some(c => isUnitCell(c.s) && Math.abs(c.x - model.unitX) <= 26)
+  const isBoundary = (jc) => {
+    const rc = allRows[jc].cells || []
+    if (!rc.length || model.dataRows.has(jc) || chapterName(rc, model)) return true
+    if (quotaUnitName(rc) || isQuotaHeaderRow(rc) || isBillHeaderRow(rc)) return true
+    return false
+  }
+  const same = cells.filter(c => inNameCol(c, model)).map(nameText).filter(Boolean).join('')
+  // 定额表名称跨行规则：只取最近的 1 个「名称引导行」（名称列有文本的非数据行），
+  // 避免连续回溯把相邻定额项的名称片段拼在一起；同行名称为空时才向下补 1 个尾巴行。
+  let above = '', below = ''
+  for (let j = rowIdx - 1; j >= Math.max(0, rowIdx - 2); j--) {
+    if (isBoundary(j)) break
+    const t = nameOf(j)
+    if (t) { above = t; break }
+  }
+  if (!same) {
+    for (let j = rowIdx + 1; j <= Math.min(allRows.length - 1, rowIdx + 2); j++) {
+      if (isBoundary(j)) break
+      const t = nameOf(j)
+      if (t) { below = t; break }
+    }
+  }
+  let name = (above + same + below).replace(/\s/g, '')
+  // 去除重复片段：PDF 常把同一名称在名称列与规格列各印一遍（如「XXX^泵送商品混凝土(碎石)XXX^泵送商品混凝土(碎石)」）
+  if (name.length >= 8) {
+    const half = Math.ceil(name.length / 2)
+    if (name.slice(0, half) === name.slice(half)) name = name.slice(0, half)
+  }
+
+  const near = (x, target, tol = 18) => Math.abs(x - target) <= tol
+  const numAt = (target, tol = 18) => {
+    const c = cells.find(x => near(x.x, target, tol) && isNumCell(x.s))
+    return c ? toNum(c.s) : 0
+  }
+  const quantity = numAt(model.qtyX)
+  const unitPrice = numAt(model.priceX)
+  const totalPrice = numAt(model.totalX, 22)
+  const wage = numAt(model.wageX, 22)
+
+  // 判定五要素：定额编号 + 项目名称 + 单位 + 单价 + 工资（工资列可作判据，金额取总价）
+  return {
+    code: clean(codeCell.s),
+    name,
+    description: '', // 定额项没有项目特征
+    unit,
+    quantity,
+    unitPrice,
+    totalPrice,
+    wage,
+    seq: Number(clean(seq.s)),
+    // 定额项按定额编号+名称确定性识别；仅名称缺失或编号异常时标 medium 供核对
+    confidence: (name && name.length >= 2) ? 'high' : 'medium'
+  }
+}
+
+/**
+ * 解析定额计价部分，输出与 parsePdfSemanticV2 兼容的 singleProjects 结构。
+ * 层级：1 个单项工程（项目名） > 单位工程（工程名称行） > 章节（第X章行） > 定额项
+ * 同时返回 dataRows（已被定额识别消费的行号），供清单识别排除，避免重复。
+ */
+export function parseQuotaSections(allRows, projectName = '') {
+  const model = buildQuotaModel(allRows)
+  if (!model) return null
+  // 预索引：工程名称行、章节行
+  const engIdx = []
+  for (let i = 0; i < allRows.length; i++) {
+    const u = quotaUnitName(allRows[i].cells || [])
+    if (u) engIdx.push({ i, name: u })
+  }
+  const root = { name: projectName || '定额计价工程', code: '', units: [] }
+  const unitMap = new Map()
+  let curUnit = null, curSection = null, curSectionKey = ''
+  let seqOrder = 0
+
+  for (let i = 0; i < allRows.length; i++) {
+    const cells = allRows[i].cells || []
+    if (!cells.length) continue
+    if (model.dataRows.has(i)) {
+      const item = parseQuotaRow(allRows, i, model)
+      if (!item || !item.code) continue
+      // 归属最近单位工程与章节
+      let eu = null
+      for (const x of engIdx) { if (x.i > i) break; eu = x }
+      const unitName = eu ? eu.name : (projectName || '定额计价工程')
+      let unit = unitMap.get(unitName)
+      if (!unit) {
+        unit = { name: unitName, code: '', _list: [], _map: new Map() }
+        unitMap.set(unitName, unit)
+        root.units.push(unit)
+        curUnit = unit; curSection = null; curSectionKey = ''
+      } else if (curUnit !== unit) {
+        curUnit = unit; curSection = null; curSectionKey = ''
+      }
+      // 找该单位工程内、最近章节
+      let ch = '', chIdx = -1
+      const euIdx = eu ? eu.i : 0
+      for (let j = i - 1; j >= euIdx; j--) {
+        const cn = chapterName(allRows[j].cells || [], model)
+        if (cn) { ch = cn; chIdx = j; break }
+      }
+      // 章节名作为归属键；用「单位工程+章节+章节行号」避免同名章节被跨段合并
+      const secKey = ch ? (ch + '@' + chIdx) : (unitName + '@DEFAULT')
+      if (secKey !== curSectionKey) {
+        let sec = unit._map.get(secKey)
+        if (!sec) {
+          sec = { name: ch || unitName, code: '', items: [], _horder: ++seqOrder }
+          unit._map.set(secKey, sec)
+          unit._list.push(sec)
+        }
+        curSection = sec; curSectionKey = secKey
+      }
+      curSection.items.push(item)
+    }
+  }
+  // 装配：章节按 PDF 出现顺序（_horder），过滤空单位/空章节
+  for (const u of root.units) {
+    u.sections = u._list.sort((a, b) => a._horder - b._horder)
+      .filter(s => s.items.length).map(s => ({ name: s.name, code: s.code, items: s.items }))
+    delete u._list; delete u._map
+  }
+  root.units = root.units.filter(u => u.sections.length)
+  return root.units.length ? { singleProjects: [root], dataRows: model.dataRows } : null
+}

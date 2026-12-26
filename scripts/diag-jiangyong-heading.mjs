@@ -1,1 +1,25 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCB0YmwgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBwID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+axn+awuOWtpuagoe+8iOaZuuiDveWMluWuieijheW3peeoi++8iSgyKS5QREYnCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHtkYXRhLHVzZVN5c3RlbUZvbnRzOnRydWUsdmVyYm9zaXR5OjB9KS5wcm9taXNlCmNvbnN0IHJvd3MgPSBbXQpmb3IobGV0IGk9MTtpPD1wZGYubnVtUGFnZXM7aSsrKXt0cnl7Y29uc3QgYz1hd2FpdChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKTtyb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyPT4oey4uLnIscGFnZTppfSkpKX1jYXRjaHt9fQpjb25zdCBtID0gdGJsLmJ1aWxkVGFibGVNb2RlbChyb3dzKQpjb25zb2xlLmxvZygnTU9ERUwnLEpTT04uc3RyaW5naWZ5KHtjb2RlWDptLmNvZGVYLG5hbWVYOm0ubmFtZVgsZGVzY1g6bS5kZXNjWCx0b3RhbFg6bS50b3RhbFgsdW5pdFg6bS51bml0WH0pKQovLyDmib7lkKsgTEVE5ryU5pKtIOeahOihjOS4iuS4i+aWhwpmb3IobGV0IGk9MDtpPHJvd3MubGVuZ3RoO2krKyl7CiAgY29uc3QgbGluZT0ocm93c1tpXS5jZWxsc3x8W10pLm1hcChjPT5jLnMpLmpvaW4oJycpCiAgaWYoL0xFROa8lOaSrXzomZrmi5/ok5185a6k54Gv5YWJLy50ZXN0KGxpbmUpKXsKICAgIGNvbnNvbGUubG9nKGAtLS0g5ZG95LitIFAke3Jvd3NbaV0ucGFnZX0gIyR7aX0gLS0tYCkKICAgIGZvcihsZXQgaj1NYXRoLm1heCgwLGktMyk7ajw9TWF0aC5taW4ocm93cy5sZW5ndGgtMSxpKzUpO2orKyl7CiAgICAgIGNvbnN0IHI9cm93c1tqXQogICAgICBjb25zb2xlLmxvZyhgUCR7ci5wYWdlfSAjJHtqfSAke20uZGF0YVJvd3MuaGFzKGopPydbRF0nOicgICAnfSAkeyhyLmNlbGxzfHxbXSkubWFwKGM9PmAke2Muc31AJHtNYXRoLnJvdW5kKGMueCl9YCkuam9pbignIHwgJyl9YCkKICAgIH0KICAgIGJyZWFrCiAgfQp9Cg==
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const p = 'E:/APP/工程管理相机/参考文件/江永学校（智能化安装工程）(2).PDF'
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+const rows = []
+for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+const m = tbl.buildTableModel(rows)
+console.log('MODEL',JSON.stringify({codeX:m.codeX,nameX:m.nameX,descX:m.descX,totalX:m.totalX,unitX:m.unitX}))
+// 找含 LED演播 的行上下文
+for(let i=0;i<rows.length;i++){
+  const line=(rows[i].cells||[]).map(c=>c.s).join('')
+  if(/LED演播|虚拟蓝|室灯光/.test(line)){
+    console.log(`--- 命中 P${rows[i].page} #${i} ---`)
+    for(let j=Math.max(0,i-3);j<=Math.min(rows.length-1,i+5);j++){
+      const r=rows[j]
+      console.log(`P${r.page} #${j} ${m.dataRows.has(j)?'[D]':'   '} ${(r.cells||[]).map(c=>`${c.s}@${Math.round(c.x)}`).join(' | ')}`)
+    }
+    break
+  }
+}

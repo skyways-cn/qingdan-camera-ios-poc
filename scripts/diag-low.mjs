@@ -1,1 +1,66 @@
-LyoqCiAqIOiviuaWre+8muWIl+WHuuS9jue9ruS/oeW6pu+8iOW+heaguOWvue+8iea4heWNlemhueWcqOWOn+WniyBQREYg5paH5pys6KGM5Lit55qE55yf5a6e5b2i5oCB77yMCiAqIOeUqOadpeWIpOaWreWTquS6m+WFtuWunuaYr+OAjOmhueebrueJueW+geaPj+i/sOiiq+aLhuaIkOeLrOeri+ihjOOAjeKAlOKAlOWmgiDlm77pm4blj7cgLyDluKbljZXkvY3nmoTorr7lpIfop4TmoLzjgIIKICog55So5rOV77yabm9kZSBzY3JpcHRzL2RpYWctbG93Lm1qcyBb5qC35pysa2V5XQogKi8KaW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwoKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgdGJsID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL3BkZlRhYmxlLmpzYCkuaHJlZikKCmNvbnN0IFNBTVBMRVMgPSBbCiAgWyfmsZ/msLgnLCAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/lj4LogIPmlofku7Yv5rGf5rC45a2m5qCh77yI5pm66IO95YyW5a6J6KOF5bel56iL77yJKDIpLlBERiddLAogIFsn6ZOF5bGxJywgJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+mTheWxseWOv+W3peS4muWbreWMuuaWsOi0qOeUn+S6p+WKm+agh+WHhuWOguaIv+WPiumFjeWll+mhueebrijkuIDmnJ/lt6XnqIspL+mTheWxseWOv+W3peS4muWbreWMuuaWsOi0qOeUn+S6p+WKm+agh+WHhuWOguaIv+WPiumFjeWll+mhueebrijkuIDmnJ/lt6XnqIspLlBERiddLAogIFsn5L+h5beeJywgJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+S/oeW3nuWMuuW4guafk+e7h+WOguWuv+iIjeWcsOWdl+Wuiee9ruWwj+WMuuW7uuiuvumhueebrijnrKwxMOacnykucGRmJ10sCiAgWyfnlLXmoq8nLCAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/lj4LogIPmlofku7Yv6ZOF5bGx5Z+O5Y2X5paw6IuR55S15qKv5bGC6Zeo5ryP5rC06Kej5Yaz5pa55qGI5LiO5oql5Lu3LlBERiddCl0KCmFzeW5jIGZ1bmN0aW9uIGxvYWRSb3dzKHApIHsKICBjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKHApKQogIGNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUgfSkucHJvbWlzZQogIGNvbnN0IHJvd3MgPSBbXQogIGZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgICBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpCiAgICByb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpKQogIH0KICByZXR1cm4gcm93cwp9Cgpjb25zdCB3YW50ID0gcHJvY2Vzcy5hcmd2WzJdIHx8ICcnCmZvciAoY29uc3QgW2xhYmVsLCBwXSBvZiBTQU1QTEVTKSB7CiAgaWYgKHdhbnQgJiYgIWxhYmVsLmluY2x1ZGVzKHdhbnQpKSBjb250aW51ZQogIGNvbnN0IHJvd3MgPSBhd2FpdCBsb2FkUm93cyhwKQogIGNvbnN0IG1vZGVsID0gdGJsLmJ1aWxkVGFibGVNb2RlbChyb3dzKQogIGNvbnN0IHBhcnNlZCA9IGltcC5wYXJzZVBkZlNlbWFudGljVjIocm93cywgcCkKICBjb25zdCBsb3dzID0gW10KICBmb3IgKGNvbnN0IHNwIG9mIHBhcnNlZC5zaW5nbGVQcm9qZWN0cykgZm9yIChjb25zdCB1IG9mIHNwLnVuaXRzKSBmb3IgKGNvbnN0IHNlYyBvZiB1LnNlY3Rpb25zKSBmb3IgKGNvbnN0IGl0IG9mIHNlYy5pdGVtcykgewogICAgaWYgKGl0LmNvbmZpZGVuY2UgPT09ICdsb3cnKSBsb3dzLnB1c2goeyBzcDogc3AubmFtZSwgdTogdS5uYW1lLCBzZWM6IHNlYy5uYW1lLCBpdCB9KQogIH0KICBjb25zb2xlLmxvZyhgXG49PT09PT09PSAke2xhYmVsfTog5L2O572u5L+h5bqmICR7bG93cy5sZW5ndGh9IOmhuSA9PT09PT09PWApCiAgLy8g5om+5Yiw5q+P5Liq5L2O572u5L+h6aG55ZyoIGFsbFJvd3Mg5Lit55qE5Y6f5aeL6KGM77yI5oyJIGNvZGUg5a6a5L2N5pyA6L+R55qE5pWw5o2u6KGM77yJCiAgbGV0IHNob3duID0gMAogIGZvciAoY29uc3QgcmVjIG9mIGxvd3MpIHsKICAgIGlmIChzaG93biA+PSAyOCkgeyBjb25zb2xlLmxvZyhgLi4uIOi/mOaciSAke2xvd3MubGVuZ3RoIC0gc2hvd259IOmhuWApOyBicmVhayB9CiAgICBzaG93bisrCiAgICBjb25zdCBpdCA9IHJlYy5pdAogICAgY29uc29sZS5sb2coYC0gWyR7cmVjLnNlY31dIGNvZGU9JHtpdC5jb2RlfSBuYW1lPSIke2l0Lm5hbWV9IiB1bml0PSIke2l0LnVuaXR9IiBxdHk9JHtpdC5xdWFudGl0eX1gKQogICAgLy8g5om+5YyF5ZCr6K+lIGNvZGUg55qE5pWw5o2u6KGMCiAgICBsZXQgcm93SWR4ID0gLTEKICAgIGZvciAobGV0IGkgPSAwOyBpIDwgcm93cy5sZW5ndGg7IGkrKykgewogICAgICBpZiAoIW1vZGVsLmRhdGFSb3dzLmhhcyhpKSkgY29udGludWUKICAgICAgY29uc3QgY2VsbHMgPSByb3dzW2ldLmNlbGxzIHx8IFtdCiAgICAgIGlmIChjZWxscy5zb21lKGMgPT4gdGJsLmNsZWFuKGMucykgPT09IGl0LmNvZGUpKSB7IHJvd0lkeCA9IGk7IGJyZWFrIH0KICAgIH0KICAgIGlmIChyb3dJZHggPCAwKSB7IGNvbnNvbGUubG9nKCcgICAo5pyq5om+5Yiw5Y6f5aeL6KGMKScpOyBjb250aW51ZSB9CiAgICBjb25zb2xlLmxvZygnICAg5pys6KGMOicsIChyb3dzW3Jvd0lkeF0uY2VsbHMgfHwgW10pLm1hcChjID0+IGBbeD0ke01hdGgucm91bmQoYy54KX1dJHt0YmwuY2xlYW4oYy5zKX1gKS5qb2luKCcgfCAnKSkKICAgIGZvciAobGV0IGogPSByb3dJZHggLSAxOyBqID49IE1hdGgubWF4KDAsIHJvd0lkeCAtIDIpOyBqLS0pIHsKICAgICAgY29uc29sZS5sb2coYCAgIOS4iuihjC0ke3Jvd0lkeCAtIGp9OmAsIChyb3dzW2pdLmNlbGxzIHx8IFtdKS5tYXAoYyA9PiBgW3g9JHtNYXRoLnJvdW5kKGMueCl9XSR7dGJsLmNsZWFuKGMucyl9YCkuam9pbignIHwgJykpCiAgICB9CiAgICBmb3IgKGxldCBqID0gcm93SWR4ICsgMTsgaiA8PSBNYXRoLm1pbihyb3dzLmxlbmd0aCAtIDEsIHJvd0lkeCArIDIpOyBqKyspIHsKICAgICAgY29uc29sZS5sb2coYCAgIOS4i+ihjCske2ogLSByb3dJZHh9OmAsIChyb3dzW2pdLmNlbGxzIHx8IFtdKS5tYXAoYyA9PiBgW3g9JHtNYXRoLnJvdW5kKGMueCl9XSR7dGJsLmNsZWFuKGMucyl9YCkuam9pbignIHwgJykpCiAgICB9CiAgfQp9Cg==
+/**
+ * 诊断：列出低置信度（待核对）清单项在原始 PDF 文本行中的真实形态，
+ * 用来判断哪些其实是「项目特征描述被拆成独立行」——如 图集号 / 带单位的设备规格。
+ * 用法：node scripts/diag-low.mjs [样本key]
+ */
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+
+const SAMPLES = [
+  ['江永', 'E:/APP/工程管理相机/参考文件/江永学校（智能化安装工程）(2).PDF'],
+  ['铅山', 'E:/APP/工程管理相机/参考文件/铅山县工业园区新质生产力标准厂房及配套项目(一期工程)/铅山县工业园区新质生产力标准厂房及配套项目(一期工程).PDF'],
+  ['信州', 'E:/APP/工程管理相机/参考文件/信州区市染织厂宿舍地块安置小区建设项目(第10期).pdf'],
+  ['电梯', 'E:/APP/工程管理相机/参考文件/铅山城南新苑电梯层门漏水解决方案与报价.PDF']
+]
+
+async function loadRows(p) {
+  const data = new Uint8Array(readFileSync(p))
+  const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+  const rows = []
+  for (let i = 1; i <= pdf.numPages; i++) {
+    const c = await (await pdf.getPage(i)).getTextContent()
+    rows.push(...imp.pdfItemsToRows(c.items))
+  }
+  return rows
+}
+
+const want = process.argv[2] || ''
+for (const [label, p] of SAMPLES) {
+  if (want && !label.includes(want)) continue
+  const rows = await loadRows(p)
+  const model = tbl.buildTableModel(rows)
+  const parsed = imp.parsePdfSemanticV2(rows, p)
+  const lows = []
+  for (const sp of parsed.singleProjects) for (const u of sp.units) for (const sec of u.sections) for (const it of sec.items) {
+    if (it.confidence === 'low') lows.push({ sp: sp.name, u: u.name, sec: sec.name, it })
+  }
+  console.log(`\n======== ${label}: 低置信度 ${lows.length} 项 ========`)
+  // 找到每个低置信项在 allRows 中的原始行（按 code 定位最近的数据行）
+  let shown = 0
+  for (const rec of lows) {
+    if (shown >= 28) { console.log(`... 还有 ${lows.length - shown} 项`); break }
+    shown++
+    const it = rec.it
+    console.log(`- [${rec.sec}] code=${it.code} name="${it.name}" unit="${it.unit}" qty=${it.quantity}`)
+    // 找包含该 code 的数据行
+    let rowIdx = -1
+    for (let i = 0; i < rows.length; i++) {
+      if (!model.dataRows.has(i)) continue
+      const cells = rows[i].cells || []
+      if (cells.some(c => tbl.clean(c.s) === it.code)) { rowIdx = i; break }
+    }
+    if (rowIdx < 0) { console.log('   (未找到原始行)'); continue }
+    console.log('   本行:', (rows[rowIdx].cells || []).map(c => `[x=${Math.round(c.x)}]${tbl.clean(c.s)}`).join(' | '))
+    for (let j = rowIdx - 1; j >= Math.max(0, rowIdx - 2); j--) {
+      console.log(`   上行-${rowIdx - j}:`, (rows[j].cells || []).map(c => `[x=${Math.round(c.x)}]${tbl.clean(c.s)}`).join(' | '))
+    }
+    for (let j = rowIdx + 1; j <= Math.min(rows.length - 1, rowIdx + 2); j++) {
+      console.log(`   下行+${j - rowIdx}:`, (rows[j].cells || []).map(c => `[x=${Math.round(c.x)}]${tbl.clean(c.s)}`).join(' | '))
+    }
+  }
+}

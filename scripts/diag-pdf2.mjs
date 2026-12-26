@@ -1,1 +1,61 @@
-LyoqIOa3seaMluiviuaWre+8mue8lueggeWJjTbkvY3liIbluIPvvIjpqozor4HnvJbnoIHogZrnsbvnmoTlj6/ooYzmgKfvvIkrIOWFuOWei+mUmeivr+ihjOWOn+Wni+aWh+acrCAqLwppbXBvcnQgeyByZWFkRmlsZVN5bmMgfSBmcm9tICdub2RlOmZzJwppbXBvcnQgeyBwYXRoVG9GaWxlVVJMIH0gZnJvbSAnbm9kZTp1cmwnCmltcG9ydCAqIGFzIHBkZmpzTGliIGZyb20gJ3BkZmpzLWRpc3QvbGVnYWN5L2J1aWxkL3BkZi5tanMnCmNvbnN0IFJPT1QgPSBwcm9jZXNzLmN3ZCgpCmNvbnN0IGltcCA9IGF3YWl0IGltcG9ydChwYXRoVG9GaWxlVVJMKGAke1JPT1R9L3NyYy91dGlscy9pbXBvcnRlci5qc2ApLmhyZWYpCgpjb25zdCBDQVNFUyA9IFsKICB7IG5hbWU6ICfmsZ/msLjlrabmoKEnLCBwYXRoOiAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/lj4LogIPmlofku7Yv5rGf5rC45a2m5qCh77yI5pm66IO95YyW5a6J6KOF5bel56iL77yJKDIpLlBERicsIGt3czogWyfmiqXorabmn7EnLCAn6Z+z6YeP6LCD6IqCJ10gfSwKICB7IG5hbWU6ICfpk4XlsbHlt6XkuJrlm60nLCBwYXRoOiAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/lj4LogIPmlofku7Yv6ZOF5bGx5Y6/5bel5Lia5Zut5Yy65paw6LSo55Sf5Lqn5Yqb5qCH5YeG5Y6C5oi/5Y+K6YWN5aWX6aG555uuKOS4gOacn+W3peeoiykv6ZOF5bGx5Y6/5bel5Lia5Zut5Yy65paw6LSo55Sf5Lqn5Yqb5qCH5YeG5Y6C5oi/5Y+K6YWN5aWX6aG555uuKOS4gOacn+W3peeoiykuUERGJywga3dzOiBbJ+aKpOetkuaXi+aMlicsICfkvZnmlrnlvIPnva4nLCAn6L+b5Ye65Zy66LS5J10gfSwKICB7IG5hbWU6ICfkv6Hlt57lronnva7lsI/ljLonLCBwYXRoOiAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/lj4LogIPmlofku7Yv5L+h5bee5Yy65biC5p+T57uH5Y6C5a6/6IiN5Zyw5Z2X5a6J572u5bCP5Yy65bu66K6+6aG555uuKOesrDEw5pyfKS5wZGYnLCBrd3M6IFsn56CW5Z+656GAJywgJ+WuieWFqOaWh+aYjueOr+S/nei0uSddIH0KXQoKYXN5bmMgZnVuY3Rpb24gZXh0cmFjdFJvd3MocGF0aCkgewogIGNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocGF0aCkpCiAgY29uc3QgcGRmID0gYXdhaXQgcGRmanNMaWIuZ2V0RG9jdW1lbnQoeyBkYXRhLCB1c2VTeXN0ZW1Gb250czogdHJ1ZSB9KS5wcm9taXNlCiAgY29uc3QgYWxsUm93cyA9IFtdCiAgZm9yIChsZXQgaSA9IDE7IGkgPD0gcGRmLm51bVBhZ2VzOyBpKyspIHsKICAgIGNvbnN0IGNvbnRlbnQgPSBhd2FpdCAoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCkKICAgIGFsbFJvd3MucHVzaCguLi5pbXAucGRmSXRlbXNUb1Jvd3MoY29udGVudC5pdGVtcykpCiAgfQogIHJldHVybiBhbGxSb3dzCn0KCmZvciAoY29uc3QgYyBvZiBDQVNFUykgewogIGNvbnNvbGUubG9nKCdcbicgKyAnPScucmVwZWF0KDcyKSkKICBjb25zb2xlLmxvZygn5qC35pys77yaJyArIGMubmFtZSkKICBjb25zdCBhbGxSb3dzID0gYXdhaXQgZXh0cmFjdFJvd3MoYy5wYXRoKQogIC8vIOe8lueggeWJjTbkvY3liIbluIPvvIjlj6rnu5/orqEgMTIg5L2N5qCH5YeG56CB77yJCiAgY29uc3Qgc2VnNiA9IG5ldyBNYXAoKQogIGZvciAoY29uc3Qgcm93IG9mIGFsbFJvd3MpIHsKICAgIGZvciAoY29uc3QgY2VsbCBvZiByb3cuY2VsbHMpIHsKICAgICAgY29uc3QgcyA9IFN0cmluZyhjZWxsLnMgfHwgJycpLnJlcGxhY2UoL1xzL2csICcnKQogICAgICBpZiAoL15cZHsxMn0kLy50ZXN0KHMpKSB7CiAgICAgICAgY29uc3QgayA9IHMuc2xpY2UoMCwgNikKICAgICAgICBzZWc2LnNldChrLCAoc2VnNi5nZXQoaykgfHwgMCkgKyAxKQogICAgICB9CiAgICB9CiAgfQogIGNvbnN0IHRvcCA9IFsuLi5zZWc2LmVudHJpZXMoKV0uc29ydCgoYSwgYikgPT4gYlsxXSAtIGFbMV0pLnNsaWNlKDAsIDEyKQogIGNvbnNvbGUubG9nKGAxMuS9jeagh+WHhue8lueggeeahOS4jeWQjOWJjTbkvY0oPeWIhumDqCnmlbDph4/vvJoke3NlZzYuc2l6ZX1gKQogIGNvbnNvbGUubG9nKCcgIOWJjTEy5Liq77yaJyArIHRvcC5tYXAoKFtrLCBuXSkgPT4gYCR7a30oJHtufSlgKS5qb2luKCcgJykpCgogIC8vIOWFs+mUruivjemZhOi/keWOn+Wni+ihjAogIGZvciAoY29uc3Qga3cgb2YgYy5rd3MpIHsKICAgIGNvbnNvbGUubG9nKGBcbiAgLS0tIOWFs+mUruivjeOAjCR7a3d944CN6ZmE6L+R5Y6f5aeL6KGMIC0tLWApCiAgICBsZXQgaGl0cyA9IDAKICAgIGZvciAobGV0IGkgPSAwOyBpIDwgYWxsUm93cy5sZW5ndGggJiYgaGl0cyA8IDM7IGkrKykgewogICAgICBjb25zdCBsaW5lID0gYWxsUm93c1tpXS5jZWxscy5tYXAoeCA9PiB4LnMpLmpvaW4oJycpLnJlcGxhY2UoL1xzL2csICcnKQogICAgICBpZiAoIWxpbmUuaW5jbHVkZXMoa3cpKSBjb250aW51ZQogICAgICBoaXRzKysKICAgICAgY29uc29sZS5sb2coYCAgICBb6KGMJHtpfV0geT0ke2FsbFJvd3NbaV0ueS50b0ZpeGVkKDEpfWApCiAgICAgIC8vIOaJk+WNsOivpeihjOWPiuWJjeWQjuWQhDHooYznmoQgY2VsbCh4OuaWh+acrCkKICAgICAgZm9yIChsZXQgaiA9IE1hdGgubWF4KDAsIGkgLSAxKTsgaiA8PSBNYXRoLm1pbihhbGxSb3dzLmxlbmd0aCAtIDEsIGkgKyAxKTsgaisrKSB7CiAgICAgICAgY29uc3QgY2VsbHMgPSBhbGxSb3dzW2pdLmNlbGxzLm1hcCh4ID0+IGAke3gueC50b0ZpeGVkKDApfToke3guc31gKS5qb2luKCcgfCAnKQogICAgICAgIGNvbnNvbGUubG9nKGAgICAgICAgJHtqID09PSBpID8gJz4nIDogJyAnfSBbJHtqfV0gJHtjZWxscy5zbGljZSgwLCAyMjApfWApCiAgICAgIH0KICAgIH0KICAgIGlmICghaGl0cykgY29uc29sZS5sb2coJyAgICAo5pyq5ZG95LitKScpCiAgfQp9Cg==
+/** 深挖诊断：编码前6位分布（验证编码聚类的可行性）+ 典型错误行原始文本 */
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+
+const CASES = [
+  { name: '江永学校', path: 'E:/APP/工程管理相机/参考文件/江永学校（智能化安装工程）(2).PDF', kws: ['报警柱', '音量调节'] },
+  { name: '铅山工业园', path: 'E:/APP/工程管理相机/参考文件/铅山县工业园区新质生产力标准厂房及配套项目(一期工程)/铅山县工业园区新质生产力标准厂房及配套项目(一期工程).PDF', kws: ['护筒旋挖', '余方弃置', '进出场费'] },
+  { name: '信州安置小区', path: 'E:/APP/工程管理相机/参考文件/信州区市染织厂宿舍地块安置小区建设项目(第10期).pdf', kws: ['砖基础', '安全文明环保费'] }
+]
+
+async function extractRows(path) {
+  const data = new Uint8Array(readFileSync(path))
+  const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+  const allRows = []
+  for (let i = 1; i <= pdf.numPages; i++) {
+    const content = await (await pdf.getPage(i)).getTextContent()
+    allRows.push(...imp.pdfItemsToRows(content.items))
+  }
+  return allRows
+}
+
+for (const c of CASES) {
+  console.log('\n' + '='.repeat(72))
+  console.log('样本：' + c.name)
+  const allRows = await extractRows(c.path)
+  // 编码前6位分布（只统计 12 位标准码）
+  const seg6 = new Map()
+  for (const row of allRows) {
+    for (const cell of row.cells) {
+      const s = String(cell.s || '').replace(/\s/g, '')
+      if (/^\d{12}$/.test(s)) {
+        const k = s.slice(0, 6)
+        seg6.set(k, (seg6.get(k) || 0) + 1)
+      }
+    }
+  }
+  const top = [...seg6.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12)
+  console.log(`12位标准编码的不同前6位(=分部)数量：${seg6.size}`)
+  console.log('  前12个：' + top.map(([k, n]) => `${k}(${n})`).join(' '))
+
+  // 关键词附近原始行
+  for (const kw of c.kws) {
+    console.log(`\n  --- 关键词「${kw}」附近原始行 ---`)
+    let hits = 0
+    for (let i = 0; i < allRows.length && hits < 3; i++) {
+      const line = allRows[i].cells.map(x => x.s).join('').replace(/\s/g, '')
+      if (!line.includes(kw)) continue
+      hits++
+      console.log(`    [行${i}] y=${allRows[i].y.toFixed(1)}`)
+      // 打印该行及前后各1行的 cell(x:文本)
+      for (let j = Math.max(0, i - 1); j <= Math.min(allRows.length - 1, i + 1); j++) {
+        const cells = allRows[j].cells.map(x => `${x.x.toFixed(0)}:${x.s}`).join(' | ')
+        console.log(`       ${j === i ? '>' : ' '} [${j}] ${cells.slice(0, 220)}`)
+      }
+    }
+    if (!hits) console.log('    (未命中)')
+  }
+}

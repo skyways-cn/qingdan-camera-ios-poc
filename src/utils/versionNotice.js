@@ -1,1 +1,77 @@
-Ly8g6KaG55uW5a6J6KOF5Y2H57qn5o+Q56S677ya55SoIFByZWZlcmVuY2VzIOiusOW9leS4iuasoeWQr+WKqOeJiOacrO+8jOimhuebluWuieijheaXtuaVsOaNruS/neeVmeOAggovLyDmlrDniYjmnKzpppbmrKHlkK/liqjml7blr7nmr5QgdmVyc2lvbkNvZGXvvIzlvLnnqpflkYrnn6XnlKjmiLfjgIzml6fniYjmnKwg4oaSIOaWsOeJiOacrOOAjeOAggppbXBvcnQgeyBQcmVmZXJlbmNlcyB9IGZyb20gJ0BjYXBhY2l0b3IvcHJlZmVyZW5jZXMnCmltcG9ydCB7IEFQUF9WRVJTSU9OLCBBUFBfVkVSU0lPTl9DT0RFIH0gZnJvbSAnLi4vdmVyc2lvbicKCmNvbnN0IEtFWV9WRVJTSU9OID0gJ2djeGNfbGFzdF92ZXJzaW9uJwpjb25zdCBLRVlfQ09ERSA9ICdnY3hjX2xhc3RfdmVyc2lvbl9jb2RlJwoKLy8g5Y2H57qn5o+Q56S65Yqf6IO96aaW5qyh5byV5YWl5pe255qE5Z+657q/54mI5pys77ya5LuF55So5LqO5LuO44CM5peg6K6w5b2V5Yqf6IO955qE5pen54mI5pys44CN5Ya35ZCv5Yqo5Y2H57qn5pe25pi+56S65pen54mI5pys5Y+344CCCi8vIOS5i+WQjuavj+asoemDveaYr+aWsOeJiOacrOWGmeWFpeiusOW9leOAgeS4i+S4gOeJiOivu+WPlu+8jOS4jeWGjeS+nei1luatpOW4uOmHj+OAggpjb25zdCBMRUdBQ1lfVkVSU0lPTiA9ICc1LjUnCmNvbnN0IExFR0FDWV9DT0RFID0gMjIKCi8qKiDor7vlj5bljp/nlJ/lronoo4Xkv6Hmga/vvIjpppbmrKHlronoo4Xml7bpl7QgLyDmnIDlkI7mm7TmlrDml7bpl7TvvInvvIzliKTmlq3mmK/lkKbopobnm5blronoo4XljYfnuqcgKi8KZnVuY3Rpb24gcmVhZEluc3RhbGxJbmZvKCkgewogIHRyeSB7CiAgICBpZiAod2luZG93LkdjTmF0aXZlICYmIHR5cGVvZiB3aW5kb3cuR2NOYXRpdmUuZ2V0SW5zdGFsbEluZm8gPT09ICdmdW5jdGlvbicpIHsKICAgICAgY29uc3QgcmF3ID0gd2luZG93LkdjTmF0aXZlLmdldEluc3RhbGxJbmZvKCkKICAgICAgcmV0dXJuIHJhdyA/IEpTT04ucGFyc2UocmF3KSA6IG51bGwKICAgIH0KICB9IGNhdGNoIChlKSB7IC8qIGlnbm9yZSAqLyB9CiAgcmV0dXJuIG51bGwKfQoKLyoqCiAqIOajgOa1i+aYr+WQpuS4uuimhuebluWuieijheWQjueahOeJiOacrOWPmOWMluOAggogKiDml6Dorrrnu5PmnpzlpoLkvZXvvIzpg73kvJrmiorlvZPliY3niYjmnKzlhpnlhaXlrZjlgqjvvIzkvZzkuLrkuIvmrKHlkK/liqjnmoTlr7nmr5Tln7rlh4bjgIIKICogQHJldHVybnMge1Byb21pc2U8e2Zyb21WZXJzaW9uLGZyb21Db2RlLHRvVmVyc2lvbix0b0NvZGUsaXNVcGdyYWRlfXxudWxsPn0KICogICAgICAgICAgbnVsbCDooajnpLrml6DpnIDmj5DnpLrvvIjpppbmrKHlronoo4UgLyDniYjmnKznm7jlkIwgLyDor7vlj5blvILluLjvvIkKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBjaGVja1ZlcnNpb25VcGdyYWRlKCkgewogIHRyeSB7CiAgICBjb25zdCBbeyB2YWx1ZTogb2xkVmVyc2lvbiB9LCB7IHZhbHVlOiBvbGRDb2RlU3RyIH1dID0gYXdhaXQgUHJvbWlzZS5hbGwoWwogICAgICBQcmVmZXJlbmNlcy5nZXQoeyBrZXk6IEtFWV9WRVJTSU9OIH0pLAogICAgICBQcmVmZXJlbmNlcy5nZXQoeyBrZXk6IEtFWV9DT0RFIH0pLAogICAgXSkKICAgIGNvbnN0IG9sZENvZGUgPSBOdW1iZXIob2xkQ29kZVN0ciB8fCAwKQoKICAgIC8vIOWFiOiQveW6k+W9k+WJjeeJiOacrO+8jOS/neivgeS4i+asoeWQr+WKqOaXtuS7peacrOasoeeJiOacrOS4uuWfuuWHhgogICAgYXdhaXQgUHJvbWlzZS5hbGwoWwogICAgICBQcmVmZXJlbmNlcy5zZXQoeyBrZXk6IEtFWV9WRVJTSU9OLCB2YWx1ZTogQVBQX1ZFUlNJT04gfSksCiAgICAgIFByZWZlcmVuY2VzLnNldCh7IGtleTogS0VZX0NPREUsIHZhbHVlOiBTdHJpbmcoQVBQX1ZFUlNJT05fQ09ERSkgfSksCiAgICBdKQoKICAgIC8vIOaDheWGteS4gO+8muacieWOhuWPsuiusOW9le+8iOato+W4uOWNh+e6p+i3r+W+hO+8jOeJiOacrOWPt+WHhuehru+8iQogICAgaWYgKG9sZFZlcnNpb24gJiYgb2xkQ29kZSkgewogICAgICBpZiAob2xkQ29kZSA9PT0gQVBQX1ZFUlNJT05fQ09ERSkgcmV0dXJuIG51bGwKICAgICAgcmV0dXJuIHsKICAgICAgICBmcm9tVmVyc2lvbjogb2xkVmVyc2lvbiwKICAgICAgICBmcm9tQ29kZTogb2xkQ29kZSwKICAgICAgICB0b1ZlcnNpb246IEFQUF9WRVJTSU9OLAogICAgICAgIHRvQ29kZTogQVBQX1ZFUlNJT05fQ09ERSwKICAgICAgICBpc1VwZ3JhZGU6IEFQUF9WRVJTSU9OX0NPREUgPiBvbGRDb2RlLAogICAgICB9CiAgICB9CgogICAgLy8g5oOF5Ya15LqM77ya5peg5Y6G5Y+y6K6w5b2V77yI6aaW5qyh5byV5YWl5pys5Yqf6IO9IC8g5pWw5o2u6KKr5riF55CG77yJCiAgICAvLyDnlKjljp/nlJ/lronoo4Xml7bpl7TliKTmlq3vvJropobnm5blronoo4Xml7YgbGFzdFVwZGF0ZVRpbWUg5piO5pi+5pma5LqOIGZpcnN0SW5zdGFsbFRpbWUKICAgIGNvbnN0IGluZm8gPSByZWFkSW5zdGFsbEluZm8oKQogICAgaWYgKGluZm8gJiYgaW5mby5maXJzdEluc3RhbGxUaW1lID4gMCAmJiBpbmZvLmxhc3RVcGRhdGVUaW1lID4gMCkgewogICAgICBjb25zdCB1cGRhdGVkR2FwID0gTnVtYmVyKGluZm8ubGFzdFVwZGF0ZVRpbWUpIC0gTnVtYmVyKGluZm8uZmlyc3RJbnN0YWxsVGltZSkKICAgICAgaWYgKHVwZGF0ZWRHYXAgPiAxMDAwKSB7CiAgICAgICAgcmV0dXJuIHsKICAgICAgICAgIGZyb21WZXJzaW9uOiBMRUdBQ1lfVkVSU0lPTiwKICAgICAgICAgIGZyb21Db2RlOiBMRUdBQ1lfQ09ERSwKICAgICAgICAgIHRvVmVyc2lvbjogQVBQX1ZFUlNJT04sCiAgICAgICAgICB0b0NvZGU6IEFQUF9WRVJTSU9OX0NPREUsCiAgICAgICAgICBpc1VwZ3JhZGU6IHRydWUsCiAgICAgICAgfQogICAgICB9CiAgICB9CiAgICByZXR1cm4gbnVsbAogIH0gY2F0Y2ggKGUpIHsKICAgIC8vIOa1j+iniOWZqOiwg+ivleaIluWtmOWCqOW8guW4uOaXtumdmem7mOi3s+i/h++8jOS4jeW9seWTjSBBUFAg5ZCv5YqoCiAgICByZXR1cm4gbnVsbAogIH0KfQo=
+// 覆盖安装升级提示：用 Preferences 记录上次启动版本，覆盖安装时数据保留。
+// 新版本首次启动时对比 versionCode，弹窗告知用户「旧版本 → 新版本」。
+import { Preferences } from '@capacitor/preferences'
+import { APP_VERSION, APP_VERSION_CODE } from '../version'
+
+const KEY_VERSION = 'gcxc_last_version'
+const KEY_CODE = 'gcxc_last_version_code'
+
+// 升级提示功能首次引入时的基线版本：仅用于从「无记录功能的旧版本」冷启动升级时显示旧版本号。
+// 之后每次都是新版本写入记录、下一版读取，不再依赖此常量。
+const LEGACY_VERSION = '5.5'
+const LEGACY_CODE = 22
+
+/** 读取原生安装信息（首次安装时间 / 最后更新时间），判断是否覆盖安装升级 */
+function readInstallInfo() {
+  try {
+    if (window.GcNative && typeof window.GcNative.getInstallInfo === 'function') {
+      const raw = window.GcNative.getInstallInfo()
+      return raw ? JSON.parse(raw) : null
+    }
+  } catch (e) { /* ignore */ }
+  return null
+}
+
+/**
+ * 检测是否为覆盖安装后的版本变化。
+ * 无论结果如何，都会把当前版本写入存储，作为下次启动的对比基准。
+ * @returns {Promise<{fromVersion,fromCode,toVersion,toCode,isUpgrade}|null>}
+ *          null 表示无需提示（首次安装 / 版本相同 / 读取异常）
+ */
+export async function checkVersionUpgrade() {
+  try {
+    const [{ value: oldVersion }, { value: oldCodeStr }] = await Promise.all([
+      Preferences.get({ key: KEY_VERSION }),
+      Preferences.get({ key: KEY_CODE }),
+    ])
+    const oldCode = Number(oldCodeStr || 0)
+
+    // 先落库当前版本，保证下次启动时以本次版本为基准
+    await Promise.all([
+      Preferences.set({ key: KEY_VERSION, value: APP_VERSION }),
+      Preferences.set({ key: KEY_CODE, value: String(APP_VERSION_CODE) }),
+    ])
+
+    // 情况一：有历史记录（正常升级路径，版本号准确）
+    if (oldVersion && oldCode) {
+      if (oldCode === APP_VERSION_CODE) return null
+      return {
+        fromVersion: oldVersion,
+        fromCode: oldCode,
+        toVersion: APP_VERSION,
+        toCode: APP_VERSION_CODE,
+        isUpgrade: APP_VERSION_CODE > oldCode,
+      }
+    }
+
+    // 情况二：无历史记录（首次引入本功能 / 数据被清理）
+    // 用原生安装时间判断：覆盖安装时 lastUpdateTime 明显晚于 firstInstallTime
+    const info = readInstallInfo()
+    if (info && info.firstInstallTime > 0 && info.lastUpdateTime > 0) {
+      const updatedGap = Number(info.lastUpdateTime) - Number(info.firstInstallTime)
+      if (updatedGap > 1000) {
+        return {
+          fromVersion: LEGACY_VERSION,
+          fromCode: LEGACY_CODE,
+          toVersion: APP_VERSION,
+          toCode: APP_VERSION_CODE,
+          isUpgrade: true,
+        }
+      }
+    }
+    return null
+  } catch (e) {
+    // 浏览器调试或存储异常时静默跳过，不影响 APP 启动
+    return null
+  }
+}

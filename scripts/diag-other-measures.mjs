@@ -1,1 +1,23 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgRElSID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpjb25zdCBzdWJzID0gWyfkuIrppbbmn5DljZXkvY3lgaXouqvmiL8nLCAn5ZCM5b+D5pmv6IuR5YWs5YWx56ef6LWB5oi/6aG555uu5bel56iL6YCg5Lu36Ym05a6a5oSP6KeB5LmmMS0xOScsICflvIvpmLPljr/mrqHku6rppobmlLnmianlu7rlt6XnqIsuUERGJywgJ+aftOahkeWMuuesrOS4ieS4reWtpicsICcxLua7qOaxn+eJh+WMuiddCmZvciAoY29uc3Qgc3ViIG9mIHN1YnMpIHsKICBjb25zdCBmID0gcmVhZGRpclN5bmMoRElSKS5maW5kKHggPT4geC5pbmNsdWRlcyhzdWIpKQogIGNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7RElSfS8ke2Z9YCkpCiAgY29uc3QgcGRmID0gYXdhaXQgcGRmanNMaWIuZ2V0RG9jdW1lbnQoeyBkYXRhLCB1c2VTeXN0ZW1Gb250czogdHJ1ZSwgdmVyYm9zaXR5OiAwIH0pLnByb21pc2UKICBjb25zdCByb3dzID0gW10KICBmb3IgKGxldCBpID0gMTsgaSA8PSBwZGYubnVtUGFnZXM7IGkrKykgeyB0cnkgeyBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpOyByb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyID0+ICh7IC4uLnIsIHBhZ2U6IGkgfSkpKSB9IGNhdGNoIHt9IH0KICBjb25zdCBwYXJzZWQgPSBpbXAucGFyc2VQZGZTZW1hbnRpY1YyKHJvd3MsIGYpCiAgY29uc29sZS5sb2coYFxuIyMjIyMgJHtmLnNsaWNlKDAsIDM0KX1gKQogIGxldCBzaG93biA9IDAKICBmb3IgKGNvbnN0IHNwIG9mIHBhcnNlZC5zaW5nbGVQcm9qZWN0cykgZm9yIChjb25zdCB1IG9mIHNwLnVuaXRzKSBmb3IgKGNvbnN0IHMgb2YgdS5zZWN0aW9ucykgewogICAgaWYgKCEv5o6q5pa9Ly50ZXN0KHMubmFtZSkpIGNvbnRpbnVlCiAgICBpZiAoc2hvd24rKyA+IDYpIGNvbnRpbnVlCiAgICBjb25zb2xlLmxvZyhgIOWNleS9jVske3UubmFtZS5zbGljZSgwLDE4KX1dIOWIhumDqFske3MubmFtZX1dIGNvZGU9JHtzLmNvZGV9IG49JHtzLml0ZW1zLmxlbmd0aH1gKQogICAgZm9yIChjb25zdCBpdCBvZiBzLml0ZW1zLnNsaWNlKDAsIDQpKSBjb25zb2xlLmxvZyhgICAgICR7aXQuY29kZX0gfCAke2l0Lm5hbWV9IHwgJHtpdC51bml0fSB8ICR7aXQucXVhbnRpdHl9IHwgJHtpdC50b3RhbFByaWNlfSB8IGRlc2M9JHsoaXQuZGVzY3JpcHRpb258fCcnKS5zbGljZSgwLDMwKX1gKQogIH0KfQo=
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const subs = ['上饶某单位健身房', '同心景苑公共租赁房项目工程造价鉴定意见书1-19', '弋阳县殡仪馆改扩建工程.PDF', '柴桑区第三中学', '1.滨江片区']
+for (const sub of subs) {
+  const f = readdirSync(DIR).find(x => x.includes(sub))
+  const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+  const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+  const rows = []
+  for (let i = 1; i <= pdf.numPages; i++) { try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {} }
+  const parsed = imp.parsePdfSemanticV2(rows, f)
+  console.log(`\n##### ${f.slice(0, 34)}`)
+  let shown = 0
+  for (const sp of parsed.singleProjects) for (const u of sp.units) for (const s of u.sections) {
+    if (!/措施/.test(s.name)) continue
+    if (shown++ > 6) continue
+    console.log(` 单位[${u.name.slice(0,18)}] 分部[${s.name}] code=${s.code} n=${s.items.length}`)
+    for (const it of s.items.slice(0, 4)) console.log(`    ${it.code} | ${it.name} | ${it.unit} | ${it.quantity} | ${it.totalPrice} | desc=${(it.description||'').slice(0,30)}`)
+  }
+}

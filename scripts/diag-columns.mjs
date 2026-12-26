@@ -1,1 +1,48 @@
-LyoqIOWIl+e7k+aehOiviuaWre+8muihqOWktOihjCBjZWxsIOe7k+aehCArIOWFqOWxgCB4IOWIhuW4g++8jOeUqOS6juiuvuiuoSBMMiDliJfmqKHlnosgKi8KaW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQoKY29uc3QgQ0FTRVMgPSBbCiAgeyBuYW1lOiAn5rGf5rC4JywgcGF0aDogJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+axn+awuOWtpuagoe+8iOaZuuiDveWMluWuieijheW3peeoi++8iSgyKS5QREYnIH0sCiAgeyBuYW1lOiAn6ZOF5bGxJywgcGF0aDogJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+mTheWxseWOv+W3peS4muWbreWMuuaWsOi0qOeUn+S6p+WKm+agh+WHhuWOguaIv+WPiumFjeWll+mhueebrijkuIDmnJ/lt6XnqIspL+mTheWxseWOv+W3peS4muWbreWMuuaWsOi0qOeUn+S6p+WKm+agh+WHhuWOguaIv+WPiumFjeWll+mhueebrijkuIDmnJ/lt6XnqIspLlBERicgfSwKICB7IG5hbWU6ICfkv6Hlt54nLCBwYXRoOiAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/lj4LogIPmlofku7Yv5L+h5bee5Yy65biC5p+T57uH5Y6C5a6/6IiN5Zyw5Z2X5a6J572u5bCP5Yy65bu66K6+6aG555uuKOesrDEw5pyfKS5wZGYnIH0KXQpjb25zdCBIRUFEV09SRFMgPSBbJ+mhueebrue8lueggScsICfpobnnm67lkI3np7AnLCAn6aG555uu54m55b6BJywgJ+iuoemHj+WNleS9jScsICflt6XnqIvph48nLCAn57u85ZCI5Y2V5Lu3JywgJ+e7vOWQiOWQiOS7tycsICfluo/lj7cnLCAn5ZCI5Lu3JywgJ+WNleS7tyddCgphc3luYyBmdW5jdGlvbiBleHRyYWN0Um93cyhwYXRoKSB7CiAgY29uc3QgZGF0YSA9IG5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhwYXRoKSkKICBjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlIH0pLnByb21pc2UKICBjb25zdCBhbGxSb3dzID0gW10KICBmb3IgKGxldCBpID0gMTsgaSA8PSBwZGYubnVtUGFnZXM7IGkrKykgewogICAgY29uc3QgY29udGVudCA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKQogICAgYWxsUm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjb250ZW50Lml0ZW1zKSkKICB9CiAgcmV0dXJuIGFsbFJvd3MKfQoKZm9yIChjb25zdCBjIG9mIENBU0VTKSB7CiAgY29uc29sZS5sb2coJ1xuJyArICc9Jy5yZXBlYXQoNzIpKQogIGNvbnNvbGUubG9nKCfmoLfmnKzvvJonICsgYy5uYW1lKQogIGNvbnN0IGFsbFJvd3MgPSBhd2FpdCBleHRyYWN0Um93cyhjLnBhdGgpCiAgLy8g6KGo5aS05YCZ6YCJ6KGMCiAgbGV0IHNob3duID0gMAogIGNvbnNvbGUubG9nKCctLS0g6KGo5aS05YCZ6YCJ6KGM77yI5ZCr4omlM+S4quihqOWktOivje+8iSAtLS0nKQogIGZvciAobGV0IGkgPSAwOyBpIDwgYWxsUm93cy5sZW5ndGggJiYgc2hvd24gPCA2OyBpKyspIHsKICAgIGNvbnN0IGhpdHMgPSBhbGxSb3dzW2ldLmNlbGxzLmZpbHRlcih4ID0+IEhFQURXT1JEUy5zb21lKHcgPT4gU3RyaW5nKHgucykuaW5jbHVkZXModykpKQogICAgaWYgKGhpdHMubGVuZ3RoIDwgMykgY29udGludWUKICAgIHNob3duKysKICAgIGNvbnNvbGUubG9nKGAgIFvooYwke2l9XSAke2FsbFJvd3NbaV0uY2VsbHMubWFwKHggPT4gYCR7eC54LnRvRml4ZWQoMCl9OiR7eC5zfWApLmpvaW4oJyB8ICcpLnNsaWNlKDAsIDI2MCl9YCkKICB9CiAgLy8geCDliIbluIPvvIjlj5bmlbTliLAgMTBwdCDmobbvvInvvIzlj6rnu5/orqHlh7rnjrDiiaUyMOasoeeahAogIGNvbnN0IGJ1Y2tldHMgPSBuZXcgTWFwKCkKICBmb3IgKGNvbnN0IHJvdyBvZiBhbGxSb3dzKSBmb3IgKGNvbnN0IGNlbGwgb2Ygcm93LmNlbGxzKSB7CiAgICBjb25zdCBrID0gTWF0aC5yb3VuZChjZWxsLnggLyAxMCkgKiAxMAogICAgYnVja2V0cy5zZXQoaywgKGJ1Y2tldHMuZ2V0KGspIHx8IDApICsgMSkKICB9CiAgY29uc3QgdG9wID0gWy4uLmJ1Y2tldHMuZW50cmllcygpXS5maWx0ZXIoKFssIG5dKSA9PiBuID49IDIwKS5zb3J0KChhLCBiKSA9PiBhWzBdIC0gYlswXSkKICBjb25zb2xlLmxvZygnLS0tIOmrmOmikSB4IOahtu+8iOKJpTIw5qyh77yJIC0tLScpCiAgY29uc29sZS5sb2coJyAgJyArIHRvcC5tYXAoKFt4LCBuXSkgPT4gYCR7eH06JHtufWApLmpvaW4oJyAgJykpCn0K
+/** 列结构诊断：表头行 cell 结构 + 全局 x 分布，用于设计 L2 列模型 */
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+
+const CASES = [
+  { name: '江永', path: 'E:/APP/工程管理相机/参考文件/江永学校（智能化安装工程）(2).PDF' },
+  { name: '铅山', path: 'E:/APP/工程管理相机/参考文件/铅山县工业园区新质生产力标准厂房及配套项目(一期工程)/铅山县工业园区新质生产力标准厂房及配套项目(一期工程).PDF' },
+  { name: '信州', path: 'E:/APP/工程管理相机/参考文件/信州区市染织厂宿舍地块安置小区建设项目(第10期).pdf' }
+]
+const HEADWORDS = ['项目编码', '项目名称', '项目特征', '计量单位', '工程量', '综合单价', '综合合价', '序号', '合价', '单价']
+
+async function extractRows(path) {
+  const data = new Uint8Array(readFileSync(path))
+  const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+  const allRows = []
+  for (let i = 1; i <= pdf.numPages; i++) {
+    const content = await (await pdf.getPage(i)).getTextContent()
+    allRows.push(...imp.pdfItemsToRows(content.items))
+  }
+  return allRows
+}
+
+for (const c of CASES) {
+  console.log('\n' + '='.repeat(72))
+  console.log('样本：' + c.name)
+  const allRows = await extractRows(c.path)
+  // 表头候选行
+  let shown = 0
+  console.log('--- 表头候选行（含≥3个表头词） ---')
+  for (let i = 0; i < allRows.length && shown < 6; i++) {
+    const hits = allRows[i].cells.filter(x => HEADWORDS.some(w => String(x.s).includes(w)))
+    if (hits.length < 3) continue
+    shown++
+    console.log(`  [行${i}] ${allRows[i].cells.map(x => `${x.x.toFixed(0)}:${x.s}`).join(' | ').slice(0, 260)}`)
+  }
+  // x 分布（取整到 10pt 桶），只统计出现≥20次的
+  const buckets = new Map()
+  for (const row of allRows) for (const cell of row.cells) {
+    const k = Math.round(cell.x / 10) * 10
+    buckets.set(k, (buckets.get(k) || 0) + 1)
+  }
+  const top = [...buckets.entries()].filter(([, n]) => n >= 20).sort((a, b) => a[0] - b[0])
+  console.log('--- 高频 x 桶（≥20次） ---')
+  console.log('  ' + top.map(([x, n]) => `${x}:${n}`).join('  '))
+}

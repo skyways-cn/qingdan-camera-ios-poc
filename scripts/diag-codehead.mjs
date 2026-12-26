@@ -1,1 +1,37 @@
-Ly8g6K+K5pat77ya5om+5Ye644CMNOS9jeWIhumDqOeggSArIOmHkemineOAjeagh+mimOihjO+8iOmTheWxseagvOW8j++8ie+8jOaMieW3peeoi+WQjeensOWIhuWdl+aJk+WNsAppbXBvcnQgeyByZWFkRmlsZVN5bmMgfSBmcm9tICdub2RlOmZzJwppbXBvcnQgeyBwYXRoVG9GaWxlVVJMIH0gZnJvbSAnbm9kZTp1cmwnCmltcG9ydCAqIGFzIHBkZmpzTGliIGZyb20gJ3BkZmpzLWRpc3QvbGVnYWN5L2J1aWxkL3BkZi5tanMnCmNvbnN0IFJPT1QgPSBwcm9jZXNzLmN3ZCgpCmNvbnN0IGltcCA9IGF3YWl0IGltcG9ydChwYXRoVG9GaWxlVVJMKGAke1JPT1R9L3NyYy91dGlscy9pbXBvcnRlci5qc2ApLmhyZWYpCmNvbnN0IHRibCA9IGF3YWl0IGltcG9ydChwYXRoVG9GaWxlVVJMKGAke1JPT1R9L3NyYy91dGlscy9wZGZUYWJsZS5qc2ApLmhyZWYpCmNvbnN0IHAgPSBwcm9jZXNzLmFyZ3ZbMl0KY29uc3QgZGF0YSA9IG5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhwKSkKY29uc3QgcGRmID0gYXdhaXQgcGRmanNMaWIuZ2V0RG9jdW1lbnQoeyBkYXRhLCB1c2VTeXN0ZW1Gb250czogdHJ1ZSB9KS5wcm9taXNlCmNvbnN0IHJvd3MgPSBbXQpjb25zdCBwYWdlT2YgPSBbXQpmb3IgKGxldCBpID0gMTsgaSA8PSBwZGYubnVtUGFnZXM7IGkrKykgewogIGNvbnN0IGMgPSBhd2FpdCAoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCkKICBjb25zdCBycyA9IGltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKQogIGZvciAoY29uc3QgciBvZiBycykgeyByb3dzLnB1c2gocik7IHBhZ2VPZi5wdXNoKGkpIH0KfQpjb25zdCBtb2RlbCA9IHRibC5idWlsZFRhYmxlTW9kZWwocm93cykKY29uc29sZS5sb2coJ+aAu+ihjCcsIHJvd3MubGVuZ3RoLCAn5pWw5o2u6KGMJywgbW9kZWwuZGF0YVJvd3Muc2l6ZSwgJ2NvZGVYJywgTWF0aC5yb3VuZChtb2RlbC5jb2RlWCksICduYW1lWCcsIE1hdGgucm91bmQobW9kZWwubmFtZVgpLCAndW5pdFgnLCBNYXRoLnJvdW5kKG1vZGVsLnVuaXRYKSwgJ3RvdGFsWCcsIE1hdGgucm91bmQobW9kZWwudG90YWxYKSkKbGV0IHVuaXQgPSAnJwpmb3IgKGxldCBpID0gMDsgaSA8IHJvd3MubGVuZ3RoOyBpKyspIHsKICBjb25zdCBjZWxscyA9IHJvd3NbaV0uY2VsbHMgfHwgW10KICBjb25zdCBmdWxsID0gY2VsbHMubWFwKGMgPT4gYy5zKS5qb2luKCcnKS5yZXBsYWNlKC9ccy9nLCAnJykKICBjb25zdCBudiA9IGltcC5wYXJzZU5hbWVMaW5lKGNlbGxzKQogIGlmIChudiAmJiAv5riF5Y2V5LiO6K6h5Lu36KGofOa4heWNleiuoeS7t+ihqC8udGVzdChmdWxsKSA9PT0gZmFsc2UpIHsgLyogbmFtZSBsaW5lICovIH0KICBpZiAobnYpIHsgdW5pdCA9IG52OyBjb25zb2xlLmxvZyhgXG7jgJDljZXkvY3lt6XnqIvooYzjgJFQJHtwYWdlT2ZbaV19ICR7dW5pdH1gKSB9CiAgaWYgKG1vZGVsLmRhdGFSb3dzLmhhcyhpKSkgY29udGludWUKICBpZiAoY2VsbHMuc29tZShjID0+IHRibC5pc0NvZGVDZWxsKGMucykpKSBjb250aW51ZQogIGlmIChjZWxscy5zb21lKGMgPT4gdGJsLmlzVW5pdENlbGwoYy5zKSkpIGNvbnRpbnVlCiAgY29uc3QgY29kZUNlbGwgPSBjZWxscy5maW5kKGMgPT4gTWF0aC5hYnMoYy54IC0gbW9kZWwuY29kZVgpIDwgNDAgJiYgL15cZHsyLDR9W0EtWmEtel0/XGR7MCwyfSQvLnRlc3QodGJsLmNsZWFuKGMucykpKQogIGNvbnN0IGFtdCA9IGNlbGxzLmZpbmQoYyA9PiBjLnggPiBtb2RlbC51bml0WCAmJiB0YmwuaXNOdW1DZWxsKGMucykgJiYgdGJsLmNsZWFuKGMucykubGVuZ3RoID49IDMpCiAgaWYgKGNvZGVDZWxsICYmIGFtdCkgewogICAgY29uc3Qgbm0gPSBjZWxscy5maWx0ZXIoYyA9PiB0YmwuY2xlYW4oYy5zKSAmJiAvW1x1NGUwMC1cdTlmYTVBLVphLXpdLy50ZXN0KGMucykgJiYgTWF0aC5hYnMoYy54IC0gbW9kZWwubmFtZVgpIDwgNDApLm1hcChjID0+IHRibC5jbGVhbihjLnMpKS5qb2luKCcnKQogICAgaWYgKC/mnKzpobV85ZCI6K6hfOWwj+iuoXzms6jvvJp86YeR6aKdfOaaguS8sC8udGVzdChubSkpIGNvbnRpbnVlCiAgICBjb25zb2xlLmxvZyhgUCR7cGFnZU9mW2ldfSAgJHt0YmwuY2xlYW4oY29kZUNlbGwucykucGFkRW5kKDgpfSAke3RibC5jbGVhbihhbXQucykucGFkU3RhcnQoMTQpfSAgJHtubX1gKQogIH0KfQo=
+// 诊断：找出「4位分部码 + 金额」标题行（铅山格式），按工程名称分块打印
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const p = process.argv[2]
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+const pageOf = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  const c = await (await pdf.getPage(i)).getTextContent()
+  const rs = imp.pdfItemsToRows(c.items)
+  for (const r of rs) { rows.push(r); pageOf.push(i) }
+}
+const model = tbl.buildTableModel(rows)
+console.log('总行', rows.length, '数据行', model.dataRows.size, 'codeX', Math.round(model.codeX), 'nameX', Math.round(model.nameX), 'unitX', Math.round(model.unitX), 'totalX', Math.round(model.totalX))
+let unit = ''
+for (let i = 0; i < rows.length; i++) {
+  const cells = rows[i].cells || []
+  const full = cells.map(c => c.s).join('').replace(/\s/g, '')
+  const nv = imp.parseNameLine(cells)
+  if (nv && /清单与计价表|清单计价表/.test(full) === false) { /* name line */ }
+  if (nv) { unit = nv; console.log(`\n【单位工程行】P${pageOf[i]} ${unit}`) }
+  if (model.dataRows.has(i)) continue
+  if (cells.some(c => tbl.isCodeCell(c.s))) continue
+  if (cells.some(c => tbl.isUnitCell(c.s))) continue
+  const codeCell = cells.find(c => Math.abs(c.x - model.codeX) < 40 && /^\d{2,4}[A-Za-z]?\d{0,2}$/.test(tbl.clean(c.s)))
+  const amt = cells.find(c => c.x > model.unitX && tbl.isNumCell(c.s) && tbl.clean(c.s).length >= 3)
+  if (codeCell && amt) {
+    const nm = cells.filter(c => tbl.clean(c.s) && /[\u4e00-\u9fa5A-Za-z]/.test(c.s) && Math.abs(c.x - model.nameX) < 40).map(c => tbl.clean(c.s)).join('')
+    if (/本页|合计|小计|注：|金额|暂估/.test(nm)) continue
+    console.log(`P${pageOf[i]}  ${tbl.clean(codeCell.s).padEnd(8)} ${tbl.clean(amt.s).padStart(14)}  ${nm}`)
+  }
+}

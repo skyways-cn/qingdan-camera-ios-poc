@@ -1,1 +1,17 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgRElSID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpjb25zdCBmID0gcmVhZGRpclN5bmMoRElSKS5maW5kKHggPT4geC5pbmNsdWRlcygn6L+U5Lmh5Yib5Lia5ZutJykpCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7RElSfS8ke2Z9YCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUsIHZlcmJvc2l0eTogMCB9KS5wcm9taXNlCmNvbnN0IHJvd3MgPSBbXQpmb3IgKGxldCBpID0gMTsgaSA8PSBwZGYubnVtUGFnZXM7IGkrKykgeyB0cnkgeyBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpOyByb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyID0+ICh7IC4uLnIsIHBhZ2U6IGkgfSkpKSB9IGNhdGNoIHt9IH0KY29uc3QgaGl0cyA9IFtdCmZvciAobGV0IGkgPSAwOyBpIDwgcm93cy5sZW5ndGg7IGkrKykgeyBpZiAoLzAzMTMwMTAxNzAwMS8udGVzdChyb3dzW2ldLmNlbGxzLm1hcChjID0+IGMucykuam9pbignJykpICYmIHJvd3NbaV0uY2VsbHMuc29tZShjID0+IC9eMFxkezIsfS8udGVzdChjLnMpICYmIGMucy5sZW5ndGggPj0gMTIpKSBoaXRzLnB1c2goW2ksIHJvd3NbaV0ucGFnZV0pIH0KY29uc29sZS5sb2coJ+WRveS4reihjCcsIGhpdHMubWFwKGggPT4gaC5qb2luKCc6JykpLmpvaW4oJyAnKSkKLy8g5omT5Y2w56ys5LiA5Liq5ZG95Lit5YmNIDgg6KGMCmNvbnN0IGkwID0gaGl0cy5sZW5ndGggPyBoaXRzWzBdWzBdIDogLTEKaWYgKGkwID49IDApIGZvciAobGV0IGsgPSBpMCAtIDg7IGsgPD0gaTAgKyAyOyBrKyspIGNvbnNvbGUubG9nKGAgICR7a30gcCR7cm93c1trXS5wYWdlfTogJHtyb3dzW2tdLmNlbGxzLm1hcCh6PT5gJHt6LngudG9GaXhlZCgxKX06JHt6LnN9YCkuam9pbignIHwgJyl9YCkK
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const f = readdirSync(DIR).find(x => x.includes('返乡创业园'))
+const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) { try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {} }
+const hits = []
+for (let i = 0; i < rows.length; i++) { if (/031301017001/.test(rows[i].cells.map(c => c.s).join('')) && rows[i].cells.some(c => /^0\d{2,}/.test(c.s) && c.s.length >= 12)) hits.push([i, rows[i].page]) }
+console.log('命中行', hits.map(h => h.join(':')).join(' '))
+// 打印第一个命中前 8 行
+const i0 = hits.length ? hits[0][0] : -1
+if (i0 >= 0) for (let k = i0 - 8; k <= i0 + 2; k++) console.log(`  ${k} p${rows[k].page}: ${rows[k].cells.map(z=>`${z.x.toFixed(1)}:${z.s}`).join(' | ')}`)

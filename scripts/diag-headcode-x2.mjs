@@ -1,1 +1,27 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgcHQgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBESVIgPSAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/mibnph4/mtYvor5XnlKhQREYnCmZvciAoY29uc3Qgc3ViIG9mIFsn6ZOF5bGxJywgJ+axn+awuCcsICfkv6Hlt54nLCAn55S15qKvJywgJ+W8i+mYsycsICfmn7TmoZEnLCAn5Lmd5rGfJ10pIHsKICBjb25zdCBmID0gcmVhZGRpclN5bmMoRElSKS5maW5kKHggPT4geC5pbmNsdWRlcyhzdWIpKQogIGlmICghZikgY29udGludWUKICBjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKGAke0RJUn0vJHtmfWApKQogIGNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUsIHZlcmJvc2l0eTogMCB9KS5wcm9taXNlCiAgY29uc3Qgcm93cyA9IFtdCiAgZm9yIChsZXQgaSA9IDE7IGkgPD0gcGRmLm51bVBhZ2VzOyBpKyspIHsgdHJ5IHsgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKTsgcm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKS5tYXAociA9PiAoeyAuLi5yLCBwYWdlOiBpIH0pKSkgfSBjYXRjaCB7fSB9CiAgY29uc3QgbW9kZWwgPSBwdC5idWlsZFRhYmxlTW9kZWwocm93cykKICBpZiAoIW1vZGVsKSB7IGNvbnNvbGUubG9nKHN1YiwgJ05PIE1PREVMJyk7IGNvbnRpbnVlIH0KICBjb25zdCBzYW1wbGVzID0gW10KICBmb3IgKGxldCBpID0gMDsgaSA8IHJvd3MubGVuZ3RoOyBpKyspIHsKICAgIGlmIChtb2RlbC5kYXRhUm93cy5oYXMoaSkpIGNvbnRpbnVlCiAgICBmb3IgKGNvbnN0IGMgb2Ygcm93c1tpXS5jZWxscyB8fCBbXSkgewogICAgICBjb25zdCBzID0gU3RyaW5nKGMucykudHJpbSgpCiAgICAgIGlmICgvXlxkezIsNH0kLy50ZXN0KHMpICYmIE1hdGguYWJzKGMueCAtIG1vZGVsLmNvZGVYKSA8PSAyMikgc2FtcGxlcy5wdXNoKGB4LWNvZGVYPSR7KGMueC1tb2RlbC5jb2RlWCkudG9GaXhlZCgxKX0gWyR7cm93c1tpXS5jZWxscy5tYXAoej0+ei5zKS5qb2luKCd8Jyl9XWApCiAgICB9CiAgfQogIGNvbnNvbGUubG9nKGBcbiR7c3VifSBjb2RlWD0ke21vZGVsLmNvZGVYfSDlkb3kuK0ke3NhbXBsZXMubGVuZ3RofWApCiAgZm9yIChjb25zdCBzIG9mIHNhbXBsZXMuc2xpY2UoMCwgNikpIGNvbnNvbGUubG9nKCcgICcsIHMpCn0K
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pt = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+for (const sub of ['铅山', '江永', '信州', '电梯', '弋阳', '柴桑', '九江']) {
+  const f = readdirSync(DIR).find(x => x.includes(sub))
+  if (!f) continue
+  const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+  const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+  const rows = []
+  for (let i = 1; i <= pdf.numPages; i++) { try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {} }
+  const model = pt.buildTableModel(rows)
+  if (!model) { console.log(sub, 'NO MODEL'); continue }
+  const samples = []
+  for (let i = 0; i < rows.length; i++) {
+    if (model.dataRows.has(i)) continue
+    for (const c of rows[i].cells || []) {
+      const s = String(c.s).trim()
+      if (/^\d{2,4}$/.test(s) && Math.abs(c.x - model.codeX) <= 22) samples.push(`x-codeX=${(c.x-model.codeX).toFixed(1)} [${rows[i].cells.map(z=>z.s).join('|')}]`)
+    }
+  }
+  console.log(`\n${sub} codeX=${model.codeX} 命中${samples.length}`)
+  for (const s of samples.slice(0, 6)) console.log('  ', s)
+}

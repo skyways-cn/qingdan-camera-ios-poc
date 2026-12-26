@@ -1,1 +1,28 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwdCA9IGF3YWl0IGltcG9ydChwYXRoVG9GaWxlVVJMKGAke1JPT1R9L3NyYy91dGlscy9wZGZUYWJsZS5qc2ApLmhyZWYpCmNvbnN0IHBkZlBhdGggPSAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/mibnph4/mtYvor5XnlKhQREYv6L+U5Lmh5Yib5Lia5ZutLeaWsOiDvea6kOaguOW/g+mbtumDqOS7tuS6p+S4muWbrUHljLrlu7rorr7pobnnm64t57uT566X77yI5oyJ6LSi5a6h5Lu36LCD5pW05rGH5oC7MjAyNC43LjIw77yJLeaJk+WNsOeJiC5wZGYnCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocGRmUGF0aCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUgfSkucHJvbWlzZQpjb25zdCByb3dzID0gW10KZm9yIChsZXQgaSA9IDE7IGkgPD0gcGRmLm51bVBhZ2VzOyBpKyspIHsKICBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpCiAgY29uc3QgcnMgPSBpbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykKICBmb3IgKGNvbnN0IHIgb2YgcnMpIHJvd3MucHVzaCh7IC4uLnIsIHBhZ2U6IGkgfSkKfQpjb25zdCBtb2RlbCA9IHB0LmJ1aWxkVGFibGVNb2RlbChyb3dzKQpjb25zb2xlLmxvZygnTU9ERUwnLCBKU09OLnN0cmluZ2lmeSh7IC4uLm1vZGVsLCBkYXRhUm93czogbW9kZWwuZGF0YVJvd3Muc2l6ZSB9KSkKLy8gUDE5IOebuOWFs+ihjO+8muS7jiB5PTM0MCDliLAgeT0yNTAg55qE6K+G5Yir5Yik5a6aCmNvbnNvbGUubG9nKCdcbj09PSBQMTkg5o6q5pa96aG555uu5Yy65Z+f6YCQ6KGM5Yik5a6aID09PScpCmZvciAobGV0IGkgPSAwOyBpIDwgcm93cy5sZW5ndGg7IGkrKykgewogIGNvbnN0IHIgPSByb3dzW2ldCiAgaWYgKHIucGFnZSAhPT0gMTkpIGNvbnRpbnVlCiAgY29uc3QgdHh0ID0gci5jZWxscy5tYXAoYyA9PiBjLnMpLmpvaW4oJyB8ICcpCiAgY29uc3QgaXNEYXRhID0gbW9kZWwuZGF0YVJvd3MuaGFzKGkpCiAgbGV0IHBhcnNlZCA9ICcnCiAgaWYgKGlzRGF0YSkgeyBjb25zdCBpdCA9IHB0LnBhcnNlUm93Q2VsbHMocm93cywgaSwgbW9kZWwpOyBwYXJzZWQgPSBpdCA/IGBjb2RlPSR7aXQuY29kZX0gbmFtZT0ke2l0Lm5hbWV9YCA6ICdudWxsJyB9CiAgY29uc29sZS5sb2coYGk9JHtpfSB5PSR7ci55LnRvRml4ZWQoMSl9ICR7aXNEYXRhPydbREFUQV0nOidbICAgIF0nfSAke3BhcnNlZD8nID0+ICcrcGFyc2VkOicnfSAgOjogJHt0eHR9YCkKfQo=
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pt = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const pdfPath = 'E:/APP/工程管理相机/批量测试用PDF/返乡创业园-新能源核心零部件产业园A区建设项目-结算（按财审价调整汇总2024.7.20）-打印版.pdf'
+const data = new Uint8Array(readFileSync(pdfPath))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  const c = await (await pdf.getPage(i)).getTextContent()
+  const rs = imp.pdfItemsToRows(c.items)
+  for (const r of rs) rows.push({ ...r, page: i })
+}
+const model = pt.buildTableModel(rows)
+console.log('MODEL', JSON.stringify({ ...model, dataRows: model.dataRows.size }))
+// P19 相关行：从 y=340 到 y=250 的识别判定
+console.log('\n=== P19 措施项目区域逐行判定 ===')
+for (let i = 0; i < rows.length; i++) {
+  const r = rows[i]
+  if (r.page !== 19) continue
+  const txt = r.cells.map(c => c.s).join(' | ')
+  const isData = model.dataRows.has(i)
+  let parsed = ''
+  if (isData) { const it = pt.parseRowCells(rows, i, model); parsed = it ? `code=${it.code} name=${it.name}` : 'null' }
+  console.log(`i=${i} y=${r.y.toFixed(1)} ${isData?'[DATA]':'[    ]'} ${parsed?' => '+parsed:''}  :: ${txt}`)
+}

@@ -1,1 +1,13 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFkZGlyU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgZGlyPSdFOi9BUFAv5bel56iL566h55CG55u45py6L+aJuemHj+a1i+ivleeUqFBERicKZm9yKGNvbnN0IGYgb2YgcmVhZGRpclN5bmMoZGlyKS5maWx0ZXIoeD0+L+a7qOaxny8udGVzdCh4KSkuc29ydCgpKXsKICBjb25zdCBkYXRhPW5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhgJHtkaXJ9LyR7Zn1gKSkKICBjb25zdCBwZGY9YXdhaXQgcGRmanNMaWIuZ2V0RG9jdW1lbnQoe2RhdGEsdXNlU3lzdGVtRm9udHM6dHJ1ZSx2ZXJib3NpdHk6MH0pLnByb21pc2UKICBjb25zdCByb3dzPVtdCiAgZm9yKGxldCBpPTE7aTw9TWF0aC5taW4ocGRmLm51bVBhZ2VzLDYpO2krKyl7dHJ5e2NvbnN0IGM9YXdhaXQoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCk7cm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKS5tYXAocj0+KHsuLi5yLHBhZ2U6aX0pKSl9Y2F0Y2h7fX0KICBjb25zb2xlLmxvZyhmLnNsaWNlKDAsNiksJ3wg6aG555uu5ZCNOicsaW1wLmV4dHJhY3RQcm9qZWN0TmFtZShyb3dzKSkKfQo=
+import { readFileSync, readdirSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const dir='E:/APP/工程管理相机/批量测试用PDF'
+for(const f of readdirSync(dir).filter(x=>/滨江/.test(x)).sort()){
+  const data=new Uint8Array(readFileSync(`${dir}/${f}`))
+  const pdf=await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+  const rows=[]
+  for(let i=1;i<=Math.min(pdf.numPages,6);i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+  console.log(f.slice(0,6),'| 项目名:',imp.extractProjectName(rows))
+}

@@ -1,1 +1,340 @@
-aW1wb3J0IHsgQ2FwYWNpdG9yIH0gZnJvbSAnQGNhcGFjaXRvci9jb3JlJw0KaW1wb3J0IHsgRmlsZXN5c3RlbSwgRGlyZWN0b3J5IH0gZnJvbSAnQGNhcGFjaXRvci9maWxlc3lzdGVtJw0KaW1wb3J0IHsgZ2V0U2V0dGluZywgc2V0U2V0dGluZyB9IGZyb20gJy4vZGInDQoNCi8qKiDljp/nlJ/moaXvvIhNYWluQWN0aXZpdHkuYWRkSmF2YXNjcmlwdEludGVyZmFjZSDms6jlhaXvvInvvJp3aW5kb3cuR2NOYXRpdmUgKi8NCmZ1bmN0aW9uIGhhc0JyaWRnZSgpIHsNCiAgcmV0dXJuIHR5cGVvZiB3aW5kb3cgIT09ICd1bmRlZmluZWQnICYmICEhd2luZG93LkdjTmF0aXZlDQp9DQoNCi8qKiDliKTmlq3mmK/lkKblnKjljp/nlJ/njq/looMgKi8NCmV4cG9ydCBjb25zdCBpc05hdGl2ZSA9IENhcGFjaXRvci5pc05hdGl2ZVBsYXRmb3JtKCkgfHwgaGFzQnJpZGdlKCkNCg0KLy8gLS0tLSDljp/nlJ/osIPnlKggUHJvbWlzZSDlsIHoo4UgLS0tLQ0KY29uc3QgcGVuZGluZyA9IG5ldyBNYXAoKQ0KbGV0IHNlcSA9IDANCg0KaWYgKHR5cGVvZiB3aW5kb3cgIT09ICd1bmRlZmluZWQnKSB7DQogIHdpbmRvdy5fX2djTmF0aXZlUmVzdWx0ID0gKGlkLCBwYXlsb2FkKSA9PiB7DQogICAgY29uc3QgcCA9IHBlbmRpbmcuZ2V0KGlkKQ0KICAgIGlmICghcCkgcmV0dXJuDQogICAgcGVuZGluZy5kZWxldGUoaWQpDQogICAgbGV0IGRhdGEgPSBwYXlsb2FkDQogICAgaWYgKHR5cGVvZiBwYXlsb2FkID09PSAnc3RyaW5nJykgew0KICAgICAgdHJ5IHsgZGF0YSA9IEpTT04ucGFyc2UocGF5bG9hZCkgfSBjYXRjaCAoZSkgeyBkYXRhID0ge30gfQ0KICAgIH0NCiAgICBkYXRhID0gZGF0YSB8fCB7fQ0KICAgIGlmIChkYXRhLm9rKSB7DQogICAgICBwLnJlc29sdmUoZGF0YSkNCiAgICB9IGVsc2Ugew0KICAgICAgY29uc3QgZXJyID0gbmV3IEVycm9yKGRhdGEubWVzc2FnZSB8fCAn5pON5L2c5aSx6LSlJykNCiAgICAgIGVyci5jb2RlID0gZGF0YS5jb2RlIHx8ICdOQVRJVkVfRVJST1InDQogICAgICBwLnJlamVjdChlcnIpDQogICAgfQ0KICB9DQp9DQoNCmZ1bmN0aW9uIGNhbGxOYXRpdmUobWV0aG9kLCBhcmdzID0gW10sIHRpbWVvdXRNcyA9IDApIHsNCiAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3QpID0+IHsNCiAgICBpZiAoIWhhc0JyaWRnZSgpIHx8IHR5cGVvZiB3aW5kb3cuR2NOYXRpdmVbbWV0aG9kXSAhPT0gJ2Z1bmN0aW9uJykgew0KICAgICAgY29uc3QgZXJyID0gbmV3IEVycm9yKCfljp/nlJ/nm7jmnLrnu4Tku7bmnKrliqDovb3vvIh3aW5kb3cuR2NOYXRpdmUg5LiN5a2Y5Zyo77yJJykNCiAgICAgIGVyci5jb2RlID0gJ0JSSURHRV9NSVNTSU5HJw0KICAgICAgcmVqZWN0KGVycikNCiAgICAgIHJldHVybg0KICAgIH0NCiAgICBjb25zdCBpZCA9ICdyJyArIERhdGUubm93KCkudG9TdHJpbmcoMzYpICsgJ18nICsgKCsrc2VxKQ0KICAgIGxldCB0aW1lciA9IG51bGwNCiAgICBjb25zdCBlbnRyeSA9IHsNCiAgICAgIHJlc29sdmU6IChkYXRhKSA9PiB7IGlmICh0aW1lcikgY2xlYXJUaW1lb3V0KHRpbWVyKTsgcmVzb2x2ZShkYXRhKSB9LA0KICAgICAgcmVqZWN0OiAoZXJyKSA9PiB7IGlmICh0aW1lcikgY2xlYXJUaW1lb3V0KHRpbWVyKTsgcmVqZWN0KGVycikgfQ0KICAgIH0NCiAgICBwZW5kaW5nLnNldChpZCwgZW50cnkpDQogICAgaWYgKHRpbWVvdXRNcyA+IDApIHsNCiAgICAgIHRpbWVyID0gc2V0VGltZW91dCgoKSA9PiB7DQogICAgICAgIGlmICghcGVuZGluZy5oYXMoaWQpKSByZXR1cm4NCiAgICAgICAgcGVuZGluZy5kZWxldGUoaWQpDQogICAgICAgIGNvbnN0IGVyciA9IG5ldyBFcnJvcign5Y6f55Sf55u45py65ZON5bqU6LaF5pe277yM6K+36YeN6K+VJykNCiAgICAgICAgZXJyLmNvZGUgPSAnVElNRU9VVCcNCiAgICAgICAgcmVqZWN0KGVycikNCiAgICAgIH0sIHRpbWVvdXRNcykNCiAgICB9DQogICAgdHJ5IHsNCiAgICAgIHdpbmRvdy5HY05hdGl2ZVttZXRob2RdKGlkLCAuLi5hcmdzKQ0KICAgIH0gY2F0Y2ggKGUpIHsNCiAgICAgIHBlbmRpbmcuZGVsZXRlKGlkKQ0KICAgICAgaWYgKHRpbWVyKSBjbGVhclRpbWVvdXQodGltZXIpDQogICAgICByZWplY3QoZSkNCiAgICB9DQogIH0pDQp9DQoNCi8qKg0KICog6aaW5qyh5ZCv5Yqo5p2D6ZmQ55Sz6K+377ya5oyJ57O757uf54mI5pys55Sz6K+355u45py6ICsg5aqS5L2T5p2D6ZmQ44CCDQogKiAgLSBBbmRyb2lkIDEzK++8mkNBTUVSQSArIFJFQURfTUVESUFfSU1BR0VTICsgUkVBRF9NRURJQV9WSURFTw0KICogIC0gQW5kcm9pZCA2fjEy77yaQ0FNRVJBICsgUkVBRF9FWFRFUk5BTF9TVE9SQUdFDQogKiDov5Tlm54geyBjYW1lcmEsIHBob3RvcywgYWxsR3JhbnRlZCB9DQogKi8NCmV4cG9ydCBhc3luYyBmdW5jdGlvbiByZXF1ZXN0TWVkaWFQZXJtaXNzaW9ucygpIHsNCiAgaWYgKCFpc05hdGl2ZSkgcmV0dXJuIHsgY2FtZXJhOiAnZ3JhbnRlZCcsIHBob3RvczogJ2dyYW50ZWQnLCBsb2NhdGlvbjogJ2dyYW50ZWQnLCBhbGxHcmFudGVkOiB0cnVlIH0NCiAgdHJ5IHsNCiAgICBsZXQgY2FtZXJhR3JhbnRlZCA9IGZhbHNlDQogICAgbGV0IHBob3Rvc0dyYW50ZWQgPSBmYWxzZQ0KICAgIGxldCBsb2NhdGlvbkdyYW50ZWQgPSBmYWxzZQ0KICAgIGlmIChoYXNCcmlkZ2UoKSAmJiB0eXBlb2Ygd2luZG93LkdjTmF0aXZlLnJlcXVlc3RNZWRpYVBlcm1pc3Npb25zID09PSAnZnVuY3Rpb24nKSB7DQogICAgICBjb25zdCByZXMgPSBhd2FpdCBjYWxsTmF0aXZlKCdyZXF1ZXN0TWVkaWFQZXJtaXNzaW9ucycsIFtdLCAxMjAwMDApDQogICAgICBjYW1lcmFHcmFudGVkID0gISEocmVzICYmIHJlcy5jYW1lcmFHcmFudGVkKQ0KICAgICAgcGhvdG9zR3JhbnRlZCA9ICEhKHJlcyAmJiByZXMubWVkaWFHcmFudGVkKQ0KICAgICAgbG9jYXRpb25HcmFudGVkID0gISEocmVzICYmIHJlcy5sb2NhdGlvbkdyYW50ZWQpDQogICAgfSBlbHNlIGlmIChoYXNCcmlkZ2UoKSkgew0KICAgICAgaWYgKFN0cmluZyh3aW5kb3cuR2NOYXRpdmUuY2hlY2tDYW1lcmFQZXJtaXNzaW9uKCkpID09PSAnZ3JhbnRlZCcpIHsNCiAgICAgICAgY2FtZXJhR3JhbnRlZCA9IHRydWUNCiAgICAgIH0gZWxzZSB7DQogICAgICAgIGNvbnN0IHJlcyA9IGF3YWl0IGNhbGxOYXRpdmUoJ3JlcXVlc3RDYW1lcmFQZXJtaXNzaW9uJywgW10sIDEyMDAwMCkNCiAgICAgICAgY2FtZXJhR3JhbnRlZCA9ICEhKHJlcyAmJiByZXMuZ3JhbnRlZCkNCiAgICAgIH0NCiAgICAgIHBob3Rvc0dyYW50ZWQgPSBjYW1lcmFHcmFudGVkDQogICAgfQ0KICAgIGF3YWl0IHNldFNldHRpbmcoJ21lZGlhUGVybWlzc2lvbkFza2VkJywgdHJ1ZSkNCiAgICBhd2FpdCBzZXRTZXR0aW5nKCdtZWRpYVBlcm1pc3Npb25HcmFudGVkJywgY2FtZXJhR3JhbnRlZCkNCiAgICBhd2FpdCBzZXRTZXR0aW5nKCdsb2NhdGlvblBlcm1pc3Npb25HcmFudGVkJywgbG9jYXRpb25HcmFudGVkKQ0KICAgIHJldHVybiB7DQogICAgICBjYW1lcmE6IGNhbWVyYUdyYW50ZWQgPyAnZ3JhbnRlZCcgOiAnZGVuaWVkJywNCiAgICAgIHBob3RvczogcGhvdG9zR3JhbnRlZCA/ICdncmFudGVkJyA6ICdkZW5pZWQnLA0KICAgICAgbG9jYXRpb246IGxvY2F0aW9uR3JhbnRlZCA/ICdncmFudGVkJyA6ICdkZW5pZWQnLA0KICAgICAgYWxsR3JhbnRlZDogY2FtZXJhR3JhbnRlZA0KICAgIH0NCiAgfSBjYXRjaCAoZSkgew0KICAgIGF3YWl0IHNldFNldHRpbmcoJ21lZGlhUGVybWlzc2lvbkFza2VkJywgdHJ1ZSkNCiAgICByZXR1cm4geyBjYW1lcmE6ICd1bmtub3duJywgcGhvdG9zOiAndW5rbm93bicsIGxvY2F0aW9uOiAndW5rbm93bicsIGFsbEdyYW50ZWQ6IGZhbHNlIH0NCiAgfQ0KfQ0KDQovKiog5ouN54Wn5YmN5qOA5p+l55u45py65p2D6ZmQ77yb6L+U5ZueIHRydWU95bey5o6I5p2DICovDQpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZW5zdXJlQ2FtZXJhUGVybWlzc2lvbigpIHsNCiAgaWYgKCFpc05hdGl2ZSkgcmV0dXJuIHRydWUNCiAgdHJ5IHsNCiAgICBpZiAoaGFzQnJpZGdlKCkpIHsNCiAgICAgIGlmIChTdHJpbmcod2luZG93LkdjTmF0aXZlLmNoZWNrQ2FtZXJhUGVybWlzc2lvbigpKSA9PT0gJ2dyYW50ZWQnKSByZXR1cm4gdHJ1ZQ0KICAgICAgY29uc3QgcmVzID0gYXdhaXQgY2FsbE5hdGl2ZSgncmVxdWVzdENhbWVyYVBlcm1pc3Npb24nLCBbXSwgMTIwMDAwKQ0KICAgICAgcmV0dXJuICEhKHJlcyAmJiByZXMuZ3JhbnRlZCkNCiAgICB9DQogICAgcmV0dXJuIHRydWUNCiAgfSBjYXRjaCAoZSkgew0KICAgIHJldHVybiB0cnVlDQogIH0NCn0NCg0KLyoqIOaYr+WQpuW3sue7j+ivt+axgui/h+adg+mZkO+8iOeUqOS6jummluasoeW8leWvvO+8iSAqLw0KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGhhc0Fza2VkUGVybWlzc2lvbigpIHsNCiAgaWYgKCFpc05hdGl2ZSkgcmV0dXJuIHRydWUNCiAgcmV0dXJuIGF3YWl0IGdldFNldHRpbmcoJ21lZGlhUGVybWlzc2lvbkFza2VkJywgZmFsc2UpDQp9DQoNCi8qKiDmiZPlvIDns7vnu5/orr7nva7kuK3mnKzlupTnlKjnmoTmnYPpmZDpobXpnaIgKi8NCmV4cG9ydCBmdW5jdGlvbiBvcGVuQXBwU2V0dGluZ3MoKSB7DQogIHRyeSB7DQogICAgaWYgKGhhc0JyaWRnZSgpKSB3aW5kb3cuR2NOYXRpdmUub3BlbkFwcFNldHRpbmdzKCkNCiAgfSBjYXRjaCAoZSkgeyAvKiBpZ25vcmUgKi8gfQ0KfQ0KDQovKiog5Y2V54us55Sz6K+35a6a5L2N5p2D6ZmQ77yI5Y6f55Sf77yJ77yM6L+U5Zue5piv5ZCm5o6I5p2DICovDQpleHBvcnQgYXN5bmMgZnVuY3Rpb24gcmVxdWVzdExvY2F0aW9uUGVybWlzc2lvbigpIHsNCiAgaWYgKCFpc05hdGl2ZSB8fCAhaGFzQnJpZGdlKCkpIHJldHVybiB0cnVlDQogIHRyeSB7DQogICAgaWYgKHR5cGVvZiB3aW5kb3cuR2NOYXRpdmUucmVxdWVzdExvY2F0aW9uUGVybWlzc2lvbiAhPT0gJ2Z1bmN0aW9uJykgcmV0dXJuIGZhbHNlDQogICAgY29uc3QgcmVzID0gYXdhaXQgY2FsbE5hdGl2ZSgncmVxdWVzdExvY2F0aW9uUGVybWlzc2lvbicsIFtdLCAxMjAwMDApDQogICAgcmV0dXJuICEhKHJlcyAmJiByZXMuZ3JhbnRlZCkNCiAgfSBjYXRjaCAoZSkgew0KICAgIHJldHVybiBmYWxzZQ0KICB9DQp9DQoNCi8qKg0KICog6I635Y+W5b2T5YmN5ouN5pGE5L2N572u77yaDQogKiDljp/nlJ/otbAgR2NOYXRpdmUuZ2V0TG9jYXRpb27vvIhMb2NhdGlvbk1hbmFnZXIgKyBHZW9jb2RlciDpgIblnLDnkIbnvJbnoIHvvInvvIwNCiAqIOa1j+iniOWZqOiwg+ivleeOr+Wig+mAgOWbniBuYXZpZ2F0b3IuZ2VvbG9jYXRpb27jgIINCiAqIOi/lOWbniB7IGxhdGl0dWRlLCBsb25naXR1ZGUsIGFjY3VyYWN5LCBhZGRyZXNzIH0NCiAqLw0KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGdldEN1cnJlbnRMb2NhdGlvbih0aW1lb3V0TXMgPSAxMjAwMCkgew0KICBpZiAoaGFzQnJpZGdlKCkgJiYgdHlwZW9mIHdpbmRvdy5HY05hdGl2ZS5nZXRMb2NhdGlvbiA9PT0gJ2Z1bmN0aW9uJykgew0KICAgIGNvbnN0IHJlcyA9IGF3YWl0IGNhbGxOYXRpdmUoJ2dldExvY2F0aW9uJywgW10sIHRpbWVvdXRNcyArIDgwMDApDQogICAgaWYgKHJlcyAmJiByZXMubGF0aXR1ZGUgIT0gbnVsbCAmJiByZXMubG9uZ2l0dWRlICE9IG51bGwpIHsNCiAgICAgIHJldHVybiB7DQogICAgICAgIGxhdGl0dWRlOiBOdW1iZXIocmVzLmxhdGl0dWRlKSwNCiAgICAgICAgbG9uZ2l0dWRlOiBOdW1iZXIocmVzLmxvbmdpdHVkZSksDQogICAgICAgIGFjY3VyYWN5OiBOdW1iZXIocmVzLmFjY3VyYWN5KSB8fCAwLA0KICAgICAgICBhZGRyZXNzOiByZXMuYWRkcmVzcyB8fCAnJw0KICAgICAgfQ0KICAgIH0NCiAgICBjb25zdCBlcnIgPSBuZXcgRXJyb3IoKHJlcyAmJiByZXMubWVzc2FnZSkgfHwgJ+acquiOt+WPluWIsOS9jee9ruS/oeaBrycpDQogICAgZXJyLmNvZGUgPSAnTE9DQVRJT05fRVJST1InDQogICAgdGhyb3cgZXJyDQogIH0NCiAgaWYgKHR5cGVvZiBuYXZpZ2F0b3IgIT09ICd1bmRlZmluZWQnICYmIG5hdmlnYXRvci5nZW9sb2NhdGlvbikgew0KICAgIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7DQogICAgICBuYXZpZ2F0b3IuZ2VvbG9jYXRpb24uZ2V0Q3VycmVudFBvc2l0aW9uKA0KICAgICAgICBwb3MgPT4gcmVzb2x2ZSh7DQogICAgICAgICAgbGF0aXR1ZGU6IHBvcy5jb29yZHMubGF0aXR1ZGUsDQogICAgICAgICAgbG9uZ2l0dWRlOiBwb3MuY29vcmRzLmxvbmdpdHVkZSwNCiAgICAgICAgICBhY2N1cmFjeTogcG9zLmNvb3Jkcy5hY2N1cmFjeSB8fCAwLA0KICAgICAgICAgIGFkZHJlc3M6ICcnDQogICAgICAgIH0pLA0KICAgICAgICBlID0+IHsNCiAgICAgICAgICBjb25zdCBlcnIgPSBuZXcgRXJyb3IoKGUgJiYgZS5tZXNzYWdlKSB8fCAn5a6a5L2N5aSx6LSlJykNCiAgICAgICAgICBlcnIuY29kZSA9ICdMT0NBVElPTl9FUlJPUicNCiAgICAgICAgICByZWplY3QoZXJyKQ0KICAgICAgICB9LA0KICAgICAgICB7IGVuYWJsZUhpZ2hBY2N1cmFjeTogdHJ1ZSwgdGltZW91dDogdGltZW91dE1zLCBtYXhpbXVtQWdlOiA2MDAwMCB9DQogICAgICApDQogICAgfSkNCiAgfQ0KICBjb25zdCBlcnIgPSBuZXcgRXJyb3IoJ+W9k+WJjeeOr+Wig+S4jeaUr+aMgeWumuS9jScpDQogIGVyci5jb2RlID0gJ0xPQ0FUSU9OX1VOU1VQUE9SVEVEJw0KICB0aHJvdyBlcnINCn0NCg0KLyoqIOaKiuS9jee9ruWvueixoeagvOW8j+WMluaIkOawtOWNsOaWh+Wtl++8muWcsOWdgO+8iOe7j+W6piwg57qs5bqm77yJICovDQpleHBvcnQgZnVuY3Rpb24gZm9ybWF0TG9jYXRpb24obG9jKSB7DQogIGlmICghbG9jKSByZXR1cm4gJycNCiAgY29uc3QgbGF0ID0gTnVtYmVyKGxvYy5sYXRpdHVkZSkNCiAgY29uc3QgbG5nID0gTnVtYmVyKGxvYy5sb25naXR1ZGUpDQogIGNvbnN0IGNvb3JkcyA9IGlzRmluaXRlKGxhdCkgJiYgaXNGaW5pdGUobG5nKSA/IGAke2xuZy50b0ZpeGVkKDYpfSwgJHtsYXQudG9GaXhlZCg2KX1gIDogJycNCiAgY29uc3QgYWRkciA9IFN0cmluZyhsb2MuYWRkcmVzcyB8fCAnJykudHJpbSgpDQogIGlmIChhZGRyICYmIGNvb3JkcykgcmV0dXJuIGAke2FkZHJ977yIJHtjb29yZHN977yJYA0KICByZXR1cm4gYWRkciB8fCBjb29yZHMNCn0NCg0KLyoqDQogKiDljp/nlJ/lupTnlKjlhoXnm7jmnLrmi43nhafvvIzov5Tlm54gZGF0YVVSTOOAgg0KICog5aSx6LSl5pe25oqb5Ye66ZSZ6K+v77yIZXJyLmNvZGUgPT09ICdVU0VSX0NBTkNFTExFRCcg6KGo56S655So5oi35Li75Yqo5Y+W5raI77yJ44CCDQogKi8NCmV4cG9ydCBhc3luYyBmdW5jdGlvbiB0YWtlUGljdHVyZU5hdGl2ZSgpIHsNCiAgaWYgKCFoYXNCcmlkZ2UoKSkgew0KICAgIGNvbnN0IGVyciA9IG5ldyBFcnJvcign5Y6f55Sf55u45py657uE5Lu25pyq5Yqg6L2977yId2luZG93LkdjTmF0aXZlIOS4jeWtmOWcqO+8iScpDQogICAgZXJyLmNvZGUgPSAnQlJJREdFX01JU1NJTkcnDQogICAgdGhyb3cgZXJyDQogIH0NCiAgLy8g55u45py66aG15YGc55WZ5pe26Ze055Sx55So5oi35Yaz5a6a77yM57uZIDEwIOWIhumSn+S4iumZkO+8jOmBv+WFjeWOn+eUn+acquWbnuS8oOaXtueVjOmdouawuOi/nOWBnOWcqOKAnOWkhOeQhuS4reKAnQ0KICBjb25zdCByZXMgPSBhd2FpdCBjYWxsTmF0aXZlKCd0YWtlUGljdHVyZScsIFtdLCA2MDAwMDApDQogIGlmICghcmVzIHx8ICFyZXMuZGF0YVVybCkgdGhyb3cgbmV3IEVycm9yKCfmnKrojrflj5bliLDnhafniYfmlbDmja4nKQ0KICByZXR1cm4gcmVzLmRhdGFVcmwNCn0NCg0KLyoqIOWOn+eUn+ezu+e7n+mAieaLqeWZqOmAieWbvu+8jOi/lOWbniBkYXRhVVJM77yb55So5oi35Y+W5raI5pe2IGVyci5jb2RlID09PSAnVVNFUl9DQU5DRUxMRUQnICovDQpleHBvcnQgYXN5bmMgZnVuY3Rpb24gcGlja0ltYWdlTmF0aXZlKCkgew0KICBpZiAoIWhhc0JyaWRnZSgpKSB7DQogICAgY29uc3QgZXJyID0gbmV3IEVycm9yKCfljp/nlJ/nm7jlhoznu4Tku7bmnKrliqDovb3vvIh3aW5kb3cuR2NOYXRpdmUg5LiN5a2Y5Zyo77yJJykNCiAgICBlcnIuY29kZSA9ICdCUklER0VfTUlTU0lORycNCiAgICB0aHJvdyBlcnINCiAgfQ0KICBjb25zdCByZXMgPSBhd2FpdCBjYWxsTmF0aXZlKCdwaWNrSW1hZ2UnLCBbXSwgNjAwMDAwKQ0KICBpZiAoIXJlcyB8fCAhcmVzLmRhdGFVcmwpIHRocm93IG5ldyBFcnJvcign5pyq6I635Y+W5Yiw5Zu+54mH5pWw5o2uJykNCiAgcmV0dXJuIHJlcy5kYXRhVXJsDQp9DQoNCi8qKiDor7vlj5bpgInmi6nnmoTmlofku7bkuLogQXJyYXlCdWZmZXLvvIhQREYvRXhjZWwvWE1M77yJICovDQpleHBvcnQgZnVuY3Rpb24gcmVhZEZpbGVBc0FycmF5QnVmZmVyKGZpbGUpIHsNCiAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3QpID0+IHsNCiAgICBjb25zdCByZWFkZXIgPSBuZXcgRmlsZVJlYWRlcigpDQogICAgcmVhZGVyLm9ubG9hZCA9ICgpID0+IHJlc29sdmUocmVhZGVyLnJlc3VsdCkNCiAgICByZWFkZXIub25lcnJvciA9IHJlamVjdA0KICAgIHJlYWRlci5yZWFkQXNBcnJheUJ1ZmZlcihmaWxlKQ0KICB9KQ0KfQ0KDQovKiog6K+75Y+W5paH5Lu25Li6IGRhdGFVUkwgKi8NCmV4cG9ydCBmdW5jdGlvbiByZWFkRmlsZUFzRGF0YVVybChmaWxlKSB7DQogIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7DQogICAgY29uc3QgcmVhZGVyID0gbmV3IEZpbGVSZWFkZXIoKQ0KICAgIHJlYWRlci5vbmxvYWQgPSAoKSA9PiByZXNvbHZlKHJlYWRlci5yZXN1bHQpDQogICAgcmVhZGVyLm9uZXJyb3IgPSByZWplY3QNCiAgICByZWFkZXIucmVhZEFzRGF0YVVSTChmaWxlKQ0KICB9KQ0KfQ0KDQovKiog5LiL6L295paH5Lu25Yiw5pys5Zyw77yI5Y6f55Sf546v5aKD77yJICovDQpleHBvcnQgYXN5bmMgZnVuY3Rpb24gc2F2ZURhdGFVcmxUb0ZpbGUoZGF0YVVybCwgZmlsZU5hbWUpIHsNCiAgaWYgKCFpc05hdGl2ZSkgcmV0dXJuIG51bGwNCiAgY29uc3QgYmFzZTY0ID0gZGF0YVVybC5zcGxpdCgnLCcpWzFdIHx8ICcnDQogIGNvbnN0IHJlc3VsdCA9IGF3YWl0IEZpbGVzeXN0ZW0ud3JpdGVGaWxlKHsNCiAgICBwYXRoOiBgcGhvdG9zLyR7ZmlsZU5hbWV9YCwNCiAgICBkYXRhOiBiYXNlNjQsDQogICAgZGlyZWN0b3J5OiBEaXJlY3RvcnkuRGF0YSwNCiAgICByZWN1cnNpdmU6IHRydWUNCiAgfSkNCiAgcmV0dXJuIHJlc3VsdC51cmkNCn0NCg0KLyoqIOWIoOmZpOacrOWcsOaWh+S7tiAqLw0KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHJlbW92ZUxvY2FsRmlsZShmaWxlTmFtZSkgew0KICBpZiAoIWlzTmF0aXZlKSByZXR1cm4NCiAgdHJ5IHsNCiAgICBhd2FpdCBGaWxlc3lzdGVtLmRlbGV0ZUZpbGUoeyBwYXRoOiBgcGhvdG9zLyR7ZmlsZU5hbWV9YCwgZGlyZWN0b3J5OiBEaXJlY3RvcnkuRGF0YSB9KQ0KICB9IGNhdGNoIChlKSB7IC8qIGlnbm9yZSAqLyB9DQp9DQoNCi8qKg0KICog5L+d5a2Y5Zu+54mH5Yiw57O757uf55u45YaM77yI5Y6f55SfIE1lZGlhU3RvcmUg5YaZ5YWlIFBpY3R1cmVzL+a4heWNleebuOacuu+8ieOAgg0KICog5b+F6aG76LWw5Y6f55Sf77yaV2ViVmlldyDph4wgPGEgZG93bmxvYWQ+IOS4i+i9vSBkYXRhVVJMIOS4jeS8mui/m+WFpeezu+e7n+ebuOWGjOOAgg0KICovDQpleHBvcnQgYXN5bmMgZnVuY3Rpb24gc2F2ZUltYWdlVG9HYWxsZXJ5TmF0aXZlKGRhdGFVcmwsIGZpbGVOYW1lKSB7DQogIGlmICghaGFzQnJpZGdlKCkgfHwgdHlwZW9mIHdpbmRvdy5HY05hdGl2ZS5zYXZlSW1hZ2VUb0dhbGxlcnkgIT09ICdmdW5jdGlvbicpIHsNCiAgICBjb25zdCBlcnIgPSBuZXcgRXJyb3IoJ+WOn+eUn+ebuOWGjOS/neWtmOe7hOS7tuacquWKoOi9ve+8iOivt+ehruiupOWuieijheeahOaYr+acgOaWsOeJiCBBUEvvvIknKQ0KICAgIGVyci5jb2RlID0gJ0JSSURHRV9NSVNTSU5HJw0KICAgIHRocm93IGVycg0KICB9DQogIGNvbnN0IHJlcyA9IGF3YWl0IGNhbGxOYXRpdmUoJ3NhdmVJbWFnZVRvR2FsbGVyeScsIFtkYXRhVXJsLCBmaWxlTmFtZV0sIDEyMDAwMCkNCiAgcmV0dXJuIHJlcyB8fCB7fQ0KfQ0KDQovKiog6LCD6LW357O757uf5YiG5Lqr6Z2i5p2/5YiG5Lqr5paH5Lu277yIUVEgLyDlvq7kv6EgLyDmlofku7bnrqHnkIbnrYnvvIkgKi8NCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzaGFyZUZpbGVOYXRpdmUoZmlsZVVyaSwgbWltZVR5cGUsIHRpdGxlKSB7DQogIGlmICghaGFzQnJpZGdlKCkgfHwgdHlwZW9mIHdpbmRvdy5HY05hdGl2ZS5zaGFyZUZpbGUgIT09ICdmdW5jdGlvbicpIHsNCiAgICBjb25zdCBlcnIgPSBuZXcgRXJyb3IoJ+WOn+eUn+WIhuS6q+e7hOS7tuacquWKoOi9ve+8iOivt+ehruiupOWuieijheeahOaYr+acgOaWsOeJiCBBUEvvvIknKQ0KICAgIGVyci5jb2RlID0gJ0JSSURHRV9NSVNTSU5HJw0KICAgIHRocm93IGVycg0KICB9DQogIGNvbnN0IHJlcyA9IGF3YWl0IGNhbGxOYXRpdmUoJ3NoYXJlRmlsZScsIFtmaWxlVXJpLCBtaW1lVHlwZSB8fCAnYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtJywgdGl0bGUgfHwgJ+WIhuS6q+aWh+S7tiddLCAxMjAwMDApDQogIHJldHVybiByZXMgfHwge30NCn0NCg0KLyoqDQogKiDnlKjns7vnu5/lt7Llronoo4XnmoQgQ0FEIC8g55yL5Zu+5bqU55So5omT5byA5Zu+57q477yI5Y6f55SfIEFDVElPTl9WSUVX77yJ44CCDQogKiBmaWxlVXJpIOaMh+WQkSBBcHAg57yT5a2Y55uu5b2V5YaF55qE5Zu+57q45paH5Lu277yM55Sx5Y6f55Sf57uPIEZpbGVQcm92aWRlciDmjojkuojkuLTml7bor7vmnYPpmZDjgIINCiAqLw0KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIG9wZW5EcmF3aW5nTmF0aXZlKGZpbGVVcmksIG1pbWVUeXBlLCB0aXRsZSkgew0KICBpZiAoIWhhc0JyaWRnZSgpIHx8IHR5cGVvZiB3aW5kb3cuR2NOYXRpdmUub3BlbkRyYXdpbmcgIT09ICdmdW5jdGlvbicpIHsNCiAgICBjb25zdCBlcnIgPSBuZXcgRXJyb3IoJ+WOn+eUn+Wbvue6uOaJk+W8gOe7hOS7tuacquWKoOi9ve+8iOivt+ehruiupOWuieijheeahOaYr+acgOaWsOeJiCBBUEvvvIknKQ0KICAgIGVyci5jb2RlID0gJ0JSSURHRV9NSVNTSU5HJw0KICAgIHRocm93IGVycg0KICB9DQogIGNvbnN0IHJlcyA9IGF3YWl0IGNhbGxOYXRpdmUoJ29wZW5EcmF3aW5nJywgW2ZpbGVVcmksIG1pbWVUeXBlIHx8ICdpbWFnZS92bmQuZHdnJywgdGl0bGUgfHwgJ+aJk+W8gOWbvue6uCddLCAxMjAwMDApDQogIHJldHVybiByZXMgfHwge30NCn0NCg0KLyoqIOaYr+WQpui/kOihjOWcqOm4v+iSmSBBcmtXZWIg6Jma5ouf5Z+f546v5aKD77yI5LiO5a6J5Y2TIENhcGFjaXRvciDljLrliIbvvIzlhrPlrprlr7zlh7rotbAgUE9TVCDokL3nm5jov5jmmK8gRmlsZXN5c3Rlbe+8iSAqLw0KZXhwb3J0IGZ1bmN0aW9uIGlzSGFybW9ueVJ1bnRpbWUoKSB7DQogIHJldHVybiB0eXBlb2YgbG9jYXRpb24gIT09ICd1bmRlZmluZWQnICYmIGxvY2F0aW9uLm9yaWdpbiA9PT0gJ2h0dHBzOi8vZ2N4Yy5sb2NhbC5hcHAnDQp9DQoNCi8qKg0KICog6bi/6JKZ56uv77ya5oqK5a+85Ye65a2X6IqC57uP5ZCM5rqQIFBPU1Qg5Lyg57uZ5Y6f55SfIFdlYlNjaGVtZUhhbmRsZXIg6JC955uY5Yiw5bqU55So5rKZ566x77yMDQogKiDmjaLlj5bnnJ/lrp4gZmlsZTovLyBVUkkg5L6bIHNoYXJlRmlsZSAvIG9wZW5EcmF3aW5nIOS9v+eUqOOAgg0KICog57uV5byA6bi/6JKZ5pegIENhcGFjaXRvciDljp/nlJ8gRmlsZXN5c3RlbSDkuI4gSlNCcmlkZ2Ug5Lyg5aSn5paH5Lu255qE5oCn6IO955O26aKI44CCDQogKiBAcGFyYW0ge3N0cmluZ30gZmlsZU5hbWUg55uu5qCH5paH5Lu25ZCN77yI5ZCr5omp5bGV5ZCN77yJDQogKiBAcGFyYW0ge1VpbnQ4QXJyYXl8QXJyYXlCdWZmZXJ9IGJ5dGVzIOaWh+S7tuWGheWuuQ0KICogQHJldHVybnMge1Byb21pc2U8c3RyaW5nPn0g55yf5a6eIGZpbGU6Ly8gVVJJDQogKi8NCmV4cG9ydCBhc3luYyBmdW5jdGlvbiB3cml0ZUhhcm1vbnlFeHBvcnRGaWxlKGZpbGVOYW1lLCBieXRlcykgew0KICBjb25zdCB1OCA9IGJ5dGVzIGluc3RhbmNlb2YgVWludDhBcnJheSA/IGJ5dGVzIDogbmV3IFVpbnQ4QXJyYXkoYnl0ZXMpDQogIGNvbnN0IHVybCA9ICdodHRwczovL2djeGMubG9jYWwuYXBwL19fZXhwb3J0X18vJyArIGVuY29kZVVSSUNvbXBvbmVudChmaWxlTmFtZSB8fCAnZXhwb3J0LmJpbicpDQogIGNvbnN0IHJlcyA9IGF3YWl0IGZldGNoKHVybCwgew0KICAgIG1ldGhvZDogJ1BPU1QnLA0KICAgIGhlYWRlcnM6IHsgJ0NvbnRlbnQtVHlwZSc6ICdhcHBsaWNhdGlvbi9vY3RldC1zdHJlYW0nIH0sDQogICAgYm9keTogdTgNCiAgfSkNCiAgaWYgKCFyZXMub2spIHRocm93IG5ldyBFcnJvcign5YaZ5YWl5a+85Ye65paH5Lu25aSx6LSl77yISFRUUCAnICsgcmVzLnN0YXR1cyArICfvvIknKQ0KICBjb25zdCBpbmZvID0gYXdhaXQgcmVzLmpzb24oKQ0KICBpZiAoIWluZm8gfHwgIWluZm8ub2sgfHwgIWluZm8udXJpKSB0aHJvdyBuZXcgRXJyb3IoKGluZm8gJiYgaW5mby5tZXNzYWdlKSB8fCAn5YaZ5YWl5a+85Ye65paH5Lu25aSx6LSlJykNCiAgcmV0dXJuIGluZm8udXJpDQp9DQo=
+import { Capacitor } from '@capacitor/core'
+import { Filesystem, Directory } from '@capacitor/filesystem'
+import { getSetting, setSetting } from './db'
+
+/** 原生桥（MainActivity.addJavascriptInterface 注入）：window.GcNative */
+function hasBridge() {
+  return typeof window !== 'undefined' && !!window.GcNative
+}
+
+/** 判断是否在原生环境 */
+export const isNative = Capacitor.isNativePlatform() || hasBridge()
+
+// ---- 原生调用 Promise 封装 ----
+const pending = new Map()
+let seq = 0
+
+if (typeof window !== 'undefined') {
+  window.__gcNativeResult = (id, payload) => {
+    const p = pending.get(id)
+    if (!p) return
+    pending.delete(id)
+    let data = payload
+    if (typeof payload === 'string') {
+      try { data = JSON.parse(payload) } catch (e) { data = {} }
+    }
+    data = data || {}
+    if (data.ok) {
+      p.resolve(data)
+    } else {
+      const err = new Error(data.message || '操作失败')
+      err.code = data.code || 'NATIVE_ERROR'
+      p.reject(err)
+    }
+  }
+}
+
+function callNative(method, args = [], timeoutMs = 0) {
+  return new Promise((resolve, reject) => {
+    if (!hasBridge() || typeof window.GcNative[method] !== 'function') {
+      const err = new Error('原生相机组件未加载（window.GcNative 不存在）')
+      err.code = 'BRIDGE_MISSING'
+      reject(err)
+      return
+    }
+    const id = 'r' + Date.now().toString(36) + '_' + (++seq)
+    let timer = null
+    const entry = {
+      resolve: (data) => { if (timer) clearTimeout(timer); resolve(data) },
+      reject: (err) => { if (timer) clearTimeout(timer); reject(err) }
+    }
+    pending.set(id, entry)
+    if (timeoutMs > 0) {
+      timer = setTimeout(() => {
+        if (!pending.has(id)) return
+        pending.delete(id)
+        const err = new Error('原生相机响应超时，请重试')
+        err.code = 'TIMEOUT'
+        reject(err)
+      }, timeoutMs)
+    }
+    try {
+      window.GcNative[method](id, ...args)
+    } catch (e) {
+      pending.delete(id)
+      if (timer) clearTimeout(timer)
+      reject(e)
+    }
+  })
+}
+
+/**
+ * 首次启动权限申请：按系统版本申请相机 + 媒体权限。
+ *  - Android 13+：CAMERA + READ_MEDIA_IMAGES + READ_MEDIA_VIDEO
+ *  - Android 6~12：CAMERA + READ_EXTERNAL_STORAGE
+ * 返回 { camera, photos, allGranted }
+ */
+export async function requestMediaPermissions() {
+  if (!isNative) return { camera: 'granted', photos: 'granted', location: 'granted', allGranted: true }
+  try {
+    let cameraGranted = false
+    let photosGranted = false
+    let locationGranted = false
+    if (hasBridge() && typeof window.GcNative.requestMediaPermissions === 'function') {
+      const res = await callNative('requestMediaPermissions', [], 120000)
+      cameraGranted = !!(res && res.cameraGranted)
+      photosGranted = !!(res && res.mediaGranted)
+      locationGranted = !!(res && res.locationGranted)
+    } else if (hasBridge()) {
+      if (String(window.GcNative.checkCameraPermission()) === 'granted') {
+        cameraGranted = true
+      } else {
+        const res = await callNative('requestCameraPermission', [], 120000)
+        cameraGranted = !!(res && res.granted)
+      }
+      photosGranted = cameraGranted
+    }
+    await setSetting('mediaPermissionAsked', true)
+    await setSetting('mediaPermissionGranted', cameraGranted)
+    await setSetting('locationPermissionGranted', locationGranted)
+    return {
+      camera: cameraGranted ? 'granted' : 'denied',
+      photos: photosGranted ? 'granted' : 'denied',
+      location: locationGranted ? 'granted' : 'denied',
+      allGranted: cameraGranted
+    }
+  } catch (e) {
+    await setSetting('mediaPermissionAsked', true)
+    return { camera: 'unknown', photos: 'unknown', location: 'unknown', allGranted: false }
+  }
+}
+
+/** 拍照前检查相机权限；返回 true=已授权 */
+export async function ensureCameraPermission() {
+  if (!isNative) return true
+  try {
+    if (hasBridge()) {
+      if (String(window.GcNative.checkCameraPermission()) === 'granted') return true
+      const res = await callNative('requestCameraPermission', [], 120000)
+      return !!(res && res.granted)
+    }
+    return true
+  } catch (e) {
+    return true
+  }
+}
+
+/** 是否已经请求过权限（用于首次引导） */
+export async function hasAskedPermission() {
+  if (!isNative) return true
+  return await getSetting('mediaPermissionAsked', false)
+}
+
+/** 打开系统设置中本应用的权限页面 */
+export function openAppSettings() {
+  try {
+    if (hasBridge()) window.GcNative.openAppSettings()
+  } catch (e) { /* ignore */ }
+}
+
+/** 单独申请定位权限（原生），返回是否授权 */
+export async function requestLocationPermission() {
+  if (!isNative || !hasBridge()) return true
+  try {
+    if (typeof window.GcNative.requestLocationPermission !== 'function') return false
+    const res = await callNative('requestLocationPermission', [], 120000)
+    return !!(res && res.granted)
+  } catch (e) {
+    return false
+  }
+}
+
+/**
+ * 获取当前拍摄位置：
+ * 原生走 GcNative.getLocation（LocationManager + Geocoder 逆地理编码），
+ * 浏览器调试环境退回 navigator.geolocation。
+ * 返回 { latitude, longitude, accuracy, address }
+ */
+export async function getCurrentLocation(timeoutMs = 12000) {
+  if (hasBridge() && typeof window.GcNative.getLocation === 'function') {
+    const res = await callNative('getLocation', [], timeoutMs + 8000)
+    if (res && res.latitude != null && res.longitude != null) {
+      return {
+        latitude: Number(res.latitude),
+        longitude: Number(res.longitude),
+        accuracy: Number(res.accuracy) || 0,
+        address: res.address || ''
+      }
+    }
+    const err = new Error((res && res.message) || '未获取到位置信息')
+    err.code = 'LOCATION_ERROR'
+    throw err
+  }
+  if (typeof navigator !== 'undefined' && navigator.geolocation) {
+    return new Promise((resolve, reject) => {
+      navigator.geolocation.getCurrentPosition(
+        pos => resolve({
+          latitude: pos.coords.latitude,
+          longitude: pos.coords.longitude,
+          accuracy: pos.coords.accuracy || 0,
+          address: ''
+        }),
+        e => {
+          const err = new Error((e && e.message) || '定位失败')
+          err.code = 'LOCATION_ERROR'
+          reject(err)
+        },
+        { enableHighAccuracy: true, timeout: timeoutMs, maximumAge: 60000 }
+      )
+    })
+  }
+  const err = new Error('当前环境不支持定位')
+  err.code = 'LOCATION_UNSUPPORTED'
+  throw err
+}
+
+/** 把位置对象格式化成水印文字：地址（经度, 纬度） */
+export function formatLocation(loc) {
+  if (!loc) return ''
+  const lat = Number(loc.latitude)
+  const lng = Number(loc.longitude)
+  const coords = isFinite(lat) && isFinite(lng) ? `${lng.toFixed(6)}, ${lat.toFixed(6)}` : ''
+  const addr = String(loc.address || '').trim()
+  if (addr && coords) return `${addr}（${coords}）`
+  return addr || coords
+}
+
+/**
+ * 原生应用内相机拍照，返回 dataURL。
+ * 失败时抛出错误（err.code === 'USER_CANCELLED' 表示用户主动取消）。
+ */
+export async function takePictureNative() {
+  if (!hasBridge()) {
+    const err = new Error('原生相机组件未加载（window.GcNative 不存在）')
+    err.code = 'BRIDGE_MISSING'
+    throw err
+  }
+  // 相机页停留时间由用户决定，给 10 分钟上限，避免原生未回传时界面永远停在“处理中”
+  const res = await callNative('takePicture', [], 600000)
+  if (!res || !res.dataUrl) throw new Error('未获取到照片数据')
+  return res.dataUrl
+}
+
+/** 原生系统选择器选图，返回 dataURL；用户取消时 err.code === 'USER_CANCELLED' */
+export async function pickImageNative() {
+  if (!hasBridge()) {
+    const err = new Error('原生相册组件未加载（window.GcNative 不存在）')
+    err.code = 'BRIDGE_MISSING'
+    throw err
+  }
+  const res = await callNative('pickImage', [], 600000)
+  if (!res || !res.dataUrl) throw new Error('未获取到图片数据')
+  return res.dataUrl
+}
+
+/** 读取选择的文件为 ArrayBuffer（PDF/Excel/XML） */
+export function readFileAsArrayBuffer(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader()
+    reader.onload = () => resolve(reader.result)
+    reader.onerror = reject
+    reader.readAsArrayBuffer(file)
+  })
+}
+
+/** 读取文件为 dataURL */
+export function readFileAsDataUrl(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader()
+    reader.onload = () => resolve(reader.result)
+    reader.onerror = reject
+    reader.readAsDataURL(file)
+  })
+}
+
+/** 下载文件到本地（原生环境） */
+export async function saveDataUrlToFile(dataUrl, fileName) {
+  if (!isNative) return null
+  const base64 = dataUrl.split(',')[1] || ''
+  const result = await Filesystem.writeFile({
+    path: `photos/${fileName}`,
+    data: base64,
+    directory: Directory.Data,
+    recursive: true
+  })
+  return result.uri
+}
+
+/** 删除本地文件 */
+export async function removeLocalFile(fileName) {
+  if (!isNative) return
+  try {
+    await Filesystem.deleteFile({ path: `photos/${fileName}`, directory: Directory.Data })
+  } catch (e) { /* ignore */ }
+}
+
+/**
+ * 保存图片到系统相册（原生 MediaStore 写入 Pictures/清单相机）。
+ * 必须走原生：WebView 里 <a download> 下载 dataURL 不会进入系统相册。
+ */
+export async function saveImageToGalleryNative(dataUrl, fileName) {
+  if (!hasBridge() || typeof window.GcNative.saveImageToGallery !== 'function') {
+    const err = new Error('原生相册保存组件未加载（请确认安装的是最新版 APK）')
+    err.code = 'BRIDGE_MISSING'
+    throw err
+  }
+  const res = await callNative('saveImageToGallery', [dataUrl, fileName], 120000)
+  return res || {}
+}
+
+/** 调起系统分享面板分享文件（QQ / 微信 / 文件管理等） */
+export async function shareFileNative(fileUri, mimeType, title) {
+  if (!hasBridge() || typeof window.GcNative.shareFile !== 'function') {
+    const err = new Error('原生分享组件未加载（请确认安装的是最新版 APK）')
+    err.code = 'BRIDGE_MISSING'
+    throw err
+  }
+  const res = await callNative('shareFile', [fileUri, mimeType || 'application/octet-stream', title || '分享文件'], 120000)
+  return res || {}
+}
+
+/**
+ * 用系统已安装的 CAD / 看图应用打开图纸（原生 ACTION_VIEW）。
+ * fileUri 指向 App 缓存目录内的图纸文件，由原生经 FileProvider 授予临时读权限。
+ */
+export async function openDrawingNative(fileUri, mimeType, title) {
+  if (!hasBridge() || typeof window.GcNative.openDrawing !== 'function') {
+    const err = new Error('原生图纸打开组件未加载（请确认安装的是最新版 APK）')
+    err.code = 'BRIDGE_MISSING'
+    throw err
+  }
+  const res = await callNative('openDrawing', [fileUri, mimeType || 'image/vnd.dwg', title || '打开图纸'], 120000)
+  return res || {}
+}
+
+/** 是否运行在鸿蒙 ArkWeb 虚拟域环境（与安卓 Capacitor 区分，决定导出走 POST 落盘还是 Filesystem） */
+export function isHarmonyRuntime() {
+  return typeof location !== 'undefined' && location.origin === 'https://gcxc.local.app'
+}
+
+/**
+ * 鸿蒙端：把导出字节经同源 POST 传给原生 WebSchemeHandler 落盘到应用沙箱，
+ * 换取真实 file:// URI 供 shareFile / openDrawing 使用。
+ * 绕开鸿蒙无 Capacitor 原生 Filesystem 与 JSBridge 传大文件的性能瓶颈。
+ * @param {string} fileName 目标文件名（含扩展名）
+ * @param {Uint8Array|ArrayBuffer} bytes 文件内容
+ * @returns {Promise<string>} 真实 file:// URI
+ */
+export async function writeHarmonyExportFile(fileName, bytes) {
+  const u8 = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes)
+  const url = 'https://gcxc.local.app/__export__/' + encodeURIComponent(fileName || 'export.bin')
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/octet-stream' },
+    body: u8
+  })
+  if (!res.ok) throw new Error('写入导出文件失败（HTTP ' + res.status + '）')
+  const info = await res.json()
+  if (!info || !info.ok || !info.uri) throw new Error((info && info.message) || '写入导出文件失败')
+  return info.uri
+}

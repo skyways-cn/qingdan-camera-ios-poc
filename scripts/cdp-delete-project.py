@@ -1,1 +1,100 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiLpgJrov4cgV2ViVmlldyBDRFAg57K+56Gu5Yig6Zmk55yf5py6IEFQUCDkuK3mjIflrpogaWQg55qE5bel56iL5Y+K5YW25YWz6IGU54Wn54mHL+Wbvue6uOOAggoK55So5rOV77yacHl0aG9uIHNjcmlwdHMvY2RwLWRlbGV0ZS1wcm9qZWN0LnB5IDxwcm9qZWN0SWQ+IFvlkI3np7DlhbPplK7lrZfmoKHpqoxdCuS4uuWuieWFqOi1t+inge+8jOWIoOmZpOWJjeagoemqjOW3peeoi+WQjeWMheWQq+WFs+mUruWtl++8jOW5tuaJk+WNsOWFs+iBlOaVsOaNrue7n+iuoeOAggoiIiIKaW1wb3J0IGFzeW5jaW8KaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHVybGxpYi5yZXF1ZXN0CmltcG9ydCB3ZWJzb2NrZXRzCgpBREIgPSByIkU6XEFQUFzlt6XnqIvnrqHnkIbnm7jmnLpcLndvcmtidWRkeVx0bXBcc2V0dXBcYW5kcm9pZC1zZGtccGxhdGZvcm0tdG9vbHNcYWRiLmV4ZSIKZW52ID0gb3MuZW52aXJvbi5jb3B5KCkKZW52WyJOT19QUk9YWSJdID0gIjEyNy4wLjAuMSxsb2NhbGhvc3QiCmVudlsibm9fcHJveHkiXSA9ICIxMjcuMC4wLjEsbG9jYWxob3N0IgoKCmRlZiBzaChjbWQpOgogICAgcmV0dXJuIHN1YnByb2Nlc3MucnVuKGNtZCwgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwgdGV4dD1UcnVlKS5zdGRvdXQuc3RyaXAoKQoKCmRlZiBtYWtlX2pzKHRhcmdldF9pZCwga2V5d29yZCk6CiAgICByZXR1cm4gcicnJyhhc3luYygpPT57CiAgICAgIGNvbnN0IFRBUkdFVD0lcywgS0VZV09SRD0lczsKICAgICAgY29uc3QgcmVxPWluZGV4ZWREQi5vcGVuKCdFbmdpbmVlcmluZ0NhbWVyYURCJyk7CiAgICAgIGNvbnN0IGRiPWF3YWl0IG5ldyBQcm9taXNlKChyZXMscmVqKT0+e3JlcS5vbnN1Y2Nlc3M9KCk9PnJlcyhyZXEucmVzdWx0KTtyZXEub25lcnJvcj0oKT0+cmVqKHJlcS5lcnJvcil9KTsKICAgICAgY29uc3QgZ2V0QWxsPWFzeW5jKHN0b3JlKT0+bmV3IFByb21pc2UoKHJlcyxyZWopPT57Y29uc3QgcT1kYi50cmFuc2FjdGlvbihzdG9yZSwncmVhZG9ubHknKS5vYmplY3RTdG9yZShzdG9yZSkuZ2V0QWxsKCk7cS5vbnN1Y2Nlc3M9KCk9PnJlcyhxLnJlc3VsdCk7cS5vbmVycm9yPSgpPT5yZWoocS5lcnJvcil9KTsKICAgICAgY29uc3QgW3Byb2plY3RzLHBob3RvcyxkcmF3aW5nc109YXdhaXQgUHJvbWlzZS5hbGwoW2dldEFsbCgncHJvamVjdHMnKSxnZXRBbGwoJ3Bob3RvcycpLGdldEFsbCgnZHJhd2luZ3MnKV0pOwogICAgICBjb25zdCBwcm9qPXByb2plY3RzLmZpbmQocD0+cC5pZD09PVRBUkdFVCk7CiAgICAgIGlmKCFwcm9qKSByZXR1cm4ge29rOmZhbHNlLG1zZzon5pyq5om+5Yiw55uu5qCH5bel56iLIGlkPScrVEFSR0VUfTsKICAgICAgaWYoS0VZV09SRCAmJiAhKHByb2oubmFtZXx8JycpLmluY2x1ZGVzKEtFWVdPUkQpKSByZXR1cm4ge29rOmZhbHNlLG1zZzon5ZCN56ew5qCh6aqM5aSx6LSlOiAnK3Byb2oubmFtZX07CiAgICAgIGNvbnN0IG15UGhvdG9zPXBob3Rvcy5maWx0ZXIocD0+cC5wcm9qZWN0SWQ9PT1UQVJHRVQpOwogICAgICBjb25zdCBteURyYXdpbmdzPWRyYXdpbmdzLmZpbHRlcihkPT5kLnByb2plY3RJZD09PVRBUkdFVCk7CiAgICAgIC8vIOe7n+iuoemhueaVsO+8iOWFvOWuuSBzaW5nbGVQcm9qZWN0cyAvIHNpbmdsZXMgLyB1bml0cyDnu5PmnoTvvIkKICAgICAgbGV0IGl0ZW1zPTA7CiAgICAgIGNvbnN0IGNvbGxlY3Q9KHUpPT57IGlmKHUuc2VjdGlvbnMmJnUuc2VjdGlvbnMubGVuZ3RoKSBmb3IoY29uc3QgcyBvZiB1LnNlY3Rpb25zKSBpdGVtcys9KHMuaXRlbXN8fFtdKS5sZW5ndGg7IGVsc2UgaXRlbXMrPSh1Lml0ZW1zfHxbXSkubGVuZ3RoOyB9OwogICAgICBmb3IoY29uc3Qgc3Agb2YgKHByb2ouc2luZ2xlUHJvamVjdHN8fHByb2ouc2luZ2xlc3x8W10pKSBmb3IoY29uc3QgdSBvZiAoc3AudW5pdHN8fFtdKSkgY29sbGVjdCh1KTsKICAgICAgZm9yKGNvbnN0IHUgb2YgKHByb2oudW5pdHN8fFtdKSkgY29sbGVjdCh1KTsKICAgICAgY29uc3Qgc3RhdD17bmFtZTpwcm9qLm5hbWUsaWQ6cHJvai5pZCxrZXlzOk9iamVjdC5rZXlzKHByb2opLGl0ZW1zLHBob3RvczpteVBob3Rvcy5sZW5ndGgsZHJhd2luZ3M6bXlEcmF3aW5ncy5sZW5ndGgsCiAgICAgICAgICAgICAgICAgIHNhbWVOYW1lQ291bnQ6cHJvamVjdHMuZmlsdGVyKHA9PnAubmFtZT09PXByb2oubmFtZSkubGVuZ3RofTsKICAgICAgLy8g5omn6KGM57qn6IGU5Yig6Zmk77yI5aSN5Yi7IGRiLmpzIGRlbGV0ZVByb2plY3TvvIkKICAgICAgY29uc3QgdHg9ZGIudHJhbnNhY3Rpb24oWydwcm9qZWN0cycsJ3Bob3RvcycsJ2RyYXdpbmdzJywnZHJhd2luZ0ZpbGVzJywnZHJhd2luZ1BhY2tzJ10sJ3JlYWR3cml0ZScpOwogICAgICB0eC5vYmplY3RTdG9yZSgncHJvamVjdHMnKS5kZWxldGUoVEFSR0VUKTsKICAgICAgZm9yKGNvbnN0IHAgb2YgbXlQaG90b3MpIHR4Lm9iamVjdFN0b3JlKCdwaG90b3MnKS5kZWxldGUocC5pZCk7CiAgICAgIGZvcihjb25zdCBkIG9mIG15RHJhd2luZ3MpewogICAgICAgIHR4Lm9iamVjdFN0b3JlKCdkcmF3aW5ncycpLmRlbGV0ZShkLmlkKTsKICAgICAgICB0eC5vYmplY3RTdG9yZSgnZHJhd2luZ0ZpbGVzJykuZGVsZXRlKGQuaWQpOwogICAgICAgIGlmKGQucGFja0hhc2gpIHR4Lm9iamVjdFN0b3JlKCdkcmF3aW5nUGFja3MnKS5kZWxldGUoZC5wYWNrSGFzaCk7CiAgICAgIH0KICAgICAgYXdhaXQgbmV3IFByb21pc2UoKHJlcyxyZWopPT57dHgub25jb21wbGV0ZT0oKT0+cmVzKCk7dHgub25lcnJvcj0oKT0+cmVqKHR4LmVycm9yKTt0eC5vbmFib3J0PSgpPT5yZWoodHguZXJyb3IpfSk7CiAgICAgIGNvbnN0IHJlbWFpbj1hd2FpdCBnZXRBbGwoJ3Byb2plY3RzJyk7CiAgICAgIHJldHVybiB7b2s6dHJ1ZSxzdGF0LHByb2plY3RzQmVmb3JlOnByb2plY3RzLmxlbmd0aCxwcm9qZWN0c0FmdGVyOnJlbWFpbi5sZW5ndGgsCiAgICAgICAgICAgICAgdGFyZ2V0U3RpbGxFeGlzdHM6cmVtYWluLnNvbWUocD0+cC5pZD09PVRBUkdFVCl9OwogICAgfSkoKScnJyAlIChqc29uLmR1bXBzKHRhcmdldF9pZCksIGpzb24uZHVtcHMoa2V5d29yZCkpCgoKZGVmIG1haW4oKToKICAgIGlmIGxlbihzeXMuYXJndikgPCAyOgogICAgICAgIHByaW50KCLnlKjms5U6IHB5dGhvbiBzY3JpcHRzL2NkcC1kZWxldGUtcHJvamVjdC5weSA8cHJvamVjdElkPiBb5ZCN56ew5YWz6ZSu5a2XXSIpCiAgICAgICAgcmV0dXJuCiAgICB0YXJnZXRfaWQgPSBzeXMuYXJndlsxXQogICAga2V5d29yZCA9IHN5cy5hcmd2WzJdIGlmIGxlbihzeXMuYXJndikgPiAyIGVsc2UgIiIKICAgIHBpZCA9IHNoKFtBREIsICJzaGVsbCIsICJwaWRvZiIsICJjb20uZ2N4Yy5wcm8iXSkKICAgIGlmIG5vdCBwaWQ6CiAgICAgICAgcHJpbnQoIkFQUCDmnKrov5DooYwiKQogICAgICAgIHJldHVybgogICAgc3VicHJvY2Vzcy5ydW4oW0FEQiwgImZvcndhcmQiLCAidGNwOjkyMjIiLCAibG9jYWxhYnN0cmFjdDp3ZWJ2aWV3X2RldnRvb2xzX3JlbW90ZV8iICsgcGlkXSwKICAgICAgICAgICAgICAgICAgIGNhcHR1cmVfb3V0cHV0PVRydWUpCiAgICB0YWJzID0ganNvbi5sb2FkKHVybGxpYi5yZXF1ZXN0LnVybG9wZW4oImh0dHA6Ly8xMjcuMC4wLjE6OTIyMi9qc29uL2xpc3QiKSkKICAgIHBhZ2UgPSBuZXh0KHQgZm9yIHQgaW4gdGFicyBpZiB0LmdldCgidHlwZSIpID09ICJwYWdlIikKICAgIHdzID0gcGFnZVsid2ViU29ja2V0RGVidWdnZXJVcmwiXQogICAgcHJpbnQoIuW9k+WJjemhtemdojoiLCBwYWdlLmdldCgidXJsIiksIGZsdXNoPVRydWUpCgogICAganMgPSBtYWtlX2pzKHRhcmdldF9pZCwga2V5d29yZCkKCiAgICBhc3luYyBkZWYgcnVuKCk6CiAgICAgICAgYXN5bmMgd2l0aCB3ZWJzb2NrZXRzLmNvbm5lY3Qod3MsIG1heF9zaXplPTUwICogMTAyNCAqIDEwMjQpIGFzIGM6CiAgICAgICAgICAgIGF3YWl0IGMuc2VuZChqc29uLmR1bXBzKHsKICAgICAgICAgICAgICAgICJpZCI6IDEsICJtZXRob2QiOiAiUnVudGltZS5ldmFsdWF0ZSIsCiAgICAgICAgICAgICAgICAicGFyYW1zIjogeyJleHByZXNzaW9uIjoganMsICJhd2FpdFByb21pc2UiOiBUcnVlLCAicmV0dXJuQnlWYWx1ZSI6IFRydWV9CiAgICAgICAgICAgIH0pKQogICAgICAgICAgICB3aGlsZSBUcnVlOgogICAgICAgICAgICAgICAgciA9IGpzb24ubG9hZHMoYXdhaXQgYy5yZWN2KCkpCiAgICAgICAgICAgICAgICBpZiByLmdldCgiaWQiKSA9PSAxOgogICAgICAgICAgICAgICAgICAgIHJlcyA9IHIuZ2V0KCJyZXN1bHQiLCB7fSkKICAgICAgICAgICAgICAgICAgICBpZiAiZXhjZXB0aW9uRGV0YWlscyIgaW4gcmVzOgogICAgICAgICAgICAgICAgICAgICAgICBwcmludCgiRVhDIiwganNvbi5kdW1wcyhyZXNbImV4Y2VwdGlvbkRldGFpbHMiXSwgZW5zdXJlX2FzY2lpPUZhbHNlKVs6ODAwXSkKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHJlc1sicmVzdWx0Il0uZ2V0KCJ2YWx1ZSIsIHt9KQoKICAgIG91dCA9IGFzeW5jaW8ucnVuKHJ1bigpKQogICAgcHJpbnQoanNvbi5kdW1wcyhvdXQsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""通过 WebView CDP 精确删除真机 APP 中指定 id 的工程及其关联照片/图纸。
+
+用法：python scripts/cdp-delete-project.py <projectId> [名称关键字校验]
+为安全起见，删除前校验工程名包含关键字，并打印关联数据统计。
+"""
+import asyncio
+import json
+import os
+import subprocess
+import sys
+import urllib.request
+import websockets
+
+ADB = r"E:\APP\工程管理相机\.workbuddy\tmp\setup\android-sdk\platform-tools\adb.exe"
+env = os.environ.copy()
+env["NO_PROXY"] = "127.0.0.1,localhost"
+env["no_proxy"] = "127.0.0.1,localhost"
+
+
+def sh(cmd):
+    return subprocess.run(cmd, capture_output=True, text=True).stdout.strip()
+
+
+def make_js(target_id, keyword):
+    return r'''(async()=>{
+      const TARGET=%s, KEYWORD=%s;
+      const req=indexedDB.open('EngineeringCameraDB');
+      const db=await new Promise((res,rej)=>{req.onsuccess=()=>res(req.result);req.onerror=()=>rej(req.error)});
+      const getAll=async(store)=>new Promise((res,rej)=>{const q=db.transaction(store,'readonly').objectStore(store).getAll();q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error)});
+      const [projects,photos,drawings]=await Promise.all([getAll('projects'),getAll('photos'),getAll('drawings')]);
+      const proj=projects.find(p=>p.id===TARGET);
+      if(!proj) return {ok:false,msg:'未找到目标工程 id='+TARGET};
+      if(KEYWORD && !(proj.name||'').includes(KEYWORD)) return {ok:false,msg:'名称校验失败: '+proj.name};
+      const myPhotos=photos.filter(p=>p.projectId===TARGET);
+      const myDrawings=drawings.filter(d=>d.projectId===TARGET);
+      // 统计项数（兼容 singleProjects / singles / units 结构）
+      let items=0;
+      const collect=(u)=>{ if(u.sections&&u.sections.length) for(const s of u.sections) items+=(s.items||[]).length; else items+=(u.items||[]).length; };
+      for(const sp of (proj.singleProjects||proj.singles||[])) for(const u of (sp.units||[])) collect(u);
+      for(const u of (proj.units||[])) collect(u);
+      const stat={name:proj.name,id:proj.id,keys:Object.keys(proj),items,photos:myPhotos.length,drawings:myDrawings.length,
+                  sameNameCount:projects.filter(p=>p.name===proj.name).length};
+      // 执行级联删除（复刻 db.js deleteProject）
+      const tx=db.transaction(['projects','photos','drawings','drawingFiles','drawingPacks'],'readwrite');
+      tx.objectStore('projects').delete(TARGET);
+      for(const p of myPhotos) tx.objectStore('photos').delete(p.id);
+      for(const d of myDrawings){
+        tx.objectStore('drawings').delete(d.id);
+        tx.objectStore('drawingFiles').delete(d.id);
+        if(d.packHash) tx.objectStore('drawingPacks').delete(d.packHash);
+      }
+      await new Promise((res,rej)=>{tx.oncomplete=()=>res();tx.onerror=()=>rej(tx.error);tx.onabort=()=>rej(tx.error)});
+      const remain=await getAll('projects');
+      return {ok:true,stat,projectsBefore:projects.length,projectsAfter:remain.length,
+              targetStillExists:remain.some(p=>p.id===TARGET)};
+    })()''' % (json.dumps(target_id), json.dumps(keyword))
+
+
+def main():
+    if len(sys.argv) < 2:
+        print("用法: python scripts/cdp-delete-project.py <projectId> [名称关键字]")
+        return
+    target_id = sys.argv[1]
+    keyword = sys.argv[2] if len(sys.argv) > 2 else ""
+    pid = sh([ADB, "shell", "pidof", "com.gcxc.pro"])
+    if not pid:
+        print("APP 未运行")
+        return
+    subprocess.run([ADB, "forward", "tcp:9222", "localabstract:webview_devtools_remote_" + pid],
+                   capture_output=True)
+    tabs = json.load(urllib.request.urlopen("http://127.0.0.1:9222/json/list"))
+    page = next(t for t in tabs if t.get("type") == "page")
+    ws = page["webSocketDebuggerUrl"]
+    print("当前页面:", page.get("url"), flush=True)
+
+    js = make_js(target_id, keyword)
+
+    async def run():
+        async with websockets.connect(ws, max_size=50 * 1024 * 1024) as c:
+            await c.send(json.dumps({
+                "id": 1, "method": "Runtime.evaluate",
+                "params": {"expression": js, "awaitPromise": True, "returnByValue": True}
+            }))
+            while True:
+                r = json.loads(await c.recv())
+                if r.get("id") == 1:
+                    res = r.get("result", {})
+                    if "exceptionDetails" in res:
+                        print("EXC", json.dumps(res["exceptionDetails"], ensure_ascii=False)[:800])
+                        return
+                    return res["result"].get("value", {})
+
+    out = asyncio.run(run())
+    print(json.dumps(out, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

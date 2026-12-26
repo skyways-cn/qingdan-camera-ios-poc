@@ -1,1 +1,21 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCB0YmwgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBwID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUgfSkucHJvbWlzZQpjb25zdCByb3dzID0gW10KZm9yIChsZXQgaSA9IDE7IGkgPD0gcGRmLm51bVBhZ2VzOyBpKyspIHsKICB0cnkgeyBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpOyByb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyPT4oey4uLnIscGFnZTppfSkpKSB9IGNhdGNoIHt9Cn0KY29uc3QgbW9kZWwgPSB0YmwuYnVpbGRUYWJsZU1vZGVsKHJvd3MpCmxldCBmaXJzdCA9IC0xCmZvciAobGV0IGk9MDtpPHJvd3MubGVuZ3RoO2krKykgaWYobW9kZWwuZGF0YVJvd3MuaGFzKGkpKXtmaXJzdD1pO2JyZWFrfQpjb25zb2xlLmxvZygn6aaW5qyh5pWw5o2u6KGMIGlkeCcsZmlyc3QsJ3BhZ2UnLHJvd3NbZmlyc3RdPy5wYWdlKQpmb3IobGV0IGk9TWF0aC5tYXgoMCxmaXJzdC02KTtpPGZpcnN0Kzg7aSsrKXsKICBjb25zdCByPXJvd3NbaV0KICBjb25zb2xlLmxvZyhgUCR7ci5wYWdlfSAjJHtpfSAke21vZGVsLmRhdGFSb3dzLmhhcyhpKT8nW0RBVEFdJzonICAgICAgJ30gJHsoci5jZWxsc3x8W10pLm1hcChjPT5gJHtjLnN9QCR7TWF0aC5yb3VuZChjLngpfWApLmpvaW4oJyB8ICcpfWApCn0K
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const p = process.argv[2]
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i}))) } catch {}
+}
+const model = tbl.buildTableModel(rows)
+let first = -1
+for (let i=0;i<rows.length;i++) if(model.dataRows.has(i)){first=i;break}
+console.log('首次数据行 idx',first,'page',rows[first]?.page)
+for(let i=Math.max(0,first-6);i<first+8;i++){
+  const r=rows[i]
+  console.log(`P${r.page} #${i} ${model.dataRows.has(i)?'[DATA]':'      '} ${(r.cells||[]).map(c=>`${c.s}@${Math.round(c.x)}`).join(' | ')}`)
+}

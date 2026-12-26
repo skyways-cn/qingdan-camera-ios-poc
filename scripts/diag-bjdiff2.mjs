@@ -1,1 +1,41 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFkZGlyU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgdGJsID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL3BkZlRhYmxlLmpzYCkuaHJlZikKY29uc3QgRElSID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpjb25zdCBGID0gc3ViID0+IHJlYWRkaXJTeW5jKERJUikuZmluZChmID0+IGYuaW5jbHVkZXMoc3ViKSkKY29uc3Qgc3ViID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGYgPSBGKHN1YikKY29uc3QgZGF0YSA9IG5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhgJHtESVJ9LyR7Zn1gKSkKY29uc3QgcGRmID0gYXdhaXQgcGRmanNMaWIuZ2V0RG9jdW1lbnQoeyBkYXRhLCB1c2VTeXN0ZW1Gb250czogdHJ1ZSwgdmVyYm9zaXR5OiAwIH0pLnByb21pc2UKY29uc3Qgcm93cyA9IFtdCmZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgdHJ5IHsgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKTsgcm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKS5tYXAociA9PiAoeyAuLi5yLCBwYWdlOiBpIH0pKSkgfSBjYXRjaCB7fQp9CmNvbnN0IG1vZGVsID0gdGJsLmJ1aWxkVGFibGVNb2RlbChyb3dzKQpjb25zdCBwYXJzZWQgPSBpbXAucGFyc2VQZGZTZW1hbnRpY1YyKHJvd3MsIGYpCi8vIFBERiDliIbpg6jmoIfpopjooYzvvJrlkI3np7DliJcoeOKJiDEzMCkgKyDlkIjku7fliJco6YeR6aKdIHjiiYg0MzN+NDQ3KQpjb25zdCBwZGZTZWMgPSBbXQpmb3IgKGxldCBpID0gMDsgaSA8IHJvd3MubGVuZ3RoOyBpKyspIHsKICBjb25zdCBjZWxscyA9IHJvd3NbaV0uY2VsbHMgfHwgW10KICBpZiAobW9kZWwuZGF0YVJvd3MuaGFzKGkpKSBjb250aW51ZQogIGNvbnN0IG5hbWUgPSBjZWxscy5maWx0ZXIoYyA9PiBNYXRoLmFicyhjLnggLSAxMzApIDw9IDI1ICYmIC9bXHU0ZTAwLVx1OWZhNV0vLnRlc3QodGJsLmNsZWFuKGMucykpKS5tYXAoYyA9PiB0YmwuY2xlYW4oYy5zKSkuam9pbignJykKICBjb25zdCBhbXRDID0gY2VsbHMuZmlsdGVyKGMgPT4gTWF0aC5hYnMoYy54IC0gNDMzKSA8PSAyNSAmJiAvXi0/W1xkLF0rXC5cZHsyfSQvLnRlc3QodGJsLmNsZWFuKGMucykpKQogIGlmIChuYW1lICYmIGFtdEMubGVuZ3RoICYmICEv5ZCI6K6hfOWwj+iuoXzmmoLkvLB85YW25LitfOW3peeoi+WQjeensC8udGVzdChuYW1lKSkgewogICAgcGRmU2VjLnB1c2goeyBuYW1lLCBhbXQ6IHBhcnNlRmxvYXQoYW10Q1swXS5zLnJlcGxhY2UoLywvZywnJykpLCBwYWdlOiByb3dzW2ldLnBhZ2UgfSkKICB9Cn0KLy8g6K+G5Yir5YiG6YOo5ZCI5Lu3CmNvbnN0IHJlYyA9IFtdCmZvciAoY29uc3Qgc3Agb2YgcGFyc2VkLnNpbmdsZVByb2plY3RzKSBmb3IgKGNvbnN0IHUgb2Ygc3AudW5pdHMpIGZvciAoY29uc3QgcyBvZiB1LnNlY3Rpb25zKQogIHJlYy5wdXNoKHsgbmFtZTogcy5uYW1lLCBhbXQ6IHMuaXRlbXMucmVkdWNlKChhLGIpPT5hKyhiLnRvdGFsUHJpY2V8fDApLDApLCBuOiBzLml0ZW1zLmxlbmd0aCB9KQpjb25zb2xlLmxvZygnUERG5YiG6YOo5qCH6aKY6KGM5pWwOicsIHBkZlNlYy5sZW5ndGgsICflkIjorqE6JywgcGRmU2VjLnJlZHVjZSgocyx4KT0+cyt4LmFtdCwwKS50b0ZpeGVkKDIpKQpjb25zb2xlLmxvZygn6K+G5Yir5YiG6YOo5pWwOicsIHJlYy5sZW5ndGgsICflkIjorqE6JywgcmVjLnJlZHVjZSgocyx4KT0+cyt4LmFtdCwwKS50b0ZpeGVkKDIpKQovLyDmjInlkI3np7DljLnphY3lr7nmr5QKY29uc29sZS5sb2coJz09PSBQREbmoIfpopjooYwgdnMg6K+G5Yir5YiG6YOo77yI5oyJ5ZCN5Yy56YWN77yM5beu5byCPjHlhYPvvIk9PT0nKQpmb3IgKGNvbnN0IHAgb2YgcGRmU2VjKSB7CiAgY29uc3QgbSA9IHJlYy5maW5kKHIgPT4gci5uYW1lID09PSBwLm5hbWUpCiAgaWYgKCFtIHx8IE1hdGguYWJzKG0uYW10IC0gcC5hbXQpID4gMSkgY29uc29sZS5sb2coYCAgUCR7cC5wYWdlfSAke3AubmFtZX06IFBERj0ke3AuYW10fSDor4bliKs9JHttP20uYW10Oifml6DmraTliIbpg6gnfSgke20/bS5uOjB96aG5KSDlt649JHttPyhwLmFtdC1tLmFtdCkudG9GaXhlZCgyKTonLSd9YCkKfQo=
+import { readFileSync, readdirSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const F = sub => readdirSync(DIR).find(f => f.includes(sub))
+const sub = process.argv[2]
+const f = F(sub)
+const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {}
+}
+const model = tbl.buildTableModel(rows)
+const parsed = imp.parsePdfSemanticV2(rows, f)
+// PDF 分部标题行：名称列(x≈130) + 合价列(金额 x≈433~447)
+const pdfSec = []
+for (let i = 0; i < rows.length; i++) {
+  const cells = rows[i].cells || []
+  if (model.dataRows.has(i)) continue
+  const name = cells.filter(c => Math.abs(c.x - 130) <= 25 && /[\u4e00-\u9fa5]/.test(tbl.clean(c.s))).map(c => tbl.clean(c.s)).join('')
+  const amtC = cells.filter(c => Math.abs(c.x - 433) <= 25 && /^-?[\d,]+\.\d{2}$/.test(tbl.clean(c.s)))
+  if (name && amtC.length && !/合计|小计|暂估|其中|工程名称/.test(name)) {
+    pdfSec.push({ name, amt: parseFloat(amtC[0].s.replace(/,/g,'')), page: rows[i].page })
+  }
+}
+// 识别分部合价
+const rec = []
+for (const sp of parsed.singleProjects) for (const u of sp.units) for (const s of u.sections)
+  rec.push({ name: s.name, amt: s.items.reduce((a,b)=>a+(b.totalPrice||0),0), n: s.items.length })
+console.log('PDF分部标题行数:', pdfSec.length, '合计:', pdfSec.reduce((s,x)=>s+x.amt,0).toFixed(2))
+console.log('识别分部数:', rec.length, '合计:', rec.reduce((s,x)=>s+x.amt,0).toFixed(2))
+// 按名称匹配对比
+console.log('=== PDF标题行 vs 识别分部（按名匹配，差异>1元）===')
+for (const p of pdfSec) {
+  const m = rec.find(r => r.name === p.name)
+  if (!m || Math.abs(m.amt - p.amt) > 1) console.log(`  P${p.page} ${p.name}: PDF=${p.amt} 识别=${m?m.amt:'无此分部'}(${m?m.n:0}项) 差=${m?(p.amt-m.amt).toFixed(2):'-'}`)
+}

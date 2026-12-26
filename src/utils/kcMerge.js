@@ -1,1 +1,295 @@
-aW1wb3J0IHsgdWlkLCBub3JtYWxpemVQcm9qZWN0IH0gZnJvbSAnLi9kYicKCi8vID09PT09PT09PT09PT09PT09PT09IOWkmuS4quWQjOmhueebriAuS0Mg5paH5Lu25ZCI5bm25Li65LiA5Liq5bel56iLID09PT09PT09PT09PT09PT09PT09Ci8vIOiDjOaZr++8muWQjOS4gOW3peeoi+WPr+iDveaMieWNlemhuS/ljZXkvY3lt6XnqIvojIPlm7TliIbmibnlr7zlh7rlpJrkuKogLmtj77yM5oiW5LiN5ZCM6K6+5aSH5ZCE6Ieq5ouN54Wn5ZCO5a+85Ye6IC5rY+OAggovLyDmnKzmqKHlnZfmiorov5nkupsgLmtjIOaMieOAjOivreS5iemUruOAjeWvuem9kOWQiOW5tuaIkOS4gOS4quW3peeoi++8muWxgue6p+WOu+mHjeOAgea4heWNlemhueWOu+mHjeOAgeeFp+eJhy/lm77nurjmjInlhoXlrrnljrvph43vvIwKLy8g5bm26YeN5paw5YiG6YWN5YWo6YOoIElE77yI6YG/5YWN5LiO6K6+5aSH546w5pyJ5bel56iL5Yay56qB77yJ77yM5ZCM5pe25L+d55WZ5o6q5pa96aG555uu54i25a2Q5YiG6YOo5LiO5Zu+57q46Leo5bGC57qn5byV55So5YWz57O744CCCi8vIOe6r+aVsOaNruWkhOeQhu+8jOS4jeWGmeaVsOaNruW6k++8m+eUsSBleHBvcnRlci5qcyDnmoQgaW1wb3J0TWVyZ2VkS2Mg6LSf6LSj6JC95bqT44CCCgpmdW5jdGlvbiBub3JtS2V5KHMpIHsKICByZXR1cm4gU3RyaW5nKHMgPT0gbnVsbCA/ICcnIDogcykucmVwbGFjZSgvXHMrL2csICcnKS50cmltKCkKfQoKLyoqIOi9u+mHj+WGheWuueaMh+e6ue+8mumBv+WFjSBwaG90b3MvZHJhd2luZ3Mg5Lit5aSnIGJhc2U2NCDlrZfnrKbkuLLmlbTkvZPlj4LkuI4gTWFwIOmUruavlOi+gyAqLwpmdW5jdGlvbiBmaW5nZXJwcmludChzdHIpIHsKICBjb25zdCBzID0gU3RyaW5nKHN0ciB8fCAnJykKICByZXR1cm4gYCR7cy5sZW5ndGh9OiR7cy5zbGljZSgwLCA3Mil9OiR7cy5zbGljZSgtNDApfWAKfQoKZnVuY3Rpb24gaXRlbVNjb3JlKGl0KSB7CiAgcmV0dXJuIFN0cmluZyhpdC5kZXNjcmlwdGlvbiB8fCAnJykubGVuZ3RoICsgU3RyaW5nKGl0Lm5vdGUgfHwgJycpLmxlbmd0aAogICAgKyAoaXQudW5pdFByaWNlICE9IG51bGwgPyAxIDogMCkgKyAoaXQucXVhbnRpdHkgIT0gbnVsbCA/IDEgOiAwKQp9CgpmdW5jdGlvbiBwaWNrUmljaGVyKGEsIGIpIHsKICByZXR1cm4gaXRlbVNjb3JlKGIpID4gaXRlbVNjb3JlKGEpID8gYiA6IGEKfQoKLyoqCiAqIOWQiOW5tuWkmuS4quWQjOmhueebriAuS0Mg5paH5Lu25Li65LiA5Liq5bel56iL44CCCiAqIGtjczog5bey55SxIHBhcnNlS2NUZXh0IOino+aekOeahOWNleS4quW3peeoiyAuS0Mg5pWw57uE77yI5LiN5ZCrIGJhY2t1cCDlnovvvInjgIIKICogb3B0aW9uczogeyBwcm9qZWN0TmFtZT86IHN0cmluZyB9CiAqIOi/lOWbniB7IHByb2plY3QsIHBob3RvcywgZHJhd2luZ3MsIHN0YXRzIH3vvIjnuq/mlbDmja7vvIzlj6/nm7TmjqXkuqTnu5kgaW1wb3J0TWVyZ2VkS2Mg6JC95bqT77yJ44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gbWVyZ2VLY1Byb2plY3RzKGtjcywgb3B0aW9ucyA9IHt9KSB7CiAgY29uc3QgbGlzdCA9IChBcnJheS5pc0FycmF5KGtjcykgPyBrY3MgOiBbXSkuZmlsdGVyKGsgPT4gayAmJiBrLnByb2plY3QpCiAgaWYgKCFsaXN0Lmxlbmd0aCkgdGhyb3cgbmV3IEVycm9yKCfmsqHmnInlj6/lkIjlubbnmoQgLktDIOW3peeoi+aWh+S7ticpCiAgaWYgKGxpc3QubGVuZ3RoID09PSAxKSB0aHJvdyBuZXcgRXJyb3IoJ+ivt+iHs+WwkemAieaLqSAyIOS4qiAuS0Mg5bel56iL5paH5Lu26L+b6KGM5ZCI5bm2JykKCiAgY29uc3QgcHJvamVjdE5hbWVzID0gW10KICBmb3IgKGNvbnN0IGtjIG9mIGxpc3QpIHsKICAgIGNvbnN0IG4gPSBTdHJpbmcoKGtjLnByb2plY3QgJiYga2MucHJvamVjdC5uYW1lKSB8fCAoa2Muc2NvcGUgJiYga2Muc2NvcGUucHJvamVjdE5hbWUpIHx8ICcnKS50cmltKCkKICAgIGlmIChuKSBwcm9qZWN0TmFtZXMucHVzaChuKQogIH0KICBjb25zdCBkaXN0aW5jdFByb2plY3ROYW1lcyA9IFsuLi5uZXcgU2V0KHByb2plY3ROYW1lcyldCiAgY29uc3Qgc2FtZVByb2plY3QgPSBkaXN0aW5jdFByb2plY3ROYW1lcy5sZW5ndGggPD0gMQoKICBjb25zdCBtZXJnZWRQcm9qZWN0ID0gewogICAgLi4uSlNPTi5wYXJzZShKU09OLnN0cmluZ2lmeShsaXN0WzBdLnByb2plY3QpKSwKICAgIGlkOiB1aWQoKSwKICAgIG5hbWU6IFN0cmluZyhvcHRpb25zLnByb2plY3ROYW1lIHx8IGRpc3RpbmN0UHJvamVjdE5hbWVzWzBdIHx8ICflkIjlubblt6XnqIsnKS50cmltKCkgfHwgJ+WQiOW5tuW3peeoiycsCiAgICBzaW5nbGVzOiBbXQogIH0KICBpZiAoIUFycmF5LmlzQXJyYXkobWVyZ2VkUHJvamVjdC5zaW5nbGVzKSkgbWVyZ2VkUHJvamVjdC5zaW5nbGVzID0gW10KICBkZWxldGUgbWVyZ2VkUHJvamVjdC5kaXZpc2lvbnMKCiAgY29uc3QgbWVyZ2VkUGhvdG9zID0gW10KICBjb25zdCBtZXJnZWREcmF3aW5ncyA9IFtdCiAgY29uc3QgcGhvdG9TZWVuID0gbmV3IFNldCgpCiAgY29uc3QgZHJhd2luZ1NlZW4gPSBuZXcgTWFwKCkgLy8gZmluZ2VycHJpbnQgLT4gbWVyZ2VkIGRyYXdpbmcKCiAgLy8g5q+P5Liq5p2l5rqQIGtjIOeahOaXpyBJRCDihpIg5ZCI5bm25ZCO5pawIElEIOaYoOWwhAogIGNvbnN0IHBlcktjID0gW10KICAvLyDlvoXop6PmnpDnmoTmjqrmlr3lrZDliIbpg6ggcGFyZW50SWTvvJp7IHNlY3Rpb24sIG9sZFBhcmVudElkLCBrY0lkeCB9CiAgY29uc3QgcGVuZGluZ1BhcmVudHMgPSBbXQogIGxldCBkdXBsaWNhdGVJdGVtcyA9IDAKICBsZXQgZHVwbGljYXRlUGhvdG9zID0gMAogIGxldCBkdXBsaWNhdGVEcmF3aW5ncyA9IDAKICBsZXQgc2tpcHBlZFBob3RvcyA9IDAKICBsZXQgc2tpcHBlZERyYXdpbmdzID0gMAogIGxldCBjcmVhdGVkQXRNaW4gPSBJbmZpbml0eQoKICBsaXN0LmZvckVhY2goKGtjLCBrY0lkeCkgPT4gewogICAgY29uc3Qgc3JjID0gSlNPTi5wYXJzZShKU09OLnN0cmluZ2lmeShrYy5wcm9qZWN0KSkKICAgIGlmICghQXJyYXkuaXNBcnJheShzcmMuc2luZ2xlcykgJiYgQXJyYXkuaXNBcnJheShzcmMuZGl2aXNpb25zKSkgbm9ybWFsaXplUHJvamVjdChzcmMpCiAgICBkZWxldGUgc3JjLmRpdmlzaW9ucwogICAgc3JjLnNpbmdsZXMgPSBBcnJheS5pc0FycmF5KHNyYy5zaW5nbGVzKSA/IHNyYy5zaW5nbGVzIDogW10KICAgIGNvbnN0IGNhID0gTnVtYmVyKHNyYy5jcmVhdGVkQXQpIHx8IDAKICAgIGlmIChjYSAmJiBjYSA8IGNyZWF0ZWRBdE1pbikgY3JlYXRlZEF0TWluID0gY2EKCiAgICBjb25zdCBtYXBzID0geyBzaW5nbGVNYXA6IG5ldyBNYXAoKSwgdW5pdE1hcDogbmV3IE1hcCgpLCBzZWN0aW9uTWFwOiBuZXcgTWFwKCksIGl0ZW1NYXA6IG5ldyBNYXAoKSB9CiAgICBwZXJLYy5wdXNoKG1hcHMpCgogICAgZm9yIChjb25zdCBzcCBvZiBzcmMuc2luZ2xlcyB8fCBbXSkgewogICAgICBjb25zdCBzS2V5ID0gbm9ybUtleShzcC5uYW1lKSB8fCBub3JtS2V5KHNwLmNvZGUpIHx8IGBfX3NpbmdsZV8ke2tjSWR4fWAKICAgICAgbGV0IG1TcCA9IG1lcmdlZFByb2plY3Quc2luZ2xlcy5maW5kKHggPT4geC5fX2tleSA9PT0gc0tleSkKICAgICAgaWYgKCFtU3ApIHsKICAgICAgICBtU3AgPSB7IC4uLnNwLCBpZDogdWlkKCksIF9fa2V5OiBzS2V5LCB1bml0czogW10gfQogICAgICAgIGRlbGV0ZSBtU3AuZGl2aXNpb25zCiAgICAgICAgbWVyZ2VkUHJvamVjdC5zaW5nbGVzLnB1c2gobVNwKQogICAgICB9IGVsc2UgewogICAgICAgIC8vIOihpeWFheabtOS4sOWvjOeahOWNlemhueW3peeoi+WFg+S/oeaBr++8iOe8lueggeetie+8iQogICAgICAgIGlmICghbVNwLmNvZGUgJiYgc3AuY29kZSkgbVNwLmNvZGUgPSBzcC5jb2RlCiAgICAgIH0KICAgICAgbWFwcy5zaW5nbGVNYXAuc2V0KHNwLmlkLCBtU3AuaWQpCgogICAgICBmb3IgKGNvbnN0IHUgb2Ygc3AudW5pdHMgfHwgW10pIHsKICAgICAgICBjb25zdCB1S2V5ID0gbm9ybUtleSh1Lm5hbWUpIHx8IG5vcm1LZXkodS5jb2RlKSB8fCBgX191bml0XyR7a2NJZHh9YAogICAgICAgIGxldCBtVSA9IChtU3AudW5pdHMgfHwgW10pLmZpbmQoeCA9PiB4Ll9fa2V5ID09PSB1S2V5KQogICAgICAgIGlmICghbVUpIHsKICAgICAgICAgIG1VID0geyAuLi51LCBpZDogdWlkKCksIF9fa2V5OiB1S2V5LCBzZWN0aW9uczogW10gfQogICAgICAgICAgbVNwLnVuaXRzLnB1c2gobVUpCiAgICAgICAgfSBlbHNlIGlmICghbVUuY29kZSAmJiB1LmNvZGUpIG1VLmNvZGUgPSB1LmNvZGUKICAgICAgICBtYXBzLnVuaXRNYXAuc2V0KHUuaWQsIG1VLmlkKQoKICAgICAgICBmb3IgKGNvbnN0IHMgb2YgdS5zZWN0aW9ucyB8fCBbXSkgewogICAgICAgICAgY29uc3QgY0tleSA9IGAke25vcm1LZXkocy5jb2RlKX18JHtub3JtS2V5KHMubmFtZSl9YCA9PT0gJ3wnCiAgICAgICAgICAgID8gYF9fc2VjXyR7a2NJZHh9XyR7KG1VLnNlY3Rpb25zIHx8IFtdKS5sZW5ndGh9YAogICAgICAgICAgICA6IGAke25vcm1LZXkocy5jb2RlKX18JHtub3JtS2V5KHMubmFtZSl9YAogICAgICAgICAgbGV0IG1TID0gKG1VLnNlY3Rpb25zIHx8IFtdKS5maW5kKHggPT4geC5fX2tleSA9PT0gY0tleSkKICAgICAgICAgIGlmICghbVMpIHsKICAgICAgICAgICAgbVMgPSB7IC4uLnMsIGlkOiB1aWQoKSwgX19rZXk6IGNLZXksIGl0ZW1zOiBbXSB9CiAgICAgICAgICAgIGRlbGV0ZSBtUy5wYXJlbnRJZAogICAgICAgICAgICBtVS5zZWN0aW9ucy5wdXNoKG1TKQogICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgaWYgKHMuaXNNZWFzdXJlKSBtUy5pc01lYXN1cmUgPSB0cnVlCiAgICAgICAgICAgIGlmIChzLnN1Yk9mTWVhc3VyZSkgbVMuc3ViT2ZNZWFzdXJlID0gdHJ1ZQogICAgICAgICAgfQogICAgICAgICAgbWFwcy5zZWN0aW9uTWFwLnNldChzLmlkLCBtUy5pZCkKICAgICAgICAgIGlmIChzLnBhcmVudElkKSBwZW5kaW5nUGFyZW50cy5wdXNoKHsgc2VjdGlvbjogbVMsIG9sZFBhcmVudElkOiBzLnBhcmVudElkLCBrY0lkeCB9KQoKICAgICAgICAgIGZvciAoY29uc3QgaXQgb2Ygcy5pdGVtcyB8fCBbXSkgewogICAgICAgICAgICBjb25zdCBjb2RlID0gU3RyaW5nKGl0LmNvZGUgfHwgJycpLnRyaW0oKQogICAgICAgICAgICBjb25zdCBpS2V5ID0gY29kZQogICAgICAgICAgICAgID8gYEM6JHtjb2RlfWAKICAgICAgICAgICAgICA6IGBOOiR7bm9ybUtleShpdC5uYW1lKX18JHtub3JtS2V5KGl0LnVuaXQpfXwke1N0cmluZyhpdC5kZXNjcmlwdGlvbiB8fCAnJykuc2xpY2UoMCwgNjApfWAKICAgICAgICAgICAgY29uc3QgZXhpc3QgPSAobVMuaXRlbXMgfHwgW10pLmZpbmQoeCA9PiB4Ll9fa2V5ID09PSBpS2V5KQogICAgICAgICAgICBpZiAoZXhpc3QpIHsKICAgICAgICAgICAgICBkdXBsaWNhdGVJdGVtcysrCiAgICAgICAgICAgICAgY29uc3QgcmljaGVyID0gcGlja1JpY2hlcihleGlzdCwgaXQpCiAgICAgICAgICAgICAgLy8g5L2N572u5L+d5oyB6aaW5qyh5Ye6546w77yM5a2X5q615Y+W5pu05a6M5pW06ICF77yb5aSH5rOo5Y+q6KaB5Lu75LiA5pa55pyJ5Y2z5L+d55WZCiAgICAgICAgICAgICAgLy8g5rOo5oSP77ya5o6S6Zmk5p2l5rqQ5penIGlkIC8gX19rZXnvvIzpgb/lhY3opobnm5blkIjlubblkI7lt7LliIbphY3nmoTmlrAgaWTvvIjlkKbliJnnhafniYcgaXRlbUlkIOaCrOepuu+8iQogICAgICAgICAgICAgIGNvbnN0IG5vdGUgPSBleGlzdC5ub3RlIHx8IGl0Lm5vdGUgfHwgJycKICAgICAgICAgICAgICBjb25zdCBrZWVwSWQgPSBleGlzdC5pZAogICAgICAgICAgICAgIGNvbnN0IGtlZXBLZXkgPSBleGlzdC5fX2tleQogICAgICAgICAgICAgIGNvbnN0IG1lcmdlZEZpZWxkcyA9IEpTT04ucGFyc2UoSlNPTi5zdHJpbmdpZnkocmljaGVyKSkKICAgICAgICAgICAgICBkZWxldGUgbWVyZ2VkRmllbGRzLmlkCiAgICAgICAgICAgICAgZGVsZXRlIG1lcmdlZEZpZWxkcy5fX2tleQogICAgICAgICAgICAgIE9iamVjdC5rZXlzKGV4aXN0KS5mb3JFYWNoKGsgPT4geyBpZiAoayAhPT0gJ2lkJyAmJiBrICE9PSAnX19rZXknKSBkZWxldGUgZXhpc3Rba10gfSkKICAgICAgICAgICAgICBPYmplY3QuYXNzaWduKGV4aXN0LCBtZXJnZWRGaWVsZHMsIHsgaWQ6IGtlZXBJZCwgX19rZXk6IGtlZXBLZXksIG5vdGUgfSkKICAgICAgICAgICAgICBtYXBzLml0ZW1NYXAuc2V0KGl0LmlkLCBleGlzdC5pZCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICBjb25zdCBtSXQgPSB7IC4uLml0LCBpZDogdWlkKCksIF9fa2V5OiBpS2V5IH0KICAgICAgICAgICAgICBtUy5pdGVtcy5wdXNoKG1JdCkKICAgICAgICAgICAgICBtYXBzLml0ZW1NYXAuc2V0KGl0LmlkLCBtSXQuaWQpCiAgICAgICAgICAgIH0KICAgICAgICAgIH0KICAgICAgICB9CiAgICAgIH0KICAgIH0KCiAgfSkKCiAgLy8g6Kej5p6Q5o6q5pa95a2Q5YiG6YOoIHBhcmVudElk77yI5ZCM5Y2V5L2N5YaF5oyJ5p2l5rqQIGtjIOeahCBzZWN0aW9uTWFwIOmHjeaYoOWwhO+8iQogIGZvciAoY29uc3QgcCBvZiBwZW5kaW5nUGFyZW50cykgewogICAgaWYgKCFwLnNlY3Rpb24uX19wYXJlbnRSZXNvbHZlZCkgewogICAgICBjb25zdCBuaWQgPSBwZXJLY1twLmtjSWR4XS5zZWN0aW9uTWFwLmdldChwLm9sZFBhcmVudElkKQogICAgICBpZiAobmlkKSB7CiAgICAgICAgcC5zZWN0aW9uLnBhcmVudElkID0gbmlkCiAgICAgICAgcC5zZWN0aW9uLl9fcGFyZW50UmVzb2x2ZWQgPSB0cnVlCiAgICAgIH0KICAgIH0KICB9CgogIC8vIOa4heeQhuS4tOaXtuivreS5iemUru+8m+aOquaWveWtkOWIhumDqOWPquS/neeVmeiDveino+aekOWIsOacrOWNleS9jeWGheeItuWIhumDqOeahCBwYXJlbnRJZAogIGNvbnN0IGNsZWFuID0gKGFycikgPT4gewogICAgZm9yIChjb25zdCBub2RlIG9mIGFyciB8fCBbXSkgewogICAgICBkZWxldGUgbm9kZS5fX2tleQogICAgICBkZWxldGUgbm9kZS5fX3BhcmVudFJlc29sdmVkCiAgICAgIGlmIChBcnJheS5pc0FycmF5KG5vZGUudW5pdHMpKSBjbGVhbihub2RlLnVuaXRzKQogICAgICBpZiAoQXJyYXkuaXNBcnJheShub2RlLnNlY3Rpb25zKSkgY2xlYW4obm9kZS5zZWN0aW9ucykKICAgIH0KICB9CiAgY2xlYW4obWVyZ2VkUHJvamVjdC5zaW5nbGVzKQogIG5vcm1hbGl6ZVByb2plY3QobWVyZ2VkUHJvamVjdCkKICBpZiAoY3JlYXRlZEF0TWluICE9PSBJbmZpbml0eSkgbWVyZ2VkUHJvamVjdC5jcmVhdGVkQXQgPSBjcmVhdGVkQXRNaW4KICBtZXJnZWRQcm9qZWN0LnVwZGF0ZWRBdCA9IERhdGUubm93KCkKCiAgLy8g5ZCI5bm254Wn54mH77ya5oyJIGl0ZW1JZCDph43mmKDlsITvvIzlhoXlrrnmjIfnurnljrvph43vvIjlkIzmuIXljZXpobnlkIzkuIDlvKDnhafniYflj6rkv53nlZnkuIDmrKHvvIkKICBjb25zdCBub3cgPSBEYXRlLm5vdygpCiAgLy8gaXRlbUlkIOKGkiDmiYDlsZ7lsYLnuqflj43mn6XooajvvIjlhbzlrrnnhafniYfnvLogc2luZ2xlSWQvZGl2aXNpb25JZC9zZWN0aW9uSWQg55qE5oOF5Ya177yJCiAgY29uc3QgaXRlbUxvYyA9IG5ldyBNYXAoKQogIGZvciAoY29uc3Qgc3Agb2YgbWVyZ2VkUHJvamVjdC5zaW5nbGVzIHx8IFtdKSB7CiAgICBmb3IgKGNvbnN0IHUgb2Ygc3AudW5pdHMgfHwgW10pIHsKICAgICAgZm9yIChjb25zdCBzIG9mIHUuc2VjdGlvbnMgfHwgW10pIHsKICAgICAgICBmb3IgKGNvbnN0IGl0IG9mIHMuaXRlbXMgfHwgW10pIGl0ZW1Mb2Muc2V0KGl0LmlkLCB7IHNpbmdsZUlkOiBzcC5pZCwgZGl2aXNpb25JZDogdS5pZCwgc2VjdGlvbklkOiBzLmlkIH0pCiAgICAgIH0KICAgIH0KICB9CiAgbGlzdC5mb3JFYWNoKChrYywga2NJZHgpID0+IHsKICAgIGNvbnN0IG1hcHMgPSBwZXJLY1trY0lkeF0KICAgIGZvciAoY29uc3QgcGggb2Yga2MucGhvdG9zIHx8IFtdKSB7CiAgICAgIGlmICghcGggfHwgIXBoLmRhdGFVcmwpIHsgc2tpcHBlZFBob3RvcysrOyBjb250aW51ZSB9CiAgICAgIGNvbnN0IG5ld0l0ZW1JZCA9IG1hcHMuaXRlbU1hcC5nZXQocGguaXRlbUlkKQogICAgICBpZiAoIW5ld0l0ZW1JZCkgeyBza2lwcGVkUGhvdG9zKys7IGNvbnRpbnVlIH0KICAgICAgY29uc3QgZnAgPSBgJHtuZXdJdGVtSWR9fCR7ZmluZ2VycHJpbnQocGguZGF0YVVybCl9YAogICAgICBpZiAocGhvdG9TZWVuLmhhcyhmcCkpIHsgZHVwbGljYXRlUGhvdG9zKys7IGNvbnRpbnVlIH0KICAgICAgcGhvdG9TZWVuLmFkZChmcCkKICAgICAgY29uc3QgbG9jID0gaXRlbUxvYy5nZXQobmV3SXRlbUlkKSB8fCB7fQogICAgICBtZXJnZWRQaG90b3MucHVzaCh7CiAgICAgICAgLi4ucGgsCiAgICAgICAgaWQ6IHVpZCgpLAogICAgICAgIHByb2plY3RJZDogbWVyZ2VkUHJvamVjdC5pZCwKICAgICAgICBzaW5nbGVJZDogbWFwcy5zaW5nbGVNYXAuZ2V0KHBoLnNpbmdsZUlkKSB8fCBsb2Muc2luZ2xlSWQgfHwgJycsCiAgICAgICAgZGl2aXNpb25JZDogbWFwcy51bml0TWFwLmdldChwaC5kaXZpc2lvbklkIHx8IHBoLnVuaXRJZCkgfHwgbG9jLmRpdmlzaW9uSWQgfHwgJycsCiAgICAgICAgc2VjdGlvbklkOiBtYXBzLnNlY3Rpb25NYXAuZ2V0KHBoLnNlY3Rpb25JZCkgfHwgbG9jLnNlY3Rpb25JZCB8fCAnJywKICAgICAgICBpdGVtSWQ6IG5ld0l0ZW1JZCwKICAgICAgICB0aHVtYm5haWw6IHBoLnRodW1ibmFpbCB8fCBwaC5kYXRhVXJsLAogICAgICAgIHdhdGVybWFya1RleHQ6IHBoLndhdGVybWFya1RleHQgfHwgJycsCiAgICAgICAgbm90ZTogcGgubm90ZSB8fCAnJywKICAgICAgICBjcmVhdGVkQXQ6IE51bWJlcihwaC5jcmVhdGVkQXQpIHx8IG5vdwogICAgICB9KQogICAgfQogIH0pCgogIC8vIOWQiOW5tuWbvue6uO+8muaMieaWh+S7tuWGheWuueaMh+e6ueWOu+mHje+8jOmHjeWkjeWbvue6uOWQiOW5tui3qOWxgue6p+WPr+ingee0ouW8lQogIGNvbnN0IHJlbWFwSWRzID0gKHJhdywgbWFwKSA9PiB7CiAgICBjb25zdCBhcnIgPSBBcnJheS5pc0FycmF5KHJhdykgPyByYXcgOiBbXQogICAgY29uc3Qgb3V0ID0gW10KICAgIGZvciAoY29uc3QgaWQgb2YgYXJyKSB7CiAgICAgIGNvbnN0IG5pZCA9IG1hcC5nZXQoaWQpCiAgICAgIGlmIChuaWQgJiYgIW91dC5pbmNsdWRlcyhuaWQpKSBvdXQucHVzaChuaWQpCiAgICB9CiAgICByZXR1cm4gb3V0CiAgfQogIGxpc3QuZm9yRWFjaCgoa2MsIGtjSWR4KSA9PiB7CiAgICBjb25zdCBtYXBzID0gcGVyS2Nba2NJZHhdCiAgICBmb3IgKGNvbnN0IGQgb2Yga2MuZHJhd2luZ3MgfHwgW10pIHsKICAgICAgaWYgKCFkIHx8ICFkLmRhdGEpIHsgc2tpcHBlZERyYXdpbmdzKys7IGNvbnRpbnVlIH0KICAgICAgY29uc3QgZnAgPSBgJHtkLm5hbWUgfHwgJyd9fCR7ZmluZ2VycHJpbnQoZC5kYXRhKX1gCiAgICAgIGNvbnN0IG9sZFNpbmdsZUlkcyA9IEFycmF5LmlzQXJyYXkoZC5zaW5nbGVJZHMpID8gZC5zaW5nbGVJZHMgOiAoZC5zaW5nbGVJZCA/IFtkLnNpbmdsZUlkXSA6IFtdKQogICAgICBjb25zdCBvbGRVbml0SWRzID0gQXJyYXkuaXNBcnJheShkLnVuaXRJZHMpID8gZC51bml0SWRzIDogKGQudW5pdElkID8gW2QudW5pdElkXSA6IFtdKQogICAgICBjb25zdCBuZXdTaW5nbGVJZHMgPSByZW1hcElkcyhvbGRTaW5nbGVJZHMsIG1hcHMuc2luZ2xlTWFwKQogICAgICBjb25zdCBuZXdVbml0SWRzID0gcmVtYXBJZHMob2xkVW5pdElkcywgbWFwcy51bml0TWFwKQogICAgICBjb25zdCBuZXdTaW5nbGVJZCA9IGQuc2luZ2xlSWQgPyAobWFwcy5zaW5nbGVNYXAuZ2V0KGQuc2luZ2xlSWQpIHx8ICcnKSA6ICcnCiAgICAgIGNvbnN0IG5ld1VuaXRJZCA9IGQudW5pdElkID8gKG1hcHMudW5pdE1hcC5nZXQoZC51bml0SWQpIHx8ICcnKSA6ICcnCiAgICAgIGlmIChuZXdTaW5nbGVJZCAmJiAhbmV3U2luZ2xlSWRzLmluY2x1ZGVzKG5ld1NpbmdsZUlkKSkgbmV3U2luZ2xlSWRzLnB1c2gobmV3U2luZ2xlSWQpCiAgICAgIGlmIChuZXdVbml0SWQgJiYgIW5ld1VuaXRJZHMuaW5jbHVkZXMobmV3VW5pdElkKSkgbmV3VW5pdElkcy5wdXNoKG5ld1VuaXRJZCkKCiAgICAgIGNvbnN0IGV4aXN0ID0gZHJhd2luZ1NlZW4uZ2V0KGZwKQogICAgICBpZiAoZXhpc3QpIHsKICAgICAgICBkdXBsaWNhdGVEcmF3aW5ncysrCiAgICAgICAgZm9yIChjb25zdCBpZCBvZiBuZXdTaW5nbGVJZHMpIGlmICghZXhpc3Quc2luZ2xlSWRzLmluY2x1ZGVzKGlkKSkgZXhpc3Quc2luZ2xlSWRzLnB1c2goaWQpCiAgICAgICAgZm9yIChjb25zdCBpZCBvZiBuZXdVbml0SWRzKSBpZiAoIWV4aXN0LnVuaXRJZHMuaW5jbHVkZXMoaWQpKSBleGlzdC51bml0SWRzLnB1c2goaWQpCiAgICAgICAgY29udGludWUKICAgICAgfQogICAgICBjb25zdCBuZCA9IHsKICAgICAgICAuLi5kLAogICAgICAgIGlkOiB1aWQoKSwKICAgICAgICBwcm9qZWN0SWQ6IG1lcmdlZFByb2plY3QuaWQsCiAgICAgICAgc2luZ2xlSWQ6IG5ld1NpbmdsZUlkLAogICAgICAgIHVuaXRJZDogbmV3VW5pdElkLAogICAgICAgIHNpbmdsZUlkczogbmV3U2luZ2xlSWRzLAogICAgICAgIHVuaXRJZHM6IG5ld1VuaXRJZHMsCiAgICAgICAgbmFtZTogZC5uYW1lIHx8ICflm77nurgnLAogICAgICAgIGV4dDogZC5leHQgfHwgJ2R3ZycsCiAgICAgICAgbWltZTogZC5taW1lIHx8ICdpbWFnZS92bmQuZHdnJywKICAgICAgICB2ZXJzaW9uOiBkLnZlcnNpb24gfHwgJycsCiAgICAgICAgdmVyc2lvbkNvZGU6IGQudmVyc2lvbkNvZGUgfHwgJycsCiAgICAgICAgZm9ybWF0OiBkLmZvcm1hdCB8fCAnRFdHIOWbvue6uCcsCiAgICAgICAgc2l6ZTogTnVtYmVyKGQuc2l6ZSkgfHwgMCwKICAgICAgICBpbXBvcnRlZEF0OiBOdW1iZXIoZC5pbXBvcnRlZEF0KSB8fCBub3csCiAgICAgICAgZGF0YTogZC5kYXRhCiAgICAgIH0KICAgICAgZHJhd2luZ1NlZW4uc2V0KGZwLCBuZCkKICAgICAgbWVyZ2VkRHJhd2luZ3MucHVzaChuZCkKICAgIH0KICB9KQoKICBsZXQgc2luZ2xlQ291bnQgPSAwLCB1bml0Q291bnQgPSAwLCBzZWN0aW9uQ291bnQgPSAwLCBpdGVtQ291bnQgPSAwCiAgZm9yIChjb25zdCBzcCBvZiBtZXJnZWRQcm9qZWN0LnNpbmdsZXMgfHwgW10pIHsKICAgIHNpbmdsZUNvdW50KysKICAgIGZvciAoY29uc3QgdSBvZiBzcC51bml0cyB8fCBbXSkgewogICAgICB1bml0Q291bnQrKwogICAgICBmb3IgKGNvbnN0IHMgb2YgdS5zZWN0aW9ucyB8fCBbXSkgewogICAgICAgIHNlY3Rpb25Db3VudCsrCiAgICAgICAgaXRlbUNvdW50ICs9IChzLml0ZW1zIHx8IFtdKS5sZW5ndGgKICAgICAgfQogICAgfQogIH0KICByZXR1cm4gewogICAgcHJvamVjdDogbWVyZ2VkUHJvamVjdCwKICAgIHBob3RvczogbWVyZ2VkUGhvdG9zLAogICAgZHJhd2luZ3M6IG1lcmdlZERyYXdpbmdzLAogICAgc3RhdHM6IHsKICAgICAga2NDb3VudDogbGlzdC5sZW5ndGgsCiAgICAgIHByb2plY3ROYW1lczogZGlzdGluY3RQcm9qZWN0TmFtZXMsCiAgICAgIHNhbWVQcm9qZWN0LAogICAgICBzaW5nbGVDb3VudCwgdW5pdENvdW50LCBzZWN0aW9uQ291bnQsIGl0ZW1Db3VudCwKICAgICAgcGhvdG9Db3VudDogbWVyZ2VkUGhvdG9zLmxlbmd0aCwKICAgICAgZHJhd2luZ0NvdW50OiBtZXJnZWREcmF3aW5ncy5sZW5ndGgsCiAgICAgIGR1cGxpY2F0ZUl0ZW1zLCBkdXBsaWNhdGVQaG90b3MsIGR1cGxpY2F0ZURyYXdpbmdzLAogICAgICBza2lwcGVkUGhvdG9zLCBza2lwcGVkRHJhd2luZ3MKICAgIH0KICB9Cn0K
+import { uid, normalizeProject } from './db'
+
+// ==================== 多个同项目 .KC 文件合并为一个工程 ====================
+// 背景：同一工程可能按单项/单位工程范围分批导出多个 .kc，或不同设备各自拍照后导出 .kc。
+// 本模块把这些 .kc 按「语义键」对齐合并成一个工程：层级去重、清单项去重、照片/图纸按内容去重，
+// 并重新分配全部 ID（避免与设备现有工程冲突），同时保留措施项目父子分部与图纸跨层级引用关系。
+// 纯数据处理，不写数据库；由 exporter.js 的 importMergedKc 负责落库。
+
+function normKey(s) {
+  return String(s == null ? '' : s).replace(/\s+/g, '').trim()
+}
+
+/** 轻量内容指纹：避免 photos/drawings 中大 base64 字符串整体参与 Map 键比较 */
+function fingerprint(str) {
+  const s = String(str || '')
+  return `${s.length}:${s.slice(0, 72)}:${s.slice(-40)}`
+}
+
+function itemScore(it) {
+  return String(it.description || '').length + String(it.note || '').length
+    + (it.unitPrice != null ? 1 : 0) + (it.quantity != null ? 1 : 0)
+}
+
+function pickRicher(a, b) {
+  return itemScore(b) > itemScore(a) ? b : a
+}
+
+/**
+ * 合并多个同项目 .KC 文件为一个工程。
+ * kcs: 已由 parseKcText 解析的单个工程 .KC 数组（不含 backup 型）。
+ * options: { projectName?: string }
+ * 返回 { project, photos, drawings, stats }（纯数据，可直接交给 importMergedKc 落库）。
+ */
+export function mergeKcProjects(kcs, options = {}) {
+  const list = (Array.isArray(kcs) ? kcs : []).filter(k => k && k.project)
+  if (!list.length) throw new Error('没有可合并的 .KC 工程文件')
+  if (list.length === 1) throw new Error('请至少选择 2 个 .KC 工程文件进行合并')
+
+  const projectNames = []
+  for (const kc of list) {
+    const n = String((kc.project && kc.project.name) || (kc.scope && kc.scope.projectName) || '').trim()
+    if (n) projectNames.push(n)
+  }
+  const distinctProjectNames = [...new Set(projectNames)]
+  const sameProject = distinctProjectNames.length <= 1
+
+  const mergedProject = {
+    ...JSON.parse(JSON.stringify(list[0].project)),
+    id: uid(),
+    name: String(options.projectName || distinctProjectNames[0] || '合并工程').trim() || '合并工程',
+    singles: []
+  }
+  if (!Array.isArray(mergedProject.singles)) mergedProject.singles = []
+  delete mergedProject.divisions
+
+  const mergedPhotos = []
+  const mergedDrawings = []
+  const photoSeen = new Set()
+  const drawingSeen = new Map() // fingerprint -> merged drawing
+
+  // 每个来源 kc 的旧 ID → 合并后新 ID 映射
+  const perKc = []
+  // 待解析的措施子分部 parentId：{ section, oldParentId, kcIdx }
+  const pendingParents = []
+  let duplicateItems = 0
+  let duplicatePhotos = 0
+  let duplicateDrawings = 0
+  let skippedPhotos = 0
+  let skippedDrawings = 0
+  let createdAtMin = Infinity
+
+  list.forEach((kc, kcIdx) => {
+    const src = JSON.parse(JSON.stringify(kc.project))
+    if (!Array.isArray(src.singles) && Array.isArray(src.divisions)) normalizeProject(src)
+    delete src.divisions
+    src.singles = Array.isArray(src.singles) ? src.singles : []
+    const ca = Number(src.createdAt) || 0
+    if (ca && ca < createdAtMin) createdAtMin = ca
+
+    const maps = { singleMap: new Map(), unitMap: new Map(), sectionMap: new Map(), itemMap: new Map() }
+    perKc.push(maps)
+
+    for (const sp of src.singles || []) {
+      const sKey = normKey(sp.name) || normKey(sp.code) || `__single_${kcIdx}`
+      let mSp = mergedProject.singles.find(x => x.__key === sKey)
+      if (!mSp) {
+        mSp = { ...sp, id: uid(), __key: sKey, units: [] }
+        delete mSp.divisions
+        mergedProject.singles.push(mSp)
+      } else {
+        // 补充更丰富的单项工程元信息（编码等）
+        if (!mSp.code && sp.code) mSp.code = sp.code
+      }
+      maps.singleMap.set(sp.id, mSp.id)
+
+      for (const u of sp.units || []) {
+        const uKey = normKey(u.name) || normKey(u.code) || `__unit_${kcIdx}`
+        let mU = (mSp.units || []).find(x => x.__key === uKey)
+        if (!mU) {
+          mU = { ...u, id: uid(), __key: uKey, sections: [] }
+          mSp.units.push(mU)
+        } else if (!mU.code && u.code) mU.code = u.code
+        maps.unitMap.set(u.id, mU.id)
+
+        for (const s of u.sections || []) {
+          const cKey = `${normKey(s.code)}|${normKey(s.name)}` === '|'
+            ? `__sec_${kcIdx}_${(mU.sections || []).length}`
+            : `${normKey(s.code)}|${normKey(s.name)}`
+          let mS = (mU.sections || []).find(x => x.__key === cKey)
+          if (!mS) {
+            mS = { ...s, id: uid(), __key: cKey, items: [] }
+            delete mS.parentId
+            mU.sections.push(mS)
+          } else {
+            if (s.isMeasure) mS.isMeasure = true
+            if (s.subOfMeasure) mS.subOfMeasure = true
+          }
+          maps.sectionMap.set(s.id, mS.id)
+          if (s.parentId) pendingParents.push({ section: mS, oldParentId: s.parentId, kcIdx })
+
+          for (const it of s.items || []) {
+            const code = String(it.code || '').trim()
+            const iKey = code
+              ? `C:${code}`
+              : `N:${normKey(it.name)}|${normKey(it.unit)}|${String(it.description || '').slice(0, 60)}`
+            const exist = (mS.items || []).find(x => x.__key === iKey)
+            if (exist) {
+              duplicateItems++
+              const richer = pickRicher(exist, it)
+              // 位置保持首次出现，字段取更完整者；备注只要任一方有即保留
+              // 注意：排除来源旧 id / __key，避免覆盖合并后已分配的新 id（否则照片 itemId 悬空）
+              const note = exist.note || it.note || ''
+              const keepId = exist.id
+              const keepKey = exist.__key
+              const mergedFields = JSON.parse(JSON.stringify(richer))
+              delete mergedFields.id
+              delete mergedFields.__key
+              Object.keys(exist).forEach(k => { if (k !== 'id' && k !== '__key') delete exist[k] })
+              Object.assign(exist, mergedFields, { id: keepId, __key: keepKey, note })
+              maps.itemMap.set(it.id, exist.id)
+            } else {
+              const mIt = { ...it, id: uid(), __key: iKey }
+              mS.items.push(mIt)
+              maps.itemMap.set(it.id, mIt.id)
+            }
+          }
+        }
+      }
+    }
+
+  })
+
+  // 解析措施子分部 parentId（同单位内按来源 kc 的 sectionMap 重映射）
+  for (const p of pendingParents) {
+    if (!p.section.__parentResolved) {
+      const nid = perKc[p.kcIdx].sectionMap.get(p.oldParentId)
+      if (nid) {
+        p.section.parentId = nid
+        p.section.__parentResolved = true
+      }
+    }
+  }
+
+  // 清理临时语义键；措施子分部只保留能解析到本单位内父分部的 parentId
+  const clean = (arr) => {
+    for (const node of arr || []) {
+      delete node.__key
+      delete node.__parentResolved
+      if (Array.isArray(node.units)) clean(node.units)
+      if (Array.isArray(node.sections)) clean(node.sections)
+    }
+  }
+  clean(mergedProject.singles)
+  normalizeProject(mergedProject)
+  if (createdAtMin !== Infinity) mergedProject.createdAt = createdAtMin
+  mergedProject.updatedAt = Date.now()
+
+  // 合并照片：按 itemId 重映射，内容指纹去重（同清单项同一张照片只保留一次）
+  const now = Date.now()
+  // itemId → 所属层级反查表（兼容照片缺 singleId/divisionId/sectionId 的情况）
+  const itemLoc = new Map()
+  for (const sp of mergedProject.singles || []) {
+    for (const u of sp.units || []) {
+      for (const s of u.sections || []) {
+        for (const it of s.items || []) itemLoc.set(it.id, { singleId: sp.id, divisionId: u.id, sectionId: s.id })
+      }
+    }
+  }
+  list.forEach((kc, kcIdx) => {
+    const maps = perKc[kcIdx]
+    for (const ph of kc.photos || []) {
+      if (!ph || !ph.dataUrl) { skippedPhotos++; continue }
+      const newItemId = maps.itemMap.get(ph.itemId)
+      if (!newItemId) { skippedPhotos++; continue }
+      const fp = `${newItemId}|${fingerprint(ph.dataUrl)}`
+      if (photoSeen.has(fp)) { duplicatePhotos++; continue }
+      photoSeen.add(fp)
+      const loc = itemLoc.get(newItemId) || {}
+      mergedPhotos.push({
+        ...ph,
+        id: uid(),
+        projectId: mergedProject.id,
+        singleId: maps.singleMap.get(ph.singleId) || loc.singleId || '',
+        divisionId: maps.unitMap.get(ph.divisionId || ph.unitId) || loc.divisionId || '',
+        sectionId: maps.sectionMap.get(ph.sectionId) || loc.sectionId || '',
+        itemId: newItemId,
+        thumbnail: ph.thumbnail || ph.dataUrl,
+        watermarkText: ph.watermarkText || '',
+        note: ph.note || '',
+        createdAt: Number(ph.createdAt) || now
+      })
+    }
+  })
+
+  // 合并图纸：按文件内容指纹去重，重复图纸合并跨层级可见索引
+  const remapIds = (raw, map) => {
+    const arr = Array.isArray(raw) ? raw : []
+    const out = []
+    for (const id of arr) {
+      const nid = map.get(id)
+      if (nid && !out.includes(nid)) out.push(nid)
+    }
+    return out
+  }
+  list.forEach((kc, kcIdx) => {
+    const maps = perKc[kcIdx]
+    for (const d of kc.drawings || []) {
+      if (!d || !d.data) { skippedDrawings++; continue }
+      const fp = `${d.name || ''}|${fingerprint(d.data)}`
+      const oldSingleIds = Array.isArray(d.singleIds) ? d.singleIds : (d.singleId ? [d.singleId] : [])
+      const oldUnitIds = Array.isArray(d.unitIds) ? d.unitIds : (d.unitId ? [d.unitId] : [])
+      const newSingleIds = remapIds(oldSingleIds, maps.singleMap)
+      const newUnitIds = remapIds(oldUnitIds, maps.unitMap)
+      const newSingleId = d.singleId ? (maps.singleMap.get(d.singleId) || '') : ''
+      const newUnitId = d.unitId ? (maps.unitMap.get(d.unitId) || '') : ''
+      if (newSingleId && !newSingleIds.includes(newSingleId)) newSingleIds.push(newSingleId)
+      if (newUnitId && !newUnitIds.includes(newUnitId)) newUnitIds.push(newUnitId)
+
+      const exist = drawingSeen.get(fp)
+      if (exist) {
+        duplicateDrawings++
+        for (const id of newSingleIds) if (!exist.singleIds.includes(id)) exist.singleIds.push(id)
+        for (const id of newUnitIds) if (!exist.unitIds.includes(id)) exist.unitIds.push(id)
+        continue
+      }
+      const nd = {
+        ...d,
+        id: uid(),
+        projectId: mergedProject.id,
+        singleId: newSingleId,
+        unitId: newUnitId,
+        singleIds: newSingleIds,
+        unitIds: newUnitIds,
+        name: d.name || '图纸',
+        ext: d.ext || 'dwg',
+        mime: d.mime || 'image/vnd.dwg',
+        version: d.version || '',
+        versionCode: d.versionCode || '',
+        format: d.format || 'DWG 图纸',
+        size: Number(d.size) || 0,
+        importedAt: Number(d.importedAt) || now,
+        data: d.data
+      }
+      drawingSeen.set(fp, nd)
+      mergedDrawings.push(nd)
+    }
+  })
+
+  let singleCount = 0, unitCount = 0, sectionCount = 0, itemCount = 0
+  for (const sp of mergedProject.singles || []) {
+    singleCount++
+    for (const u of sp.units || []) {
+      unitCount++
+      for (const s of u.sections || []) {
+        sectionCount++
+        itemCount += (s.items || []).length
+      }
+    }
+  }
+  return {
+    project: mergedProject,
+    photos: mergedPhotos,
+    drawings: mergedDrawings,
+    stats: {
+      kcCount: list.length,
+      projectNames: distinctProjectNames,
+      sameProject,
+      singleCount, unitCount, sectionCount, itemCount,
+      photoCount: mergedPhotos.length,
+      drawingCount: mergedDrawings.length,
+      duplicateItems, duplicatePhotos, duplicateDrawings,
+      skippedPhotos, skippedDrawings
+    }
+  }
+}

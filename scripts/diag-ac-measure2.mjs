@@ -1,1 +1,18 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgRElSID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpjb25zdCBmID0gcmVhZGRpclN5bmMoRElSKS5maW5kKHggPT4geC5pbmNsdWRlcygn6L+U5Lmh5Yib5Lia5ZutJykpCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7RElSfS8ke2Z9YCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUsIHZlcmJvc2l0eTogMCB9KS5wcm9taXNlCmNvbnN0IHJvd3MgPSBbXQpmb3IgKGxldCBpID0gMTsgaSA8PSBwZGYubnVtUGFnZXM7IGkrKykgeyB0cnkgeyBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpOyByb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyID0+ICh7IC4uLnIsIHBhZ2U6IGkgfSkpKSB9IGNhdGNoIHt9IH0KZm9yIChsZXQgaSA9IDA7IGkgPCByb3dzLmxlbmd0aDsgaSsrKSB7CiAgY29uc3QgZnVsbCA9IHJvd3NbaV0uY2VsbHMubWFwKGMgPT4gYy5zKS5qb2luKCcnKS5yZXBsYWNlKC9ccy9nLCAnJykKICBpZiAoL17ljZXku7fmjqrmlr3pobnnm67otLkkLy50ZXN0KHJvd3NbaV0uY2VsbHMubWFwKGM9PmMucykuam9pbignJykucmVwbGFjZSgvXHMvZywnJykpICYmIHJvd3NbaV0uY2VsbHMubGVuZ3RoIDw9IDMpIHsKICAgIGNvbnNvbGUubG9nKGBcbj09PSBpPSR7aX0gcD0ke3Jvd3NbaV0ucGFnZX0gPT09YCkKICAgIGZvciAobGV0IGsgPSBpOyBrIDw9IGkgKyA0OyBrKyspIGNvbnNvbGUubG9nKGAgICR7a30gcCR7cm93c1trXS5wYWdlfTogJHtyb3dzW2tdLmNlbGxzLm1hcCh6PT5gJHt6LngudG9GaXhlZCgxKX06JHt6LnN9YCkuam9pbignIHwgJyl9YCkKICB9Cn0K
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const f = readdirSync(DIR).find(x => x.includes('返乡创业园'))
+const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) { try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {} }
+for (let i = 0; i < rows.length; i++) {
+  const full = rows[i].cells.map(c => c.s).join('').replace(/\s/g, '')
+  if (/^单价措施项目费$/.test(rows[i].cells.map(c=>c.s).join('').replace(/\s/g,'')) && rows[i].cells.length <= 3) {
+    console.log(`\n=== i=${i} p=${rows[i].page} ===`)
+    for (let k = i; k <= i + 4; k++) console.log(`  ${k} p${rows[k].page}: ${rows[k].cells.map(z=>`${z.x.toFixed(1)}:${z.s}`).join(' | ')}`)
+  }
+}

@@ -1,1 +1,131 @@
-PHNjcmlwdCBzZXR1cD4KLyoqCiAqIOmhtumDqOWvvOiIquagj+aKmOWPoOiPnOWNleaMiemSru+8mueCueWHu+WxleW8gOiPnOWNlemhue+8iOeUqOS6juW3peeoi+mhteOAjOWvvOWFpeWbvue6uCAvIOWvvOWHuiAvIOe8lui+keOAjeetie+8ieOAggogKiDpgJrov4cgdi1tb2RlbDpvcGVuIOeUsemhtemdouaOp+WItuW8gOWFs++8jOS+v+S6juehrOS7tui/lOWbnumUruS8mOWFiOWFs+mXreiPnOWNleOAggogKi8KY29uc3Qgb3BlbiA9IGRlZmluZU1vZGVsKHsgdHlwZTogQm9vbGVhbiwgZGVmYXVsdDogZmFsc2UgfSkKZGVmaW5lUHJvcHMoewogIGl0ZW1zOiB7IHR5cGU6IEFycmF5LCBkZWZhdWx0OiAoKSA9PiBbXSB9IC8vIFt7IGtleSwgbGFiZWwsIGljb24gfV0KfSkKY29uc3QgZW1pdCA9IGRlZmluZUVtaXRzKFsnc2VsZWN0J10pCgpmdW5jdGlvbiBjaG9vc2UoaXRlbSkgewogIG9wZW4udmFsdWUgPSBmYWxzZQogIGVtaXQoJ3NlbGVjdCcsIGl0ZW0ua2V5KQp9Cjwvc2NyaXB0PgoKPHRlbXBsYXRlPgogIDxkaXYgY2xhc3M9Im5hdi1tZW51Ij4KICAgIDxidXR0b24KICAgICAgdHlwZT0iYnV0dG9uIgogICAgICBjbGFzcz0ibmF2LW1lbnUtdHJpZ2dlciIKICAgICAgOmNsYXNzPSJ7IG9wZW4gfSIKICAgICAgYXJpYS1sYWJlbD0i6I+c5Y2VIgogICAgICBhcmlhLWhhc3BvcHVwPSJtZW51IgogICAgICA6YXJpYS1leHBhbmRlZD0ib3BlbiIKICAgICAgQGNsaWNrLnN0b3A9Im9wZW4gPSAhb3BlbiIKICAgID4KICAgICAgPHNwYW4+6I+c5Y2VPC9zcGFuPgogICAgICA8c3ZnIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICAgICAgPHBhdGggZD0ibTYgOSA2IDYgNi02IiAvPgogICAgICA8L3N2Zz4KICAgIDwvYnV0dG9uPgogICAgPHRlbXBsYXRlIHYtaWY9Im9wZW4iPgogICAgICA8ZGl2IGNsYXNzPSJuYXYtbWVudS1tYXNrIiBAY2xpY2s9Im9wZW4gPSBmYWxzZSI+PC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9Im5hdi1tZW51LXBhbmVsIiByb2xlPSJtZW51IiBAY2xpY2suc3RvcD4KICAgICAgICA8YnV0dG9uCiAgICAgICAgICB2LWZvcj0iaXRlbSBpbiBpdGVtcyIKICAgICAgICAgIDprZXk9Iml0ZW0ua2V5IgogICAgICAgICAgdHlwZT0iYnV0dG9uIgogICAgICAgICAgY2xhc3M9Im5hdi1tZW51LWl0ZW0iCiAgICAgICAgICByb2xlPSJtZW51aXRlbSIKICAgICAgICAgIEBjbGljaz0iY2hvb3NlKGl0ZW0pIgogICAgICAgID4KICAgICAgICAgIDxzcGFuIGNsYXNzPSJuYXYtbWVudS1pY29uIj57eyBpdGVtLmljb24gfX08L3NwYW4+CiAgICAgICAgICA8c3BhbiBjbGFzcz0ibmF2LW1lbnUtdGV4dCI+e3sgaXRlbS5sYWJlbCB9fTwvc3Bhbj4KICAgICAgICA8L2J1dHRvbj4KICAgICAgPC9kaXY+CiAgICA8L3RlbXBsYXRlPgogIDwvZGl2Pgo8L3RlbXBsYXRlPgoKPHN0eWxlIHNjb3BlZD4KLm5hdi1tZW51IHsgcG9zaXRpb246IHJlbGF0aXZlOyBkaXNwbGF5OiBmbGV4OyBhbGlnbi1pdGVtczogY2VudGVyOyBmbGV4LXNocmluazogMDsgfQoubmF2LW1lbnUtdHJpZ2dlciB7CiAgcG9zaXRpb246IHJlbGF0aXZlOwogIHotaW5kZXg6IDM7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGdhcDogM3B4OwogIGhlaWdodDogMzJweDsKICBwYWRkaW5nOiAwIDEwcHggMCAxMnB4OwogIGJvcmRlci1yYWRpdXM6IDk5OXB4OwogIGNvbG9yOiAjZmZmOwogIGZvbnQtc2l6ZTogMTNweDsKICBmb250LXdlaWdodDogNjAwOwogIHdoaXRlLXNwYWNlOiBub3dyYXA7CiAgYmFja2dyb3VuZDogcmdiYSgyNTUsIDI1NSwgMjU1LCAwLjE2KTsKICBib3JkZXI6IDFweCBzb2xpZCByZ2JhKDI1NSwgMjU1LCAyNTUsIDAuMjIpOwogIHRyYW5zaXRpb246IGJhY2tncm91bmQgLjE1czsKfQoubmF2LW1lbnUtdHJpZ2dlci5vcGVuIHsgYmFja2dyb3VuZDogcmdiYSgyNTUsIDI1NSwgMjU1LCAwLjMpOyB9Ci5uYXYtbWVudS10cmlnZ2VyOmFjdGl2ZSB7IGJhY2tncm91bmQ6IHJnYmEoMjU1LCAyNTUsIDI1NSwgMC4zMik7IH0KLm5hdi1tZW51LXRyaWdnZXIgc3ZnIHsgdHJhbnNpdGlvbjogdHJhbnNmb3JtIC4xOHM7IGZsZXgtc2hyaW5rOiAwOyB9Ci5uYXYtbWVudS10cmlnZ2VyLm9wZW4gc3ZnIHsgdHJhbnNmb3JtOiByb3RhdGUoMTgwZGVnKTsgfQoKLyog6YCP5piO6YGu572p77ya54K55Ye76I+c5Y2V5aSW5Yy65Z+f5pS26LW377yb5pS+5Zyo5a+86Iiq5qCP5bGC5Y+g5LiK5LiL5paH5YaF77yM5LiN5b2x5ZON6Z2i5p2/54K55Ye7ICovCi5uYXYtbWVudS1tYXNrIHsgcG9zaXRpb246IGZpeGVkOyBpbnNldDogMDsgei1pbmRleDogMTsgYmFja2dyb3VuZDogdHJhbnNwYXJlbnQ7IH0KCi5uYXYtbWVudS1wYW5lbCB7CiAgcG9zaXRpb246IGFic29sdXRlOwogIHRvcDogY2FsYygxMDAlICsgMTNweCk7CiAgcmlnaHQ6IDA7CiAgei1pbmRleDogMjsKICBtaW4td2lkdGg6IDE2MnB4OwogIHBhZGRpbmc6IDZweDsKICBiYWNrZ3JvdW5kOiAjZmZmOwogIGJvcmRlci1yYWRpdXM6IDE1cHg7CiAgYm9yZGVyOiAxcHggc29saWQgI0UxRUNGQTsKICBib3gtc2hhZG93OiAwIDE0cHggMzRweCByZ2JhKDE2LCA0NiwgMTAwLCAwLjI0KTsKICB0cmFuc2Zvcm0tb3JpZ2luOiB0b3AgcmlnaHQ7CiAgYW5pbWF0aW9uOiBuYXZNZW51SW4gLjE0cyBlYXNlLW91dDsKfQoubmF2LW1lbnUtcGFuZWw6OmJlZm9yZSB7CiAgY29udGVudDogJyc7CiAgcG9zaXRpb246IGFic29sdXRlOwogIHRvcDogLTZweDsKICByaWdodDogMTVweDsKICB3aWR0aDogMTJweDsKICBoZWlnaHQ6IDEycHg7CiAgYmFja2dyb3VuZDogI2ZmZjsKICB0cmFuc2Zvcm06IHJvdGF0ZSg0NWRlZyk7CiAgYm9yZGVyLWxlZnQ6IDFweCBzb2xpZCAjRTFFQ0ZBOwogIGJvcmRlci10b3A6IDFweCBzb2xpZCAjRTFFQ0ZBOwogIGJvcmRlci1yYWRpdXM6IDJweCAwIDAgMDsKfQoubmF2LW1lbnUtaXRlbSB7CiAgcG9zaXRpb246IHJlbGF0aXZlOwogIHotaW5kZXg6IDE7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGdhcDogMTBweDsKICB3aWR0aDogMTAwJTsKICBwYWRkaW5nOiAxMXB4IDEycHg7CiAgYm9yZGVyLXJhZGl1czogMTBweDsKICBjb2xvcjogdmFyKC0tdGV4dCk7CiAgZm9udC1zaXplOiAxNHB4OwogIGZvbnQtd2VpZ2h0OiA2MDA7CiAgdGV4dC1hbGlnbjogbGVmdDsKICB3aGl0ZS1zcGFjZTogbm93cmFwOwogIHRyYW5zaXRpb246IGJhY2tncm91bmQgLjEycywgY29sb3IgLjEyczsKfQoubmF2LW1lbnUtaXRlbSArIC5uYXYtbWVudS1pdGVtIHsgbWFyZ2luLXRvcDogMnB4OyB9Ci5uYXYtbWVudS1pdGVtOmFjdGl2ZSB7IGJhY2tncm91bmQ6ICNFRUY1RkY7IGNvbG9yOiB2YXIoLS1wcmltYXJ5KTsgfQoubmF2LW1lbnUtaWNvbiB7IHdpZHRoOiAxOXB4OyB0ZXh0LWFsaWduOiBjZW50ZXI7IGZvbnQtc2l6ZTogMTVweDsgbGluZS1oZWlnaHQ6IDE7IH0KLm5hdi1tZW51LXRleHQgeyBmbGV4OiAxOyB9CkBrZXlmcmFtZXMgbmF2TWVudUluIHsKICBmcm9tIHsgb3BhY2l0eTogMDsgdHJhbnNmb3JtOiB0cmFuc2xhdGVZKC01cHgpIHNjYWxlKC45Nyk7IH0KICB0byB7IG9wYWNpdHk6IDE7IHRyYW5zZm9ybTogdHJhbnNsYXRlWSgwKSBzY2FsZSgxKTsgfQp9Cjwvc3R5bGU+Cg==
+<script setup>
+/**
+ * 顶部导航栏折叠菜单按钮：点击展开菜单项（用于工程页「导入图纸 / 导出 / 编辑」等）。
+ * 通过 v-model:open 由页面控制开关，便于硬件返回键优先关闭菜单。
+ */
+const open = defineModel({ type: Boolean, default: false })
+defineProps({
+  items: { type: Array, default: () => [] } // [{ key, label, icon }]
+})
+const emit = defineEmits(['select'])
+
+function choose(item) {
+  open.value = false
+  emit('select', item.key)
+}
+</script>
+
+<template>
+  <div class="nav-menu">
+    <button
+      type="button"
+      class="nav-menu-trigger"
+      :class="{ open }"
+      aria-label="菜单"
+      aria-haspopup="menu"
+      :aria-expanded="open"
+      @click.stop="open = !open"
+    >
+      <span>菜单</span>
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m6 9 6 6 6-6" />
+      </svg>
+    </button>
+    <template v-if="open">
+      <div class="nav-menu-mask" @click="open = false"></div>
+      <div class="nav-menu-panel" role="menu" @click.stop>
+        <button
+          v-for="item in items"
+          :key="item.key"
+          type="button"
+          class="nav-menu-item"
+          role="menuitem"
+          @click="choose(item)"
+        >
+          <span class="nav-menu-icon">{{ item.icon }}</span>
+          <span class="nav-menu-text">{{ item.label }}</span>
+        </button>
+      </div>
+    </template>
+  </div>
+</template>
+
+<style scoped>
+.nav-menu { position: relative; display: flex; align-items: center; flex-shrink: 0; }
+.nav-menu-trigger {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 32px;
+  padding: 0 10px 0 12px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  transition: background .15s;
+}
+.nav-menu-trigger.open { background: rgba(255, 255, 255, 0.3); }
+.nav-menu-trigger:active { background: rgba(255, 255, 255, 0.32); }
+.nav-menu-trigger svg { transition: transform .18s; flex-shrink: 0; }
+.nav-menu-trigger.open svg { transform: rotate(180deg); }
+
+/* 透明遮罩：点击菜单外区域收起；放在导航栏层叠上下文内，不影响面板点击 */
+.nav-menu-mask { position: fixed; inset: 0; z-index: 1; background: transparent; }
+
+.nav-menu-panel {
+  position: absolute;
+  top: calc(100% + 13px);
+  right: 0;
+  z-index: 2;
+  min-width: 162px;
+  padding: 6px;
+  background: #fff;
+  border-radius: 15px;
+  border: 1px solid #E1ECFA;
+  box-shadow: 0 14px 34px rgba(16, 46, 100, 0.24);
+  transform-origin: top right;
+  animation: navMenuIn .14s ease-out;
+}
+.nav-menu-panel::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  right: 15px;
+  width: 12px;
+  height: 12px;
+  background: #fff;
+  transform: rotate(45deg);
+  border-left: 1px solid #E1ECFA;
+  border-top: 1px solid #E1ECFA;
+  border-radius: 2px 0 0 0;
+}
+.nav-menu-item {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 11px 12px;
+  border-radius: 10px;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+  transition: background .12s, color .12s;
+}
+.nav-menu-item + .nav-menu-item { margin-top: 2px; }
+.nav-menu-item:active { background: #EEF5FF; color: var(--primary); }
+.nav-menu-icon { width: 19px; text-align: center; font-size: 15px; line-height: 1; }
+.nav-menu-text { flex: 1; }
+@keyframes navMenuIn {
+  from { opacity: 0; transform: translateY(-5px) scale(.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+</style>

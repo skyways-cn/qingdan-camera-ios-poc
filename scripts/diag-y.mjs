@@ -1,1 +1,12 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IHBnID0gTnVtYmVyKHByb2Nlc3MuYXJndlszXSkKY29uc3QgZGF0YSA9IG5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhwKSkKY29uc3QgcGRmID0gYXdhaXQgcGRmanNMaWIuZ2V0RG9jdW1lbnQoeyBkYXRhLCB1c2VTeXN0ZW1Gb250czogdHJ1ZSB9KS5wcm9taXNlCmNvbnN0IGMgPSBhd2FpdCAoYXdhaXQgcGRmLmdldFBhZ2UocGcpKS5nZXRUZXh0Q29udGVudCgpCmNvbnN0IHJvd3MgPSBpbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykKcm93cy5mb3JFYWNoKHIgPT4gY29uc29sZS5sb2coYHk9JHtyLnkudG9GaXhlZCgxKX0gIGAgKyByLmNlbGxzLm1hcCh4ID0+IGAiJHt4LnN9IkAke3gueC50b0ZpeGVkKDApfWApLmpvaW4oJyAgJykpKQo=
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const p = process.argv[2]
+const pg = Number(process.argv[3])
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const c = await (await pdf.getPage(pg)).getTextContent()
+const rows = imp.pdfItemsToRows(c.items)
+rows.forEach(r => console.log(`y=${r.y.toFixed(1)}  ` + r.cells.map(x => `"${x.s}"@${x.x.toFixed(0)}`).join('  ')))

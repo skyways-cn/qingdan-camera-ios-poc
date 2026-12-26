@@ -1,1 +1,251 @@
-LyoqCiAqIOWbvue6uOafpeeci+WZqO+8iOW/q+mAn+aooeW8j++8ieKAlOKAlOS6pOS6kuS4juimhuebluWxgue7mOWItgogKiAtIOWNleaMhyAvIOm8oOagh+W3pumUruaLluWKqO+8muW5s+enu++8m+WPjOaMh+aNj+WQiO+8mue8qeaUvuW5tuW5s+enu++8m+a7mui9riAvIOWPjOWHu++8mue8qeaUvgogKiAtIOS6pOS6kuacn+mXtOebtOaOpemHjee7mO+8m+WPr+ingeWbvuWFg+i/h+WkmuaXtueUseafpeeci+WZqOWIh+aNouS4uuKAnOW/q+eFp+W5s+enu+e8qeaUvuKAne+8jOadvuaJi+WQjuihpeeUuwogKiAtIOaWh+Wtl+eUqCAyRCDnlLvluIPnu5jliLblnKggV2ViR0wg55S75biD5LiK5pa577yM5bGP5bmV5LiK6L+H5bCP55qE5paH5a2X6Ieq5Yqo55yB55WlCiAqIC0g5rWL6Led77ya5L6d5qyh54K55Ye75Lik54K55pi+56S66Led56a7CiAqLwppbXBvcnQgeyBTTkFQU0hPVF9MSU1JVCwgVEVYVF9DQVAsIGNzc0NvbG9yIH0gZnJvbSAnLi9zaGFkZXJzJwoKY29uc3QgY2xhbXAgPSAodiwgbG8sIGhpKSA9PiAodiA8IGxvID8gbG8gOiB2ID4gaGkgPyBoaSA6IHYpCgpmdW5jdGlvbiBwb3ModiwgZSkgewogIGNvbnN0IHIgPSB2LmNhbnZhcy5nZXRCb3VuZGluZ0NsaWVudFJlY3QoKQogIHJldHVybiB7IHg6IGUuY2xpZW50WCAtIHIubGVmdCwgeTogZS5jbGllbnRZIC0gci50b3AgfQp9CgovKiog55S75biD5LiK5p+Q54K577yIQ1NTIOWDj+e0oO+8ieWvueW6lOeahOWbvue6uOWdkOaghyAqLwpleHBvcnQgZnVuY3Rpb24gdG9EcmF3aW5nKHYsIHgsIHkpIHsKICBjb25zdCBzID0gdi52aWV3LnNjYWxlCiAgcmV0dXJuIFt2LnZpZXcuY3ggKyAoeCAqIHYuZHByIC0gdi5XIC8gMikgLyBzLCB2LnZpZXcuY3kgLSAoeSAqIHYuZHByIC0gdi5IIC8gMikgLyBzXQp9CgovKiog5Lul55S75biD5LiK5p+Q54K55Li65Lit5b+D57yp5pS+IGsg5YCNICovCmV4cG9ydCBmdW5jdGlvbiB6b29tQXQodiwgeCwgeSwgaywgc2V0dGxlKSB7CiAgY29uc3QgcyA9IHYudmlldy5zY2FsZQogIGNvbnN0IGZpdCA9IHYuZml0U2NhbGUgfHwgcwogIGNvbnN0IGsyID0gY2xhbXAoaywgKGZpdCAqIDFlLTQpIC8gcywgKGZpdCAqIDFlNykgLyBzKQogIGNvbnN0IHB4ID0gdi52aWV3LmN4ICsgKHggKiB2LmRwciAtIHYuVyAvIDIpIC8gcwogIGNvbnN0IHB5ID0gdi52aWV3LmN5IC0gKHkgKiB2LmRwciAtIHYuSCAvIDIpIC8gcwogIGNvbnN0IG5zID0gcyAqIGsyCiAgdi52aWV3ID0geyBjeDogcHggLSAoeCAqIHYuZHByIC0gdi5XIC8gMikgLyBucywgY3k6IHB5ICsgKHkgKiB2LmRwciAtIHYuSCAvIDIpIC8gbnMsIHNjYWxlOiBucyB9CiAgaWYgKHNldHRsZSkgdi5fc2V0dGxlKCkKICBlbHNlIHYuX3JlcXVlc3RGcmFtZSgpCn0KCmZ1bmN0aW9uIGRvd24odiwgZSkgewogIGlmIChlLmJ1dHRvbiAhPT0gdW5kZWZpbmVkICYmIGUuYnV0dG9uICE9PSAwICYmIGUucG9pbnRlclR5cGUgPT09ICdtb3VzZScpIHJldHVybgogIGNvbnN0IHAgPSBwb3ModiwgZSkKICBpZiAodi5wb2ludGVycy5zaXplID09PSAwKSB2Lmdlc3R1cmVTdGFydCA9IHsgdmlldzogeyAuLi52LnZpZXcgfSwgeDogcC54LCB5OiBwLnksIG1vdmVkOiAwIH0KICB2LnBvaW50ZXJzLnNldChlLnBvaW50ZXJJZCwgcCkKICB0cnkgeyB2LmNhbnZhcy5zZXRQb2ludGVyQ2FwdHVyZShlLnBvaW50ZXJJZCkgfSBjYXRjaCAoZXJyKSB7IC8qIGlnbm9yZSAqLyB9CiAgaWYgKHYucG9pbnRlcnMuc2l6ZSA9PT0gMikgewogICAgY29uc3QgW2EsIGJdID0gWy4uLnYucG9pbnRlcnMudmFsdWVzKCldCiAgICB2LnBpbmNoID0geyBkaXN0OiBNYXRoLm1heCgxLCBNYXRoLmh5cG90KGEueCAtIGIueCwgYS55IC0gYi55KSksIG14OiAoYS54ICsgYi54KSAvIDIsIG15OiAoYS55ICsgYi55KSAvIDIsIHZpZXc6IHsgLi4udi52aWV3IH0gfQogIH0KfQoKZnVuY3Rpb24gbW92ZSh2LCBlKSB7CiAgY29uc3QgcCA9IHYucG9pbnRlcnMuZ2V0KGUucG9pbnRlcklkKQogIGlmICghcCkgcmV0dXJuCiAgY29uc3QgcSA9IHBvcyh2LCBlKQogIHAueCA9IHEueAogIHAueSA9IHEueQogIGlmICh2LnBvaW50ZXJzLnNpemUgPT09IDEpIHsKICAgIGNvbnN0IGcgPSB2Lmdlc3R1cmVTdGFydAogICAgaWYgKCFnKSByZXR1cm4KICAgIGNvbnN0IGR4ID0gcS54IC0gZy54LCBkeSA9IHEueSAtIGcueQogICAgZy5tb3ZlZCA9IE1hdGgubWF4KGcubW92ZWQsIE1hdGguaHlwb3QoZHgsIGR5KSkKICAgIGlmICghdi5nZXN0dXJlKSB7CiAgICAgIGlmIChnLm1vdmVkIDwgNCkgcmV0dXJuCiAgICAgIHYuZ2VzdHVyZSA9IHRydWUKICAgICAgdi5zbmFwc2hvdE1vZGUgPSB2LmZyYW1lUHJpbXMgPiBTTkFQU0hPVF9MSU1JVAogICAgfQogICAgdi52aWV3ID0geyBjeDogZy52aWV3LmN4IC0gKGR4ICogdi5kcHIpIC8gZy52aWV3LnNjYWxlLCBjeTogZy52aWV3LmN5ICsgKGR5ICogdi5kcHIpIC8gZy52aWV3LnNjYWxlLCBzY2FsZTogZy52aWV3LnNjYWxlIH0KICAgIHYuX3JlcXVlc3RGcmFtZSgpCiAgfSBlbHNlIGlmICh2LnBvaW50ZXJzLnNpemUgPT09IDIgJiYgdi5waW5jaCkgewogICAgY29uc3QgW2EsIGJdID0gWy4uLnYucG9pbnRlcnMudmFsdWVzKCldCiAgICBjb25zdCBkaXN0ID0gTWF0aC5tYXgoMSwgTWF0aC5oeXBvdChhLnggLSBiLngsIGEueSAtIGIueSkpLCBteCA9IChhLnggKyBiLngpIC8gMiwgbXkgPSAoYS55ICsgYi55KSAvIDIKICAgIGNvbnN0IGcgPSB2LnBpbmNoCiAgICBpZiAoIXYuZ2VzdHVyZSkgewogICAgICB2Lmdlc3R1cmUgPSB0cnVlCiAgICAgIHYuc25hcHNob3RNb2RlID0gdi5mcmFtZVByaW1zID4gU05BUFNIT1RfTElNSVQKICAgIH0KICAgIGNvbnN0IGZpdCA9IHYuZml0U2NhbGUgfHwgZy52aWV3LnNjYWxlCiAgICBjb25zdCBucyA9IGNsYW1wKChnLnZpZXcuc2NhbGUgKiBkaXN0KSAvIGcuZGlzdCwgZml0ICogMWUtNCwgZml0ICogMWU3KQogICAgLy8g6LW35aeL5Lit54K55aSE55qE5Zu+57q45YaF5a655L+d5oyB5Zyo5b2T5YmN5Lit54K5CiAgICBjb25zdCBweCA9IGcudmlldy5jeCArIChnLm14ICogdi5kcHIgLSB2LlcgLyAyKSAvIGcudmlldy5zY2FsZQogICAgY29uc3QgcHkgPSBnLnZpZXcuY3kgLSAoZy5teSAqIHYuZHByIC0gdi5IIC8gMikgLyBnLnZpZXcuc2NhbGUKICAgIHYudmlldyA9IHsgY3g6IHB4IC0gKG14ICogdi5kcHIgLSB2LlcgLyAyKSAvIG5zLCBjeTogcHkgKyAobXkgKiB2LmRwciAtIHYuSCAvIDIpIC8gbnMsIHNjYWxlOiBucyB9CiAgICB2Ll9yZXF1ZXN0RnJhbWUoKQogIH0KfQoKZnVuY3Rpb24gdXAodiwgZSkgewogIGNvbnN0IGhhZCA9IHYucG9pbnRlcnMuaGFzKGUucG9pbnRlcklkKQogIHYucG9pbnRlcnMuZGVsZXRlKGUucG9pbnRlcklkKQogIHRyeSB7IHYuY2FudmFzLnJlbGVhc2VQb2ludGVyQ2FwdHVyZShlLnBvaW50ZXJJZCkgfSBjYXRjaCAoZXJyKSB7IC8qIGlnbm9yZSAqLyB9CiAgaWYgKHYucG9pbnRlcnMuc2l6ZSA9PT0gMSkgewogICAgLy8g5Y+M5oyH5Y+Y5Y2V5oyH77ya5Lul5Ymp5L2Z5omL5oyH55qE5L2N572u6YeN5paw6LW3566XCiAgICBjb25zdCBbYV0gPSBbLi4udi5wb2ludGVycy52YWx1ZXMoKV0KICAgIHYucGluY2ggPSBudWxsCiAgICB2Lmdlc3R1cmVTdGFydCA9IHsgdmlldzogeyAuLi52LnZpZXcgfSwgeDogYS54LCB5OiBhLnksIG1vdmVkOiAxMCB9CiAgICByZXR1cm4KICB9CiAgaWYgKHYucG9pbnRlcnMuc2l6ZSA+IDApIHJldHVybgogIHYucGluY2ggPSBudWxsCiAgaWYgKHYuZ2VzdHVyZSkgewogICAgdi5fc2V0dGxlKCkKICAgIHJldHVybgogIH0KICBpZiAoIWhhZCkgcmV0dXJuCiAgY29uc3QgcCA9IHBvcyh2LCBlKQogIC8vIOWPjOWHu+aUvuWkp++8iOinpuaOpyAvIOinpuaOp+eslO+8m+m8oOagh+eUsSBkYmxjbGljayDlpITnkIbvvIkKICBjb25zdCBub3cgPSBEYXRlLm5vdygpCiAgaWYgKGUucG9pbnRlclR5cGUgIT09ICdtb3VzZScgJiYgbm93IC0gdi5sYXN0VGFwLnQgPCAzMjAgJiYgTWF0aC5oeXBvdChwLnggLSB2Lmxhc3RUYXAueCwgcC55IC0gdi5sYXN0VGFwLnkpIDwgMjgpIHsKICAgIHYubGFzdFRhcCA9IHsgdDogMCwgeDogMCwgeTogMCB9CiAgICB6b29tQXQodiwgcC54LCBwLnksIDIsIHRydWUpCiAgICByZXR1cm4KICB9CiAgdi5sYXN0VGFwID0geyB0OiBub3csIHg6IHAueCwgeTogcC55IH0KICBpZiAodi5tZWFzdXJlLm9uKSB7CiAgICBjb25zdCBtID0gdi5tZWFzdXJlCiAgICBpZiAobS5wdHMubGVuZ3RoID49IDIpIG0ucHRzID0gW10KICAgIG0ucHRzLnB1c2godG9EcmF3aW5nKHYsIHAueCwgcC55KSkKICAgIGlmIChtLnB0cy5sZW5ndGggPT09IDIpIHsKICAgICAgY29uc3QgYSA9IG0ucHRzWzBdLCBiID0gbS5wdHNbMV0KICAgICAgY29uc3QgZCA9IE1hdGguaHlwb3QoYlswXSAtIGFbMF0sIGJbMV0gLSBhWzFdKQogICAgICBtLnRleHQgPSAoZCA+PSAxMDAwID8gTWF0aC5yb3VuZChkKS50b0xvY2FsZVN0cmluZygnemgtQ04nKSA6IGQudG9GaXhlZCgyKSkgKyAn77yI5Zu+57q45Y2V5L2N77yJJwogICAgfSBlbHNlIG0udGV4dCA9ICcnCiAgICB2Ll9yZXF1ZXN0RnJhbWUoKQogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIGJpbmRJbnB1dCh2KSB7CiAgY29uc3QgYyA9IHYuY2FudmFzCiAgdi5sYXN0VGFwID0geyB0OiAwLCB4OiAwLCB5OiAwIH0KICBjLnN0eWxlLnRvdWNoQWN0aW9uID0gJ25vbmUnCiAgdi5faGFuZGxlcnMgPSBbXQogIGNvbnN0IG9uID0gKHRhcmdldCwgdHlwZSwgZm4sIG9wdHMpID0+IHsKICAgIHRhcmdldC5hZGRFdmVudExpc3RlbmVyKHR5cGUsIGZuLCBvcHRzKQogICAgdi5faGFuZGxlcnMucHVzaChbdGFyZ2V0LCB0eXBlLCBmbiwgb3B0c10pCiAgfQogIG9uKGMsICdwb2ludGVyZG93bicsIChlKSA9PiBkb3duKHYsIGUpKQogIG9uKGMsICdwb2ludGVybW92ZScsIChlKSA9PiBtb3ZlKHYsIGUpKQogIG9uKGMsICdwb2ludGVydXAnLCAoZSkgPT4gdXAodiwgZSkpCiAgb24oYywgJ3BvaW50ZXJjYW5jZWwnLCAoZSkgPT4gdXAodiwgZSkpCiAgb24oYywgJ3doZWVsJywgKGUpID0+IHsKICAgIGUucHJldmVudERlZmF1bHQoKQogICAgY29uc3QgcCA9IHBvcyh2LCBlKQogICAgem9vbUF0KHYsIHAueCwgcC55LCBNYXRoLmV4cCgtZS5kZWx0YVkgKiAwLjAwMTUpLCBmYWxzZSkKICB9LCB7IHBhc3NpdmU6IGZhbHNlIH0pCiAgb24oYywgJ2RibGNsaWNrJywgKGUpID0+IHsKICAgIGUucHJldmVudERlZmF1bHQoKQogICAgY29uc3QgcCA9IHBvcyh2LCBlKQogICAgem9vbUF0KHYsIHAueCwgcC55LCAyLCB0cnVlKQogIH0pCiAgb24oYywgJ2NvbnRleHRtZW51JywgKGUpID0+IGUucHJldmVudERlZmF1bHQoKSkKfQoKZnVuY3Rpb24gYXBwcm94V2lkdGgoc3RyKSB7CiAgbGV0IHcgPSAwCiAgZm9yIChsZXQgaSA9IDA7IGkgPCBzdHIubGVuZ3RoOyBpKyspIHcgKz0gc3RyLmNoYXJDb2RlQXQoaSkgPiAyNTUgPyAxIDogMC42MgogIHJldHVybiB3Cn0KCmZ1bmN0aW9uIGZvbnRGb3IodiwgcHgpIHsKICBjb25zdCBrZXkgPSBNYXRoLnJvdW5kKHB4KQogIGxldCBmID0gdi5mb250Q2FjaGUuZ2V0KGtleSkKICBpZiAoIWYpIHsgZiA9IGAke2tleX1weCBzYW5zLXNlcmlmYDsgdi5mb250Q2FjaGUuc2V0KGtleSwgZikgfQogIHJldHVybiBmCn0KZnVuY3Rpb24gY29sb3JGb3IodiwgcGFja2VkKSB7CiAgbGV0IGMgPSB2LmNzc0NhY2hlLmdldChwYWNrZWQpCiAgaWYgKCFjKSB7IGMgPSBjc3NDb2xvcihwYWNrZWQpOyB2LmNzc0NhY2hlLnNldChwYWNrZWQsIGMpIH0KICByZXR1cm4gYwp9CgovKiog57uY5Yi25LiA5Liq5Y2V5YWD5Z2X5YaF55qE5paH5a2X77yM6L+U5Zue57uY5Yi255qE5pWw6YePICovCmZ1bmN0aW9uIGRyYXdDaHVua1RleHQodiwgY3R4LCBjaCwgdmlldywgYnVkZ2V0KSB7CiAgY29uc3QgVCA9IGNoLnRleHQKICBjb25zdCBVID0gY2gudGV4dFcKICBjb25zdCBTID0gY2guc3RycwogIGNvbnN0IHsgY3gsIGN5LCBzY2FsZSB9ID0gdmlldwogIGNvbnN0IFcgPSB2LlcsIEggPSB2LkgKICBsZXQgZHJhd24gPSAwCiAgZm9yIChsZXQgaSA9IDA7IGkgPCBULmxlbmd0aDsgaSArPSA4KSB7CiAgICBpZiAoZHJhd24gPj0gYnVkZ2V0KSBicmVhawogICAgY29uc3QgaCA9IFRbaSArIDJdICogc2NhbGUKICAgIGlmIChoIDwgNCB8fCBoID4gMzAwMCkgY29udGludWUKICAgIGlmICghdi5sYXllck9uW1VbaSArIDVdICYgMHhmZmZmXSkgY29udGludWUKICAgIGNvbnN0IHN0ciA9IFNbaSAvIDhdCiAgICBpZiAoIXN0cikgY29udGludWUKICAgIGNvbnN0IHcgPSBhcHByb3hXaWR0aChzdHIpICogaCAqIFRbaSArIDddCiAgICBjb25zdCB4ID0gVyAvIDIgKyAoVFtpXSAtIGN4KSAqIHNjYWxlLCB5ID0gSCAvIDIgLSAoVFtpICsgMV0gLSBjeSkgKiBzY2FsZQogICAgaWYgKHggPCAtdyAtIGggfHwgeCA+IFcgKyB3ICsgaCB8fCB5IDwgLXcgLSBoIHx8IHkgPiBIICsgdyArIGgpIGNvbnRpbnVlCiAgICBkcmF3bisrCiAgICBjb25zdCBmbGFncyA9IFVbaSArIDVdID4+PiAxNgogICAgY29uc3QgYWggPSBmbGFncyAmIDMsIGF2ID0gZmxhZ3MgPj4gMgogICAgY3R4LmZvbnQgPSBmb250Rm9yKHYsIGgpCiAgICBjdHguZmlsbFN0eWxlID0gY29sb3JGb3IodiwgVVtpICsgNF0pCiAgICBjdHgudGV4dEFsaWduID0gYWggPT09IDEgPyAnY2VudGVyJyA6IGFoID09PSAyID8gJ3JpZ2h0JyA6ICdsZWZ0JwogICAgY3R4LnRleHRCYXNlbGluZSA9IGF2ID09PSAxID8gJ2JvdHRvbScgOiBhdiA9PT0gMiA/ICdtaWRkbGUnIDogYXYgPT09IDMgPyAndG9wJyA6ICdhbHBoYWJldGljJwogICAgY3R4LnNhdmUoKQogICAgY3R4LnRyYW5zbGF0ZSh4LCB5KQogICAgaWYgKFRbaSArIDNdKSBjdHgucm90YXRlKC1UW2kgKyAzXSkKICAgIGlmIChUW2kgKyA3XSAhPT0gMSkgY3R4LnNjYWxlKFRbaSArIDddLCAxKQogICAgY3R4LmZpbGxUZXh0KHN0ciwgMCwgMCkKICAgIGN0eC5yZXN0b3JlKCkKICB9CiAgcmV0dXJuIGRyYXduCn0KCmZ1bmN0aW9uIGRyYXdNZWFzdXJlKHYsIGN0eCkgewogIGNvbnN0IG0gPSB2Lm1lYXN1cmUKICBjb25zdCB7IGN4LCBjeSwgc2NhbGUgfSA9IHYudmlldwogIGNvbnN0IHN4ID0gKHApID0+IHYuVyAvIDIgKyAocFswXSAtIGN4KSAqIHNjYWxlCiAgY29uc3Qgc3kgPSAocCkgPT4gdi5IIC8gMiAtIChwWzFdIC0gY3kpICogc2NhbGUKICBjb25zdCByID0gNCAqIHYuZHByCiAgY3R4LmxpbmVXaWR0aCA9IDEuNSAqIHYuZHByCiAgY3R4LnN0cm9rZVN0eWxlID0gJyNmZmQyMWYnCiAgY3R4LmZpbGxTdHlsZSA9ICcjZmZkMjFmJwogIGZvciAoY29uc3QgcCBvZiBtLnB0cykgeyBjdHguYmVnaW5QYXRoKCk7IGN0eC5hcmMoc3gocCksIHN5KHApLCByLCAwLCBNYXRoLlBJICogMik7IGN0eC5maWxsKCkgfQogIGlmIChtLnB0cy5sZW5ndGggPT09IDIpIHsKICAgIGNvbnN0IGEgPSBtLnB0c1swXSwgYiA9IG0ucHRzWzFdCiAgICBjdHguYmVnaW5QYXRoKCk7IGN0eC5tb3ZlVG8oc3goYSksIHN5KGEpKTsgY3R4LmxpbmVUbyhzeChiKSwgc3koYikpOyBjdHguc3Ryb2tlKCkKICAgIGNvbnN0IG14ID0gKHN4KGEpICsgc3goYikpIC8gMiwgbXkgPSAoc3koYSkgKyBzeShiKSkgLyAyCiAgICBjdHguZm9udCA9IGAke01hdGgucm91bmQoMTMgKiB2LmRwcil9cHggc2Fucy1zZXJpZmAKICAgIGN0eC50ZXh0QWxpZ24gPSAnY2VudGVyJwogICAgY3R4LnRleHRCYXNlbGluZSA9ICdtaWRkbGUnCiAgICBjb25zdCB0dyA9IGN0eC5tZWFzdXJlVGV4dChtLnRleHQpLndpZHRoCiAgICBjdHguZmlsbFN0eWxlID0gJ3JnYmEoMCwgMCwgMCwgMC43KScKICAgIGN0eC5maWxsUmVjdChteCAtIHR3IC8gMiAtIDYgKiB2LmRwciwgbXkgLSAxMiAqIHYuZHByLCB0dyArIDEyICogdi5kcHIsIDI0ICogdi5kcHIpCiAgICBjdHguZmlsbFN0eWxlID0gJyNmZmQyMWYnCiAgICBjdHguZmlsbFRleHQobS50ZXh0LCBteCwgbXkpCiAgfQp9CgovKiog5q+P5bin57uY5Yi26KaG55uW5bGC77ya5paH5a2XICsg5rWL6Led5qCH6K6wICovCmV4cG9ydCBmdW5jdGlvbiBkcmF3T3ZlcmxheSh2KSB7CiAgY29uc3QgY3R4ID0gdi50Y3R4CiAgY3R4LnNldFRyYW5zZm9ybSgxLCAwLCAwLCAxLCAwLCAwKQogIGN0eC5jbGVhclJlY3QoMCwgMCwgdi5XLCB2LkgpCiAgbGV0IHRvdGFsID0gMAogIGZvciAoY29uc3QgdCBvZiB2LnRleHRMaXN0cykgZm9yIChjb25zdCBjaCBvZiB0Lmxpc3QpIGlmIChjaC50ZXh0KSB0b3RhbCArPSBjaC50ZXh0Lmxlbmd0aCAvIDgKICB2LnRleHRDb3VudCA9IHRvdGFsCiAgLy8g5ouW5Yqo5pe25paH5a2X6L+H5aSa5YiZ5YWI5LiN55S777yM5p2+5omL5ZCO5YaN6KGl5LiK77yM5L+d6K+B5ouW5Yqo5rWB55WFCiAgY29uc3Qgc2tpcEFsbCA9IHYuZ2VzdHVyZSAmJiB0b3RhbCA+IDQwMAogIGxldCBidWRnZXQgPSBURVhUX0NBUAogIGxldCBkcmF3biA9IDAKICBpZiAoIXNraXBBbGwpIHsKICAgIGZvciAoY29uc3QgdCBvZiB2LnRleHRMaXN0cykgewogICAgICBjb25zdCB7IGxpc3QsIHZpZXcsIHJlY3QgfSA9IHQKICAgICAgaWYgKHJlY3QpIHsgY3R4LnNhdmUoKTsgY3R4LmJlZ2luUGF0aCgpOyBjdHgucmVjdChyZWN0WzBdLCB2LkggLSByZWN0WzFdIC0gcmVjdFszXSwgcmVjdFsyXSwgcmVjdFszXSk7IGN0eC5jbGlwKCkgfQogICAgICBmb3IgKGNvbnN0IGNoIG9mIGxpc3QpIHsgaWYgKGNoLnRleHQpIGRyYXduICs9IGRyYXdDaHVua1RleHQodiwgY3R4LCBjaCwgdmlldywgYnVkZ2V0IC0gZHJhd24pIH0KICAgICAgaWYgKHJlY3QpIGN0eC5yZXN0b3JlKCkKICAgIH0KICB9CiAgY29uc3Qgbm90ZSA9IHNraXBBbGwgfHwgKHRvdGFsID4gVEVYVF9DQVAgJiYgZHJhd24gPj0gVEVYVF9DQVApID8gJ+aWh+Wtl+i+g+Wvhu+8jOaLluWKqOaIluaUvuWkp+WQjuafpeeciycgOiAnJwogIGlmIChub3RlICE9PSB2LnRleHROb3RlKSB7IHYudGV4dE5vdGUgPSBub3RlOyB2Ll9lbWl0KCkgfQogIGlmICh2Lm1lYXN1cmUub24pIGRyYXdNZWFzdXJlKHYsIGN0eCkKfQo=
+/**
+ * 图纸查看器（快速模式）——交互与覆盖层绘制
+ * - 单指 / 鼠标左键拖动：平移；双指捏合：缩放并平移；滚轮 / 双击：缩放
+ * - 交互期间直接重绘；可见图元过多时由查看器切换为“快照平移缩放”，松手后补画
+ * - 文字用 2D 画布绘制在 WebGL 画布上方，屏幕上过小的文字自动省略
+ * - 测距：依次点击两点显示距离
+ */
+import { SNAPSHOT_LIMIT, TEXT_CAP, cssColor } from './shaders'
+
+const clamp = (v, lo, hi) => (v < lo ? lo : v > hi ? hi : v)
+
+function pos(v, e) {
+  const r = v.canvas.getBoundingClientRect()
+  return { x: e.clientX - r.left, y: e.clientY - r.top }
+}
+
+/** 画布上某点（CSS 像素）对应的图纸坐标 */
+export function toDrawing(v, x, y) {
+  const s = v.view.scale
+  return [v.view.cx + (x * v.dpr - v.W / 2) / s, v.view.cy - (y * v.dpr - v.H / 2) / s]
+}
+
+/** 以画布上某点为中心缩放 k 倍 */
+export function zoomAt(v, x, y, k, settle) {
+  const s = v.view.scale
+  const fit = v.fitScale || s
+  const k2 = clamp(k, (fit * 1e-4) / s, (fit * 1e7) / s)
+  const px = v.view.cx + (x * v.dpr - v.W / 2) / s
+  const py = v.view.cy - (y * v.dpr - v.H / 2) / s
+  const ns = s * k2
+  v.view = { cx: px - (x * v.dpr - v.W / 2) / ns, cy: py + (y * v.dpr - v.H / 2) / ns, scale: ns }
+  if (settle) v._settle()
+  else v._requestFrame()
+}
+
+function down(v, e) {
+  if (e.button !== undefined && e.button !== 0 && e.pointerType === 'mouse') return
+  const p = pos(v, e)
+  if (v.pointers.size === 0) v.gestureStart = { view: { ...v.view }, x: p.x, y: p.y, moved: 0 }
+  v.pointers.set(e.pointerId, p)
+  try { v.canvas.setPointerCapture(e.pointerId) } catch (err) { /* ignore */ }
+  if (v.pointers.size === 2) {
+    const [a, b] = [...v.pointers.values()]
+    v.pinch = { dist: Math.max(1, Math.hypot(a.x - b.x, a.y - b.y)), mx: (a.x + b.x) / 2, my: (a.y + b.y) / 2, view: { ...v.view } }
+  }
+}
+
+function move(v, e) {
+  const p = v.pointers.get(e.pointerId)
+  if (!p) return
+  const q = pos(v, e)
+  p.x = q.x
+  p.y = q.y
+  if (v.pointers.size === 1) {
+    const g = v.gestureStart
+    if (!g) return
+    const dx = q.x - g.x, dy = q.y - g.y
+    g.moved = Math.max(g.moved, Math.hypot(dx, dy))
+    if (!v.gesture) {
+      if (g.moved < 4) return
+      v.gesture = true
+      v.snapshotMode = v.framePrims > SNAPSHOT_LIMIT
+    }
+    v.view = { cx: g.view.cx - (dx * v.dpr) / g.view.scale, cy: g.view.cy + (dy * v.dpr) / g.view.scale, scale: g.view.scale }
+    v._requestFrame()
+  } else if (v.pointers.size === 2 && v.pinch) {
+    const [a, b] = [...v.pointers.values()]
+    const dist = Math.max(1, Math.hypot(a.x - b.x, a.y - b.y)), mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2
+    const g = v.pinch
+    if (!v.gesture) {
+      v.gesture = true
+      v.snapshotMode = v.framePrims > SNAPSHOT_LIMIT
+    }
+    const fit = v.fitScale || g.view.scale
+    const ns = clamp((g.view.scale * dist) / g.dist, fit * 1e-4, fit * 1e7)
+    // 起始中点处的图纸内容保持在当前中点
+    const px = g.view.cx + (g.mx * v.dpr - v.W / 2) / g.view.scale
+    const py = g.view.cy - (g.my * v.dpr - v.H / 2) / g.view.scale
+    v.view = { cx: px - (mx * v.dpr - v.W / 2) / ns, cy: py + (my * v.dpr - v.H / 2) / ns, scale: ns }
+    v._requestFrame()
+  }
+}
+
+function up(v, e) {
+  const had = v.pointers.has(e.pointerId)
+  v.pointers.delete(e.pointerId)
+  try { v.canvas.releasePointerCapture(e.pointerId) } catch (err) { /* ignore */ }
+  if (v.pointers.size === 1) {
+    // 双指变单指：以剩余手指的位置重新起算
+    const [a] = [...v.pointers.values()]
+    v.pinch = null
+    v.gestureStart = { view: { ...v.view }, x: a.x, y: a.y, moved: 10 }
+    return
+  }
+  if (v.pointers.size > 0) return
+  v.pinch = null
+  if (v.gesture) {
+    v._settle()
+    return
+  }
+  if (!had) return
+  const p = pos(v, e)
+  // 双击放大（触控 / 触控笔；鼠标由 dblclick 处理）
+  const now = Date.now()
+  if (e.pointerType !== 'mouse' && now - v.lastTap.t < 320 && Math.hypot(p.x - v.lastTap.x, p.y - v.lastTap.y) < 28) {
+    v.lastTap = { t: 0, x: 0, y: 0 }
+    zoomAt(v, p.x, p.y, 2, true)
+    return
+  }
+  v.lastTap = { t: now, x: p.x, y: p.y }
+  if (v.measure.on) {
+    const m = v.measure
+    if (m.pts.length >= 2) m.pts = []
+    m.pts.push(toDrawing(v, p.x, p.y))
+    if (m.pts.length === 2) {
+      const a = m.pts[0], b = m.pts[1]
+      const d = Math.hypot(b[0] - a[0], b[1] - a[1])
+      m.text = (d >= 1000 ? Math.round(d).toLocaleString('zh-CN') : d.toFixed(2)) + '（图纸单位）'
+    } else m.text = ''
+    v._requestFrame()
+  }
+}
+
+export function bindInput(v) {
+  const c = v.canvas
+  v.lastTap = { t: 0, x: 0, y: 0 }
+  c.style.touchAction = 'none'
+  v._handlers = []
+  const on = (target, type, fn, opts) => {
+    target.addEventListener(type, fn, opts)
+    v._handlers.push([target, type, fn, opts])
+  }
+  on(c, 'pointerdown', (e) => down(v, e))
+  on(c, 'pointermove', (e) => move(v, e))
+  on(c, 'pointerup', (e) => up(v, e))
+  on(c, 'pointercancel', (e) => up(v, e))
+  on(c, 'wheel', (e) => {
+    e.preventDefault()
+    const p = pos(v, e)
+    zoomAt(v, p.x, p.y, Math.exp(-e.deltaY * 0.0015), false)
+  }, { passive: false })
+  on(c, 'dblclick', (e) => {
+    e.preventDefault()
+    const p = pos(v, e)
+    zoomAt(v, p.x, p.y, 2, true)
+  })
+  on(c, 'contextmenu', (e) => e.preventDefault())
+}
+
+function approxWidth(str) {
+  let w = 0
+  for (let i = 0; i < str.length; i++) w += str.charCodeAt(i) > 255 ? 1 : 0.62
+  return w
+}
+
+function fontFor(v, px) {
+  const key = Math.round(px)
+  let f = v.fontCache.get(key)
+  if (!f) { f = `${key}px sans-serif`; v.fontCache.set(key, f) }
+  return f
+}
+function colorFor(v, packed) {
+  let c = v.cssCache.get(packed)
+  if (!c) { c = cssColor(packed); v.cssCache.set(packed, c) }
+  return c
+}
+
+/** 绘制一个单元块内的文字，返回绘制的数量 */
+function drawChunkText(v, ctx, ch, view, budget) {
+  const T = ch.text
+  const U = ch.textW
+  const S = ch.strs
+  const { cx, cy, scale } = view
+  const W = v.W, H = v.H
+  let drawn = 0
+  for (let i = 0; i < T.length; i += 8) {
+    if (drawn >= budget) break
+    const h = T[i + 2] * scale
+    if (h < 4 || h > 3000) continue
+    if (!v.layerOn[U[i + 5] & 0xffff]) continue
+    const str = S[i / 8]
+    if (!str) continue
+    const w = approxWidth(str) * h * T[i + 7]
+    const x = W / 2 + (T[i] - cx) * scale, y = H / 2 - (T[i + 1] - cy) * scale
+    if (x < -w - h || x > W + w + h || y < -w - h || y > H + w + h) continue
+    drawn++
+    const flags = U[i + 5] >>> 16
+    const ah = flags & 3, av = flags >> 2
+    ctx.font = fontFor(v, h)
+    ctx.fillStyle = colorFor(v, U[i + 4])
+    ctx.textAlign = ah === 1 ? 'center' : ah === 2 ? 'right' : 'left'
+    ctx.textBaseline = av === 1 ? 'bottom' : av === 2 ? 'middle' : av === 3 ? 'top' : 'alphabetic'
+    ctx.save()
+    ctx.translate(x, y)
+    if (T[i + 3]) ctx.rotate(-T[i + 3])
+    if (T[i + 7] !== 1) ctx.scale(T[i + 7], 1)
+    ctx.fillText(str, 0, 0)
+    ctx.restore()
+  }
+  return drawn
+}
+
+function drawMeasure(v, ctx) {
+  const m = v.measure
+  const { cx, cy, scale } = v.view
+  const sx = (p) => v.W / 2 + (p[0] - cx) * scale
+  const sy = (p) => v.H / 2 - (p[1] - cy) * scale
+  const r = 4 * v.dpr
+  ctx.lineWidth = 1.5 * v.dpr
+  ctx.strokeStyle = '#ffd21f'
+  ctx.fillStyle = '#ffd21f'
+  for (const p of m.pts) { ctx.beginPath(); ctx.arc(sx(p), sy(p), r, 0, Math.PI * 2); ctx.fill() }
+  if (m.pts.length === 2) {
+    const a = m.pts[0], b = m.pts[1]
+    ctx.beginPath(); ctx.moveTo(sx(a), sy(a)); ctx.lineTo(sx(b), sy(b)); ctx.stroke()
+    const mx = (sx(a) + sx(b)) / 2, my = (sy(a) + sy(b)) / 2
+    ctx.font = `${Math.round(13 * v.dpr)}px sans-serif`
+    ctx.textAlign = 'center'
+    ctx.textBaseline = 'middle'
+    const tw = ctx.measureText(m.text).width
+    ctx.fillStyle = 'rgba(0, 0, 0, 0.7)'
+    ctx.fillRect(mx - tw / 2 - 6 * v.dpr, my - 12 * v.dpr, tw + 12 * v.dpr, 24 * v.dpr)
+    ctx.fillStyle = '#ffd21f'
+    ctx.fillText(m.text, mx, my)
+  }
+}
+
+/** 每帧绘制覆盖层：文字 + 测距标记 */
+export function drawOverlay(v) {
+  const ctx = v.tctx
+  ctx.setTransform(1, 0, 0, 1, 0, 0)
+  ctx.clearRect(0, 0, v.W, v.H)
+  let total = 0
+  for (const t of v.textLists) for (const ch of t.list) if (ch.text) total += ch.text.length / 8
+  v.textCount = total
+  // 拖动时文字过多则先不画，松手后再补上，保证拖动流畅
+  const skipAll = v.gesture && total > 400
+  let budget = TEXT_CAP
+  let drawn = 0
+  if (!skipAll) {
+    for (const t of v.textLists) {
+      const { list, view, rect } = t
+      if (rect) { ctx.save(); ctx.beginPath(); ctx.rect(rect[0], v.H - rect[1] - rect[3], rect[2], rect[3]); ctx.clip() }
+      for (const ch of list) { if (ch.text) drawn += drawChunkText(v, ctx, ch, view, budget - drawn) }
+      if (rect) ctx.restore()
+    }
+  }
+  const note = skipAll || (total > TEXT_CAP && drawn >= TEXT_CAP) ? '文字较密，拖动或放大后查看' : ''
+  if (note !== v.textNote) { v.textNote = note; v._emit() }
+  if (v.measure.on) drawMeasure(v, ctx)
+}

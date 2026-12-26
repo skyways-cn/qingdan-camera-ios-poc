@@ -1,1 +1,82 @@
-LyoqCiAqIOWbvue6uOino+aekOi9rOaNou+8iERXRyAvIERYRiDihpIgVVRGLTggRFhG77yJCiAqIC0g5LyY5YWI5Zyo54us56uLIFdvcmtlcu+8iGR3Zy53b3JrZXIuanPvvIxWaXRlIOaJk+WMhe+8jOaXoOWklumDqOiEmuacrOS+nei1lu+8ieS4reaJp+ihjO+8jOmBv+WFjeWkp+Wbvue6uOWNoeS9j+eVjOmdou+8mwogKiAtIFdvcmtlciDkuI3lj6/nlKggLyDliqDovb3lpLHotKXml7boh6rliqjpgIDlm57kuLvnur/nqIvop6PmnpDvvIjnlLHosIPnlKjmlrnpgJrov4cgb25GYWxsYmFjayDmm7TmlrDnirbmgIHmlofmoYjvvInjgIIKICog6KKrIENhZFZpZXdlclZpZXfvvIjmiZPlvIDlm77nurjvvInkuI4gZHJhd2luZ0R4Zu+8iOWvvOWFpemihOi9rOaNoiAvIOe8k+WtmO+8ieWFseeUqOOAggogKi8KCmV4cG9ydCBmdW5jdGlvbiB0aW1lb3V0Rm9yKHNpemVCeXRlcykgewogIGNvbnN0IG1iID0gTWF0aC5tYXgoMSwgTWF0aC5jZWlsKChOdW1iZXIoc2l6ZUJ5dGVzKSB8fCAwKSAvICgxMDI0ICogMTAyNCkpKQogIHJldHVybiBNYXRoLm1pbigzMDAwMDAsIE1hdGgubWF4KDYwMDAwLCAyMDAwMCArIG1iICogNDAwMCkpCn0KCi8qKgogKiDlnKjni6znq4sgV29ya2VyIOS4reaJp+ihjCBEV0cvRFhGIOKGkiBEWEYg6L2s5o2i44CCCiAqIOazqOaEj++8mmJ1ZmZlciDpgJrov4fnu5PmnoTljJblhYvpmobkvKDlhaXvvIjkuI3ovaznp7vmiYDmnInmnYPvvInvvIzkv53nlZnkuLvnur/nqIvlia/mnKzvvIwKICog6L+Z5qC3IFdvcmtlciDohJrmnKzliqDovb3lpLHotKXml7bku43lj6/lnKjkuLvnur/nqIvlhZzlupXop6PmnpDjgIIKICovCmV4cG9ydCBmdW5jdGlvbiBjb252ZXJ0SW5Xb3JrZXIoa2luZCwgYnVmZmVyLCB0aW1lb3V0TXMpIHsKICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgbGV0IHdvcmtlcgogICAgdHJ5IHsKICAgICAgd29ya2VyID0gbmV3IFdvcmtlcihuZXcgVVJMKCcuLi93b3JrZXJzL2R3Zy53b3JrZXIuanMnLCBpbXBvcnQubWV0YS51cmwpKQogICAgfSBjYXRjaCAoZSkgewogICAgICBjb25zdCBlcnIgPSBuZXcgRXJyb3IoJ1dvcmtlciDkuI3lj6/nlKgnKQogICAgICBlcnIud29ya2VyRmFpbGVkID0gdHJ1ZQogICAgICByZWplY3QoZXJyKQogICAgICByZXR1cm4KICAgIH0KICAgIGNvbnN0IGlkID0gJ2MnICsgRGF0ZS5ub3coKSArICdfJyArIE1hdGgucmFuZG9tKCkudG9TdHJpbmcoMzYpLnNsaWNlKDIsIDgpCiAgICBsZXQgZG9uZSA9IGZhbHNlCiAgICBjb25zdCBmaW5pc2ggPSAoZm4sIGFyZykgPT4gewogICAgICBpZiAoZG9uZSkgcmV0dXJuCiAgICAgIGRvbmUgPSB0cnVlCiAgICAgIGNsZWFyVGltZW91dCh0aW1lcikKICAgICAgdHJ5IHsgd29ya2VyLnRlcm1pbmF0ZSgpIH0gY2F0Y2ggKGUpIHsgLyogaWdub3JlICovIH0KICAgICAgZm4oYXJnKQogICAgfQogICAgY29uc3QgdGltZXIgPSBzZXRUaW1lb3V0KCgpID0+IHsKICAgICAgZmluaXNoKHJlamVjdCwgbmV3IEVycm9yKCflm77nurjop6PmnpDotoXml7bvvIzmlofku7blj6/og73ov4flpKfmiJbov4fkuo7lpI3mnYLvvIzor7fmlLnnlKjlpJbpg6ggQ0FEIOW6lOeUqOaJk+W8gCcpKQogICAgfSwgdGltZW91dE1zKQogICAgd29ya2VyLm9ubWVzc2FnZSA9IChldikgPT4gewogICAgICBjb25zdCBtc2cgPSBldi5kYXRhIHx8IHt9CiAgICAgIGlmIChtc2cuaWQgIT09IGlkKSByZXR1cm4KICAgICAgaWYgKG1zZy5vayAmJiBtc2cuYnVmZmVyKSBmaW5pc2gocmVzb2x2ZSwgbXNnLmJ1ZmZlcikKICAgICAgZWxzZSBmaW5pc2gocmVqZWN0LCBuZXcgRXJyb3IobXNnLmVycm9yIHx8ICflm77nurjop6PmnpDlpLHotKUnKSkKICAgIH0KICAgIHdvcmtlci5vbmVycm9yID0gKCkgPT4gewogICAgICBjb25zdCBlcnIgPSBuZXcgRXJyb3IoJ1dvcmtlciDkuI3lj6/nlKgnKQogICAgICBlcnIud29ya2VyRmFpbGVkID0gdHJ1ZQogICAgICBmaW5pc2gocmVqZWN0LCBlcnIpCiAgICB9CiAgICB3b3JrZXIub25tZXNzYWdlZXJyb3IgPSAoKSA9PiB7CiAgICAgIGNvbnN0IGVyciA9IG5ldyBFcnJvcignV29ya2VyIOS4jeWPr+eUqCcpCiAgICAgIGVyci53b3JrZXJGYWlsZWQgPSB0cnVlCiAgICAgIGZpbmlzaChyZWplY3QsIGVycikKICAgIH0KICAgIHRyeSB7CiAgICAgIHdvcmtlci5wb3N0TWVzc2FnZSh7IGlkLCBraW5kLCBidWZmZXIgfSkKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgY29uc3QgZXJyID0gbmV3IEVycm9yKCdXb3JrZXIg5LiN5Y+v55SoJykKICAgICAgZXJyLndvcmtlckZhaWxlZCA9IHRydWUKICAgICAgZmluaXNoKHJlamVjdCwgZXJyKQogICAgfQogIH0pCn0KCi8qKiDovazmjaLlm77nurjvvJpXb3JrZXIg5LyY5YWI77yM5aSx6LSl77yIV29ya2VyIOS4jeWPr+eUqO+8ieaXtumAgOWbnuS4u+e6v+eoiyAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gY29udmVydERyYXdpbmcoa2luZCwgYnVmZmVyLCB0aW1lb3V0TXMsIG9uRmFsbGJhY2spIHsKICB0cnkgewogICAgcmV0dXJuIGF3YWl0IGNvbnZlcnRJbldvcmtlcihraW5kLCBidWZmZXIsIHRpbWVvdXRNcykKICB9IGNhdGNoIChlKSB7CiAgICBpZiAoZSAmJiBlLndvcmtlckZhaWxlZCkgewogICAgICBpZiAodHlwZW9mIG9uRmFsbGJhY2sgPT09ICdmdW5jdGlvbicpIHsKICAgICAgICB0cnkgeyBvbkZhbGxiYWNrKCkgfSBjYXRjaCAoZXJyKSB7IC8qIGlnbm9yZSAqLyB9CiAgICAgIH0KICAgICAgYXdhaXQgbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIDMwKSkKICAgICAgY29uc3QgbW9kID0gYXdhaXQgaW1wb3J0KCcuL2R3Z0NvbnZlcnRlcicpCiAgICAgIHJldHVybiBraW5kID09PSAnZHhmJyA/IG1vZC5jb252ZXJ0RHhmQnVmZmVyKGJ1ZmZlcikgOiBtb2QuY29udmVydER3Z0J1ZmZlcihidWZmZXIpCiAgICB9CiAgICB0aHJvdyBlCiAgfQp9Cg==
+/**
+ * 图纸解析转换（DWG / DXF → UTF-8 DXF）
+ * - 优先在独立 Worker（dwg.worker.js，Vite 打包，无外部脚本依赖）中执行，避免大图纸卡住界面；
+ * - Worker 不可用 / 加载失败时自动退回主线程解析（由调用方通过 onFallback 更新状态文案）。
+ * 被 CadViewerView（打开图纸）与 drawingDxf（导入预转换 / 缓存）共用。
+ */
+
+export function timeoutFor(sizeBytes) {
+  const mb = Math.max(1, Math.ceil((Number(sizeBytes) || 0) / (1024 * 1024)))
+  return Math.min(300000, Math.max(60000, 20000 + mb * 4000))
+}
+
+/**
+ * 在独立 Worker 中执行 DWG/DXF → DXF 转换。
+ * 注意：buffer 通过结构化克隆传入（不转移所有权），保留主线程副本，
+ * 这样 Worker 脚本加载失败时仍可在主线程兜底解析。
+ */
+export function convertInWorker(kind, buffer, timeoutMs) {
+  return new Promise((resolve, reject) => {
+    let worker
+    try {
+      worker = new Worker(new URL('../workers/dwg.worker.js', import.meta.url))
+    } catch (e) {
+      const err = new Error('Worker 不可用')
+      err.workerFailed = true
+      reject(err)
+      return
+    }
+    const id = 'c' + Date.now() + '_' + Math.random().toString(36).slice(2, 8)
+    let done = false
+    const finish = (fn, arg) => {
+      if (done) return
+      done = true
+      clearTimeout(timer)
+      try { worker.terminate() } catch (e) { /* ignore */ }
+      fn(arg)
+    }
+    const timer = setTimeout(() => {
+      finish(reject, new Error('图纸解析超时，文件可能过大或过于复杂，请改用外部 CAD 应用打开'))
+    }, timeoutMs)
+    worker.onmessage = (ev) => {
+      const msg = ev.data || {}
+      if (msg.id !== id) return
+      if (msg.ok && msg.buffer) finish(resolve, msg.buffer)
+      else finish(reject, new Error(msg.error || '图纸解析失败'))
+    }
+    worker.onerror = () => {
+      const err = new Error('Worker 不可用')
+      err.workerFailed = true
+      finish(reject, err)
+    }
+    worker.onmessageerror = () => {
+      const err = new Error('Worker 不可用')
+      err.workerFailed = true
+      finish(reject, err)
+    }
+    try {
+      worker.postMessage({ id, kind, buffer })
+    } catch (e) {
+      const err = new Error('Worker 不可用')
+      err.workerFailed = true
+      finish(reject, err)
+    }
+  })
+}
+
+/** 转换图纸：Worker 优先，失败（Worker 不可用）时退回主线程 */
+export async function convertDrawing(kind, buffer, timeoutMs, onFallback) {
+  try {
+    return await convertInWorker(kind, buffer, timeoutMs)
+  } catch (e) {
+    if (e && e.workerFailed) {
+      if (typeof onFallback === 'function') {
+        try { onFallback() } catch (err) { /* ignore */ }
+      }
+      await new Promise(r => setTimeout(r, 30))
+      const mod = await import('./dwgConverter')
+      return kind === 'dxf' ? mod.convertDxfBuffer(buffer) : mod.convertDwgBuffer(buffer)
+    }
+    throw e
+  }
+}

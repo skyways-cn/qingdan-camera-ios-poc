@@ -1,1 +1,81 @@
-LyoqCiAqIOWHoOS9leWMheeUn+aIkCBXb3JrZXLvvIgzLjAg6LW377yaTGlicmVEV0cgd2FzbSDop6PmnpDvvIzmm7/ku6MgYWNhZC10c++8mzQuMe+8mndhc20g55Sx5Li757q/56iL6aKE5Yqg6L2977yJCiAqCiAqIOWcqOeLrOeri+e6v+eoi+S4reeUqCBMaWJyZURXR++8iEdQTC0z77yM57yW6K+R5Li6IHdhc23vvInop6PmnpAgRFdHIC8gRFhG77yM57uPIGFkYXB0RG9jIOi9rOaIkAogKiBhY2FkLXRzLWxpa2Ug5paH5qGj5ZCO55SxIHBhY2suanMg5pGK5bmz5Li657Sn5YeR5Yeg5L2V5YyF77yIR0NQRu+8ieOAggogKgogKiA0LjEg6YeN6KaB5L+u5aSN77yaQ2FwYWNpdG9yIOeahCBXZWJWaWV3Q2xpZW50IOWcqOmDqOWIhiBBbmRyb2lkIOeJiOacrOS4jeaLpuaIqiBXb3JrZXIg5YaF6YOo55qECiAqIGZldGNoIOivt+axgu+8jOWvvOiHtCBXb3JrZXIg6YeMIGZldGNoICcvd2FzbS9saWJyZWR3Zy13ZWIud2FzbScg5ou/5Yiw56m65ZON5bqU77yMCiAqIFdlYkFzc2VtYmx5Lmluc3RhbnRpYXRlIOaKpSAiQnVmZmVyU291cmNlIGFyZ3VtZW50IGlzIGVtcHR5IuOAggogKiDnjrDmlLnkuLrvvJrkuLvnur/nqIvpooTliqDovb0gd2FzbSBBcnJheUJ1ZmZlciDpgJrov4cgcG9zdE1lc3NhZ2Ug5Lyg57uZ5pysIFdvcmtlcu+8jAogKiBXb3JrZXIgcGF0Y2ggc2VsZi5mZXRjaCDmi6bmiKogd2FzbSDor7fmsYLov5Tlm57nvJPlrZjvvIzlvbvlupXnu5Xov4cgQ2FwYWNpdG9yIOaLpuaIqumZkOWItuOAggogKgogKiDmtojmga/ljY/orq7vvJoKICogICDlhaXvvJp7IGlkLCBraW5kOiAnZHdnJyB8ICdkeGYnLCBidWZmZXI6IEFycmF5QnVmZmVyLCB3YXNtPzogQXJyYXlCdWZmZXIgfQogKiAgIOWHuu+8mnsgaWQsIHR5cGU6ICdwcm9ncmVzcycsIHN0YWdlLCByYXRpbyB9IOWkmuasoe+8m+acgOWQjiB7IGlkLCBvazogdHJ1ZSwgYnVmZmVyIH0g5oiWIHsgaWQsIG9rOiBmYWxzZSwgZXJyb3IgfQogKi8KaW1wb3J0ICcuLi93b3JrZXJzL3dvcmtlclBvbHlmaWxscycKaW1wb3J0IHsgRHdnX0ZpbGVfVHlwZSwgTGlicmVEd2cgfSBmcm9tICdAbWxpZ2h0Y2FkL2xpYnJlZHdnLXdlYicKaW1wb3J0IHsgYnVpbGRQYWNrIH0gZnJvbSAnLi9wYWNrJwppbXBvcnQgeyBhZGFwdERvYyB9IGZyb20gJy4vbGlicmVkd2dEb2MnCmltcG9ydCB7IGZyaWVuZGx5RXJyb3IgfSBmcm9tICcuLi91dGlscy9kd2dDb252ZXJ0ZXInCgpsZXQgX2xpYnJlZHdnID0gbnVsbApsZXQgX3dhc21VOCA9IG51bGwgLy8g5Li757q/56iL5Lyg5YWl55qEIHdhc20g5LqM6L+b5Yi257yT5a2YCgovKiogcGF0Y2ggc2VsZi5mZXRjaO+8muaLpuaIqiBsaWJyZWR3Zy13ZWIud2FzbSDor7fmsYLov5Tlm57nvJPlrZjvvIznu5Xov4cgQ2FwYWNpdG9yIOS4jeaLpuaIqiBXb3JrZXIgZmV0Y2gg55qE6ZmQ5Yi2ICovCmZ1bmN0aW9uIGluc3RhbGxGZXRjaFBhdGNoKCkgewogIGlmIChzZWxmLl9fZ2NXYXNtRmV0Y2hQYXRjaGVkKSByZXR1cm4KICBjb25zdCBvcmlnaW5hbEZldGNoID0gc2VsZi5mZXRjaAogIHNlbGYuZmV0Y2ggPSBmdW5jdGlvbiAoaW5wdXQsIGluaXQpIHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHVybCA9IHR5cGVvZiBpbnB1dCA9PT0gJ3N0cmluZycgPyBpbnB1dCA6IChpbnB1dCAmJiBpbnB1dC51cmwpIHx8ICcnCiAgICAgIGlmIChfd2FzbVU4ICYmIC9saWJyZWR3Zy13ZWJcLndhc20oXD98JCkvLnRlc3QodXJsKSkgewogICAgICAgIC8vIOi/lOWbnue8k+WtmOeahCB3YXNtIOWJr+acrO+8iFJlc3BvbnNlIOS8mua2iOi0uSBidWZmZXLvvIzov5nph4zlpI3liLbpgb/lhY3ooqvovaznp7vvvIkKICAgICAgICBjb25zdCBjb3B5ID0gX3dhc21VOC5zbGljZSgpCiAgICAgICAgcmV0dXJuIFByb21pc2UucmVzb2x2ZShuZXcgUmVzcG9uc2UoY29weSwgewogICAgICAgICAgc3RhdHVzOiAyMDAsCiAgICAgICAgICBoZWFkZXJzOiB7ICdDb250ZW50LVR5cGUnOiAnYXBwbGljYXRpb24vd2FzbScgfQogICAgICAgIH0pKQogICAgICB9CiAgICB9IGNhdGNoIChlKSB7IC8qIGZhbGx0aHJvdWdoICovIH0KICAgIHJldHVybiBvcmlnaW5hbEZldGNoLmNhbGwoc2VsZiwgaW5wdXQsIGluaXQpCiAgfQogIHNlbGYuX19nY1dhc21GZXRjaFBhdGNoZWQgPSB0cnVlCn0KCmFzeW5jIGZ1bmN0aW9uIGdldExpYnJlRHdnKCkgewogIGlmICghX2xpYnJlZHdnKSB7CiAgICBpbnN0YWxsRmV0Y2hQYXRjaCgpCiAgICAvLyDku43kvKAgJy93YXNtLycg5L2c5Li6IGxvY2F0ZUZpbGUg5Z+66Lev5b6E77yIZmV0Y2gg6KKrIHBhdGNoIOWQjuS8muWRveS4ree8k+WtmO+8ie+8mwogICAgLy8g5Y2z5L2/5Li757q/56iL5rKh5LygIHdhc23vvIjml6fosIPnlKjmlrnvvInvvIxwYXRjaCDkuI3nlJ/mlYjml7bkuZ/kvJrlsJ3or5XnnJ/lrp4gZmV0Y2gg5YWc5bqVCiAgICBfbGlicmVkd2cgPSBhd2FpdCBMaWJyZUR3Zy5jcmVhdGUoJy93YXNtLycpCiAgfQogIHJldHVybiBfbGlicmVkd2cKfQoKc2VsZi5vbm1lc3NhZ2UgPSBhc3luYyAoZXYpID0+IHsKICBjb25zdCBkYXRhID0gZXYuZGF0YSB8fCB7fQogIGNvbnN0IGlkID0gZGF0YS5pZAogIGNvbnN0IHByb2dyZXNzID0gKHN0YWdlLCByYXRpbykgPT4gewogICAgdHJ5IHsgc2VsZi5wb3N0TWVzc2FnZSh7IGlkLCB0eXBlOiAncHJvZ3Jlc3MnLCBzdGFnZSwgcmF0aW8gfSkgfSBjYXRjaCAoZSkgeyAvKiBpZ25vcmUgKi8gfQogIH0KICB0cnkgewogICAgLy8g5Li757q/56iL5Lyg5YWl55qEIHdhc20g5LqM6L+b5Yi277yI5LyY5YWI55So77yM6YG/5YWNIFdvcmtlciBmZXRjaCDooqsgQ2FwYWNpdG9yIOW/veeVpe+8iQogICAgaWYgKGRhdGEud2FzbSAmJiBkYXRhLndhc20uYnl0ZUxlbmd0aCkgewogICAgICBfd2FzbVU4ID0gbmV3IFVpbnQ4QXJyYXkoZGF0YS53YXNtKQogICAgfQogICAgaWYgKCFkYXRhLmJ1ZmZlciB8fCAhZGF0YS5idWZmZXIuYnl0ZUxlbmd0aCkgdGhyb3cgbmV3IEVycm9yKCflm77nurjmlofku7blhoXlrrnkuLrnqbonKQogICAgY29uc3QgbGlicmVkd2cgPSBhd2FpdCBnZXRMaWJyZUR3ZygpCiAgICBjb25zdCBraW5kID0gZGF0YS5raW5kID09PSAnZHhmJyA/IER3Z19GaWxlX1R5cGUuRFhGIDogRHdnX0ZpbGVfVHlwZS5EV0cKICAgIGNvbnN0IGR3ZyA9IGxpYnJlZHdnLmR3Z19yZWFkX2RhdGEoZGF0YS5idWZmZXIsIGtpbmQpCiAgICBwcm9ncmVzcygncGFyc2UnLCAxKQogICAgY29uc3QgZGIgPSBsaWJyZWR3Zy5jb252ZXJ0KGR3ZykKICAgIHRyeSB7IGxpYnJlZHdnLmR3Z19mcmVlKGR3ZykgfSBjYXRjaCAoZSkgeyAvKiBpZ25vcmUgKi8gfQogICAgY29uc3QgZG9jID0gYWRhcHREb2MoZGIpCiAgICBjb25zdCBvdXQgPSBidWlsZFBhY2soZG9jLCB7IG9uUHJvZ3Jlc3M6IHByb2dyZXNzIH0pCiAgICBzZWxmLnBvc3RNZXNzYWdlKHsgaWQsIG9rOiB0cnVlLCBidWZmZXI6IG91dC5idWZmZXIgfSwgW291dC5idWZmZXJdKQogIH0gY2F0Y2ggKGUpIHsKICAgIHNlbGYucG9zdE1lc3NhZ2UoeyBpZCwgb2s6IGZhbHNlLCBlcnJvcjogZnJpZW5kbHlFcnJvcihlLCAnJykubWVzc2FnZSB9KQogIH0KfQo=
+/**
+ * 几何包生成 Worker（3.0 起：LibreDWG wasm 解析，替代 acad-ts；4.1：wasm 由主线程预加载）
+ *
+ * 在独立线程中用 LibreDWG（GPL-3，编译为 wasm）解析 DWG / DXF，经 adaptDoc 转成
+ * acad-ts-like 文档后由 pack.js 摊平为紧凑几何包（GCPF）。
+ *
+ * 4.1 重要修复：Capacitor 的 WebViewClient 在部分 Android 版本不拦截 Worker 内部的
+ * fetch 请求，导致 Worker 里 fetch '/wasm/libredwg-web.wasm' 拿到空响应，
+ * WebAssembly.instantiate 报 "BufferSource argument is empty"。
+ * 现改为：主线程预加载 wasm ArrayBuffer 通过 postMessage 传给本 Worker，
+ * Worker patch self.fetch 拦截 wasm 请求返回缓存，彻底绕过 Capacitor 拦截限制。
+ *
+ * 消息协议：
+ *   入：{ id, kind: 'dwg' | 'dxf', buffer: ArrayBuffer, wasm?: ArrayBuffer }
+ *   出：{ id, type: 'progress', stage, ratio } 多次；最后 { id, ok: true, buffer } 或 { id, ok: false, error }
+ */
+import '../workers/workerPolyfills'
+import { Dwg_File_Type, LibreDwg } from '@mlightcad/libredwg-web'
+import { buildPack } from './pack'
+import { adaptDoc } from './libredwgDoc'
+import { friendlyError } from '../utils/dwgConverter'
+
+let _libredwg = null
+let _wasmU8 = null // 主线程传入的 wasm 二进制缓存
+
+/** patch self.fetch：拦截 libredwg-web.wasm 请求返回缓存，绕过 Capacitor 不拦截 Worker fetch 的限制 */
+function installFetchPatch() {
+  if (self.__gcWasmFetchPatched) return
+  const originalFetch = self.fetch
+  self.fetch = function (input, init) {
+    try {
+      const url = typeof input === 'string' ? input : (input && input.url) || ''
+      if (_wasmU8 && /libredwg-web\.wasm(\?|$)/.test(url)) {
+        // 返回缓存的 wasm 副本（Response 会消费 buffer，这里复制避免被转移）
+        const copy = _wasmU8.slice()
+        return Promise.resolve(new Response(copy, {
+          status: 200,
+          headers: { 'Content-Type': 'application/wasm' }
+        }))
+      }
+    } catch (e) { /* fallthrough */ }
+    return originalFetch.call(self, input, init)
+  }
+  self.__gcWasmFetchPatched = true
+}
+
+async function getLibreDwg() {
+  if (!_libredwg) {
+    installFetchPatch()
+    // 仍传 '/wasm/' 作为 locateFile 基路径（fetch 被 patch 后会命中缓存）；
+    // 即使主线程没传 wasm（旧调用方），patch 不生效时也会尝试真实 fetch 兜底
+    _libredwg = await LibreDwg.create('/wasm/')
+  }
+  return _libredwg
+}
+
+self.onmessage = async (ev) => {
+  const data = ev.data || {}
+  const id = data.id
+  const progress = (stage, ratio) => {
+    try { self.postMessage({ id, type: 'progress', stage, ratio }) } catch (e) { /* ignore */ }
+  }
+  try {
+    // 主线程传入的 wasm 二进制（优先用，避免 Worker fetch 被 Capacitor 忽略）
+    if (data.wasm && data.wasm.byteLength) {
+      _wasmU8 = new Uint8Array(data.wasm)
+    }
+    if (!data.buffer || !data.buffer.byteLength) throw new Error('图纸文件内容为空')
+    const libredwg = await getLibreDwg()
+    const kind = data.kind === 'dxf' ? Dwg_File_Type.DXF : Dwg_File_Type.DWG
+    const dwg = libredwg.dwg_read_data(data.buffer, kind)
+    progress('parse', 1)
+    const db = libredwg.convert(dwg)
+    try { libredwg.dwg_free(dwg) } catch (e) { /* ignore */ }
+    const doc = adaptDoc(db)
+    const out = buildPack(doc, { onProgress: progress })
+    self.postMessage({ id, ok: true, buffer: out.buffer }, [out.buffer])
+  } catch (e) {
+    self.postMessage({ id, ok: false, error: friendlyError(e, '').message })
+  }
+}

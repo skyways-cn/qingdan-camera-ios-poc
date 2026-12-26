@@ -1,1 +1,182 @@
-LyoqCiAqIExpYnJlRFdHIER3Z0RhdGFiYXNlIOKGkiBhY2FkLXRzLWxpa2UgZG9jIOmAgumFjeWxggogKgogKiDorqnkuLogYWNhZC10cyDnvJblhpnnmoQgcGFjay5qc++8iGJ1aWxkUGFjayAvIHdhbGtFbnRpdHnvvInog73mtojotLkgTGlicmVEV0cgd2FzbSDop6PmnpDnu5PmnpzjgIIKICog5LuF5YGa5a2X5q615Yir5ZCN44CB6aKc6Imy77yIQUNJL1RydWVDb2xvcuKGkmFjYWQtdHMgQ29sb3Ig5a+56LGh77yJ44CB5Zu+5bGC44CB5Z2X5a6a5LmJ5pig5bCE77ybCiAqIOWHoOS9leaRiuW5s++8iOijgeWIhy/liIbnrrEv5LiJ6KeS5YyWL+agt+adoS/loavlhYXvvInlhajpg6jlpI3nlKggcGFjay5qc++8jOS4jemHjeWGmeOAggogKgogKiB3YWxrRW50aXR5IOmAmui/hyBlLm9iamVjdE5hbWXvvIgnQWNEYkxpbmUnIOetie+8ieivhuWIq+exu+Wei++8jOmAgumFjeWxguaNruatpOS8quijheOAggogKi8KY29uc3QgVFdPX1BJID0gTWF0aC5QSSAqIDIKCi8qKiBBdXRvQ0FEIOminOiJsue0ouW8le+8iEFDSe+8ieKGkiBSR0LvvJswPUJ5QmxvY2vvvIwyNTY9QnlMYXllciAqLwpjb25zdCBBQ0kgPSAoKCkgPT4gewogIGNvbnN0IHQgPSBuZXcgQXJyYXkoMjU2KQogIHRbMF0gPSBbMCwgMCwgMF0KICB0WzFdID0gWzI1NSwgMCwgMF07IHRbMl0gPSBbMjU1LCAyNTUsIDBdOyB0WzNdID0gWzAsIDI1NSwgMF07IHRbNF0gPSBbMCwgMjU1LCAyNTVdCiAgdFs1XSA9IFswLCAwLCAyNTVdOyB0WzZdID0gWzI1NSwgMCwgMjU1XTsgdFs3XSA9IFsyNTUsIDI1NSwgMjU1XTsgdFs4XSA9IFsxMjgsIDEyOCwgMTI4XTsgdFs5XSA9IFsxOTIsIDE5MiwgMTkyXQogIC8vIDEwLTI0Oe+8muiJsuebuOeOr++8iOeugOWMlu+8iQogIGZvciAobGV0IGkgPSAxMDsgaSA8PSAyNDk7IGkrKykgdFtpXSA9IGhzbFRvUmdiKCgoaSAtIDEwKSAqIDM2MCkgLyAyNDAsIDAuNiwgMC41KQogIHRbMjUwXSA9IFs1MSwgNTEsIDUxXTsgdFsyNTFdID0gWzgwLCA4MCwgODBdOyB0WzI1Ml0gPSBbMTA1LCAxMDUsIDEwNV07IHRbMjUzXSA9IFsxNDAsIDE0MCwgMTQwXTsgdFsyNTRdID0gWzE3OCwgMTc4LCAxNzhdOyB0WzI1NV0gPSBbMjU1LCAyNTUsIDI1NV0KICByZXR1cm4gdAp9KSgpCgpmdW5jdGlvbiBoc2xUb1JnYihoLCBzLCBsKSB7CiAgaCA9ICgoaCAlIDM2MCkgKyAzNjApICUgMzYwIC8gMzYwCiAgY29uc3QgcSA9IGwgPCAwLjUgPyBsICogKDEgKyBzKSA6IGwgKyBzIC0gbCAqIHMKICBjb25zdCBwID0gMiAqIGwgLSBxCiAgY29uc3QgYyA9ICh0KSA9PiB7IHQgPSB0IDwgMCA/IHQgKyAxIDogdCA+IDEgPyB0IC0gMSA6IHQ7IHJldHVybiB0IDwgMSAvIDYgPyBwICsgKHEgLSBwKSAqIDYgKiB0IDogdCA8IDAuNSA/IHEgOiB0IDwgMiAvIDMgPyBwICsgKHEgLSBwKSAqICgyIC8gMyAtIHQpICogNiA6IHAgfQogIHJldHVybiBbTWF0aC5yb3VuZChjKGggKyAxIC8gMykgKiAyNTUpLCBNYXRoLnJvdW5kKGMoaCkgKiAyNTUpLCBNYXRoLnJvdW5kKGMoaCAtIDEgLyAzKSAqIDI1NSldCn0KCmNvbnN0IFRZUEVfTkFNRSA9IHsKICBMSU5FOiAnTGluZScsIENJUkNMRTogJ0NpcmNsZScsIEFSQzogJ0FyYycsIExXUE9MWUxJTkU6ICdMd1BvbHlsaW5lJywgUE9MWUxJTkU6ICdQb2x5bGluZScsCiAgSU5TRVJUOiAnSW5zZXJ0JywgVEVYVDogJ1RleHRFbnRpdHknLCBNVEVYVDogJ01UZXh0JywgSEFUQ0g6ICdIYXRjaCcsIFNQTElORTogJ1NwbGluZScsCiAgRUxMSVBTRTogJ0VsbGlwc2UnLCBQT0lOVDogJ1BvaW50JywgJzNERkFDRSc6ICdTb2xpZCcsIFNPTElEOiAnU29saWQnLCBUUkFDRTogJ1RyYWNlJywKICBESU1FTlNJT046ICdEaW1lbnNpb25MaW5lYXInLCBWSUVXUE9SVDogJ1ZpZXdwb3J0JywgTEVBREVSOiAnTGVhZGVyJywgTUxJTkU6ICdNTGluZScsCiAgUE9MWUxJTkUyRDogJ1BvbHlsaW5lMkQnLCBQT0xZTElORTNEOiAnUG9seWxpbmUzRCcsIFBPTFlNRVNIOiAnUG9seWxpbmVNZXNoJywKICBQT0xZUExJTkU6ICdQb2x5bGluZScsIFBPTFlMSU5FOiAnUG9seWxpbmUnLCBQT0xZTElORV9QRkFDRTogJ1BvbHlsaW5lUEZhY2UnLAogIE1VTFRJTEVBREVSOiAnTGVhZGVyJywgV0lQRU9VVDogJ1dpcGVvdXQnLCBJTUFHRTogJ0ltYWdlRW50aXR5JywgQVRUUklCOiAnQXR0cmlidXRlRW50aXR5JywKICBBVFRERUY6ICdBdHRyaWJ1dGVEZWZpbml0aW9uJywgVkVSVEVYOiAnU2VxZW5kJywgUkFZOiAnUmF5JywgWExJTkU6ICdYbGluZScsCiAgJ1NPTElEM0QnOiAnU29saWQzRCcsIFJFR0lPTjogJ1JlZ2lvbicsIFNVUkZBQ0U6ICdTdXJmYWNlJywgTUVTSDogJ1BvbHlsaW5lM0QnLAogIFRBQkxFOiAnVGFibGUnLCBUT0xFUkFOQ0U6ICdUb2xlcmFuY2UnLCBTSEFQRTogJ1NoYXBlJywgU0VDVElPTjogJ1NlY3Rpb24nCn0KCi8qKiBMaWJyZURXRyDlrp7kvZPpopzoibIg4oaSIGFjYWQtdHMtbGlrZSBDb2xvciDlr7nosaHvvIhyZ2JPZkNvbG9yIOWPr+ivu++8iSAqLwpmdW5jdGlvbiBhY0NvbG9yKGUpIHsKICBpZiAoZS5jb2xvciAhPSBudWxsICYmIGUuY29sb3IgPiAwKSB7CiAgICAvLyAyNC1iaXTvvJrkvY7lrZfoioLok53jgIHkuK3nu7/jgIHpq5jnuqLvvIjop4EgZW50aXR5LmQudHPvvIkKICAgIGNvbnN0IGMgPSBlLmNvbG9yCiAgICByZXR1cm4geyBpc0J5TGF5ZXI6IGZhbHNlLCBpc0J5QmxvY2s6IGZhbHNlLCBpc1RydWVDb2xvcjogdHJ1ZSwgcjogKGMgPj4gMTYpICYgMjU1LCBnOiAoYyA+PiA4KSAmIDI1NSwgYjogYyAmIDI1NSwgZ2V0UmdiKCkgeyByZXR1cm4gW3RoaXMuciwgdGhpcy5nLCB0aGlzLmJdIH0gfQogIH0KICBjb25zdCBjaSA9IGUuY29sb3JJbmRleAogIGlmIChjaSA9PSBudWxsIHx8IGNpID09PSAyNTYpIHJldHVybiB7IGlzQnlMYXllcjogdHJ1ZSwgaXNCeUJsb2NrOiBmYWxzZSwgZ2V0UmdiKCkgeyByZXR1cm4gbnVsbCB9IH0KICBpZiAoY2kgPT09IDApIHJldHVybiB7IGlzQnlMYXllcjogZmFsc2UsIGlzQnlCbG9jazogdHJ1ZSwgZ2V0UmdiKCkgeyByZXR1cm4gbnVsbCB9IH0KICBjb25zdCByZ2IgPSBBQ0lbY2ldIHx8IFsyNTUsIDI1NSwgMjU1XQogIHJldHVybiB7IGlzQnlMYXllcjogZmFsc2UsIGlzQnlCbG9jazogZmFsc2UsIHI6IHJnYlswXSwgZzogcmdiWzFdLCBiOiByZ2JbMl0sIGdldFJnYigpIHsgcmV0dXJuIFt0aGlzLnIsIHRoaXMuZywgdGhpcy5iXSB9IH0KfQoKLyoqCiAqIOaKiiBMaWJyZURXRyBEd2dEYXRhYmFzZSDovazmiJAgYWNhZC10cy1saWtlIGRvY++8iHsgbGF5ZXJzLCBtb2RlbFNwYWNlLCBibG9ja1JlY29yZHMgfe+8ieOAggogKiDlnZflrprkuYnnlKggbGF6eSBnZXR0ZXLvvIzpgb/lhY3lvqrnjq/lvJXnlKjkuI7ph43lpI0gYWRhcHTjgIIKICovCmV4cG9ydCBmdW5jdGlvbiBhZGFwdERvYyhkYikgewogIGNvbnN0IGxheWVyRW50cmllcyA9IChkYi50YWJsZXMgJiYgZGIudGFibGVzLkxBWUVSICYmIGRiLnRhYmxlcy5MQVlFUi5lbnRyaWVzKSB8fCBbXQogIGNvbnN0IGxheWVyTWFwID0gbmV3IE1hcCgpCiAgZm9yIChjb25zdCBsIG9mIGxheWVyRW50cmllcykgewogICAgY29uc3QgcmdiID0gKGwuY29sb3IgIT0gbnVsbCAmJiBsLmNvbG9yID4gMCkKICAgICAgPyBbKGwuY29sb3IgPj4gMTYpICYgMjU1LCAobC5jb2xvciA+PiA4KSAmIDI1NSwgbC5jb2xvciAmIDI1NV0KICAgICAgOiAoQUNJW2wuY29sb3JJbmRleF0gfHwgWzI1NSwgMjU1LCAyNTVdKQogICAgbGF5ZXJNYXAuc2V0KGwubmFtZSwgewogICAgICBuYW1lOiBsLm5hbWUsCiAgICAgIGNvbG9yOiB7IGlzQnlMYXllcjogZmFsc2UsIGlzQnlCbG9jazogZmFsc2UsIHI6IHJnYlswXSwgZzogcmdiWzFdLCBiOiByZ2JbMl0sIGdldFJnYigpIHsgcmV0dXJuIFt0aGlzLnIsIHRoaXMuZywgdGhpcy5iXSB9IH0sCiAgICAgIGlzT246ICFsLm9mZiwKICAgICAgbGF5ZXJGbGFnczogbC5mcm96ZW4gPyAxIDogMAogICAgfSkKICB9CgogIGNvbnN0IGJyRW50cmllcyA9IChkYi50YWJsZXMgJiYgZGIudGFibGVzLkJMT0NLX1JFQ09SRCAmJiBkYi50YWJsZXMuQkxPQ0tfUkVDT1JELmVudHJpZXMpIHx8IFtdCiAgLy8g5YWI5Y2g5L2N77yM5YaN5aGrIGxhenkgZW50aXRpZXPvvIzkv53or4HliY3lkJHlvJXnlKjlronlhagKICBjb25zdCBibG9ja0RlZk1hcCA9IG5ldyBNYXAoKQogIGZvciAoY29uc3QgYnIgb2YgYnJFbnRyaWVzKSB7CiAgICBibG9ja0RlZk1hcC5zZXQoYnIubmFtZSwgewogICAgICBfYnI6IGJyLAogICAgICBibG9ja0VudGl0eTogeyBiYXNlUG9pbnQ6IGJyLmJhc2VQb2ludCB8fCB7IHg6IDAsIHk6IDAsIHo6IDAgfSB9LAogICAgICBiYXNlUG9pbnQ6IGJyLmJhc2VQb2ludCB8fCB7IHg6IDAsIHk6IDAsIHo6IDAgfSwKICAgICAgX2NhY2hlOiBudWxsCiAgICB9KQogIH0KICAvLyDnlKggT2JqZWN0LmRlZmluZVByb3BlcnR5IOe7meavj+S4quWdl+WumuS5iSBsYXp5IGVudGl0aWVzCiAgZm9yIChjb25zdCBbbmFtZSwgZGVmXSBvZiBibG9ja0RlZk1hcCkgewogICAgT2JqZWN0LmRlZmluZVByb3BlcnR5KGRlZiwgJ2VudGl0aWVzJywgewogICAgICBnZXQoKSB7CiAgICAgICAgaWYgKHRoaXMuX2NhY2hlKSByZXR1cm4gdGhpcy5fY2FjaGUKICAgICAgICBjb25zdCBiciA9IHRoaXMuX2JyCiAgICAgICAgdGhpcy5fY2FjaGUgPSAoYnIuZW50aXRpZXMgfHwgW10pLm1hcCgoZSkgPT4gYWRhcHRFbnRpdHkoZSwgbGF5ZXJNYXAsIGJsb2NrRGVmTWFwKSkKICAgICAgICByZXR1cm4gdGhpcy5fY2FjaGUKICAgICAgfSwKICAgICAgZW51bWVyYWJsZTogdHJ1ZQogICAgfSkKICB9CgogIGZ1bmN0aW9uIGFkYXB0RW50aXR5KGUpIHsKICAgIGlmICghZSkgcmV0dXJuIGUKICAgIGNvbnN0IGFjYWROYW1lID0gVFlQRV9OQU1FW2UudHlwZV0gfHwgZS50eXBlIHx8ICdVbmtub3duJwogICAgY29uc3QgbyA9IE9iamVjdC5hc3NpZ24oe30sIGUpCiAgICBvLm9iamVjdE5hbWUgPSAnQWNEYicgKyBhY2FkTmFtZQogICAgby5jb2xvciA9IGFjQ29sb3IoZSkKICAgIG8ubGF5ZXIgPSBsYXllck1hcC5nZXQoZS5sYXllcikgfHwgeyBuYW1lOiBlLmxheWVyIHx8ICcwJywgY29sb3I6IG51bGwsIGlzT246IHRydWUsIGxheWVyRmxhZ3M6IDAgfQogICAgc3dpdGNoIChlLnR5cGUpIHsKICAgICAgY2FzZSAnVEVYVCc6CiAgICAgICAgby52YWx1ZSA9IGUudGV4dDsgby5oZWlnaHQgPSBlLnRleHRIZWlnaHQ7IG8ud2lkdGhGYWN0b3IgPSBlLnhTY2FsZQogICAgICAgIG8uaG9yaXpvbnRhbEFsaWdubWVudCA9IGUuaGFsaWduIHwgMDsgby52ZXJ0aWNhbEFsaWdubWVudCA9IGUudmFsaWduIHwgMAogICAgICAgIG8uaW5zZXJ0UG9pbnQgPSBlLnN0YXJ0UG9pbnQgPyB7IHg6IGUuc3RhcnRQb2ludC54LCB5OiBlLnN0YXJ0UG9pbnQueSwgejogZS5lbGV2YXRpb24gfHwgMCB9IDogbnVsbAogICAgICAgIG8uYWxpZ25tZW50UG9pbnQgPSBlLmVuZFBvaW50ID8geyB4OiBlLmVuZFBvaW50LngsIHk6IGUuZW5kUG9pbnQueSB9IDogbnVsbAogICAgICAgIGJyZWFrCiAgICAgIGNhc2UgJ01URVhUJzoKICAgICAgICBvLnZhbHVlID0gZS50ZXh0OyBvLmhlaWdodCA9IGUudGV4dEhlaWdodDsgby5pbnNlcnRQb2ludCA9IGUuaW5zZXJ0aW9uUG9pbnQKICAgICAgICBicmVhawogICAgICBjYXNlICdJTlNFUlQnOgogICAgICAgIG8uaW5zZXJ0UG9pbnQgPSBlLmluc2VydGlvblBvaW50CiAgICAgICAgby5pc011bHRpcGxlID0gKGUuY29sdW1uQ291bnQgPiAxKSB8fCAoZS5yb3dDb3VudCA+IDEpCiAgICAgICAgby5hdHRyaWJ1dGVzID0gZS5hdHRyaWJzCiAgICAgICAgby5ibG9jayA9IGJsb2NrRGVmTWFwLmdldChlLm5hbWUpIHx8IG51bGwKICAgICAgICBicmVhawogICAgICBjYXNlICdFTExJUFNFJzoKICAgICAgICBvLnJhZGl1c1JhdGlvID0gZS5heGlzUmF0aW87IG8uc3RhcnRQYXJhbWV0ZXIgPSBlLnN0YXJ0QW5nbGU7IG8uZW5kUGFyYW1ldGVyID0gZS5lbmRBbmdsZQogICAgICAgIG8uaXNGdWxsRWxsaXBzZSA9IChlLnN0YXJ0QW5nbGUgPT09IDAgJiYgTWF0aC5hYnMoZS5lbmRBbmdsZSAtIFRXT19QSSkgPCAxZS02KQogICAgICAgIGJyZWFrCiAgICAgIGNhc2UgJ1BPSU5UJzoKICAgICAgICBvLmxvY2F0aW9uID0gZS5wb3NpdGlvbgogICAgICAgIGJyZWFrCiAgICAgIGNhc2UgJ0xXUE9MWUxJTkUnOgogICAgICBjYXNlICdQT0xZTElORSc6CiAgICAgICAgby5pc0Nsb3NlZCA9ICEhKGUuZmxhZyAmIDEpCiAgICAgICAgYnJlYWsKICAgICAgY2FzZSAnM0RGQUNFJzoKICAgICAgICBvLmZpcnN0Q29ybmVyID0gZS5jb3JuZXIxOyBvLnNlY29uZENvcm5lciA9IGUuY29ybmVyMjsgby50aGlyZENvcm5lciA9IGUuY29ybmVyMzsgby5mb3VydGhDb3JuZXIgPSBlLmNvcm5lcjQKICAgICAgICBicmVhawogICAgICBjYXNlICdIQVRDSCc6CiAgICAgICAgby5wYXRocyA9IChlLmJvdW5kYXJ5UGF0aHMgfHwgW10pLm1hcCgocCkgPT4gewogICAgICAgICAgaWYgKHAudmVydGljZXMgJiYgcC52ZXJ0aWNlcy5sZW5ndGgpIHsKICAgICAgICAgICAgcmV0dXJuIHsgaXNQb2x5bGluZTogdHJ1ZSwgdmVydGljZXM6IHAudmVydGljZXMsIGlzQ2xvc2VkOiBwLmlzQ2xvc2VkIH0KICAgICAgICAgIH0KICAgICAgICAgIHJldHVybiB7CiAgICAgICAgICAgIGVkZ2VzOiAocC5lZGdlcyB8fCBbXSkubWFwKChlZCkgPT4gewogICAgICAgICAgICAgIGlmIChlZC5zdGFydCAmJiBlZC5lbmQpIHJldHVybiBlZAogICAgICAgICAgICAgIGlmIChlZC5jZW50ZXIgJiYgZWQucmFkaXVzICE9IG51bGwpIHJldHVybiB7IGNlbnRlcjogZWQuY2VudGVyLCByYWRpdXM6IGVkLnJhZGl1cywgc3RhcnRBbmdsZTogZWQuc3RhcnRBbmdsZSwgZW5kQW5nbGU6IGVkLmVuZEFuZ2xlLCBjb3VudGVyQ2xvY2tXaXNlOiBlZC5pc0NDVyAhPT0gZmFsc2UgfQogICAgICAgICAgICAgIGlmIChlZC5jZW50ZXIgJiYgZWQuZW5kKSByZXR1cm4geyBjZW50ZXI6IGVkLmNlbnRlciwgbWFqb3JBeGlzRW5kUG9pbnQ6IGVkLmVuZCwgbWlub3JUb01ham9yUmF0aW86IGVkLmxlbmd0aE9mTWlub3JSYXRpbyB8fCBlZC5sZW5ndGhPZk1pbm9yQXhpcyB8fCAxLCBzdGFydEFuZ2xlOiBlZC5zdGFydEFuZ2xlLCBlbmRBbmdsZTogZWQuZW5kQW5nbGUgfQogICAgICAgICAgICAgIHJldHVybiBlZAogICAgICAgICAgICB9KQogICAgICAgICAgfQogICAgICAgIH0pCiAgICAgICAgby5pc1NvbGlkID0gZS5zb2xpZEZpbGwgPT09IDEKICAgICAgICBvLnBhdHRlcm4gPSB7IG5hbWU6IGUucGF0dGVybk5hbWUgfHwgJycgfQogICAgICAgIGJyZWFrCiAgICAgIGNhc2UgJ0RJTUVOU0lPTic6CiAgICAgICAgby5maXJzdFBvaW50ID0gZS5zdWJEZWZpbml0aW9uUG9pbnQxOyBvLnNlY29uZFBvaW50ID0gZS5zdWJEZWZpbml0aW9uUG9pbnQyCiAgICAgICAgYnJlYWsKICAgICAgY2FzZSAnVklFV1BPUlQnOgogICAgICAgIG8uY2VudGVyID0gZS52aWV3cG9ydENlbnRlcjsgby52aWV3Q2VudGVyID0gZS5kaXNwbGF5Q2VudGVyOyBvLmlkID0gZS52aWV3cG9ydElkCiAgICAgICAgYnJlYWsKICAgICAgZGVmYXVsdDoKICAgICAgICBicmVhawogICAgfQogICAgcmV0dXJuIG8KICB9CgogIGNvbnN0IG1vZGVsRW50aXRpZXMgPSAoZGIuZW50aXRpZXMgfHwgW10pLm1hcCgoZSkgPT4gYWRhcHRFbnRpdHkoZSkpCiAgY29uc3QgbW9kZWxTcGFjZSA9IHsgZW50aXRpZXM6IG1vZGVsRW50aXRpZXMsIG5hbWU6ICcqTW9kZWxfU3BhY2UnLCBsYXlvdXQ6IHsgbGF5b3V0TmFtZTogJ01vZGVsJyB9IH0KICBjb25zdCBibG9ja1JlY29yZHMgPSBickVudHJpZXMubWFwKChicikgPT4gKHsKICAgIG5hbWU6IGJyLm5hbWUsCiAgICBlbnRpdGllczogYmxvY2tEZWZNYXAuZ2V0KGJyLm5hbWUpID8gYmxvY2tEZWZNYXAuZ2V0KGJyLm5hbWUpLmVudGl0aWVzIDogKGJyLmVudGl0aWVzIHx8IFtdKSwKICAgIGJhc2VQb2ludDogYnIuYmFzZVBvaW50LAogICAgbGF5b3V0OiB7IGxheW91dE5hbWU6IG51bGwgfQogIH0pKQoKICByZXR1cm4gewogICAgbGF5ZXJzOiBsYXllckVudHJpZXMubWFwKChsKSA9PiBsYXllck1hcC5nZXQobC5uYW1lKSkuZmlsdGVyKEJvb2xlYW4pLAogICAgbW9kZWxTcGFjZSwKICAgIGJsb2NrUmVjb3JkcwogIH0KfQo=
+/**
+ * LibreDWG DwgDatabase → acad-ts-like doc 适配层
+ *
+ * 让为 acad-ts 编写的 pack.js（buildPack / walkEntity）能消费 LibreDWG wasm 解析结果。
+ * 仅做字段别名、颜色（ACI/TrueColor→acad-ts Color 对象）、图层、块定义映射；
+ * 几何摊平（裁切/分箱/三角化/样条/填充）全部复用 pack.js，不重写。
+ *
+ * walkEntity 通过 e.objectName（'AcDbLine' 等）识别类型，适配层据此伪装。
+ */
+const TWO_PI = Math.PI * 2
+
+/** AutoCAD 颜色索引（ACI）→ RGB；0=ByBlock，256=ByLayer */
+const ACI = (() => {
+  const t = new Array(256)
+  t[0] = [0, 0, 0]
+  t[1] = [255, 0, 0]; t[2] = [255, 255, 0]; t[3] = [0, 255, 0]; t[4] = [0, 255, 255]
+  t[5] = [0, 0, 255]; t[6] = [255, 0, 255]; t[7] = [255, 255, 255]; t[8] = [128, 128, 128]; t[9] = [192, 192, 192]
+  // 10-249：色相环（简化）
+  for (let i = 10; i <= 249; i++) t[i] = hslToRgb(((i - 10) * 360) / 240, 0.6, 0.5)
+  t[250] = [51, 51, 51]; t[251] = [80, 80, 80]; t[252] = [105, 105, 105]; t[253] = [140, 140, 140]; t[254] = [178, 178, 178]; t[255] = [255, 255, 255]
+  return t
+})()
+
+function hslToRgb(h, s, l) {
+  h = ((h % 360) + 360) % 360 / 360
+  const q = l < 0.5 ? l * (1 + s) : l + s - l * s
+  const p = 2 * l - q
+  const c = (t) => { t = t < 0 ? t + 1 : t > 1 ? t - 1 : t; return t < 1 / 6 ? p + (q - p) * 6 * t : t < 0.5 ? q : t < 2 / 3 ? p + (q - p) * (2 / 3 - t) * 6 : p }
+  return [Math.round(c(h + 1 / 3) * 255), Math.round(c(h) * 255), Math.round(c(h - 1 / 3) * 255)]
+}
+
+const TYPE_NAME = {
+  LINE: 'Line', CIRCLE: 'Circle', ARC: 'Arc', LWPOLYLINE: 'LwPolyline', POLYLINE: 'Polyline',
+  INSERT: 'Insert', TEXT: 'TextEntity', MTEXT: 'MText', HATCH: 'Hatch', SPLINE: 'Spline',
+  ELLIPSE: 'Ellipse', POINT: 'Point', '3DFACE': 'Solid', SOLID: 'Solid', TRACE: 'Trace',
+  DIMENSION: 'DimensionLinear', VIEWPORT: 'Viewport', LEADER: 'Leader', MLINE: 'MLine',
+  POLYLINE2D: 'Polyline2D', POLYLINE3D: 'Polyline3D', POLYMESH: 'PolylineMesh',
+  POLYPLINE: 'Polyline', POLYLINE: 'Polyline', POLYLINE_PFACE: 'PolylinePFace',
+  MULTILEADER: 'Leader', WIPEOUT: 'Wipeout', IMAGE: 'ImageEntity', ATTRIB: 'AttributeEntity',
+  ATTDEF: 'AttributeDefinition', VERTEX: 'Seqend', RAY: 'Ray', XLINE: 'Xline',
+  'SOLID3D': 'Solid3D', REGION: 'Region', SURFACE: 'Surface', MESH: 'Polyline3D',
+  TABLE: 'Table', TOLERANCE: 'Tolerance', SHAPE: 'Shape', SECTION: 'Section'
+}
+
+/** LibreDWG 实体颜色 → acad-ts-like Color 对象（rgbOfColor 可读） */
+function acColor(e) {
+  if (e.color != null && e.color > 0) {
+    // 24-bit：低字节蓝、中绿、高红（见 entity.d.ts）
+    const c = e.color
+    return { isByLayer: false, isByBlock: false, isTrueColor: true, r: (c >> 16) & 255, g: (c >> 8) & 255, b: c & 255, getRgb() { return [this.r, this.g, this.b] } }
+  }
+  const ci = e.colorIndex
+  if (ci == null || ci === 256) return { isByLayer: true, isByBlock: false, getRgb() { return null } }
+  if (ci === 0) return { isByLayer: false, isByBlock: true, getRgb() { return null } }
+  const rgb = ACI[ci] || [255, 255, 255]
+  return { isByLayer: false, isByBlock: false, r: rgb[0], g: rgb[1], b: rgb[2], getRgb() { return [this.r, this.g, this.b] } }
+}
+
+/**
+ * 把 LibreDWG DwgDatabase 转成 acad-ts-like doc（{ layers, modelSpace, blockRecords }）。
+ * 块定义用 lazy getter，避免循环引用与重复 adapt。
+ */
+export function adaptDoc(db) {
+  const layerEntries = (db.tables && db.tables.LAYER && db.tables.LAYER.entries) || []
+  const layerMap = new Map()
+  for (const l of layerEntries) {
+    const rgb = (l.color != null && l.color > 0)
+      ? [(l.color >> 16) & 255, (l.color >> 8) & 255, l.color & 255]
+      : (ACI[l.colorIndex] || [255, 255, 255])
+    layerMap.set(l.name, {
+      name: l.name,
+      color: { isByLayer: false, isByBlock: false, r: rgb[0], g: rgb[1], b: rgb[2], getRgb() { return [this.r, this.g, this.b] } },
+      isOn: !l.off,
+      layerFlags: l.frozen ? 1 : 0
+    })
+  }
+
+  const brEntries = (db.tables && db.tables.BLOCK_RECORD && db.tables.BLOCK_RECORD.entries) || []
+  // 先占位，再填 lazy entities，保证前向引用安全
+  const blockDefMap = new Map()
+  for (const br of brEntries) {
+    blockDefMap.set(br.name, {
+      _br: br,
+      blockEntity: { basePoint: br.basePoint || { x: 0, y: 0, z: 0 } },
+      basePoint: br.basePoint || { x: 0, y: 0, z: 0 },
+      _cache: null
+    })
+  }
+  // 用 Object.defineProperty 给每个块定义 lazy entities
+  for (const [name, def] of blockDefMap) {
+    Object.defineProperty(def, 'entities', {
+      get() {
+        if (this._cache) return this._cache
+        const br = this._br
+        this._cache = (br.entities || []).map((e) => adaptEntity(e, layerMap, blockDefMap))
+        return this._cache
+      },
+      enumerable: true
+    })
+  }
+
+  function adaptEntity(e) {
+    if (!e) return e
+    const acadName = TYPE_NAME[e.type] || e.type || 'Unknown'
+    const o = Object.assign({}, e)
+    o.objectName = 'AcDb' + acadName
+    o.color = acColor(e)
+    o.layer = layerMap.get(e.layer) || { name: e.layer || '0', color: null, isOn: true, layerFlags: 0 }
+    switch (e.type) {
+      case 'TEXT':
+        o.value = e.text; o.height = e.textHeight; o.widthFactor = e.xScale
+        o.horizontalAlignment = e.halign | 0; o.verticalAlignment = e.valign | 0
+        o.insertPoint = e.startPoint ? { x: e.startPoint.x, y: e.startPoint.y, z: e.elevation || 0 } : null
+        o.alignmentPoint = e.endPoint ? { x: e.endPoint.x, y: e.endPoint.y } : null
+        break
+      case 'MTEXT':
+        o.value = e.text; o.height = e.textHeight; o.insertPoint = e.insertionPoint
+        break
+      case 'INSERT':
+        o.insertPoint = e.insertionPoint
+        o.isMultiple = (e.columnCount > 1) || (e.rowCount > 1)
+        o.attributes = e.attribs
+        o.block = blockDefMap.get(e.name) || null
+        break
+      case 'ELLIPSE':
+        o.radiusRatio = e.axisRatio; o.startParameter = e.startAngle; o.endParameter = e.endAngle
+        o.isFullEllipse = (e.startAngle === 0 && Math.abs(e.endAngle - TWO_PI) < 1e-6)
+        break
+      case 'POINT':
+        o.location = e.position
+        break
+      case 'LWPOLYLINE':
+      case 'POLYLINE':
+        o.isClosed = !!(e.flag & 1)
+        break
+      case '3DFACE':
+        o.firstCorner = e.corner1; o.secondCorner = e.corner2; o.thirdCorner = e.corner3; o.fourthCorner = e.corner4
+        break
+      case 'HATCH':
+        o.paths = (e.boundaryPaths || []).map((p) => {
+          if (p.vertices && p.vertices.length) {
+            return { isPolyline: true, vertices: p.vertices, isClosed: p.isClosed }
+          }
+          return {
+            edges: (p.edges || []).map((ed) => {
+              if (ed.start && ed.end) return ed
+              if (ed.center && ed.radius != null) return { center: ed.center, radius: ed.radius, startAngle: ed.startAngle, endAngle: ed.endAngle, counterClockWise: ed.isCCW !== false }
+              if (ed.center && ed.end) return { center: ed.center, majorAxisEndPoint: ed.end, minorToMajorRatio: ed.lengthOfMinorRatio || ed.lengthOfMinorAxis || 1, startAngle: ed.startAngle, endAngle: ed.endAngle }
+              return ed
+            })
+          }
+        })
+        o.isSolid = e.solidFill === 1
+        o.pattern = { name: e.patternName || '' }
+        break
+      case 'DIMENSION':
+        o.firstPoint = e.subDefinitionPoint1; o.secondPoint = e.subDefinitionPoint2
+        break
+      case 'VIEWPORT':
+        o.center = e.viewportCenter; o.viewCenter = e.displayCenter; o.id = e.viewportId
+        break
+      default:
+        break
+    }
+    return o
+  }
+
+  const modelEntities = (db.entities || []).map((e) => adaptEntity(e))
+  const modelSpace = { entities: modelEntities, name: '*Model_Space', layout: { layoutName: 'Model' } }
+  const blockRecords = brEntries.map((br) => ({
+    name: br.name,
+    entities: blockDefMap.get(br.name) ? blockDefMap.get(br.name).entities : (br.entities || []),
+    basePoint: br.basePoint,
+    layout: { layoutName: null }
+  }))
+
+  return {
+    layers: layerEntries.map((l) => layerMap.get(l.name)).filter(Boolean),
+    modelSpace,
+    blockRecords
+  }
+}

@@ -1,1 +1,46 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFkZGlyU3luYywgd3JpdGVGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgdGJsID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL3BkZlRhYmxlLmpzYCkuaHJlZikKY29uc3QgZGlyID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGZpbGVzID0gcmVhZGRpclN5bmMoZGlyKS5maWx0ZXIoZiA9PiAvXC4ocGRmfFBERikkLy50ZXN0KGYpKS5zb3J0KCkKY29uc3QgQ09ERSA9IC9eXGR7OX0kfF5cZHsxMn0kfF5cZHsyfVtBLVphLXpdezEsMn1cZHsyLDR9JHxeW0EtWmEtel17Miw2fVxkezEsNX0kLwpjb25zdCByZXMgPSBbXQpmb3IgKGNvbnN0IGYgb2YgZmlsZXMpIHsKICBjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKGAke2Rpcn0vJHtmfWApKQogIGNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUgfSkucHJvbWlzZQogIGNvbnN0IHJvd3MgPSBbXQogIGZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgICB0cnkgeyBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpOyByb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyPT4oey4uLnIscGFnZTppfSkpKSB9IGNhdGNoIHt9CiAgfQogIGNvbnN0IG1vZGVsID0gdGJsLmJ1aWxkVGFibGVNb2RlbChyb3dzKQogIC8vIOaooeWei+iupOWumueahOaVsOaNruihjOS4re+8jOe8lueggeWIl+S4iueahOS4peagvOe8lueggQogIGxldCBtb2RlbENvZGVSb3dzID0gMAogIGNvbnN0IGNvZGVDb2xTYW1wbGUgPSBbXQogIGlmIChtb2RlbCkgZm9yIChjb25zdCBpIG9mIG1vZGVsLmRhdGFSb3dzKSB7CiAgICBjb25zdCBjcyA9IChyb3dzW2ldLmNlbGxzfHxbXSkuZmlsdGVyKGM9PkNPREUudGVzdChjLnMudHJpbSgpKSAmJiAobW9kZWwuY29kZUNvbHN8fFtdKS5zb21lKHg9Pk1hdGguYWJzKGMueC14KTw9bW9kZWwuY29kZVRvbCkpCiAgICBpZiAoY3MubGVuZ3RoKSB7IG1vZGVsQ29kZVJvd3MrKzsgaWYoY29kZUNvbFNhbXBsZS5sZW5ndGg8NSkgY29kZUNvbFNhbXBsZS5wdXNoKGNzWzBdLnMpIH0KICB9CiAgLy8g5YWo6KGo5omA5pyJ5Lil5qC857yW56CBIGNlbGzvvIjkuI3pmZDliJfvvIkKICBjb25zdCBhbGxDb2RlQ2VsbHMgPSBbXQogIGZvciAobGV0IGk9MDtpPHJvd3MubGVuZ3RoO2krKykgZm9yIChjb25zdCBjIG9mIChyb3dzW2ldLmNlbGxzfHxbXSkpIGlmIChDT0RFLnRlc3QoYy5zLnRyaW0oKSkpIGFsbENvZGVDZWxscy5wdXNoKGMucy50cmltKCkpCiAgLy8g5rGH5oC76YeR6aKd6KGM77yIUERGIOaWh+acrOmHjCDlkIjorqEv5oC76K6hIOWQjumdoueahOaVsOWtl++8iQogIGNvbnN0IHRvdGFscyA9IFtdCiAgZm9yIChsZXQgaT0wO2k8cm93cy5sZW5ndGg7aSsrKXsKICAgIGNvbnN0IGxpbmU9KHJvd3NbaV0uY2VsbHN8fFtdKS5tYXAoYz0+Yy5zKS5qb2luKCcgJykKICAgIGlmKC/lkIhccyrorqF85oC7XHMq6K6hfOaAu+mAoOS7t3zlt6XnqIvpgKDku7cvLnRlc3QobGluZSkgJiYgL1xkezQsfS8udGVzdChsaW5lKSl7CiAgICAgIGNvbnN0IG51bXM9bGluZS5tYXRjaCgvXGR7MSwzfSg/OixcZHszfSkqXC5cZHsyfS9nKQogICAgICBpZihudW1zKSB0b3RhbHMucHVzaCh7cGFnZTpyb3dzW2ldLnBhZ2UsIGxpbmU6bGluZS5zbGljZSgwLDEyMCksIG1heDpudW1zLm1hcChuPT5OdW1iZXIobi5yZXBsYWNlKC8sL2csJycpKSkuc29ydCgoYSxiKT0+Yi1hKVswXX0pCiAgICB9CiAgfQogIGNvbnN0IHBhcnNlZCA9IGltcC5wYXJzZVBkZlNlbWFudGljVjIocm93cywgZikKICBsZXQgaXRlbUNvdW50PTAKICBmb3IoY29uc3Qgc3Agb2YgcGFyc2VkLnNpbmdsZVByb2plY3RzKWZvcihjb25zdCB1IG9mIHNwLnVuaXRzKWZvcihjb25zdCBzIG9mIHUuc2VjdGlvbnMpaXRlbUNvdW50Kz1zLml0ZW1zLmxlbmd0aAogIGNvbnN0IHI9e2ZpbGU6ZiwgbW9kZWxDb2RlUm93cywgYWxsQ29kZUNlbGxzOmFsbENvZGVDZWxscy5sZW5ndGgsIGl0ZW1Db3VudCwgY29kZVg6bW9kZWw/LmNvZGVYLCBjb2RlQ29sczptb2RlbD8uY29kZUNvbHMsIGNvZGVUb2w6bW9kZWw/LmNvZGVUb2wsIG5hbWVYOm1vZGVsPy5uYW1lWCwgZGVzY1g6bW9kZWw/LmRlc2NYLCBjb2RlQ29sU2FtcGxlLCB0b3RhbHM6dG90YWxzLnNsaWNlKDAsNil9CiAgcmVzLnB1c2gocikKICBjb25zb2xlLmxvZyhgJHtmfVxuICDmqKHlnovnvJbnoIHooYw9JHttb2RlbENvZGVSb3dzfSDlhajooajnvJbnoIFjZWxsPSR7YWxsQ29kZUNlbGxzLmxlbmd0aH0g6K+G5Yir6aG5PSR7aXRlbUNvdW50fSB8IGNvZGVYPSR7bW9kZWw/LmNvZGVYfSBjb2RlQ29scz0ke0pTT04uc3RyaW5naWZ5KG1vZGVsPy5jb2RlQ29scyl9IG5hbWVYPSR7bW9kZWw/Lm5hbWVYfSBkZXNjWD0ke21vZGVsPy5kZXNjWH0gfCDmoLfmnKw9JHtjb2RlQ29sU2FtcGxlLmpvaW4oJywnKX1gKQogIGlmKHRvdGFscy5sZW5ndGgpIGNvbnNvbGUubG9nKCcgIFBERuWQiOiuoeihjDonLCB0b3RhbHMuc2xpY2UoMCwzKS5tYXAodD0+YFAke3QucGFnZX06JHt0Lm1heH1gKS5qb2luKCcgfCAnKSwgJyDkvos6JywgdG90YWxzWzBdLmxpbmUpCiAgd3JpdGVGaWxlU3luYyhgJHtST09UfS9zY3JpcHRzL2JhdGNoLWF1ZGl0Lmpzb25gLCBKU09OLnN0cmluZ2lmeShyZXMsbnVsbCwyKSkKfQo=
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const dir = process.argv[2]
+const files = readdirSync(dir).filter(f => /\.(pdf|PDF)$/.test(f)).sort()
+const CODE = /^\d{9}$|^\d{12}$|^\d{2}[A-Za-z]{1,2}\d{2,4}$|^[A-Za-z]{2,6}\d{1,5}$/
+const res = []
+for (const f of files) {
+  const data = new Uint8Array(readFileSync(`${dir}/${f}`))
+  const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+  const rows = []
+  for (let i = 1; i <= pdf.numPages; i++) {
+    try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i}))) } catch {}
+  }
+  const model = tbl.buildTableModel(rows)
+  // 模型认定的数据行中，编码列上的严格编码
+  let modelCodeRows = 0
+  const codeColSample = []
+  if (model) for (const i of model.dataRows) {
+    const cs = (rows[i].cells||[]).filter(c=>CODE.test(c.s.trim()) && (model.codeCols||[]).some(x=>Math.abs(c.x-x)<=model.codeTol))
+    if (cs.length) { modelCodeRows++; if(codeColSample.length<5) codeColSample.push(cs[0].s) }
+  }
+  // 全表所有严格编码 cell（不限列）
+  const allCodeCells = []
+  for (let i=0;i<rows.length;i++) for (const c of (rows[i].cells||[])) if (CODE.test(c.s.trim())) allCodeCells.push(c.s.trim())
+  // 汇总金额行（PDF 文本里 合计/总计 后面的数字）
+  const totals = []
+  for (let i=0;i<rows.length;i++){
+    const line=(rows[i].cells||[]).map(c=>c.s).join(' ')
+    if(/合\s*计|总\s*计|总造价|工程造价/.test(line) && /\d{4,}/.test(line)){
+      const nums=line.match(/\d{1,3}(?:,\d{3})*\.\d{2}/g)
+      if(nums) totals.push({page:rows[i].page, line:line.slice(0,120), max:nums.map(n=>Number(n.replace(/,/g,''))).sort((a,b)=>b-a)[0]})
+    }
+  }
+  const parsed = imp.parsePdfSemanticV2(rows, f)
+  let itemCount=0
+  for(const sp of parsed.singleProjects)for(const u of sp.units)for(const s of u.sections)itemCount+=s.items.length
+  const r={file:f, modelCodeRows, allCodeCells:allCodeCells.length, itemCount, codeX:model?.codeX, codeCols:model?.codeCols, codeTol:model?.codeTol, nameX:model?.nameX, descX:model?.descX, codeColSample, totals:totals.slice(0,6)}
+  res.push(r)
+  console.log(`${f}\n  模型编码行=${modelCodeRows} 全表编码cell=${allCodeCells.length} 识别项=${itemCount} | codeX=${model?.codeX} codeCols=${JSON.stringify(model?.codeCols)} nameX=${model?.nameX} descX=${model?.descX} | 样本=${codeColSample.join(',')}`)
+  if(totals.length) console.log('  PDF合计行:', totals.slice(0,3).map(t=>`P${t.page}:${t.max}`).join(' | '), ' 例:', totals[0].line)
+  writeFileSync(`${ROOT}/scripts/batch-audit.json`, JSON.stringify(res,null,2))
+}

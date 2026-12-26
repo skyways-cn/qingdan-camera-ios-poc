@@ -1,1 +1,194 @@
-LyoqCiAqIEwzIOe8lueggeivreS5ieWxggogKiDkvp3mja4gR0I1MDUwMOOAiuW7uuiuvuW3peeoi+W3peeoi+mHj+a4heWNleiuoeS7t+inhOiMg+OAi+ino+aekOa4heWNlee8lueggeeahOWxgue6p+ivreS5ie+8mgogKiAgIDEyIOS9jeWbveagh+egge+8muWJjTLkvY095LiT5LiaIC8g5YmNNOS9jT3pmYTlvZXliIbnsbsgLyDliY025L2NPeWIhumDqCAvIOWJjTnkvY095YiG6aG5IC8g5ZCOM+S9jT3muIXljZXpobrluo/noIEKICogICDooaXlhYXnoIHvvIjlpoIgMDNCMDAx77yJ77ya5LiT5Lia56CBICsgQiArIOmhuuW6j+egge+8jOWxnuS6juiHquWumuS5ieWIhumhuQogKiAgIOaOquaWvS/otLnnlKjnoIHvvIjlpoIgQ1MwMDAwMeOAgUFRU0dGLUHvvInvvJrkuI3lsZ7liIbpg6jliIbpobnvvIzljZXni6zlvZLlhaUi6LS555So6aG555uuIuWIhumDqAogKgogKiDnlKjpgJTvvJrliIbpg6jmjInnvJbnoIHliY0gNiDkvY3ogZrnsbvvvIjmr5TmlofmnKzlkK/lj5HlvI/lj6/pnaDvvInvvIzlubbnlKjpmYTlvZXmmKDlsITooajov5jljp/liIbpg6jkuK3mloflkI3jgIIKICovCgpleHBvcnQgZnVuY3Rpb24gY2xlYW4odikgewogIGlmICh2ID09PSBudWxsIHx8IHYgPT09IHVuZGVmaW5lZCkgcmV0dXJuICcnCiAgcmV0dXJuIFN0cmluZyh2KS5yZXBsYWNlKC9ccysvZywgJycpLnRyaW0oKQp9CgovKiog5LiT5Lia5bel56iL5Luj56CB77yI5YmNIDIg5L2N77yJICovCmNvbnN0IFBST0ZFU1NJT04gPSB7CiAgJzAxJzogJ+aIv+Wxi+W7uuetkeS4juijhemlsOW3peeoiycsICcwMic6ICfku7/lj6Tlu7rnrZEnLCAnMDMnOiAn6YCa55So5a6J6KOF5bel56iLJywKICAnMDQnOiAn5biC5pS/5bel56iLJywgJzA1JzogJ+Wbreael+e7v+WMluW3peeoiycsICcwNic6ICfnn7/lsbHlt6XnqIsnLAogICcwNyc6ICfmnoTnrZHnianlt6XnqIsnLCAnMDgnOiAn5Z+O5biC6L2o6YGT5Lqk6YCa5bel56iLJywgJzA5JzogJ+eIhuegtOW3peeoiycKfQoKLyoqIOmZhOW9leWIhuexu++8iOWJjSA0IOS9je+8ieKAlOKAlCDopobnm5YgR0I1MDUwMC0yMDEzIOWQhOS4k+S4mumZhOW9lSAqLwpjb25zdCBBUFBFTkRJWCA9IHsKICAnMDEwMSc6ICflnJ/nn7Pmlrnlt6XnqIsnLCAnMDEwMic6ICflnLDln7rlpITnkIbkuI7ovrnlnaHmlK/miqTlt6XnqIsnLCAnMDEwMyc6ICfmoanln7rlt6XnqIsnLAogICcwMTA0JzogJ+egjOetkeW3peeoiycsICcwMTA1JzogJ+a3t+WHneWcn+WPiumSoueti+a3t+WHneWcn+W3peeoiycsICcwMTA2JzogJ+mHkeWxnue7k+aehOW3peeoiycsCiAgJzAxMDcnOiAn5pyo57uT5p6E5bel56iLJywgJzAxMDgnOiAn6Zeo56qX5bel56iLJywgJzAxMDknOiAn5bGL6Z2i5Y+K6Ziy5rC05bel56iLJywKICAnMDExMCc6ICfkv53muKnjgIHpmpTng63jgIHpmLLohZDlt6XnqIsnLCAnMDExMSc6ICfmpbzlnLDpnaLoo4XppbDlt6XnqIsnLCAnMDExMic6ICflopnjgIHmn7HpnaLoo4XppbDkuI7pmpTmlq3jgIHluZXlopnlt6XnqIsnLAogICcwMTEzJzogJ+WkqeajmuW3peeoiycsICcwMTE0JzogJ+ayuea8huOAgea2guaWmeOAgeijseeziuW3peeoiycsICcwMTE1JzogJ+WFtuS7luijhemlsOW3peeoiycsCiAgJzAxMTYnOiAn5ouG6Zmk5bel56iLJywgJzAxMTcnOiAn5o6q5pa96aG555uuJywKICAnMDIwMSc6ICfnoIznrZHlt6XnqIsnLCAnMDIwMic6ICfnn7PkvZzlt6XnqIsnLCAnMDIwMyc6ICfnkInnkoPnk6blsYvpnaLlt6XnqIsnLCAnMDIwNCc6ICfmnKjkvZzlt6XnqIsnLAogICcwMjA1JzogJ+aKueeBsOW3peeoiycsICcwMjA2JzogJ+ayuea8huW3peeoiycsICcwMjA3JzogJ+aOquaWvemhueebricsCiAgJzAzMDEnOiAn5py65qKw6K6+5aSH5a6J6KOF5bel56iLJywgJzAzMDInOiAn54Ot5Yqb6K6+5aSH5a6J6KOF5bel56iLJywgJzAzMDMnOiAn6Z2Z572u6K6+5aSH5LiO5bel6Im66YeR5bGe57uT5p6E5Yi25L2c5a6J6KOF5bel56iLJywKICAnMDMwNCc6ICfnlLXmsJTorr7lpIflronoo4Xlt6XnqIsnLCAnMDMwNSc6ICflu7rnrZHmmbrog73ljJblt6XnqIsnLCAnMDMwNic6ICfoh6rliqjljJbmjqfliLbku6rooajlronoo4Xlt6XnqIsnLAogICcwMzA3JzogJ+mAmumjjuepuuiwg+W3peeoiycsICcwMzA4JzogJ+W3peS4mueuoemBk+W3peeoiycsICcwMzA5JzogJ+a2iOmYsuW3peeoiycsCiAgJzAzMTAnOiAn57uZ5o6S5rC044CB6YeH5pqW44CB54eD5rCU5bel56iLJywgJzAzMTEnOiAn6YCa5L+h6K6+5aSH5Y+K57q/6Lev5bel56iLJywgJzAzMTInOiAn5Yi35rK544CB6Ziy6IWQ6JqA44CB57ud54Ot5bel56iLJywKICAnMDMxMyc6ICfmjqrmlr3pobnnm64nLAogICcwNDAxJzogJ+Wcn+efs+aWueW3peeoiycsICcwNDAyJzogJ+mBk+i3r+W3peeoiycsICcwNDAzJzogJ+ahpea2teW3peeoiycsICcwNDA0JzogJ+map+mBk+W3peeoiycsCiAgJzA0MDUnOiAn5biC5pS/566h572R5bel56iLJywgJzA0MDYnOiAn5rC05aSE55CG5bel56iLJywgJzA0MDcnOiAn55Sf5rS75Z6D5Zy+5aSE55CG5bel56iLJywgJzA0MDgnOiAn6Lev54Gv5bel56iLJywKICAnMDQwOSc6ICfpkqLnrYvlt6XnqIsnLCAnMDQxMCc6ICfmi4bpmaTlt6XnqIsnLCAnMDQxMSc6ICfmjqrmlr3pobnnm64nLAogICcwNTAxJzogJ+e7v+WMluW3peeoiycsICcwNTAyJzogJ+Wbrei3r+OAgeWbreahpeW3peeoiycsICcwNTAzJzogJ+Wbreael+aZr+inguW3peeoiycsICcwNTA0JzogJ+aOquaWvemhueebricsCiAgJzA2MDEnOiAn5LiT5Lia5bel56iLJywgJzA2MDInOiAn5o6q5pa96aG555uuJywKICAnMDcwMSc6ICfmnoTnrZHnianlt6XnqIsnLCAnMDgwMSc6ICfln47luILovajpgZPkuqTpgJrlt6XnqIsnLCAnMDkwMSc6ICfniIbnoLTlt6XnqIsnCn0KCi8qKiDliIbpg6jlkI3np7DvvIjliY0gNiDkvY3vvInigJTigJQg5bi46KeB5YiG6YOo55qE6KeE6IyD5ZCN56ew77yM55So5LqO5pu/5LujL+ihpeWFqOaWh+acrOivhuWIq+eahOWIhumDqOWQjSAqLwpjb25zdCBTRUNUSU9ONiA9IHsKICAnMDEwMTAxJzogJ+Wcn+aWueW3peeoiycsICcwMTAxMDInOiAn55+z5pa55bel56iLJywgJzAxMDEwMyc6ICflm57loavmlrnlj4rlnJ/nn7Pmlrnov5DovpMnLAogICcwMTAyMDEnOiAn5Zyw5Z+65aSE55CGJywgJzAxMDIwMic6ICfovrnlnaHmlK/miqQnLCAnMDEwMzAxJzogJ+aJk+ahqScsICcwMTAzMDInOiAn54GM5rOo5qGpJywKICAnMDEwMzAzJzogJ+WFtuS7luahqScsICcwMTA0MDEnOiAn56CW56CM5L2TJywgJzAxMDQwMic6ICfnoIzlnZfnoIzkvZMnLCAnMDEwNDAzJzogJ+efs+egjOS9kycsCiAgJzAxMDQwNCc6ICflnqvlsYInLCAnMDEwNTAxJzogJ+a3t+WHneWcn+WfuuehgCcsICcwMTA1MDInOiAn546w5rWH5re35Yed5Zyf5p+xJywgJzAxMDUwMyc6ICfnjrDmtYfmt7flh53lnJ/mooEnLAogICcwMTA1MDQnOiAn546w5rWH5re35Yed5Zyf5aKZJywgJzAxMDUwNSc6ICfnjrDmtYfmt7flh53lnJ/mnb8nLCAnMDEwNTA2JzogJ+eOsOa1h+a3t+WHneWcn+alvOairycsCiAgJzAxMDUwNyc6ICfnjrDmtYfmt7flh53lnJ/lhbbku5bmnoTku7YnLCAnMDEwNTA4JzogJ+WQjua1h+W4picsICcwMTA1MDknOiAn6aKE5Yi25re35Yed5Zyf5p6E5Lu2JywKICAnMDEwNTEwJzogJ+ijhemFjeW8j+a3t+WHneWcn+e7k+aehCcsICcwMTA1MTEnOiAn5ZCO5rWH5re35Yed5ZyfJywgJzAxMDUxMic6ICfpkqLnrYvlpZfnrZLngYzmtYYnLAogICcwMTA1MTMnOiAn5Zy65YaF6aKE5Yi25re35Yed5Zyf5p6E5Lu2JywgJzAxMDYwMSc6ICfpkqLlsYvmnrbjgIHpkqLnvZHmnrYnLCAnMDEwNjAyJzogJ+mSouaJmOaetuOAgemSouahgeaeticsCiAgJzAxMDYwMyc6ICfpkqLmn7EnLCAnMDEwNjA0JzogJ+mSouaigScsICcwMTA2MDUnOiAn5Y6L5Z6L6ZKi5p2/5qW85p2/44CB5aKZ5p2/JywKICAnMDEwODAxJzogJ+acqOmXqCcsICcwMTA4MDInOiAn5pyo56qXJywgJzAxMDgwMyc6ICfmnKjmpbzmoq8nLCAnMDEwODA0JzogJ+WFtuS7luacqOaehOS7ticsCiAgJzAxMDkwMSc6ICfnk6blsYvpnaInLCAnMDEwOTAyJzogJ+Wxi+mdoumYsuawtCcsICcwMTEwMDEnOiAn5L+d5rip6ZqU54Ot5bGL6Z2iJywKICAnMDExMDAyJzogJ+S/nea4qemalOeDreWkqeajmicsICcwMTEwMDMnOiAn5L+d5rip6ZqU54Ot5aKZ6Z2iJywgJzAxMTEwMSc6ICfmlbTkvZPpnaLlsYInLAogICcwMTExMDInOiAn5Z2X5paZ6Z2i5bGCJywgJzAxMTEwMyc6ICfmqaHloZHpnaLlsYInLCAnMDExMTA0JzogJ+WFtuS7lumdouWxgicsCiAgJzAxMTIwMSc6ICflopnpnaLmirnngbAnLCAnMDExMjAyJzogJ+afsemdouaKueeBsCcsICcwMTEyMDMnOiAn6Zu25pif5oq554GwJywKICAnMDExMjA0JzogJ+WimemdoumVtui0tOWdl+aWmScsICcwMTEyMDUnOiAn5p+x6Z2i6ZW26LS05Z2X5paZJywgJzAxMTIwNic6ICfpm7bmmJ/plbbotLTlnZfmlpknLAogICcwMTEyMDcnOiAn5aKZ6aWw6Z2iJywgJzAxMTIwOCc6ICfmn7HvvIjmooHvvInppbDpnaInLCAnMDExMjEwJzogJ+W5leWimScsCiAgJzAxMTMwMSc6ICflpKnmo5rmirnngbAnLCAnMDExMzAyJzogJ+WQiumhticsICcwMTE0MDEnOiAn6Zeo5rK55ryGJywgJzAxMTQwMic6ICfnqpfmsrnmvIYnLAogICcwMTE0MDcnOiAn5aKZ6Z2i5Za35Yi35raC5paZJywgJzAxMTUwMSc6ICfmn5znsbsnLCAnMDExNTAyJzogJ+WOi+adoeOAgeijhemlsOe6vycsCiAgJzAxMTYwMSc6ICfnoJbnoIzkvZPmi4bpmaQnLCAnMDExNjAyJzogJ+a3t+WHneWcn+WPiumSoueti+a3t+WHneWcn+aehOS7tuaLhumZpCcsCiAgJzAxMTcwMSc6ICfohJrmiYvmnrblt6XnqIsnLCAnMDExNzAyJzogJ+a3t+WHneWcn+aooeadv+WPiuaUr+aetu+8iOaSke+8iScsICcwMTE3MDMnOiAn5Z6C55u06L+Q6L6TJywKICAnMDExNzA0JzogJ+i2hemrmOaWveW3peWinuWKoCcsICcwMTE3MDUnOiAn5aSn5Z6L5py65qKw6K6+5aSH6L+b5Ye65Zy65Y+K5a6J5ouGJywgJzAxMTcwNic6ICfmlr3lt6XmjpLmsLTjgIHpmY3msLQnLAogICcwMTE3MDcnOiAn5a6J5YWo5paH5piO5pa95bel5Y+K5YW25LuW5o6q5pa96aG555uuJywKICAnMDMwNDAxJzogJ+WPmOWOi+WZqOWuieijhScsICcwMzA0MDInOiAn6YWN55S16KOF572u5a6J6KOFJywgJzAzMDQwMyc6ICfmr43nur/lronoo4UnLAogICcwMzA0MDQnOiAn5o6n5Yi26K6+5aSH5Y+K5L2O5Y6L55S15Zmo5a6J6KOFJywgJzAzMDQwNSc6ICfok4TnlLXmsaDlronoo4UnLCAnMDMwNDA2JzogJ+eUteacuuajgOafpeaOpee6v+WPiuiwg+ivlScsCiAgJzAzMDQwNyc6ICfmu5Hop6bnur/oo4Xnva7lronoo4UnLCAnMDMwNDA4JzogJ+eUtee8huaVt+iuvicsICcwMzA0MDknOiAn6Ziy6Zu35Y+K5o6l5Zyw6KOF572uJywKICAnMDMwNDEwJzogJ+mFjee6vycsICcwMzA0MTEnOiAn6YWN566hJywgJzAzMDQxMic6ICfnhafmmI7lmajlhbflronoo4UnLCAnMDMwNDEzJzogJ+mZhOWxnuW3peeoiycsCiAgJzAzMDUwMSc6ICfpm7fovr7jgIHlr7zoiKrkuI7mtYvmjqfns7vnu5/lt6XnqIsnLCAnMDMwNTAyJzogJ+S/oeaBr+S4jue7vOWQiOW4g+e6v+ezu+e7n+W3peeoiycsCiAgJzAzMDUwMyc6ICfoh6rliqjljJbmjqfliLbku6rooajns7vnu5/lt6XnqIsnLCAnMDMwNTA0JzogJ+W7uuetkeiuvuWkh+ebkeaOp+ezu+e7n+W3peeoiycsCiAgJzAzMDUwNSc6ICfmnInnur/nlLXop4bjgIHljavmmJ/mjqXmlLbns7vnu5/lt6XnqIsnLCAnMDMwNTA2JzogJ+mfs+mikeOAgeinhumikeezu+e7n+W3peeoiycsCiAgJzAzMDUwNyc6ICflronlhajpmLLojIPns7vnu5/lt6XnqIsnLCAnMDMwNTA4JzogJ+aZuuiDveW7uuetkeezu+e7n+W3peeoiycsCiAgJzAzMDYwMSc6ICfmnLrmorDorr7lpIflronoo4UnLCAnMDMwNzAxJzogJ+mAmumjjuWPiumYsuaOkueDnycsICcwMzA3MDInOiAn56m66LCDJywKICAnMDMwNzAzJzogJ+mAmumjjuepuuiwg+iuvuWkh+WPiumDqOS7ticsICcwMzA4MDEnOiAn566h6YGT5a6J6KOFJywgJzAzMDgwMic6ICfmlK/mnrblj4rlhbbku5YnLAogICcwMzA4MDMnOiAn566h6YGT6ZmE5Lu2JywgJzAzMDgwNCc6ICfljavnlJ/lmajlhbcnLCAnMDMwOTAxJzogJ+a2iOmYsuawtOezu+e7nycsCiAgJzAzMDkwMic6ICfmtojpmLLnlLXns7vnu58nLCAnMDMxMDAxJzogJ+e7meaOkuawtOOAgemHh+aalueuoemBkycsICcwMzEwMDInOiAn566h6YGT6ZmE5Lu2JywKICAnMDMxMDAzJzogJ+WNq+eUn+WZqOWFtycsICcwMzEwMDQnOiAn6YeH5pqW5Zmo5YW3JywgJzAzMTEwMSc6ICfpgJrkv6Horr7lpIcnLAogICcwMzExMDInOiAn6YCa5L+h57q/6LevJywgJzAzMTIwMSc6ICfliLfmsrknLCAnMDMxMjAyJzogJ+mYsuiFkOiagCcsICcwMzEyMDMnOiAn57ud54OtJywKICAnMDMxMzAxJzogJ+iEmuaJi+aetuaQreaLhicsICcwMzEzMDInOiAn5a6J5YWo5paH5piO5pa95belJywgJzAzMTMwMyc6ICflpJzpl7Tmlr3lt6Xlop7liqAnLAogICcwNDAxMDEnOiAn5Zyf5pa55bel56iLJywgJzA0MDEwMic6ICfnn7Pmlrnlt6XnqIsnLCAnMDQwMTAzJzogJ+WbnuWhq+aWueWPiuWcn+efs+aWuei/kOi+kycsCiAgJzA0MDIwMSc6ICfot6/ln7rlpITnkIYnLCAnMDQwMjAyJzogJ+mBk+i3r+WfuuWxgicsICcwNDAyMDMnOiAn6YGT6Lev6Z2i5bGCJywKICAnMDQwMzAxJzogJ+ahpeaigeW3peeoiycsICcwNDA0MDEnOiAn6Zqn6YGT5bel56iLJywgJzA0MDUwMSc6ICfnrqHpgZPpk7rorr4nLAogICcwNDA2MDEnOiAn5rC05aSE55CG5p6E562R54mpJywgJzA0MDgwMSc6ICfot6/nga/lronoo4UnLCAnMDQxMTAxJzogJ+mSoueti+W3peeoiycsCiAgJzA1MDEwMSc6ICfnu7/ljJblt6XnqIsnLCAnMDUwMjAxJzogJ+Wbrei3rycsICcwNTAyMDInOiAn5Zut5qGlJywgJzA1MDMwMSc6ICflm63mnpfmma/op4InLAogICcwNDExMDYnOiAn5aSn5Z6L5py65qKw6K6+5aSH6L+b5Ye65Zy65Y+K5a6J5ouGJwp9CgovKiog6LS555So57G757yW56CB5YmN57yA77yI5o6q5pa9L+WuieWFqOaWh+aYji/op4TotLnnqI7ph5HnrYnvvIzkuI3lsZ7liIbpg6jliIbpobnvvIkgKi8KY29uc3QgRkVFX1BSRUZJWEVTID0gWydDUycsICdBUScsICdKWicsICdTQicsICdRVCcsICdYTScsICdaSicsICdHRicsICdTSiddCi8qKiDotLnnlKjnsbvlkI3np7DlhbPplK7or40gKi8KY29uc3QgRkVFX05BTUVfUkUgPSAv5a6J5YWo5paH5piOfOS4tOaXtuiuvuaWvXzop4TotLl856iO6YeRfOiEmuaJi+aetuaQreaLhnzlpJzpl7Tmlr3lt6V85LqM5qyh5pCs6L+QfOWkp+Wei+acuuaisC4q6L+b5Ye65Zy6fOWGrOmbqOWto3zlt7Llrozlt6XnqIt85bel56iL5a6a5L2NfOWkjea1i3zngrnlt6V8566h55CG6LS5fOWIqea2pnzpo47pmanotLl85pqC5YiXfOaaguS8sHzmgLvmib/ljIXmnI3liqF86YWN5ZCI6LS5fOaOquaWvemhueebrnzmgLvku7fmjqrmlr185Y2V5Lu35o6q5pa9LwoKLyoqIOWIpOaWree8lueggeexu+Wei+OAgnN1cHBsZW1lbnRCeUNvbnRleHTvvJpMMiDkvp3mja7jgIzpobnnm67lkI3np7Ar6K6h5Lu35Y2V5L2NK+mhueebrueJueW+geOAjeS4ieimgee0oOWIpOWumueahOmdnuWbveagh+ihpeWFhea4heWNleeggSAqLwpleHBvcnQgZnVuY3Rpb24gY2xhc3NpZnlDb2RlKHJhdywgc3VwcGxlbWVudEJ5Q29udGV4dCA9IGZhbHNlKSB7CiAgY29uc3QgY29kZSA9IGNsZWFuKHJhdykKICBpZiAoIWNvZGUpIHJldHVybiB7IHR5cGU6ICdlbXB0eScsIGNvZGUgfQogIC8vIOWbveagh+ayoeacieeahOa4heWNleegge+8jOS9huWQjOihjOWFt+Wkh+a4heWNlemhueS4ieimgee0oCDihpIg5oyJ6KGl5YWF5riF5Y2V57yW56CB5aSE55CGCiAgaWYgKHN1cHBsZW1lbnRCeUNvbnRleHQgJiYgIS9eXGR7OX0oXGR7M30pPyQvLnRlc3QoY29kZSkpIHsKICAgIHJldHVybiB7CiAgICAgIHR5cGU6ICdzdXBwbGVtZW50JywgY29kZSwKICAgICAgc2VjdGlvbktleTogJ1NVUC0nICsgY29kZS5zbGljZSgwLCAzKS50b1VwcGVyQ2FzZSgpLAogICAgICBzZWN0aW9uTmFtZTogKFBST0ZFU1NJT05bY29kZS5zbGljZSgwLCAyKV0gfHwgJ+S4k+S4muW3peeoiycpICsgJ+ihpeWFhemhueebricsCiAgICAgIGFwcGVuZGl4TmFtZTogJycsIHByb2Zlc3Npb25OYW1lOiBQUk9GRVNTSU9OW2NvZGUuc2xpY2UoMCwgMildIHx8ICcnCiAgICB9CiAgfQogIC8vIDEyIOS9jeWbveagh+eggQogIGlmICgvXlxkezEyfSQvLnRlc3QoY29kZSkpIHsKICAgIHJldHVybiB7CiAgICAgIHR5cGU6ICdzdGFuZGFyZCcsIGNvZGUsCiAgICAgIHByb2Zlc3Npb246IGNvZGUuc2xpY2UoMCwgMiksIGFwcGVuZGl4OiBjb2RlLnNsaWNlKDAsIDQpLAogICAgICBzZWN0aW9uOiBjb2RlLnNsaWNlKDAsIDYpLCBzdWJzZWN0aW9uOiBjb2RlLnNsaWNlKDAsIDkpLAogICAgICBzZWN0aW9uS2V5OiBjb2RlLnNsaWNlKDAsIDYpLAogICAgICBzZWN0aW9uTmFtZTogU0VDVElPTjZbY29kZS5zbGljZSgwLCA2KV0gfHwgQVBQRU5ESVhbY29kZS5zbGljZSgwLCA0KV0gfHwgJycsCiAgICAgIGFwcGVuZGl4TmFtZTogQVBQRU5ESVhbY29kZS5zbGljZSgwLCA0KV0gfHwgJycsCiAgICAgIHByb2Zlc3Npb25OYW1lOiBQUk9GRVNTSU9OW2NvZGUuc2xpY2UoMCwgMildIHx8ICcnCiAgICB9CiAgfQogIC8vIOihpeWFheegge+8muS4k+S4mueggSArIOWtl+avjSArIOaVsOWtl++8iOWmgiAwM0IwMDHjgIEwMUIwMDXvvIkKICBpZiAoL15cZHsyfVtBLVphLXpdezEsMn1cZHsyLDR9JC8udGVzdChjb2RlKSkgewogICAgY29uc3QgcHJvZiA9IGNvZGUuc2xpY2UoMCwgMikKICAgIHJldHVybiB7CiAgICAgIHR5cGU6ICdzdXBwbGVtZW50JywgY29kZSwgcHJvZmVzc2lvbjogcHJvZiwKICAgICAgc2VjdGlvbktleTogJ1NVUC0nICsgY29kZS5zbGljZSgwLCAzKS50b1VwcGVyQ2FzZSgpLAogICAgICBzZWN0aW9uTmFtZTogKFBST0ZFU1NJT05bcHJvZl0gfHwgJ+S4k+S4muW3peeoiycpICsgJ+ihpeWFhemhueebricsCiAgICAgIGFwcGVuZGl4TmFtZTogJycsIHByb2Zlc3Npb25OYW1lOiBQUk9GRVNTSU9OW3Byb2ZdIHx8ICcnCiAgICB9CiAgfQogIC8vIOi0ueeUqOegge+8muWtl+avjeW8gOWktO+8iOWmgiBDUzAwMDAx44CBQVFTR0YtQe+8iQogIGlmICgvXltBLVphLXpdezIsfS8udGVzdChjb2RlKSkgewogICAgY29uc3QgcHJlZml4ID0gY29kZS5zbGljZSgwLCAyKS50b1VwcGVyQ2FzZSgpCiAgICBjb25zdCBpc0ZlZSA9IEZFRV9QUkVGSVhFUy5pbmNsdWRlcyhwcmVmaXgpIHx8IEZFRV9OQU1FX1JFLnRlc3QoY29kZSkKICAgIHJldHVybiB7CiAgICAgIHR5cGU6IGlzRmVlID8gJ2ZlZScgOiAnb3RoZXInLCBjb2RlLAogICAgICBzZWN0aW9uS2V5OiBpc0ZlZSA/ICdGRUUnIDogJ09USEVSLScgKyBjb2RlLnNsaWNlKDAsIDMpLnRvVXBwZXJDYXNlKCksCiAgICAgIHNlY3Rpb25OYW1lOiBpc0ZlZSA/ICfotLnnlKjpobnnm64nIDogJ+WFtuS7lumhueebricsCiAgICAgIGFwcGVuZGl4TmFtZTogJycsIHByb2Zlc3Npb25OYW1lOiAnJwogICAgfQogIH0KICAvLyA5IOS9jee8luegge+8iOaXp+eJiC/pg6jliIblrprpop3vvInvvJrmjInliY0gNiDkvY3kvZzliIbpg6gKICBpZiAoL15cZHs5fSQvLnRlc3QoY29kZSkpIHsKICAgIHJldHVybiB7CiAgICAgIHR5cGU6ICdzdGFuZGFyZDknLCBjb2RlLCBwcm9mZXNzaW9uOiBjb2RlLnNsaWNlKDAsIDIpLCBhcHBlbmRpeDogY29kZS5zbGljZSgwLCA0KSwKICAgICAgc2VjdGlvbjogY29kZS5zbGljZSgwLCA2KSwgc2VjdGlvbktleTogY29kZS5zbGljZSgwLCA2KSwKICAgICAgc2VjdGlvbk5hbWU6IFNFQ1RJT042W2NvZGUuc2xpY2UoMCwgNildIHx8IEFQUEVORElYW2NvZGUuc2xpY2UoMCwgNCldIHx8ICcnLAogICAgICBhcHBlbmRpeE5hbWU6IEFQUEVORElYW2NvZGUuc2xpY2UoMCwgNCldIHx8ICcnLCBwcm9mZXNzaW9uTmFtZTogUFJPRkVTU0lPTltjb2RlLnNsaWNlKDAsIDIpXSB8fCAnJwogICAgfQogIH0KICByZXR1cm4geyB0eXBlOiAnb3RoZXInLCBjb2RlLCBzZWN0aW9uS2V5OiAnT1RIRVInLCBzZWN0aW9uTmFtZTogJ+WFtuS7lumhueebricsIGFwcGVuZGl4TmFtZTogJycsIHByb2Zlc3Npb25OYW1lOiAnJyB9Cn0KCi8qKiDmmK/lkKbotLnnlKjpobnvvIjnvJbnoIHmiJblkI3np7Dku7vkuIDlkb3kuK3vvIkgKi8KZXhwb3J0IGZ1bmN0aW9uIGlzRmVlSXRlbShjb2RlLCBuYW1lID0gJycpIHsKICBjb25zdCBjID0gY2xhc3NpZnlDb2RlKGNvZGUpCiAgaWYgKGMudHlwZSA9PT0gJ2ZlZScpIHJldHVybiB0cnVlCiAgLy8g5qCH5YeG5Zu95qCH56CB77yI5ZCr5o6q5pa95YiG6YOoIDAxMTd4eO+8ieW3suacieaYjuehruWIhumDqOivreS5ie+8jOaMiSBzZWN0aW9uS2V5IOiBmuexu++8jOS4jeWboOWQjeensOivr+WIpOS4uui0ueeUqAogIGlmIChjLnR5cGUgPT09ICdzdGFuZGFyZCcgfHwgYy50eXBlID09PSAnc3RhbmRhcmQ5JykgcmV0dXJuIGZhbHNlCiAgcmV0dXJuIEZFRV9OQU1FX1JFLnRlc3QoY2xlYW4obmFtZSkpCn0KCi8qKiDliIbpg6jmjpLluo/vvJrmjInkuJPkuJov6ZmE5b2V56CB6Ieq54S25bqP77yM6LS555So6aG55o6S5pyA5ZCOICovCmV4cG9ydCBmdW5jdGlvbiBzZWN0aW9uU29ydEtleShzZWN0aW9uS2V5KSB7CiAgaWYgKHNlY3Rpb25LZXkgPT09ICdGRUUnKSByZXR1cm4gJ1paWlonCiAgaWYgKHNlY3Rpb25LZXkuc3RhcnRzV2l0aCgnU1VQLScpKSByZXR1cm4gJ1lZWVknICsgc2VjdGlvbktleQogIGlmIChzZWN0aW9uS2V5LnN0YXJ0c1dpdGgoJ09USEVSJykpIHJldHVybiAnWFhYWCcgKyBzZWN0aW9uS2V5CiAgcmV0dXJuIFN0cmluZyhzZWN0aW9uS2V5KQp9CgovKiog5Y+W5YiG6YOo5pi+56S65ZCN77ya5LyY5YWI5Zu95qCH5pig5bCE5ZCN77yM5YW25qyh5Zue6YCA5paH5pys5ZCNICovCmV4cG9ydCBmdW5jdGlvbiBzZWN0aW9uRGlzcGxheU5hbWUoY29kZSwgZmFsbGJhY2tOYW1lID0gJycpIHsKICBjb25zdCBjID0gY2xhc3NpZnlDb2RlKGNvZGUpCiAgcmV0dXJuIGMuc2VjdGlvbk5hbWUgfHwgY2xlYW4oZmFsbGJhY2tOYW1lKSB8fCBjLmFwcGVuZGl4TmFtZSB8fCAn5YiG6YOo5YiG6aG55bel56iLJwp9CgovKioKICog5oyJ44CM5YiG6YOo57yW56CB5YmN57yA44CN5p+l6KeE6IyD5ZCN56ew77yI55So5LqOIFBERiDkuK3lj6rmnInnvJbnoIEr6YeR6aKd44CB5rKh5pyJ5ZCN56ew55qE5YiG6YOo5qCH6aKY6KGM77yM5aaC6ZOF5bGx5qC35pys55qEIDAxMDEvMDEwM++8ie+8mgogKiAgIDIg5L2NID0g5LiT5Lia5bel56iL77ybNCDkvY0gPSDpmYTlvZXliIbpg6jvvIjlnJ/nn7Pmlrnlt6XnqIvnrYnvvInvvJs2IOS9jSA9IOWIhumDqOW3peeoi++8mwogKiAgIOihpeWFheeggeWJjee8gO+8iDAzQiAvIDAzQjDvvIk9IFhY5LiT5Lia6KGl5YWF6aG555uu44CCCiAqIOafpeS4jeWIsOi/lOWbniAnJ+OAggogKi8KZXhwb3J0IGZ1bmN0aW9uIGNvZGVQcmVmaXhOYW1lKHJhdykgewogIGNvbnN0IGMgPSBjbGVhbihyYXcpLnRvVXBwZXJDYXNlKCkKICBpZiAoIWMpIHJldHVybiAnJwogIGlmICgvXlxkezJ9JC8udGVzdChjKSkgcmV0dXJuIFBST0ZFU1NJT05bY10gfHwgJycKICBpZiAoL15cZHs0fSQvLnRlc3QoYykpIHJldHVybiBBUFBFTkRJWFtjXSB8fCAnJwogIGlmICgvXlxkezZ9JC8udGVzdChjKSkgcmV0dXJuIFNFQ1RJT042W2NdIHx8IEFQUEVORElYW2Muc2xpY2UoMCwgNCldIHx8ICcnCiAgY29uc3QgbSA9IGMubWF0Y2goL14oXGR7Mn0pKFtBLVpdKS8pCiAgaWYgKG0pIHJldHVybiAoUFJPRkVTU0lPTlttWzFdXSB8fCAn5LiT5Lia5bel56iLJykgKyAn6KGl5YWF6aG555uuJwogIHJldHVybiAnJwp9Cg==
+/**
+ * L3 编码语义层
+ * 依据 GB50500《建设工程工程量清单计价规范》解析清单编码的层级语义：
+ *   12 位国标码：前2位=专业 / 前4位=附录分类 / 前6位=分部 / 前9位=分项 / 后3位=清单顺序码
+ *   补充码（如 03B001）：专业码 + B + 顺序码，属于自定义分项
+ *   措施/费用码（如 CS00001、AQSGF-A）：不属分部分项，单独归入"费用项目"分部
+ *
+ * 用途：分部按编码前 6 位聚类（比文本启发式可靠），并用附录映射表还原分部中文名。
+ */
+
+export function clean(v) {
+  if (v === null || v === undefined) return ''
+  return String(v).replace(/\s+/g, '').trim()
+}
+
+/** 专业工程代码（前 2 位） */
+const PROFESSION = {
+  '01': '房屋建筑与装饰工程', '02': '仿古建筑', '03': '通用安装工程',
+  '04': '市政工程', '05': '园林绿化工程', '06': '矿山工程',
+  '07': '构筑物工程', '08': '城市轨道交通工程', '09': '爆破工程'
+}
+
+/** 附录分类（前 4 位）—— 覆盖 GB50500-2013 各专业附录 */
+const APPENDIX = {
+  '0101': '土石方工程', '0102': '地基处理与边坡支护工程', '0103': '桩基工程',
+  '0104': '砌筑工程', '0105': '混凝土及钢筋混凝土工程', '0106': '金属结构工程',
+  '0107': '木结构工程', '0108': '门窗工程', '0109': '屋面及防水工程',
+  '0110': '保温、隔热、防腐工程', '0111': '楼地面装饰工程', '0112': '墙、柱面装饰与隔断、幕墙工程',
+  '0113': '天棚工程', '0114': '油漆、涂料、裱糊工程', '0115': '其他装饰工程',
+  '0116': '拆除工程', '0117': '措施项目',
+  '0201': '砌筑工程', '0202': '石作工程', '0203': '琉璃瓦屋面工程', '0204': '木作工程',
+  '0205': '抹灰工程', '0206': '油漆工程', '0207': '措施项目',
+  '0301': '机械设备安装工程', '0302': '热力设备安装工程', '0303': '静置设备与工艺金属结构制作安装工程',
+  '0304': '电气设备安装工程', '0305': '建筑智能化工程', '0306': '自动化控制仪表安装工程',
+  '0307': '通风空调工程', '0308': '工业管道工程', '0309': '消防工程',
+  '0310': '给排水、采暖、燃气工程', '0311': '通信设备及线路工程', '0312': '刷油、防腐蚀、绝热工程',
+  '0313': '措施项目',
+  '0401': '土石方工程', '0402': '道路工程', '0403': '桥涵工程', '0404': '隧道工程',
+  '0405': '市政管网工程', '0406': '水处理工程', '0407': '生活垃圾处理工程', '0408': '路灯工程',
+  '0409': '钢筋工程', '0410': '拆除工程', '0411': '措施项目',
+  '0501': '绿化工程', '0502': '园路、园桥工程', '0503': '园林景观工程', '0504': '措施项目',
+  '0601': '专业工程', '0602': '措施项目',
+  '0701': '构筑物工程', '0801': '城市轨道交通工程', '0901': '爆破工程'
+}
+
+/** 分部名称（前 6 位）—— 常见分部的规范名称，用于替代/补全文本识别的分部名 */
+const SECTION6 = {
+  '010101': '土方工程', '010102': '石方工程', '010103': '回填方及土石方运输',
+  '010201': '地基处理', '010202': '边坡支护', '010301': '打桩', '010302': '灌注桩',
+  '010303': '其他桩', '010401': '砖砌体', '010402': '砌块砌体', '010403': '石砌体',
+  '010404': '垫层', '010501': '混凝土基础', '010502': '现浇混凝土柱', '010503': '现浇混凝土梁',
+  '010504': '现浇混凝土墙', '010505': '现浇混凝土板', '010506': '现浇混凝土楼梯',
+  '010507': '现浇混凝土其他构件', '010508': '后浇带', '010509': '预制混凝土构件',
+  '010510': '装配式混凝土结构', '010511': '后浇混凝土', '010512': '钢筋套筒灌浆',
+  '010513': '场内预制混凝土构件', '010601': '钢屋架、钢网架', '010602': '钢托架、钢桁架',
+  '010603': '钢柱', '010604': '钢梁', '010605': '压型钢板楼板、墙板',
+  '010801': '木门', '010802': '木窗', '010803': '木楼梯', '010804': '其他木构件',
+  '010901': '瓦屋面', '010902': '屋面防水', '011001': '保温隔热屋面',
+  '011002': '保温隔热天棚', '011003': '保温隔热墙面', '011101': '整体面层',
+  '011102': '块料面层', '011103': '橡塑面层', '011104': '其他面层',
+  '011201': '墙面抹灰', '011202': '柱面抹灰', '011203': '零星抹灰',
+  '011204': '墙面镶贴块料', '011205': '柱面镶贴块料', '011206': '零星镶贴块料',
+  '011207': '墙饰面', '011208': '柱（梁）饰面', '011210': '幕墙',
+  '011301': '天棚抹灰', '011302': '吊顶', '011401': '门油漆', '011402': '窗油漆',
+  '011407': '墙面喷刷涂料', '011501': '柜类', '011502': '压条、装饰线',
+  '011601': '砖砌体拆除', '011602': '混凝土及钢筋混凝土构件拆除',
+  '011701': '脚手架工程', '011702': '混凝土模板及支架（撑）', '011703': '垂直运输',
+  '011704': '超高施工增加', '011705': '大型机械设备进出场及安拆', '011706': '施工排水、降水',
+  '011707': '安全文明施工及其他措施项目',
+  '030401': '变压器安装', '030402': '配电装置安装', '030403': '母线安装',
+  '030404': '控制设备及低压电器安装', '030405': '蓄电池安装', '030406': '电机检查接线及调试',
+  '030407': '滑触线装置安装', '030408': '电缆敷设', '030409': '防雷及接地装置',
+  '030410': '配线', '030411': '配管', '030412': '照明器具安装', '030413': '附属工程',
+  '030501': '雷达、导航与测控系统工程', '030502': '信息与综合布线系统工程',
+  '030503': '自动化控制仪表系统工程', '030504': '建筑设备监控系统工程',
+  '030505': '有线电视、卫星接收系统工程', '030506': '音频、视频系统工程',
+  '030507': '安全防范系统工程', '030508': '智能建筑系统工程',
+  '030601': '机械设备安装', '030701': '通风及防排烟', '030702': '空调',
+  '030703': '通风空调设备及部件', '030801': '管道安装', '030802': '支架及其他',
+  '030803': '管道附件', '030804': '卫生器具', '030901': '消防水系统',
+  '030902': '消防电系统', '031001': '给排水、采暖管道', '031002': '管道附件',
+  '031003': '卫生器具', '031004': '采暖器具', '031101': '通信设备',
+  '031102': '通信线路', '031201': '刷油', '031202': '防腐蚀', '031203': '绝热',
+  '031301': '脚手架搭拆', '031302': '安全文明施工', '031303': '夜间施工增加',
+  '040101': '土方工程', '040102': '石方工程', '040103': '回填方及土石方运输',
+  '040201': '路基处理', '040202': '道路基层', '040203': '道路面层',
+  '040301': '桥梁工程', '040401': '隧道工程', '040501': '管道铺设',
+  '040601': '水处理构筑物', '040801': '路灯安装', '041101': '钢筋工程',
+  '050101': '绿化工程', '050201': '园路', '050202': '园桥', '050301': '园林景观',
+  '041106': '大型机械设备进出场及安拆'
+}
+
+/** 费用类编码前缀（措施/安全文明/规费税金等，不属分部分项） */
+const FEE_PREFIXES = ['CS', 'AQ', 'JZ', 'SB', 'QT', 'XM', 'ZJ', 'GF', 'SJ']
+/** 费用类名称关键词 */
+const FEE_NAME_RE = /安全文明|临时设施|规费|税金|脚手架搭拆|夜间施工|二次搬运|大型机械.*进出场|冬雨季|已完工程|工程定位|复测|点工|管理费|利润|风险费|暂列|暂估|总承包服务|配合费|措施项目|总价措施|单价措施/
+
+/** 判断编码类型。supplementByContext：L2 依据「项目名称+计价单位+项目特征」三要素判定的非国标补充清单码 */
+export function classifyCode(raw, supplementByContext = false) {
+  const code = clean(raw)
+  if (!code) return { type: 'empty', code }
+  // 国标没有的清单码，但同行具备清单项三要素 → 按补充清单编码处理
+  if (supplementByContext && !/^\d{9}(\d{3})?$/.test(code)) {
+    return {
+      type: 'supplement', code,
+      sectionKey: 'SUP-' + code.slice(0, 3).toUpperCase(),
+      sectionName: (PROFESSION[code.slice(0, 2)] || '专业工程') + '补充项目',
+      appendixName: '', professionName: PROFESSION[code.slice(0, 2)] || ''
+    }
+  }
+  // 12 位国标码
+  if (/^\d{12}$/.test(code)) {
+    return {
+      type: 'standard', code,
+      profession: code.slice(0, 2), appendix: code.slice(0, 4),
+      section: code.slice(0, 6), subsection: code.slice(0, 9),
+      sectionKey: code.slice(0, 6),
+      sectionName: SECTION6[code.slice(0, 6)] || APPENDIX[code.slice(0, 4)] || '',
+      appendixName: APPENDIX[code.slice(0, 4)] || '',
+      professionName: PROFESSION[code.slice(0, 2)] || ''
+    }
+  }
+  // 补充码：专业码 + 字母 + 数字（如 03B001、01B005）
+  if (/^\d{2}[A-Za-z]{1,2}\d{2,4}$/.test(code)) {
+    const prof = code.slice(0, 2)
+    return {
+      type: 'supplement', code, profession: prof,
+      sectionKey: 'SUP-' + code.slice(0, 3).toUpperCase(),
+      sectionName: (PROFESSION[prof] || '专业工程') + '补充项目',
+      appendixName: '', professionName: PROFESSION[prof] || ''
+    }
+  }
+  // 费用码：字母开头（如 CS00001、AQSGF-A）
+  if (/^[A-Za-z]{2,}/.test(code)) {
+    const prefix = code.slice(0, 2).toUpperCase()
+    const isFee = FEE_PREFIXES.includes(prefix) || FEE_NAME_RE.test(code)
+    return {
+      type: isFee ? 'fee' : 'other', code,
+      sectionKey: isFee ? 'FEE' : 'OTHER-' + code.slice(0, 3).toUpperCase(),
+      sectionName: isFee ? '费用项目' : '其他项目',
+      appendixName: '', professionName: ''
+    }
+  }
+  // 9 位编码（旧版/部分定额）：按前 6 位作分部
+  if (/^\d{9}$/.test(code)) {
+    return {
+      type: 'standard9', code, profession: code.slice(0, 2), appendix: code.slice(0, 4),
+      section: code.slice(0, 6), sectionKey: code.slice(0, 6),
+      sectionName: SECTION6[code.slice(0, 6)] || APPENDIX[code.slice(0, 4)] || '',
+      appendixName: APPENDIX[code.slice(0, 4)] || '', professionName: PROFESSION[code.slice(0, 2)] || ''
+    }
+  }
+  return { type: 'other', code, sectionKey: 'OTHER', sectionName: '其他项目', appendixName: '', professionName: '' }
+}
+
+/** 是否费用项（编码或名称任一命中） */
+export function isFeeItem(code, name = '') {
+  const c = classifyCode(code)
+  if (c.type === 'fee') return true
+  // 标准国标码（含措施分部 0117xx）已有明确分部语义，按 sectionKey 聚类，不因名称误判为费用
+  if (c.type === 'standard' || c.type === 'standard9') return false
+  return FEE_NAME_RE.test(clean(name))
+}
+
+/** 分部排序：按专业/附录码自然序，费用项排最后 */
+export function sectionSortKey(sectionKey) {
+  if (sectionKey === 'FEE') return 'ZZZZ'
+  if (sectionKey.startsWith('SUP-')) return 'YYYY' + sectionKey
+  if (sectionKey.startsWith('OTHER')) return 'XXXX' + sectionKey
+  return String(sectionKey)
+}
+
+/** 取分部显示名：优先国标映射名，其次回退文本名 */
+export function sectionDisplayName(code, fallbackName = '') {
+  const c = classifyCode(code)
+  return c.sectionName || clean(fallbackName) || c.appendixName || '分部分项工程'
+}
+
+/**
+ * 按「分部编码前缀」查规范名称（用于 PDF 中只有编码+金额、没有名称的分部标题行，如铅山样本的 0101/0103）：
+ *   2 位 = 专业工程；4 位 = 附录分部（土石方工程等）；6 位 = 分部工程；
+ *   补充码前缀（03B / 03B0）= XX专业补充项目。
+ * 查不到返回 ''。
+ */
+export function codePrefixName(raw) {
+  const c = clean(raw).toUpperCase()
+  if (!c) return ''
+  if (/^\d{2}$/.test(c)) return PROFESSION[c] || ''
+  if (/^\d{4}$/.test(c)) return APPENDIX[c] || ''
+  if (/^\d{6}$/.test(c)) return SECTION6[c] || APPENDIX[c.slice(0, 4)] || ''
+  const m = c.match(/^(\d{2})([A-Z])/)
+  if (m) return (PROFESSION[m[1]] || '专业工程') + '补充项目'
+  return ''
+}

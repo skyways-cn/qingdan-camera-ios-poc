@@ -1,1 +1,13 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUgfSkucHJvbWlzZQpjb25zdCByb3dzID0gW10KZm9yIChsZXQgaSA9IDE7IGkgPD0gcGRmLm51bVBhZ2VzOyBpKyspIHsgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKTsgcm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKSkgfQpjb25zdCByID0gaW1wLnBhcnNlUGRmU2VtYW50aWNWMihyb3dzLCBwKQpjb25zb2xlLmxvZygn6aG555uu5ZCNOicsIHIucHJvamVjdE5hbWUpCmZvciAoY29uc3Qgc3Agb2Ygci5zaW5nbGVQcm9qZWN0cykgeyBjb25zb2xlLmxvZygn5Y2V6aG5OicsIHNwLm5hbWUpOyBmb3IgKGNvbnN0IHUgb2Ygc3AudW5pdHMpIHsgY29uc29sZS5sb2coJyAg5Y2V5L2NOicsIHUubmFtZSk7IGZvciAoY29uc3QgcyBvZiB1LnNlY3Rpb25zKSB7IGNvbnNvbGUubG9nKCcgICAg5YiG6YOoOicsIHMubmFtZSwgJ+mhueaVsCcsIHMuaXRlbXMubGVuZ3RoKTsgZm9yIChjb25zdCBpdCBvZiBzLml0ZW1zKSBjb25zb2xlLmxvZygnICAgICAgLScsIGl0LmNvZGUsIGl0Lm5hbWUsICd8JywgaXQuZGVzY3JpcHRpb24sICd8JywgaXQudW5pdCwgaXQucXVhbnRpdHksIGl0LnVuaXRQcmljZSwgaXQudG90YWxQcmljZSwgaXQuY29uZmlkZW5jZSkgfSB9IH0K
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const p = process.argv[2]
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items)) }
+const r = imp.parsePdfSemanticV2(rows, p)
+console.log('项目名:', r.projectName)
+for (const sp of r.singleProjects) { console.log('单项:', sp.name); for (const u of sp.units) { console.log('  单位:', u.name); for (const s of u.sections) { console.log('    分部:', s.name, '项数', s.items.length); for (const it of s.items) console.log('      -', it.code, it.name, '|', it.description, '|', it.unit, it.quantity, it.unitPrice, it.totalPrice, it.confidence) } } }

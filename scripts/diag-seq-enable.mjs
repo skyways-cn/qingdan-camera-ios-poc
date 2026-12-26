@@ -1,1 +1,32 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgcHQgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBESVIgPSAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/mibnph4/mtYvor5XnlKhQREYnCmNvbnN0IEYgPSAoc3ViKSA9PiByZWFkZGlyU3luYyhESVIpLmZpbmQoZiA9PiBmLmluY2x1ZGVzKHN1YikpCmFzeW5jIGZ1bmN0aW9uIGxvYWQoc3ViKSB7CiAgY29uc3QgZiA9IEYoc3ViKTsgY29uc3QgZGF0YSA9IG5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhgJHtESVJ9LyR7Zn1gKSkKICBjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlLCB2ZXJib3NpdHk6IDAgfSkucHJvbWlzZQogIGNvbnN0IHJvd3MgPSBbXQogIGZvciAobGV0IGk9MTtpPD1wZGYubnVtUGFnZXM7aSsrKXsgdHJ5e2NvbnN0IGM9YXdhaXQoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCk7IHJvd3MucHVzaCguLi5pbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykubWFwKHI9Pih7Li4ucixwYWdlOml9KSkpfWNhdGNoe30gfQogIHJldHVybiB7IGYsIHJvd3MsIG1vZGVsOiBwdC5idWlsZFRhYmxlTW9kZWwocm93cykgfQp9CmZvciAoY29uc3Qgc3ViIG9mIFsn6L+U5Lmh5Yib5Lia5ZutJywnOeOAgTEw5Y+35qW8Jywn5riF5qCH5bCR6YePJywn5riF5qCH6ZSZ5ryP6aG5Jywn5ruo5rGfJ10pIHsKICBjb25zdCB7IGYsIHJvd3MsIG1vZGVsIH0gPSBhd2FpdCBsb2FkKHN1YikKICBpZighbW9kZWwpeyBjb25zb2xlLmxvZyhzdWIsICdOTyBNT0RFTCcpOyBjb250aW51ZSB9CiAgY29uc3QgZGF0YUlkeD1bLi4ubW9kZWwuZGF0YVJvd3NdLnNvcnQoKGEsYik9PmEtYikKICBjb25zdCBzZXFYcz1bXQogIGZvcihjb25zdCBpIG9mIGRhdGFJZHgpIGZvcihjb25zdCBjIG9mIHJvd3NbaV0uY2VsbHN8fFtdKSBpZigvXlxkezEsNH0kLy50ZXN0KFN0cmluZyhjLnMpLnRyaW0oKSkgJiYgYy54PG1vZGVsLmNvZGVYLTgpIHNlcVhzLnB1c2goYy54KQogIGNvbnN0IGJ1Y2tldD17fQogIGZvcihjb25zdCB4IG9mIHNlcVhzKXtjb25zdCBrPShNYXRoLnJvdW5kKHgqMTApLzEwKS50b0ZpeGVkKDEpO2J1Y2tldFtrXT0oYnVja2V0W2tdfHwwKSsxfQogIGNvbnN0IHNlcVg9cGFyc2VGbG9hdChPYmplY3QuZW50cmllcyhidWNrZXQpLnNvcnQoKGEsYik9PmJbMV0tYVsxXSlbMF0/LlswXT8/JzAnKQogIGNvbnN0IHNlcVRvbD0xMgogIGNvbnN0IHNlcXM9W10KICBmb3IoY29uc3QgaSBvZiBkYXRhSWR4KXtjb25zdCBjPShyb3dzW2ldLmNlbGxzfHxbXSkuZmluZChjPT4vXlxkezEsNH0kLy50ZXN0KFN0cmluZyhjLnMpLnRyaW0oKSkmJk1hdGguYWJzKGMueC1zZXFYKTxzZXFUb2wpOyBpZihjKXNlcXMucHVzaCgrYy5zLnRyaW0oKSl9CiAgLy8g6L+e57ut6YCS5aKe5q+U5L6L77yI55u46YK75beuPT0x77yJCiAgbGV0IGluYz0wLHJlc2V0PTAsb3RoZXI9MAogIGZvcihsZXQgaz0xO2s8c2Vxcy5sZW5ndGg7aysrKXtjb25zdCBkPXNlcXNba10tc2Vxc1trLTFdOyBpZihkPT09MSlpbmMrKzsgZWxzZSBpZihkPDApcmVzZXQrKzsgZWxzZSBvdGhlcisrfQogIGNvbnNvbGUubG9nKGAke3N1Yi5zbGljZSgwLDE0KX0gfCBkYXRhUm93cz0ke2RhdGFJZHgubGVuZ3RofSBzZXFYPSR7c2VxWH0g5pyJ5bqP5Y+3PSR7c2Vxcy5sZW5ndGh9KCR7KHNlcXMubGVuZ3RoL2RhdGFJZHgubGVuZ3RoKjEwMCkudG9GaXhlZCgwKX0lKSDov57nu60rMT0ke2luY30g6YeN572uPSR7cmVzZXR9IOi3s+WPtz0ke290aGVyfSDpppZzZXE9JHtzZXFzLnNsaWNlKDAsNil9YCkKfQo=
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pt = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const F = (sub) => readdirSync(DIR).find(f => f.includes(sub))
+async function load(sub) {
+  const f = F(sub); const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+  const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+  const rows = []
+  for (let i=1;i<=pdf.numPages;i++){ try{const c=await(await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{} }
+  return { f, rows, model: pt.buildTableModel(rows) }
+}
+for (const sub of ['返乡创业园','9、10号楼','清标少量','清标错漏项','滨江']) {
+  const { f, rows, model } = await load(sub)
+  if(!model){ console.log(sub, 'NO MODEL'); continue }
+  const dataIdx=[...model.dataRows].sort((a,b)=>a-b)
+  const seqXs=[]
+  for(const i of dataIdx) for(const c of rows[i].cells||[]) if(/^\d{1,4}$/.test(String(c.s).trim()) && c.x<model.codeX-8) seqXs.push(c.x)
+  const bucket={}
+  for(const x of seqXs){const k=(Math.round(x*10)/10).toFixed(1);bucket[k]=(bucket[k]||0)+1}
+  const seqX=parseFloat(Object.entries(bucket).sort((a,b)=>b[1]-a[1])[0]?.[0]??'0')
+  const seqTol=12
+  const seqs=[]
+  for(const i of dataIdx){const c=(rows[i].cells||[]).find(c=>/^\d{1,4}$/.test(String(c.s).trim())&&Math.abs(c.x-seqX)<seqTol); if(c)seqs.push(+c.s.trim())}
+  // 连续递增比例（相邻差==1）
+  let inc=0,reset=0,other=0
+  for(let k=1;k<seqs.length;k++){const d=seqs[k]-seqs[k-1]; if(d===1)inc++; else if(d<0)reset++; else other++}
+  console.log(`${sub.slice(0,14)} | dataRows=${dataIdx.length} seqX=${seqX} 有序号=${seqs.length}(${(seqs.length/dataIdx.length*100).toFixed(0)}%) 连续+1=${inc} 重置=${reset} 跳号=${other} 首seq=${seqs.slice(0,6)}`)
+}

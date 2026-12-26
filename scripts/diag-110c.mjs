@@ -1,1 +1,29 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCB3cml0ZUZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UPXByb2Nlc3MuY3dkKCkKY29uc3Qgc3JjPXJlYWRGaWxlU3luYyhgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgLCd1dGY4JykKICAucmVwbGFjZSgnZnVuY3Rpb24gcGFyc2VOYW1lQmFzaWMoJywgJ2V4cG9ydCBmdW5jdGlvbiBwYXJzZU5hbWVCYXNpYygnKQogIC5yZXBsYWNlKCdmdW5jdGlvbiBzZXFGaXhOYW1lKCcsICdleHBvcnQgZnVuY3Rpb24gc2VxRml4TmFtZSgnKQogIC5yZXBsYWNlKCdmdW5jdGlvbiBpbk5hbWVDb2woJywgJ2V4cG9ydCBmdW5jdGlvbiBpbk5hbWVDb2woJykKICAucmVwbGFjZSgnZnVuY3Rpb24gaW5EZXNjQ29sKCcsICdleHBvcnQgZnVuY3Rpb24gaW5EZXNjQ29sKCcpCiAgLnJlcGxhY2UoJ2Z1bmN0aW9uIG5hbWVUZXh0KCcsICdleHBvcnQgZnVuY3Rpb24gbmFtZVRleHQoJykKd3JpdGVGaWxlU3luYyhgJHtST09UfS9zY3JpcHRzL19wdF90bXAubWpzYCwgc3JjKQpjb25zdCBpbXA9YXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgcHQ9YXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc2NyaXB0cy9fcHRfdG1wLm1qc2ApLmhyZWYpCmNvbnN0IFBERj0nRTovQVBQL+W3peeoi+euoeeQhuebuOacui/mibnph4/mtYvor5XnlKhQREYv6L+U5Lmh5Yib5Lia5ZutLeaWsOiDvea6kOaguOW/g+mbtumDqOS7tuS6p+S4muWbrUHljLrlu7rorr7pobnnm64t57uT566X77yI5oyJ6LSi5a6h5Lu36LCD5pW05rGH5oC7MjAyNC43LjIw77yJLeaJk+WNsOeJiC5wZGYnCmNvbnN0IGRhdGE9bmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKFBERikpCmNvbnN0IHBkZj1hd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7ZGF0YSx1c2VTeXN0ZW1Gb250czp0cnVlfSkucHJvbWlzZQpjb25zdCByb3dzPVtdCmZvcihsZXQgaT0xO2k8PXBkZi5udW1QYWdlcztpKyspe2NvbnN0IGM9YXdhaXQoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCk7Zm9yKGNvbnN0IHIgb2YgaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpKXJvd3MucHVzaCh7Li4ucixwYWdlOml9KX0KY29uc3QgbW9kZWw9cHQuYnVpbGRUYWJsZU1vZGVsKHJvd3MpCmZvcihjb25zdCBkIG9mIFs4NzMsODc3LDg5MCw4OTNdKXsKICBjb25zdCBiYXNpYz1wdC5wYXJzZU5hbWVCYXNpYyhyb3dzLGQsbW9kZWwpCiAgY29uc3QgZml4ZWQ9cHQuc2VxRml4TmFtZShyb3dzLGQsbW9kZWwsYmFzaWMpCiAgY29uc29sZS5sb2coYGQ9JHtkfSBzZXE9JHttb2RlbC5zZXFJbmRleC5yb3dTZXEuZ2V0KGQpfSBiYXNpYz3jgIwke2Jhc2ljfeOAjSA9PiBmaXhlZD3jgIwke2ZpeGVkfeOAjWApCn0KY29uc29sZS5sb2coJy0tLSBwYXJzZVJvd0NlbGxzIGZyb20gX3B0X3RtcCAtLS0nKQpmb3IoY29uc3QgZCBvZiBbODczLDg3Nyw4OTAsODkzXSkgY29uc29sZS5sb2coZCwgSlNPTi5zdHJpbmdpZnkocHQucGFyc2VSb3dDZWxscyhyb3dzLGQsbW9kZWwpPy5uYW1lKSkKY29uc3Qgb3JpZz1hd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zb2xlLmxvZygnLS0tIHBhcnNlUm93Q2VsbHMgZnJvbSBvcmlnIC0tLScpCmZvcihjb25zdCBkIG9mIFs4NzMsODc3LDg5MCw4OTNdKSBjb25zb2xlLmxvZyhkLCBKU09OLnN0cmluZ2lmeShvcmlnLnBhcnNlUm93Q2VsbHMocm93cyxkLG1vZGVsKT8ubmFtZSkpCg==
+import { readFileSync, writeFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT=process.cwd()
+const src=readFileSync(`${ROOT}/src/utils/pdfTable.js`,'utf8')
+  .replace('function parseNameBasic(', 'export function parseNameBasic(')
+  .replace('function seqFixName(', 'export function seqFixName(')
+  .replace('function inNameCol(', 'export function inNameCol(')
+  .replace('function inDescCol(', 'export function inDescCol(')
+  .replace('function nameText(', 'export function nameText(')
+writeFileSync(`${ROOT}/scripts/_pt_tmp.mjs`, src)
+const imp=await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pt=await import(pathToFileURL(`${ROOT}/scripts/_pt_tmp.mjs`).href)
+const PDF='E:/APP/工程管理相机/批量测试用PDF/返乡创业园-新能源核心零部件产业园A区建设项目-结算（按财审价调整汇总2024.7.20）-打印版.pdf'
+const data=new Uint8Array(readFileSync(PDF))
+const pdf=await pdfjsLib.getDocument({data,useSystemFonts:true}).promise
+const rows=[]
+for(let i=1;i<=pdf.numPages;i++){const c=await(await pdf.getPage(i)).getTextContent();for(const r of imp.pdfItemsToRows(c.items))rows.push({...r,page:i})}
+const model=pt.buildTableModel(rows)
+for(const d of [873,877,890,893]){
+  const basic=pt.parseNameBasic(rows,d,model)
+  const fixed=pt.seqFixName(rows,d,model,basic)
+  console.log(`d=${d} seq=${model.seqIndex.rowSeq.get(d)} basic=「${basic}」 => fixed=「${fixed}」`)
+}
+console.log('--- parseRowCells from _pt_tmp ---')
+for(const d of [873,877,890,893]) console.log(d, JSON.stringify(pt.parseRowCells(rows,d,model)?.name))
+const orig=await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+console.log('--- parseRowCells from orig ---')
+for(const d of [873,877,890,893]) console.log(d, JSON.stringify(orig.parseRowCells(rows,d,model)?.name))

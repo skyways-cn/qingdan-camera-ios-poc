@@ -1,1 +1,43 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCB0YmwgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBwID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUgfSkucHJvbWlzZQpjb25zdCByb3dzID0gW10KZm9yIChsZXQgaSA9IDE7IGkgPD0gcGRmLm51bVBhZ2VzOyBpKyspIHsKICB0cnkgeyBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpOyByb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyPT4oey4uLnIscGFnZTppfSkpKSB9IGNhdGNoIHt9Cn0KY29uc3QgbW9kZWwgPSB0YmwuYnVpbGRUYWJsZU1vZGVsKHJvd3MpCmNvbnN0IENPREUgPSAvXlxkezl9JHxeXGR7MTJ9JHxeXGR7Mn1bQS1aYS16XXsxLDJ9XGR7Miw0fSR8XltBLVphLXpdezIsNn1cZHsxLDV9JC8KY29uc3QgaGFzQ24gPSBzID0+IC9bXHU0ZTAwLVx1OWZhNV0vLnRlc3QocykKLy8gbmFtZUNhbmRzIOaMiSB4IOiBmuexu+e7n+iuoe+8iOWPque7n+iuoSBkYXRhUm93c++8iQpjb25zdCB4Q291bnQgPSBuZXcgTWFwKCkKZm9yIChjb25zdCBpIG9mIG1vZGVsLmRhdGFSb3dzKSBmb3IgKGNvbnN0IGMgb2YgKHJvd3NbaV0uY2VsbHN8fFtdKSkgewogIGNvbnN0IHMgPSB0YmwuY2xlYW4oYy5zKQogIGlmIChoYXNDbihzKSAmJiAhdGJsLmlzVW5pdENlbGwocykgJiYgYy54ID4gbW9kZWwuY29kZVggKyA4ICYmIGMueCA8IG1vZGVsLnVuaXRYIC0gOCkgewogICAgY29uc3QgeCA9IE1hdGgucm91bmQoYy54LzUpKjUKICAgIHhDb3VudC5zZXQoeCwgKHhDb3VudC5nZXQoeCl8fDApKzEpCiAgfQp9CmNvbnNvbGUubG9nKCdkYXRhUm93c+WGheS4reaWh2NlbGwgeOWIhuW4gzonLCBbLi4ueENvdW50LmVudHJpZXMoKV0uc29ydCgoYSxiKT0+YlsxXS1hWzFdKS5zbGljZSgwLDE1KSkKLy8g5om+5Ye65Lit5paHIGNlbGwg5ZyoIHg8MTIwIOeahCBkYXRhUm93cyDmoLfmnKwKbGV0IHNob3duID0gMApmb3IgKGNvbnN0IGkgb2YgbW9kZWwuZGF0YVJvd3MpIHsKICBjb25zdCBuZWFyID0gKHJvd3NbaV0uY2VsbHN8fFtdKS5maWx0ZXIoYz0+e2NvbnN0IHM9dGJsLmNsZWFuKGMucyk7cmV0dXJuIGhhc0NuKHMpJiZjLng+bW9kZWwuY29kZVgrOCYmYy54PDEyMH0pCiAgaWYgKG5lYXIubGVuZ3RoICYmIHNob3duIDwgOCkgewogICAgY29uc29sZS5sb2coYFAke3Jvd3NbaV0ucGFnZX0gIyR7aX0g6L+R57yW56CB5Lit5paHOmAsIChyb3dzW2ldLmNlbGxzfHxbXSkubWFwKGM9PmAke2Muc31AJHtNYXRoLnJvdW5kKGMueCl9YCkuam9pbignIHwgJykpCiAgICBzaG93bisrCiAgfQp9Ci8vIOaJviB44omIMjMwIOe8lueggeeahOagt+acrOihjApsZXQgc2hvd24yID0gMApmb3IgKGxldCBpPTA7aTxyb3dzLmxlbmd0aDtpKyspIGZvciAoY29uc3QgYyBvZiAocm93c1tpXS5jZWxsc3x8W10pKSB7CiAgaWYgKENPREUudGVzdChjLnMudHJpbSgpKSAmJiBNYXRoLmFicyhjLngtMjMwKTwyMCAmJiBzaG93bjI8NSkgewogICAgY29uc29sZS5sb2coYHjiiYgyMzDnvJbnoIEgUCR7cm93c1tpXS5wYWdlfSAjJHtpfTpgLCAocm93c1tpXS5jZWxsc3x8W10pLm1hcChjYz0+YCR7Y2Muc31AJHtNYXRoLnJvdW5kKGNjLngpfWApLmpvaW4oJyB8ICcpKQogICAgc2hvd24yKysKICB9Cn0K
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const p = process.argv[2]
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i}))) } catch {}
+}
+const model = tbl.buildTableModel(rows)
+const CODE = /^\d{9}$|^\d{12}$|^\d{2}[A-Za-z]{1,2}\d{2,4}$|^[A-Za-z]{2,6}\d{1,5}$/
+const hasCn = s => /[\u4e00-\u9fa5]/.test(s)
+// nameCands 按 x 聚类统计（只统计 dataRows）
+const xCount = new Map()
+for (const i of model.dataRows) for (const c of (rows[i].cells||[])) {
+  const s = tbl.clean(c.s)
+  if (hasCn(s) && !tbl.isUnitCell(s) && c.x > model.codeX + 8 && c.x < model.unitX - 8) {
+    const x = Math.round(c.x/5)*5
+    xCount.set(x, (xCount.get(x)||0)+1)
+  }
+}
+console.log('dataRows内中文cell x分布:', [...xCount.entries()].sort((a,b)=>b[1]-a[1]).slice(0,15))
+// 找出中文 cell 在 x<120 的 dataRows 样本
+let shown = 0
+for (const i of model.dataRows) {
+  const near = (rows[i].cells||[]).filter(c=>{const s=tbl.clean(c.s);return hasCn(s)&&c.x>model.codeX+8&&c.x<120})
+  if (near.length && shown < 8) {
+    console.log(`P${rows[i].page} #${i} 近编码中文:`, (rows[i].cells||[]).map(c=>`${c.s}@${Math.round(c.x)}`).join(' | '))
+    shown++
+  }
+}
+// 找 x≈230 编码的样本行
+let shown2 = 0
+for (let i=0;i<rows.length;i++) for (const c of (rows[i].cells||[])) {
+  if (CODE.test(c.s.trim()) && Math.abs(c.x-230)<20 && shown2<5) {
+    console.log(`x≈230编码 P${rows[i].page} #${i}:`, (rows[i].cells||[]).map(cc=>`${cc.s}@${Math.round(cc.x)}`).join(' | '))
+    shown2++
+  }
+}

@@ -1,1 +1,67 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFkZGlyU3luYywgd3JpdGVGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgZGlyID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IG91dEZpbGUgPSBwcm9jZXNzLmFyZ3ZbM10gfHwgYCR7Uk9PVH0vc2NyaXB0cy9iYXRjaC1yZXN1bHQuanNvbmAKY29uc3QgZmlsZXMgPSByZWFkZGlyU3luYyhkaXIpLmZpbHRlcihmID0+IC9cLihwZGZ8UERGKSQvLnRlc3QoZikpLnNvcnQoKQpjb25zdCByZXN1bHRzID0gW10KY29uc3QgTk9JU0UgPSAv5bel56iL5ZCN56ewfOagh+autXzmuIXljZXkuI7orqHku7d85YiG6YOo5YiG6aG55bel56iL6YeP5riF5Y2VfOWNleS9jeW3peeoi3zljZXpobnlt6XnqIt86aG555uu57yW56CBfOmhueebruWQjeensHzpobnnm67nibnlvoF86K6h6YeP5Y2V5L2NfOe7vOWQiOWNleS7t3znu7zlkIjlkIjku7d85pys6aG15bCP6K6hfOWQiOiuoXzlsI/orqF856ysXHMqXGQrXHMq6aG1fOWFsVxzKlxkK1xzKumhtXzpgKDku7fova/ku7Z85rOo77yafOihqC185oqV5qCH5Lq6fOaLm+agh+S6unznvJbliLbkurp85a6h5qC45Lq6fOaXpeacny8KZm9yIChjb25zdCBmIG9mIGZpbGVzKSB7CiAgY29uc3QgdDAgPSBEYXRlLm5vdygpCiAgY29uc3QgZGF0YSA9IG5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhgJHtkaXJ9LyR7Zn1gKSkKICBsZXQgcGRmCiAgdHJ5IHsgcGRmID0gYXdhaXQgcGRmanNMaWIuZ2V0RG9jdW1lbnQoeyBkYXRhLCB1c2VTeXN0ZW1Gb250czogdHJ1ZSB9KS5wcm9taXNlIH0KICBjYXRjaCAoZSkgeyByZXN1bHRzLnB1c2goeyBmaWxlOiBmLCBlcnJvcjogJ1BERuaJk+W8gOWksei0pTogJyArIGUubWVzc2FnZSB9KTsgY29uc29sZS5sb2coJ0VSUicsIGYsIGUubWVzc2FnZSk7IGNvbnRpbnVlIH0KICBjb25zdCByb3dzID0gW10KICBmb3IgKGxldCBpID0gMTsgaSA8PSBwZGYubnVtUGFnZXM7IGkrKykgewogICAgdHJ5IHsKICAgICAgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKQogICAgICBjb25zdCBycyA9IGltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKQogICAgICBmb3IgKGNvbnN0IHIgb2YgcnMpIHJvd3MucHVzaCh7IC4uLnIsIHBhZ2U6IGkgfSkKICAgIH0gY2F0Y2ggKGUpIHsgLyog5Y2V6aG15aSx6LSl6Lez6L+HICovIH0KICB9CiAgbGV0IHBhcnNlZAogIHRyeSB7IHBhcnNlZCA9IGltcC5wYXJzZVBkZlNlbWFudGljVjIocm93cywgZikgfQogIGNhdGNoIChlKSB7IHJlc3VsdHMucHVzaCh7IGZpbGU6IGYsIGVycm9yOiAn6K+G5Yir5byC5bi4OiAnICsgZS5tZXNzYWdlIH0pOyBjb25zb2xlLmxvZygnRVJSJywgZiwgZS5tZXNzYWdlKTsgY29udGludWUgfQogIGxldCBzaW5nbGVDb3VudCA9IDAsIHVuaXRDb3VudCA9IDAsIHNlY0NvdW50ID0gMCwgaXRlbUNvdW50ID0gMAogIGxldCBsb3dDb3VudCA9IDAsIG1lZGl1bUNvdW50ID0gMCwgaGlnaENvdW50ID0gMCwgdG90YWxQcmljZSA9IDAKICBjb25zdCBsb3dJdGVtcyA9IFtdLCBzdXNwaWNpb3VzID0gW10sIHNlY05hbWVzID0gW10sIHVuaXROYW1lcyA9IFtdCiAgZm9yIChjb25zdCBzcCBvZiBwYXJzZWQuc2luZ2xlUHJvamVjdHMpIHsKICAgIHNpbmdsZUNvdW50KysKICAgIGZvciAoY29uc3QgdSBvZiBzcC51bml0cykgewogICAgICB1bml0Q291bnQrKzsgdW5pdE5hbWVzLnB1c2godS5uYW1lKQogICAgICBmb3IgKGNvbnN0IHMgb2YgdS5zZWN0aW9ucykgewogICAgICAgIHNlY0NvdW50Kys7IHNlY05hbWVzLnB1c2gocy5uYW1lKQogICAgICAgIGlmICghcy5uYW1lIHx8IE5PSVNFLnRlc3Qocy5uYW1lKSB8fCBzLm5hbWUubGVuZ3RoID4gMzApIHN1c3BpY2lvdXMucHVzaCh7IHR5cGU6ICfliIbpg6jlkI3lvILluLgnLCB1bml0OiB1Lm5hbWUsIHZhbHVlOiBzLm5hbWUsIGl0ZW1zOiBzLml0ZW1zLmxlbmd0aCB9KQogICAgICAgIGlmICgv6KGl5YWF6aG555uufOi0ueeUqOmhueebri8udGVzdChzLm5hbWUpKSBzdXNwaWNpb3VzLnB1c2goeyB0eXBlOiAn5YWc5bqV5YiG6YOoJywgdW5pdDogdS5uYW1lLCB2YWx1ZTogcy5uYW1lLCBpdGVtczogcy5pdGVtcy5sZW5ndGggfSkKICAgICAgICBmb3IgKGNvbnN0IGl0IG9mIHMuaXRlbXMpIHsKICAgICAgICAgIGl0ZW1Db3VudCsrCiAgICAgICAgICB0b3RhbFByaWNlICs9IGl0LnRvdGFsUHJpY2UgfHwgMAogICAgICAgICAgaWYgKGl0LmNvbmZpZGVuY2UgPT09ICdsb3cnKSB7IGxvd0NvdW50Kys7IGxvd0l0ZW1zLnB1c2goeyBjb2RlOiBpdC5jb2RlLCBuYW1lOiBpdC5uYW1lLCBkZXNjOiAoaXQuZGVzY3JpcHRpb258fCcnKS5zbGljZSgwLDQwKSwgdW5pdDogdS5uYW1lLCBzZWM6IHMubmFtZSwgcGFnZTogaXQucGFnZSB9KSB9CiAgICAgICAgICBlbHNlIGlmIChpdC5jb25maWRlbmNlID09PSAnbWVkaXVtJykgbWVkaXVtQ291bnQrKwogICAgICAgICAgZWxzZSBoaWdoQ291bnQrKwogICAgICAgICAgaWYgKGl0Lm5hbWUgJiYgTk9JU0UudGVzdChpdC5uYW1lKSkgc3VzcGljaW91cy5wdXNoKHsgdHlwZTogJ+WQjeensOWQq+WZquWjsCcsIGNvZGU6IGl0LmNvZGUsIHZhbHVlOiBpdC5uYW1lLnNsaWNlKDAsNjApLCB1bml0OiB1Lm5hbWUsIHNlYzogcy5uYW1lIH0pCiAgICAgICAgICBpZiAoaXQubmFtZSAmJiBpdC5uYW1lLmxlbmd0aCA+IDQ1KSBzdXNwaWNpb3VzLnB1c2goeyB0eXBlOiAn5ZCN56ew6L+H6ZW/JywgY29kZTogaXQuY29kZSwgdmFsdWU6IGl0Lm5hbWUuc2xpY2UoMCw4MCksIHVuaXQ6IHUubmFtZSwgc2VjOiBzLm5hbWUgfSkKICAgICAgICAgIGlmICghaXQubmFtZSB8fCBpdC5uYW1lLmxlbmd0aCA8IDIpIHN1c3BpY2lvdXMucHVzaCh7IHR5cGU6ICflkI3np7DnvLrlpLEnLCBjb2RlOiBpdC5jb2RlLCB2YWx1ZTogaXQubmFtZSwgdW5pdDogdS5uYW1lLCBzZWM6IHMubmFtZSB9KQogICAgICAgICAgY29uc3QgaXNRdW90YVNpbmdsZSA9IC/lrprpop3orqHku7cvLnRlc3Qoc3AubmFtZSkKICAgICAgICAgIGNvbnN0IGNvZGVPayA9IGl0LmNvZGUgJiYgaXQuY29kZS5sZW5ndGggPD0gMTQgJiYgKAogICAgICAgICAgICAvXlxkezl9JHxeXGR7MTJ9JHxeXGR7Mn1bQS1aYS16XXsxLDJ9XGR7Miw0fSR8XltBLVphLXpdezIsNn1cZHsxLDV9JC8udGVzdChpdC5jb2RlKSB8fAogICAgICAgICAgICAoL1tcdTRlMDAtXHU5ZmE1QS1aYS16XS8udGVzdChpdC5jb2RlKSAmJiAvXGQvLnRlc3QoaXQuY29kZSkgJiYgL15bXHU0ZTAwLVx1OWZhNUEtWmEtejAtOV1bXHU0ZTAwLVx1OWZhNUEtWmEtejAtOS5cLV0qJC8udGVzdChpdC5jb2RlKSkgfHwKICAgICAgICAgICAgKGlzUXVvdGFTaW5nbGUgJiYgL15bQS1aYS16MC05XVtBLVphLXowLTkuXC3vvI3igJTDl3hY5o2iXXswLDEzfSQvLnRlc3QoaXQuY29kZSkpCiAgICAgICAgICApCiAgICAgICAgICBpZiAoIWNvZGVPaykgc3VzcGljaW91cy5wdXNoKHsgdHlwZTogJ+e8lueggeW8guW4uCcsIGNvZGU6IGl0LmNvZGUsIHZhbHVlOiBpdC5uYW1lLCB1bml0OiB1Lm5hbWUsIHNlYzogcy5uYW1lIH0pCiAgICAgICAgfQogICAgICB9CiAgICB9CiAgfQogIGNvbnN0IHJlYyA9IHsgZmlsZTogZiwgcGFnZXM6IHBkZi5udW1QYWdlcywgcm93czogcm93cy5sZW5ndGgsIHByb2plY3ROYW1lOiBwYXJzZWQucHJvamVjdE5hbWUsCiAgICBzaW5nbGVDb3VudCwgdW5pdENvdW50LCBzZWNDb3VudCwgaXRlbUNvdW50LCBsb3dDb3VudCwgbWVkaXVtQ291bnQsIGhpZ2hDb3VudCwKICAgIHRvdGFsUHJpY2U6IE1hdGgucm91bmQodG90YWxQcmljZSoxMDApLzEwMCwgbG93SXRlbXM6IGxvd0l0ZW1zLnNsaWNlKDAsNjApLCBzdXNwaWNpb3VzOiBzdXNwaWNpb3VzLnNsaWNlKDAsODApLAogICAgdW5pdE5hbWVzOiBbLi4ubmV3IFNldCh1bml0TmFtZXMpXSwgc2VjTmFtZXM6IFsuLi5uZXcgU2V0KHNlY05hbWVzKV0sIGNvc3RNczogRGF0ZS5ub3coKS10MCB9CiAgcmVzdWx0cy5wdXNoKHJlYykKICBjb25zb2xlLmxvZyhgJHtmfSB8IOmhtSR7cGRmLm51bVBhZ2VzfSDooYwke3Jvd3MubGVuZ3RofSB8IOmhueebrj0ke3BhcnNlZC5wcm9qZWN0TmFtZX0gfCDljZXpobkke3NpbmdsZUNvdW50fSDljZXkvY0ke3VuaXRDb3VudH0g5YiG6YOoJHtzZWNDb3VudH0g6aG5JHtpdGVtQ291bnR9IHwg5L2OJHtsb3dDb3VudH0g5LitJHttZWRpdW1Db3VudH0g6auYJHtoaWdoQ291bnR9IHwg55aRJHtzdXNwaWNpb3VzLmxlbmd0aH0gfCDlkIjorqEke3JlYy50b3RhbFByaWNlfSB8ICR7cmVjLmNvc3RNc31tc2ApCiAgd3JpdGVGaWxlU3luYyhvdXRGaWxlLCBKU09OLnN0cmluZ2lmeShyZXN1bHRzLCBudWxsLCAyKSkKfQpjb25zb2xlLmxvZygnRE9ORSAtPicsIG91dEZpbGUpCg==
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const dir = process.argv[2]
+const outFile = process.argv[3] || `${ROOT}/scripts/batch-result.json`
+const files = readdirSync(dir).filter(f => /\.(pdf|PDF)$/.test(f)).sort()
+const results = []
+const NOISE = /工程名称|标段|清单与计价|分部分项工程量清单|单位工程|单项工程|项目编码|项目名称|项目特征|计量单位|综合单价|综合合价|本页小计|合计|小计|第\s*\d+\s*页|共\s*\d+\s*页|造价软件|注：|表-|投标人|招标人|编制人|审核人|日期/
+for (const f of files) {
+  const t0 = Date.now()
+  const data = new Uint8Array(readFileSync(`${dir}/${f}`))
+  let pdf
+  try { pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise }
+  catch (e) { results.push({ file: f, error: 'PDF打开失败: ' + e.message }); console.log('ERR', f, e.message); continue }
+  const rows = []
+  for (let i = 1; i <= pdf.numPages; i++) {
+    try {
+      const c = await (await pdf.getPage(i)).getTextContent()
+      const rs = imp.pdfItemsToRows(c.items)
+      for (const r of rs) rows.push({ ...r, page: i })
+    } catch (e) { /* 单页失败跳过 */ }
+  }
+  let parsed
+  try { parsed = imp.parsePdfSemanticV2(rows, f) }
+  catch (e) { results.push({ file: f, error: '识别异常: ' + e.message }); console.log('ERR', f, e.message); continue }
+  let singleCount = 0, unitCount = 0, secCount = 0, itemCount = 0
+  let lowCount = 0, mediumCount = 0, highCount = 0, totalPrice = 0
+  const lowItems = [], suspicious = [], secNames = [], unitNames = []
+  for (const sp of parsed.singleProjects) {
+    singleCount++
+    for (const u of sp.units) {
+      unitCount++; unitNames.push(u.name)
+      for (const s of u.sections) {
+        secCount++; secNames.push(s.name)
+        if (!s.name || NOISE.test(s.name) || s.name.length > 30) suspicious.push({ type: '分部名异常', unit: u.name, value: s.name, items: s.items.length })
+        if (/补充项目|费用项目/.test(s.name)) suspicious.push({ type: '兜底分部', unit: u.name, value: s.name, items: s.items.length })
+        for (const it of s.items) {
+          itemCount++
+          totalPrice += it.totalPrice || 0
+          if (it.confidence === 'low') { lowCount++; lowItems.push({ code: it.code, name: it.name, desc: (it.description||'').slice(0,40), unit: u.name, sec: s.name, page: it.page }) }
+          else if (it.confidence === 'medium') mediumCount++
+          else highCount++
+          if (it.name && NOISE.test(it.name)) suspicious.push({ type: '名称含噪声', code: it.code, value: it.name.slice(0,60), unit: u.name, sec: s.name })
+          if (it.name && it.name.length > 45) suspicious.push({ type: '名称过长', code: it.code, value: it.name.slice(0,80), unit: u.name, sec: s.name })
+          if (!it.name || it.name.length < 2) suspicious.push({ type: '名称缺失', code: it.code, value: it.name, unit: u.name, sec: s.name })
+          const isQuotaSingle = /定额计价/.test(sp.name)
+          const codeOk = it.code && it.code.length <= 14 && (
+            /^\d{9}$|^\d{12}$|^\d{2}[A-Za-z]{1,2}\d{2,4}$|^[A-Za-z]{2,6}\d{1,5}$/.test(it.code) ||
+            (/[\u4e00-\u9fa5A-Za-z]/.test(it.code) && /\d/.test(it.code) && /^[\u4e00-\u9fa5A-Za-z0-9][\u4e00-\u9fa5A-Za-z0-9.\-]*$/.test(it.code)) ||
+            (isQuotaSingle && /^[A-Za-z0-9][A-Za-z0-9.\-－—×xX换]{0,13}$/.test(it.code))
+          )
+          if (!codeOk) suspicious.push({ type: '编码异常', code: it.code, value: it.name, unit: u.name, sec: s.name })
+        }
+      }
+    }
+  }
+  const rec = { file: f, pages: pdf.numPages, rows: rows.length, projectName: parsed.projectName,
+    singleCount, unitCount, secCount, itemCount, lowCount, mediumCount, highCount,
+    totalPrice: Math.round(totalPrice*100)/100, lowItems: lowItems.slice(0,60), suspicious: suspicious.slice(0,80),
+    unitNames: [...new Set(unitNames)], secNames: [...new Set(secNames)], costMs: Date.now()-t0 }
+  results.push(rec)
+  console.log(`${f} | 页${pdf.numPages} 行${rows.length} | 项目=${parsed.projectName} | 单项${singleCount} 单位${unitCount} 分部${secCount} 项${itemCount} | 低${lowCount} 中${mediumCount} 高${highCount} | 疑${suspicious.length} | 合计${rec.totalPrice} | ${rec.costMs}ms`)
+  writeFileSync(outFile, JSON.stringify(results, null, 2))
+}
+console.log('DONE ->', outFile)

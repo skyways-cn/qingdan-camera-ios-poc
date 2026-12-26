@@ -1,1 +1,42 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBDQVNFUyA9IHsKICBqaWFuZ3lvbmc6ICdFOi9BUFAv5bel56iL566h55CG55u45py6L+WPguiAg+aWh+S7ti/msZ/msLjlrabmoKHvvIjmmbrog73ljJblronoo4Xlt6XnqIvvvIkoMikuUERGJywKICBxaWFuc2hhbjogJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+mTheWxseWOv+W3peS4muWbreWMuuaWsOi0qOeUn+S6p+WKm+agh+WHhuWOguaIv+WPiumFjeWll+mhueebrijkuIDmnJ/lt6XnqIspL+mTheWxseWOv+W3peS4muWbreWMuuaWsOi0qOeUn+S6p+WKm+agh+WHhuWOguaIv+WPiumFjeWll+mhueebrijkuIDmnJ/lt6XnqIspLlBERicsCiAgeGluemhvdTogJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+S/oeW3nuWMuuW4guafk+e7h+WOguWuv+iIjeWcsOWdl+Wuiee9ruWwj+WMuuW7uuiuvumhueebrijnrKwxMOacnykucGRmJywKICBlbGV2YXRvcjogJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+mTheWxseWfjuWNl+aWsOiLkeeUteair+WxgumXqOa8j+awtOino+WGs+aWueahiOS4juaKpeS7ty5QREYnLAogIHlpeWFuZ1NtYWxsOiAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/mibnph4/mtYvor5XnlKhQREYv5byL6Ziz5Y6/5q6h5Luq6aaG5pS55omp5bu65bel56iLIOWuieijheWPiuWupOWklua4heagh+WwkemHjy5QREYnLAogIHlpeWFuZ0Z1bGw6ICdFOi9BUFAv5bel56iL566h55CG55u45py6L+aJuemHj+a1i+ivleeUqFBERi/lvIvpmLPljr/mrqHku6rppobmlLnmianlu7rlt6XnqIsuUERGJywKfQovLyDpkojlr7nmr4/kuKoi5Y2V5L2N5bel56iLL+WNlemhueW3peeoi+axh+aAu+ihqCLvvIzlj6rlj5Yi5LiAIOWIhumDqOWIhumhueW3peeoi+mHj+a4heWNleiuoeS7t+WQiOiuoSLkuYvlkI7nmoQgMS54IOS6jOe6p+W6j+WPt+ihjApmb3IoY29uc3QgW2sscF0gb2YgT2JqZWN0LmVudHJpZXMoQ0FTRVMpKXsKICBjb25zdCBkYXRhPW5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhwKSkKICBjb25zdCBwZGY9YXdhaXQgcGRmanNMaWIuZ2V0RG9jdW1lbnQoe2RhdGEsdXNlU3lzdGVtRm9udHM6dHJ1ZSx2ZXJib3NpdHk6MH0pLnByb21pc2UKICBjb25zdCByb3dzPVtdCiAgZm9yKGxldCBpPTE7aTw9cGRmLm51bVBhZ2VzO2krKyl7dHJ5e2NvbnN0IGM9YXdhaXQoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCk7cm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKS5tYXAocj0+KHsuLi5yLHBhZ2U6aX0pKSl9Y2F0Y2h7fX0KICBsZXQgdG90PTAsIHdpdGhBbXQ9MCwgYmxvY2tzPVtdCiAgZm9yKGxldCBpPTA7aTxyb3dzLmxlbmd0aDtpKyspewogICAgY29uc3QgbD0ocm93c1tpXS5jZWxsc3x8W10pLm1hcChjPT5jLnMpLmpvaW4oJycpLnJlcGxhY2UoL1xzL2csJycpCiAgICBpZighL+axh+aAu+ihqC8udGVzdChsKXx8bC5sZW5ndGg+MzB8fCEv5Y2V5L2N5bel56iLfOWNlemhueW3peeoiy8udGVzdChsKSljb250aW51ZQogICAgbGV0IGluU2VjdGlvbjE9ZmFsc2UKICAgIGxldCBiVG90PTAsYkFtdD0wCiAgICBmb3IobGV0IGo9aSsxO2o8PU1hdGgubWluKHJvd3MubGVuZ3RoLTEsaSs0NSk7aisrKXsKICAgICAgY29uc3QgY2VsbHM9cm93c1tqXS5jZWxsc3x8W10KICAgICAgY29uc3QgbDI9Y2VsbHMubWFwKGM9PmMucykuam9pbignJykucmVwbGFjZSgvXHMvZywnJykKICAgICAgaWYoL+azqO+8mi8udGVzdChsMil8fC/msYfmgLvooagkLy50ZXN0KGwyKSlicmVhawogICAgICBpZigv5YiG6YOo5YiG6aG55bel56iL6YeP5riF5Y2V6K6h5Lu35ZCI6K6hLy50ZXN0KGwyKSl7aW5TZWN0aW9uMT10cnVlO2NvbnRpbnVlfQogICAgICBpZigvXlvkuIDkuozkuInlm5vkupTlha3kuIPlhavkuZ3ljYFd44CBfF4o5Y2V5Lu35o6q5pa9fOaAu+S7t+aOquaWvXzlhbbku5bpobnnm6586KeE6LS5KS8udGVzdChsMikpe2luU2VjdGlvbjE9ZmFsc2V9CiAgICAgIGlmKCFpblNlY3Rpb24xKWNvbnRpbnVlCiAgICAgIGNvbnN0IHNvcnRlZD1bLi4uY2VsbHNdLnNvcnQoKGEsYik9PmEueC1iLngpCiAgICAgIGNvbnN0IGNjPXNvcnRlZC5maW5kKGM9Pi9eXGQrXC5cZCskLy50ZXN0KFN0cmluZyhjLnMpLnRyaW0oKSkpCiAgICAgIGlmKCFjYyljb250aW51ZQogICAgICB0b3QrKzsgYlRvdCsrCiAgICAgIGlmKGNlbGxzLnNvbWUoYz0+Yy54PjMwMCYmL14tP1xkezEsM30oPzosXGR7M30pKlwuXGR7Mn0kLy50ZXN0KFN0cmluZyhjLnMpLnRyaW0oKSkpKXt3aXRoQW10Kys7YkFtdCsrfQogICAgfQogICAgaWYoYlRvdCkgYmxvY2tzLnB1c2goYCR7YkFtdH0vJHtiVG90fWApCiAgfQogIGNvbnNvbGUubG9nKGAke2sucGFkRW5kKDEyKX0g5LqM57qn5bqP5Y+36KGMPSR7dG90fSDluKbph5Hpop09JHt3aXRoQW10fSDopobnm5bnjoc9JHt0b3Q/KHdpdGhBbXQvdG90KjEwMCkudG9GaXhlZCgwKTonLSd9JSDlkITooag9JHtibG9ja3Muam9pbignLCcpfWApCn0K
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const CASES = {
+  jiangyong: 'E:/APP/工程管理相机/参考文件/江永学校（智能化安装工程）(2).PDF',
+  qianshan: 'E:/APP/工程管理相机/参考文件/铅山县工业园区新质生产力标准厂房及配套项目(一期工程)/铅山县工业园区新质生产力标准厂房及配套项目(一期工程).PDF',
+  xinzhou: 'E:/APP/工程管理相机/参考文件/信州区市染织厂宿舍地块安置小区建设项目(第10期).pdf',
+  elevator: 'E:/APP/工程管理相机/参考文件/铅山城南新苑电梯层门漏水解决方案与报价.PDF',
+  yiyangSmall: 'E:/APP/工程管理相机/批量测试用PDF/弋阳县殡仪馆改扩建工程 安装及室外清标少量.PDF',
+  yiyangFull: 'E:/APP/工程管理相机/批量测试用PDF/弋阳县殡仪馆改扩建工程.PDF',
+}
+// 针对每个"单位工程/单项工程汇总表"，只取"一 分部分项工程量清单计价合计"之后的 1.x 二级序号行
+for(const [k,p] of Object.entries(CASES)){
+  const data=new Uint8Array(readFileSync(p))
+  const pdf=await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+  const rows=[]
+  for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+  let tot=0, withAmt=0, blocks=[]
+  for(let i=0;i<rows.length;i++){
+    const l=(rows[i].cells||[]).map(c=>c.s).join('').replace(/\s/g,'')
+    if(!/汇总表/.test(l)||l.length>30||!/单位工程|单项工程/.test(l))continue
+    let inSection1=false
+    let bTot=0,bAmt=0
+    for(let j=i+1;j<=Math.min(rows.length-1,i+45);j++){
+      const cells=rows[j].cells||[]
+      const l2=cells.map(c=>c.s).join('').replace(/\s/g,'')
+      if(/注：/.test(l2)||/汇总表$/.test(l2))break
+      if(/分部分项工程量清单计价合计/.test(l2)){inSection1=true;continue}
+      if(/^[一二三四五六七八九十]、|^(单价措施|总价措施|其他项目|规费)/.test(l2)){inSection1=false}
+      if(!inSection1)continue
+      const sorted=[...cells].sort((a,b)=>a.x-b.x)
+      const cc=sorted.find(c=>/^\d+\.\d+$/.test(String(c.s).trim()))
+      if(!cc)continue
+      tot++; bTot++
+      if(cells.some(c=>c.x>300&&/^-?\d{1,3}(?:,\d{3})*\.\d{2}$/.test(String(c.s).trim()))){withAmt++;bAmt++}
+    }
+    if(bTot) blocks.push(`${bAmt}/${bTot}`)
+  }
+  console.log(`${k.padEnd(12)} 二级序号行=${tot} 带金额=${withAmt} 覆盖率=${tot?(withAmt/tot*100).toFixed(0):'-'}% 各表=${blocks.join(',')}`)
+}

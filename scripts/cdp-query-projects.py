@@ -1,1 +1,73 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiLpgJrov4cgV2ViVmlldyBDRFAg5p+l6K+i55yf5py6IEFQUCDlt6XnqIvlupPnmoTlhajpg6jlt6XnqIvkuI7muIXljZXpobnmlbDjgIIiIiIKaW1wb3J0IGFzeW5jaW8KaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB1cmxsaWIucmVxdWVzdAppbXBvcnQgd2Vic29ja2V0cwoKQURCID0gciJFOlxBUFBc5bel56iL566h55CG55u45py6XC53b3JrYnVkZHlcdG1wXHNldHVwXGFuZHJvaWQtc2RrXHBsYXRmb3JtLXRvb2xzXGFkYi5leGUiCmVudiA9IG9zLmVudmlyb24uY29weSgpCmVudlsiTk9fUFJPWFkiXSA9ICIxMjcuMC4wLjEsbG9jYWxob3N0IgplbnZbIm5vX3Byb3h5Il0gPSAiMTI3LjAuMC4xLGxvY2FsaG9zdCIKCgpkZWYgc2goY21kKToKICAgIHJldHVybiBzdWJwcm9jZXNzLnJ1bihjbWQsIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSkuc3Rkb3V0LnN0cmlwKCkKCgpkZWYgbWFpbigpOgogICAgcGlkID0gc2goW0FEQiwgInNoZWxsIiwgInBpZG9mIiwgImNvbS5nY3hjLnBybyJdKQogICAgaWYgbm90IHBpZDoKICAgICAgICBwcmludCgiQVBQIOacqui/kOihjCIpCiAgICAgICAgcmV0dXJuCiAgICAjIOmHjeaWsOW7uueri+err+WPo+i9rOWPkQogICAgc3VicHJvY2Vzcy5ydW4oW0FEQiwgImZvcndhcmQiLCAidGNwOjkyMjIiLCAibG9jYWxhYnN0cmFjdDp3ZWJ2aWV3X2RldnRvb2xzX3JlbW90ZV8iICsgcGlkXSwKICAgICAgICAgICAgICAgICAgIGNhcHR1cmVfb3V0cHV0PVRydWUpCiAgICB0YWJzID0ganNvbi5sb2FkKHVybGxpYi5yZXF1ZXN0LnVybG9wZW4oImh0dHA6Ly8xMjcuMC4wLjE6OTIyMi9qc29uL2xpc3QiKSkKICAgIHBhZ2UgPSBuZXh0KHQgZm9yIHQgaW4gdGFicyBpZiB0LmdldCgidHlwZSIpID09ICJwYWdlIikKICAgIHdzID0gcGFnZVsid2ViU29ja2V0RGVidWdnZXJVcmwiXQogICAgcHJpbnQoIuW9k+WJjemhtemdojoiLCBwYWdlLmdldCgidXJsIiksIGZsdXNoPVRydWUpCgogICAganMgPSByJycnKGFzeW5jKCk9PnsKICAgICAgY29uc3QgcmVxPWluZGV4ZWREQi5vcGVuKCdFbmdpbmVlcmluZ0NhbWVyYURCJyk7CiAgICAgIGNvbnN0IGRiPWF3YWl0IG5ldyBQcm9taXNlKChyZXMscmVqKT0+e3JlcS5vbnN1Y2Nlc3M9KCk9PnJlcyhyZXEucmVzdWx0KTtyZXEub25lcnJvcj0oKT0+cmVqKHJlcS5lcnJvcil9KTsKICAgICAgY29uc3QgdHg9ZGIudHJhbnNhY3Rpb24oJ3Byb2plY3RzJywncmVhZG9ubHknKTsKICAgICAgY29uc3QgYWxsPWF3YWl0IG5ldyBQcm9taXNlKChyZXMscmVqKT0+e2NvbnN0IHE9dHgub2JqZWN0U3RvcmUoJ3Byb2plY3RzJykuZ2V0QWxsKCk7cS5vbnN1Y2Nlc3M9KCk9PnJlcyhxLnJlc3VsdCk7cS5vbmVycm9yPSgpPT5yZWoocS5lcnJvcil9KTsKICAgICAgcmV0dXJuIGFsbC5tYXAocD0+ewogICAgICAgIGxldCBpdGVtcz0wLHVuaXRzPTAsc2VjdGlvbnM9MDsKICAgICAgICBjb25zdCBjb2xsZWN0PSh1KT0+eyBpZih1LnNlY3Rpb25zJiZ1LnNlY3Rpb25zLmxlbmd0aCkgZm9yKGNvbnN0IHMgb2YgdS5zZWN0aW9ucyl7c2VjdGlvbnMrKzsgaXRlbXMrPShzLml0ZW1zfHxbXSkubGVuZ3RoO30KICAgICAgICAgIGVsc2UgaXRlbXMrPSh1Lml0ZW1zfHxbXSkubGVuZ3RoOyB9OwogICAgICAgIGZvcihjb25zdCBzcCBvZiAocC5zaW5nbGVQcm9qZWN0c3x8cC5zaW5nbGVzfHxbXSkpIGZvcihjb25zdCB1IG9mIChzcC51bml0c3x8W10pKXt1bml0cysrOyBjb2xsZWN0KHUpO30KICAgICAgICBmb3IoY29uc3QgdSBvZiAocC51bml0c3x8W10pKXt1bml0cysrOyBjb2xsZWN0KHUpO30KICAgICAgICByZXR1cm4ge25hbWU6cC5uYW1lLGlkOnAuaWQsaXRlbXMsdW5pdHMsc2VjdGlvbnMsc3A6KHAuc2luZ2xlUHJvamVjdHN8fHAuc2luZ2xlc3x8W10pLmxlbmd0aCxkYXRlOnAuY3JlYXRlZEF0fTsKICAgICAgfSk7CiAgICB9KSgpJycnCgogICAgYXN5bmMgZGVmIHJ1bigpOgogICAgICAgIGFzeW5jIHdpdGggd2Vic29ja2V0cy5jb25uZWN0KHdzLCBtYXhfc2l6ZT01MCAqIDEwMjQgKiAxMDI0KSBhcyBjOgogICAgICAgICAgICBhd2FpdCBjLnNlbmQoanNvbi5kdW1wcyh7CiAgICAgICAgICAgICAgICAiaWQiOiAxLCAibWV0aG9kIjogIlJ1bnRpbWUuZXZhbHVhdGUiLAogICAgICAgICAgICAgICAgInBhcmFtcyI6IHsiZXhwcmVzc2lvbiI6IGpzLCAiYXdhaXRQcm9taXNlIjogVHJ1ZSwgInJldHVybkJ5VmFsdWUiOiBUcnVlfQogICAgICAgICAgICB9KSkKICAgICAgICAgICAgd2hpbGUgVHJ1ZToKICAgICAgICAgICAgICAgIHIgPSBqc29uLmxvYWRzKGF3YWl0IGMucmVjdigpKQogICAgICAgICAgICAgICAgaWYgci5nZXQoImlkIikgPT0gMToKICAgICAgICAgICAgICAgICAgICByZXMgPSByLmdldCgicmVzdWx0Iiwge30pCiAgICAgICAgICAgICAgICAgICAgaWYgImV4Y2VwdGlvbkRldGFpbHMiIGluIHJlczoKICAgICAgICAgICAgICAgICAgICAgICAgcHJpbnQoIkVYQyIsIGpzb24uZHVtcHMocmVzWyJleGNlcHRpb25EZXRhaWxzIl0sIGVuc3VyZV9hc2NpaT1GYWxzZSlbOjYwMF0pCiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICAgICAgICAgIHJldHVybiByZXNbInJlc3VsdCJdLmdldCgidmFsdWUiLCBbXSkKCiAgICBhcnIgPSBhc3luY2lvLnJ1bihydW4oKSkKICAgIGlmIGFyciBpcyBOb25lOgogICAgICAgIHJldHVybgogICAgcHJpbnQoIuW3peeoi+aAu+aVsCIsIGxlbihhcnIpKQogICAgZm9yIGksIHAgaW4gZW51bWVyYXRlKGFyciwgMSk6CiAgICAgICAgcHJpbnQoZiIgIHtpOjJkfS4ge3BbJ25hbWUnXVs6NTBdfSB8IOWNlemhuXtwWydzcCddfSDljZXkvY17cFsndW5pdHMnXX0g5YiG6YOoe3BbJ3NlY3Rpb25zJ119IOmhuXtwWydpdGVtcyddfSB8IGlkPXtwWydpZCddfSIpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""通过 WebView CDP 查询真机 APP 工程库的全部工程与清单项数。"""
+import asyncio
+import json
+import os
+import subprocess
+import urllib.request
+import websockets
+
+ADB = r"E:\APP\工程管理相机\.workbuddy\tmp\setup\android-sdk\platform-tools\adb.exe"
+env = os.environ.copy()
+env["NO_PROXY"] = "127.0.0.1,localhost"
+env["no_proxy"] = "127.0.0.1,localhost"
+
+
+def sh(cmd):
+    return subprocess.run(cmd, capture_output=True, text=True).stdout.strip()
+
+
+def main():
+    pid = sh([ADB, "shell", "pidof", "com.gcxc.pro"])
+    if not pid:
+        print("APP 未运行")
+        return
+    # 重新建立端口转发
+    subprocess.run([ADB, "forward", "tcp:9222", "localabstract:webview_devtools_remote_" + pid],
+                   capture_output=True)
+    tabs = json.load(urllib.request.urlopen("http://127.0.0.1:9222/json/list"))
+    page = next(t for t in tabs if t.get("type") == "page")
+    ws = page["webSocketDebuggerUrl"]
+    print("当前页面:", page.get("url"), flush=True)
+
+    js = r'''(async()=>{
+      const req=indexedDB.open('EngineeringCameraDB');
+      const db=await new Promise((res,rej)=>{req.onsuccess=()=>res(req.result);req.onerror=()=>rej(req.error)});
+      const tx=db.transaction('projects','readonly');
+      const all=await new Promise((res,rej)=>{const q=tx.objectStore('projects').getAll();q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error)});
+      return all.map(p=>{
+        let items=0,units=0,sections=0;
+        const collect=(u)=>{ if(u.sections&&u.sections.length) for(const s of u.sections){sections++; items+=(s.items||[]).length;}
+          else items+=(u.items||[]).length; };
+        for(const sp of (p.singleProjects||p.singles||[])) for(const u of (sp.units||[])){units++; collect(u);}
+        for(const u of (p.units||[])){units++; collect(u);}
+        return {name:p.name,id:p.id,items,units,sections,sp:(p.singleProjects||p.singles||[]).length,date:p.createdAt};
+      });
+    })()'''
+
+    async def run():
+        async with websockets.connect(ws, max_size=50 * 1024 * 1024) as c:
+            await c.send(json.dumps({
+                "id": 1, "method": "Runtime.evaluate",
+                "params": {"expression": js, "awaitPromise": True, "returnByValue": True}
+            }))
+            while True:
+                r = json.loads(await c.recv())
+                if r.get("id") == 1:
+                    res = r.get("result", {})
+                    if "exceptionDetails" in res:
+                        print("EXC", json.dumps(res["exceptionDetails"], ensure_ascii=False)[:600])
+                        return
+                    return res["result"].get("value", [])
+
+    arr = asyncio.run(run())
+    if arr is None:
+        return
+    print("工程总数", len(arr))
+    for i, p in enumerate(arr, 1):
+        print(f"  {i:2d}. {p['name'][:50]} | 单项{p['sp']} 单位{p['units']} 分部{p['sections']} 项{p['items']} | id={p['id']}")
+
+
+if __name__ == "__main__":
+    main()

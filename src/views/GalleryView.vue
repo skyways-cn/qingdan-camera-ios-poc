@@ -1,1 +1,103 @@
-PHNjcmlwdCBzZXR1cD4NCmltcG9ydCB7IHJlZiwgb25Nb3VudGVkLCBjb21wdXRlZCB9IGZyb20gJ3Z1ZScNCmltcG9ydCB7IHVzZVJvdXRlciB9IGZyb20gJ3Z1ZS1yb3V0ZXInDQppbXBvcnQgeyBnZXRBbGxQaG90b3MsIGdldEFsbFByb2plY3RzIH0gZnJvbSAnQC91dGlscy9kYicNCmltcG9ydCBkYXlqcyBmcm9tICdkYXlqcycNCg0KY29uc3Qgcm91dGVyID0gdXNlUm91dGVyKCkNCmNvbnN0IHBob3RvcyA9IHJlZihbXSkNCmNvbnN0IHByb2plY3RzID0gcmVmKFtdKQ0KY29uc3Qga2V5d29yZCA9IHJlZignJykNCmNvbnN0IGZpbHRlclByb2plY3QgPSByZWYoJycpDQoNCmNvbnN0IHByb2plY3RNYXAgPSBjb21wdXRlZCgoKSA9PiB7DQogIGNvbnN0IG0gPSB7fQ0KICBwcm9qZWN0cy52YWx1ZS5mb3JFYWNoKHAgPT4geyBtW3AuaWRdID0gcC5uYW1lIH0pDQogIHJldHVybiBtDQp9KQ0KDQpjb25zdCBmaWx0ZXJlZCA9IGNvbXB1dGVkKCgpID0+IHsNCiAgbGV0IGxpc3QgPSBwaG90b3MudmFsdWUNCiAgaWYgKGZpbHRlclByb2plY3QudmFsdWUpIGxpc3QgPSBsaXN0LmZpbHRlcihwID0+IHAucHJvamVjdElkID09PSBmaWx0ZXJQcm9qZWN0LnZhbHVlKQ0KICBpZiAoa2V5d29yZC52YWx1ZSkgew0KICAgIGNvbnN0IGsgPSBrZXl3b3JkLnZhbHVlLnRvTG93ZXJDYXNlKCkNCiAgICBsaXN0ID0gbGlzdC5maWx0ZXIocCA9PiAocC53YXRlcm1hcmtUZXh0IHx8ICcnKS50b0xvd2VyQ2FzZSgpLmluY2x1ZGVzKGspIHx8IChwcm9qZWN0TWFwLnZhbHVlW3AucHJvamVjdElkXSB8fCAnJykudG9Mb3dlckNhc2UoKS5pbmNsdWRlcyhrKSkNCiAgfQ0KICByZXR1cm4gbGlzdA0KfSkNCg0Kb25Nb3VudGVkKGFzeW5jICgpID0+IHsNCiAgcGhvdG9zLnZhbHVlID0gYXdhaXQgZ2V0QWxsUGhvdG9zKCkNCiAgcHJvamVjdHMudmFsdWUgPSBhd2FpdCBnZXRBbGxQcm9qZWN0cygpDQp9KQ0KPC9zY3JpcHQ+DQoNCjx0ZW1wbGF0ZT4NCiAgPGRpdiBjbGFzcz0icGFnZSI+DQogICAgPGhlYWRlciBjbGFzcz0ibmF2LWJhciI+DQogICAgICA8c3BhbiBjbGFzcz0ibmF2LWJ0biI+PC9zcGFuPg0KICAgICAgPHNwYW4gY2xhc3M9InRpdGxlIj7lm77lupM8L3NwYW4+DQogICAgICA8c3BhbiBjbGFzcz0ibmF2LWJ0biI+PC9zcGFuPg0KICAgIDwvaGVhZGVyPg0KICAgIDxkaXYgY2xhc3M9ImZpbHRlcnMiPg0KICAgICAgPGlucHV0IDp2YWx1ZT0ia2V5d29yZCIgY2xhc3M9ImZvcm0taW5wdXQiIHBsYWNlaG9sZGVyPSLmkJzntKLlt6XnqIvmiJbmsLTljbDlhoXlrrkiIEBpbnB1dD0ia2V5d29yZCA9ICRldmVudC50YXJnZXQudmFsdWUiIC8+DQogICAgICA8c2VsZWN0IHYtbW9kZWw9ImZpbHRlclByb2plY3QiIGNsYXNzPSJmb3JtLWlucHV0Ij4NCiAgICAgICAgPG9wdGlvbiB2YWx1ZT0iIj7lhajpg6jlt6XnqIs8L29wdGlvbj4NCiAgICAgICAgPG9wdGlvbiB2LWZvcj0icCBpbiBwcm9qZWN0cyIgOmtleT0icC5pZCIgOnZhbHVlPSJwLmlkIj57eyBwLm5hbWUgfX08L29wdGlvbj4NCiAgICAgIDwvc2VsZWN0Pg0KICAgIDwvZGl2Pg0KICAgIDxkaXYgdi1pZj0iZmlsdGVyZWQubGVuZ3RoIiBjbGFzcz0iZ2FsbGVyeSI+DQogICAgICA8ZGl2IHYtZm9yPSJwIGluIGZpbHRlcmVkIiA6a2V5PSJwLmlkIiBjbGFzcz0iY2VsbCIgQGNsaWNrPSJyb3V0ZXIucHVzaChgL3Bob3RvLyR7cC5pZH1gKSI+DQogICAgICAgIDxpbWcgOnNyYz0icC50aHVtYm5haWwiIC8+DQogICAgICAgIDxkaXYgY2xhc3M9Im92ZXJsYXkiPnt7IHByb2plY3RNYXBbcC5wcm9qZWN0SWRdIHx8ICcnIH19PC9kaXY+DQogICAgICAgIDxkaXYgY2xhc3M9ImRhdGUiPnt7IGRheWpzKHAuY3JlYXRlZEF0KS5mb3JtYXQoJ01NLUREIEhIOm1tJykgfX08L2Rpdj4NCiAgICAgIDwvZGl2Pg0KICAgIDwvZGl2Pg0KICAgIDxkaXYgdi1lbHNlIGNsYXNzPSJlbXB0eS1zdGF0ZSI+DQogICAgICA8ZGl2IGNsYXNzPSJpY29uIj7wn5a877iPPC9kaXY+DQogICAgICA8ZGl2IGNsYXNzPSJkZXNjIj7mmoLml6DnhafniYc8YnI+5Zyo5riF5Y2V6aG55Lit5ouN54Wn5ZCO77yM54Wn54mH5Lya5pi+56S65Zyo6L+Z6YeMPC9kaXY+DQogICAgPC9kaXY+DQogIDwvZGl2Pg0KPC90ZW1wbGF0ZT4NCg0KPHN0eWxlIHNjb3BlZD4NCi5maWx0ZXJzIHsgZGlzcGxheTogZmxleDsgZ2FwOiA4cHg7IHBhZGRpbmc6IDEycHggMTRweCAxMnB4OyB9DQouZmlsdGVycyAuZm9ybS1pbnB1dCB7DQogIGJhY2tncm91bmQ6ICNmZmY7DQogIGJvcmRlci1yYWRpdXM6IDEycHg7DQogIGZvbnQtc2l6ZTogMTNweDsNCiAgcGFkZGluZzogMTBweCAxMnB4Ow0KICBib3JkZXItY29sb3I6ICNEREU4Rjg7DQogIGJveC1zaGFkb3c6IDAgM3B4IDEwcHggcmdiYSgyNCwgNzAsIDE0MCwgMC4wNSk7DQp9DQouZmlsdGVycyBzZWxlY3QuZm9ybS1pbnB1dCB7IGZsZXg6IDAgMCAzOCU7IHBhZGRpbmctcmlnaHQ6IDMwcHg7IGJhY2tncm91bmQtcG9zaXRpb246IHJpZ2h0IDlweCBjZW50ZXI7IH0NCi5nYWxsZXJ5IHsNCiAgZGlzcGxheTogZ3JpZDsNCiAgZ3JpZC10ZW1wbGF0ZS1jb2x1bW5zOiByZXBlYXQoMywgMWZyKTsNCiAgZ2FwOiA4cHg7DQogIHBhZGRpbmc6IDAgMTRweCAyNHB4Ow0KfQ0KLmNlbGwgew0KICBwb3NpdGlvbjogcmVsYXRpdmU7DQogIGFzcGVjdC1yYXRpbzogMTsNCiAgb3ZlcmZsb3c6IGhpZGRlbjsNCiAgYm9yZGVyLXJhZGl1czogMTJweDsNCiAgYmFja2dyb3VuZDogI2ZmZjsNCiAgYm9yZGVyOiAxcHggc29saWQgI0RDRThGODsNCiAgYm94LXNoYWRvdzogMCAzcHggMTBweCByZ2JhKDI0LCA3MCwgMTQwLCAwLjEpOw0KfQ0KLmNlbGw6YWN0aXZlIHsgdHJhbnNmb3JtOiBzY2FsZSguOTgpOyB9DQouY2VsbCBpbWcgeyB3aWR0aDogMTAwJTsgaGVpZ2h0OiAxMDAlOyBvYmplY3QtZml0OiBjb3ZlcjsgZGlzcGxheTogYmxvY2s7IH0NCi5vdmVybGF5IHsNCiAgcG9zaXRpb246IGFic29sdXRlOyB0b3A6IDA7IGxlZnQ6IDA7IHJpZ2h0OiAwOw0KICBiYWNrZ3JvdW5kOiBsaW5lYXItZ3JhZGllbnQocmdiYSgxMiwgMzYsIDc4LCAwLjc0KSwgdHJhbnNwYXJlbnQpOw0KICBjb2xvcjogI2ZmZjsgZm9udC1zaXplOiAxMHB4OyBwYWRkaW5nOiA1cHggNnB4IDE0cHg7DQogIHdoaXRlLXNwYWNlOiBub3dyYXA7IG92ZXJmbG93OiBoaWRkZW47IHRleHQtb3ZlcmZsb3c6IGVsbGlwc2lzOw0KfQ0KLmRhdGUgew0KICBwb3NpdGlvbjogYWJzb2x1dGU7IGJvdHRvbTogMDsgbGVmdDogMDsgcmlnaHQ6IDA7DQogIGJhY2tncm91bmQ6IHJnYmEoMTgsIDQ4LCA5OCwgMC41OCk7DQogIGNvbG9yOiAjZmZmOyBmb250LXNpemU6IDEwcHg7IHRleHQtYWxpZ246IGNlbnRlcjsgcGFkZGluZzogM3B4Ow0KICBsZXR0ZXItc3BhY2luZzogLjJweDsNCn0NCjwvc3R5bGU+DQo=
+<script setup>
+import { ref, onMounted, computed } from 'vue'
+import { useRouter } from 'vue-router'
+import { getAllPhotos, getAllProjects } from '@/utils/db'
+import dayjs from 'dayjs'
+
+const router = useRouter()
+const photos = ref([])
+const projects = ref([])
+const keyword = ref('')
+const filterProject = ref('')
+
+const projectMap = computed(() => {
+  const m = {}
+  projects.value.forEach(p => { m[p.id] = p.name })
+  return m
+})
+
+const filtered = computed(() => {
+  let list = photos.value
+  if (filterProject.value) list = list.filter(p => p.projectId === filterProject.value)
+  if (keyword.value) {
+    const k = keyword.value.toLowerCase()
+    list = list.filter(p => (p.watermarkText || '').toLowerCase().includes(k) || (projectMap.value[p.projectId] || '').toLowerCase().includes(k))
+  }
+  return list
+})
+
+onMounted(async () => {
+  photos.value = await getAllPhotos()
+  projects.value = await getAllProjects()
+})
+</script>
+
+<template>
+  <div class="page">
+    <header class="nav-bar">
+      <span class="nav-btn"></span>
+      <span class="title">图库</span>
+      <span class="nav-btn"></span>
+    </header>
+    <div class="filters">
+      <input :value="keyword" class="form-input" placeholder="搜索工程或水印内容" @input="keyword = $event.target.value" />
+      <select v-model="filterProject" class="form-input">
+        <option value="">全部工程</option>
+        <option v-for="p in projects" :key="p.id" :value="p.id">{{ p.name }}</option>
+      </select>
+    </div>
+    <div v-if="filtered.length" class="gallery">
+      <div v-for="p in filtered" :key="p.id" class="cell" @click="router.push(`/photo/${p.id}`)">
+        <img :src="p.thumbnail" />
+        <div class="overlay">{{ projectMap[p.projectId] || '' }}</div>
+        <div class="date">{{ dayjs(p.createdAt).format('MM-DD HH:mm') }}</div>
+      </div>
+    </div>
+    <div v-else class="empty-state">
+      <div class="icon">🖼️</div>
+      <div class="desc">暂无照片<br>在清单项中拍照后，照片会显示在这里</div>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+.filters { display: flex; gap: 8px; padding: 12px 14px 12px; }
+.filters .form-input {
+  background: #fff;
+  border-radius: 12px;
+  font-size: 13px;
+  padding: 10px 12px;
+  border-color: #DDE8F8;
+  box-shadow: 0 3px 10px rgba(24, 70, 140, 0.05);
+}
+.filters select.form-input { flex: 0 0 38%; padding-right: 30px; background-position: right 9px center; }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  padding: 0 14px 24px;
+}
+.cell {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid #DCE8F8;
+  box-shadow: 0 3px 10px rgba(24, 70, 140, 0.1);
+}
+.cell:active { transform: scale(.98); }
+.cell img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.overlay {
+  position: absolute; top: 0; left: 0; right: 0;
+  background: linear-gradient(rgba(12, 36, 78, 0.74), transparent);
+  color: #fff; font-size: 10px; padding: 5px 6px 14px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.date {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  background: rgba(18, 48, 98, 0.58);
+  color: #fff; font-size: 10px; text-align: center; padding: 3px;
+  letter-spacing: .2px;
+}
+</style>

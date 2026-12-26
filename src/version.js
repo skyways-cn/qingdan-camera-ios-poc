@@ -1,1 +1,4 @@
-Ly8g5bqU55So54mI5pys5Y+377yI5ZSv5LiA5p2l5rqQ77yM5pi+56S65Zyo44CM6K6+572uIOKGkiDlhbPkuo7jgI3vvJvljYfnuqfop4TliJnop4Egc2NyaXB0cy9idW1wLXZlcnNpb24ubWpz77yJDQovLyDop4TliJnvvJrlsI/mlLnliqgg4oaSIOWwj+aVsOeCueWQjiArMe+8iOWmgiAxLjAg4oaSIDEuMSDihpIgMS4y77yJ77yb5aSn5pS55YqoIOKGkiDmlbTmlbDkvY0gKzHjgIHlsI/mlbDkvY3lvZIgMO+8iOWmgiAxLngg4oaSIDIuMO+8iQ0KZXhwb3J0IGNvbnN0IEFQUF9WRVJTSU9OID0gJzEuMCcNCmV4cG9ydCBjb25zdCBBUFBfVkVSU0lPTl9DT0RFID0gNTINCg==
+// 应用版本号（唯一来源，显示在「设置 → 关于」；升级规则见 scripts/bump-version.mjs）
+// 规则：小改动 → 小数点后 +1（如 1.0 → 1.1 → 1.2）；大改动 → 整数位 +1、小数位归 0（如 1.x → 2.0）
+export const APP_VERSION = '1.0'
+export const APP_VERSION_CODE = 52

@@ -1,1 +1,140 @@
-cGFja2FnZSBjb20uZ2N4Yy5wcm87CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQ7CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcDsKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwRmFjdG9yeTsKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuTWF0cml4OwppbXBvcnQgYW5kcm9pZC5uZXQuVXJpOwppbXBvcnQgYW5kcm9pZC51dGlsLkJhc2U2NDsKCmltcG9ydCBhbmRyb2lkeC5leGlmaW50ZXJmYWNlLm1lZGlhLkV4aWZJbnRlcmZhY2U7CgppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlJbnB1dFN0cmVhbTsKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5T3V0cHV0U3RyZWFtOwppbXBvcnQgamF2YS5pby5GaWxlOwppbXBvcnQgamF2YS5pby5GaWxlSW5wdXRTdHJlYW07CmltcG9ydCBqYXZhLmlvLklucHV0U3RyZWFtOwoKLyoqIOWbvueJh+ivu+WPliArIOaMiSBFWElGIOaRhuatoyArIOWOi+e8qe+8iOmVv+i+ueKJpDE5MjDvvInovawgZGF0YVVSTCAqLwpmaW5hbCBjbGFzcyBJbWFnZVV0aWxzIHsKCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBpbnQgTUFYX0RJTSA9IDE5MjA7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBpbnQgSlBFR19RVUFMSVRZID0gODg7CgogICAgcHJpdmF0ZSBJbWFnZVV0aWxzKCkge30KCiAgICBzdGF0aWMgU3RyaW5nIGZpbGVUb0RhdGFVcmwoRmlsZSBmaWxlKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBieXRlW10gYnl0ZXMgPSBuZXcgYnl0ZVsoaW50KSBmaWxlLmxlbmd0aCgpXTsKICAgICAgICBGaWxlSW5wdXRTdHJlYW0gaW4gPSBuZXcgRmlsZUlucHV0U3RyZWFtKGZpbGUpOwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGludCBvZmYgPSAwOwogICAgICAgICAgICB3aGlsZSAob2ZmIDwgYnl0ZXMubGVuZ3RoKSB7CiAgICAgICAgICAgICAgICBpbnQgbiA9IGluLnJlYWQoYnl0ZXMsIG9mZiwgYnl0ZXMubGVuZ3RoIC0gb2ZmKTsKICAgICAgICAgICAgICAgIGlmIChuIDwgMCkgYnJlYWs7CiAgICAgICAgICAgICAgICBvZmYgKz0gbjsKICAgICAgICAgICAgfQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIGluLmNsb3NlKCk7CiAgICAgICAgfQogICAgICAgIGludCBvcmllbnRhdGlvbiA9IEV4aWZJbnRlcmZhY2UuT1JJRU5UQVRJT05fTk9STUFMOwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIEV4aWZJbnRlcmZhY2UgZXhpZiA9IG5ldyBFeGlmSW50ZXJmYWNlKGZpbGUuZ2V0QWJzb2x1dGVQYXRoKCkpOwogICAgICAgICAgICBvcmllbnRhdGlvbiA9IGV4aWYuZ2V0QXR0cmlidXRlSW50KEV4aWZJbnRlcmZhY2UuVEFHX09SSUVOVEFUSU9OLCBFeGlmSW50ZXJmYWNlLk9SSUVOVEFUSU9OX05PUk1BTCk7CiAgICAgICAgfSBjYXRjaCAoVGhyb3dhYmxlIGlnbm9yZWQpIHsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGJ5dGVzVG9EYXRhVXJsKGJ5dGVzLCBvcmllbnRhdGlvbik7CiAgICB9CgogICAgc3RhdGljIFN0cmluZyB1cmlUb0RhdGFVcmwoQ29udGV4dCBjb250ZXh0LCBVcmkgdXJpKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBJbnB1dFN0cmVhbSBpbiA9IGNvbnRleHQuZ2V0Q29udGVudFJlc29sdmVyKCkub3BlbklucHV0U3RyZWFtKHVyaSk7CiAgICAgICAgaWYgKGluID09IG51bGwpIHRocm93IG5ldyBJbGxlZ2FsU3RhdGVFeGNlcHRpb24oIuaXoOazleaJk+W8gOaJgOmAieWbvueJhyIpOwogICAgICAgIEJ5dGVBcnJheU91dHB1dFN0cmVhbSBib3MgPSBuZXcgQnl0ZUFycmF5T3V0cHV0U3RyZWFtKCk7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgYnl0ZVtdIGJ1ZiA9IG5ldyBieXRlWzE2ICogMTAyNF07CiAgICAgICAgICAgIGludCBuOwogICAgICAgICAgICB3aGlsZSAoKG4gPSBpbi5yZWFkKGJ1ZikpID4gMCkgYm9zLndyaXRlKGJ1ZiwgMCwgbik7CiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgaW4uY2xvc2UoKTsKICAgICAgICB9CiAgICAgICAgYnl0ZVtdIGJ5dGVzID0gYm9zLnRvQnl0ZUFycmF5KCk7CiAgICAgICAgaW50IG9yaWVudGF0aW9uID0gRXhpZkludGVyZmFjZS5PUklFTlRBVElPTl9OT1JNQUw7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgRXhpZkludGVyZmFjZSBleGlmID0gbmV3IEV4aWZJbnRlcmZhY2UobmV3IEJ5dGVBcnJheUlucHV0U3RyZWFtKGJ5dGVzKSk7CiAgICAgICAgICAgIG9yaWVudGF0aW9uID0gZXhpZi5nZXRBdHRyaWJ1dGVJbnQoRXhpZkludGVyZmFjZS5UQUdfT1JJRU5UQVRJT04sIEV4aWZJbnRlcmZhY2UuT1JJRU5UQVRJT05fTk9STUFMKTsKICAgICAgICB9IGNhdGNoIChUaHJvd2FibGUgaWdub3JlZCkgewogICAgICAgIH0KICAgICAgICByZXR1cm4gYnl0ZXNUb0RhdGFVcmwoYnl0ZXMsIG9yaWVudGF0aW9uKTsKICAgIH0KCiAgICBzdGF0aWMgU3RyaW5nIGJ5dGVzVG9EYXRhVXJsKGJ5dGVbXSBieXRlcywgaW50IGV4aWZPcmllbnRhdGlvbikgdGhyb3dzIEV4Y2VwdGlvbiB7CiAgICAgICAgQml0bWFwRmFjdG9yeS5PcHRpb25zIGJvdW5kcyA9IG5ldyBCaXRtYXBGYWN0b3J5Lk9wdGlvbnMoKTsKICAgICAgICBib3VuZHMuaW5KdXN0RGVjb2RlQm91bmRzID0gdHJ1ZTsKICAgICAgICBCaXRtYXBGYWN0b3J5LmRlY29kZUJ5dGVBcnJheShieXRlcywgMCwgYnl0ZXMubGVuZ3RoLCBib3VuZHMpOwogICAgICAgIGludCBzYW1wbGUgPSAxOwogICAgICAgIGludCBtYXhTaWRlID0gTWF0aC5tYXgoYm91bmRzLm91dFdpZHRoLCBib3VuZHMub3V0SGVpZ2h0KTsKICAgICAgICB3aGlsZSAobWF4U2lkZSA+IDAgJiYgbWF4U2lkZSAvIHNhbXBsZSA+IE1BWF9ESU0gKiAyKSBzYW1wbGUgKj0gMjsKCiAgICAgICAgQml0bWFwRmFjdG9yeS5PcHRpb25zIG9wdHMgPSBuZXcgQml0bWFwRmFjdG9yeS5PcHRpb25zKCk7CiAgICAgICAgb3B0cy5pblNhbXBsZVNpemUgPSBzYW1wbGU7CiAgICAgICAgQml0bWFwIGJtcCA9IEJpdG1hcEZhY3RvcnkuZGVjb2RlQnl0ZUFycmF5KGJ5dGVzLCAwLCBieXRlcy5sZW5ndGgsIG9wdHMpOwogICAgICAgIGlmIChibXAgPT0gbnVsbCkgdGhyb3cgbmV3IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbigi5Zu+54mH6Kej56CB5aSx6LSl77yI5qC85byP5LiN5pSv5oyB77yJIik7CgogICAgICAgIE1hdHJpeCBtYXRyaXggPSBuZXcgTWF0cml4KCk7CiAgICAgICAgYm9vbGVhbiBuZWVkVHJhbnNmb3JtID0gdHJ1ZTsKICAgICAgICBzd2l0Y2ggKGV4aWZPcmllbnRhdGlvbikgewogICAgICAgICAgICBjYXNlIEV4aWZJbnRlcmZhY2UuT1JJRU5UQVRJT05fUk9UQVRFXzkwOgogICAgICAgICAgICAgICAgbWF0cml4LnBvc3RSb3RhdGUoOTApOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgRXhpZkludGVyZmFjZS5PUklFTlRBVElPTl9ST1RBVEVfMTgwOgogICAgICAgICAgICAgICAgbWF0cml4LnBvc3RSb3RhdGUoMTgwKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIEV4aWZJbnRlcmZhY2UuT1JJRU5UQVRJT05fUk9UQVRFXzI3MDoKICAgICAgICAgICAgICAgIG1hdHJpeC5wb3N0Um90YXRlKDI3MCk7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgY2FzZSBFeGlmSW50ZXJmYWNlLk9SSUVOVEFUSU9OX0ZMSVBfSE9SSVpPTlRBTDoKICAgICAgICAgICAgICAgIG1hdHJpeC5wb3N0U2NhbGUoLTFmLCAxZik7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgY2FzZSBFeGlmSW50ZXJmYWNlLk9SSUVOVEFUSU9OX0ZMSVBfVkVSVElDQUw6CiAgICAgICAgICAgICAgICBtYXRyaXgucG9zdFNjYWxlKDFmLCAtMWYpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgRXhpZkludGVyZmFjZS5PUklFTlRBVElPTl9UUkFOU1BPU0U6CiAgICAgICAgICAgICAgICBtYXRyaXgucG9zdFJvdGF0ZSg5MCk7CiAgICAgICAgICAgICAgICBtYXRyaXgucG9zdFNjYWxlKC0xZiwgMWYpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgRXhpZkludGVyZmFjZS5PUklFTlRBVElPTl9UUkFOU1ZFUlNFOgogICAgICAgICAgICAgICAgbWF0cml4LnBvc3RSb3RhdGUoMjcwKTsKICAgICAgICAgICAgICAgIG1hdHJpeC5wb3N0U2NhbGUoLTFmLCAxZik7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgZGVmYXVsdDoKICAgICAgICAgICAgICAgIG5lZWRUcmFuc2Zvcm0gPSBmYWxzZTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgIH0KICAgICAgICBpZiAobmVlZFRyYW5zZm9ybSkgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgQml0bWFwIHJvdGF0ZWQgPSBCaXRtYXAuY3JlYXRlQml0bWFwKGJtcCwgMCwgMCwgYm1wLmdldFdpZHRoKCksIGJtcC5nZXRIZWlnaHQoKSwgbWF0cml4LCB0cnVlKTsKICAgICAgICAgICAgICAgIGlmIChyb3RhdGVkICE9IGJtcCkgewogICAgICAgICAgICAgICAgICAgIGJtcC5yZWN5Y2xlKCk7CiAgICAgICAgICAgICAgICAgICAgYm1wID0gcm90YXRlZDsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBjYXRjaCAoVGhyb3dhYmxlIGlnbm9yZWQpIHsKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgaW50IHcgPSBibXAuZ2V0V2lkdGgoKTsKICAgICAgICBpbnQgaCA9IGJtcC5nZXRIZWlnaHQoKTsKICAgICAgICBpbnQgbWF4ID0gTWF0aC5tYXgodywgaCk7CiAgICAgICAgaWYgKG1heCA+IE1BWF9ESU0pIHsKICAgICAgICAgICAgZmxvYXQgc2NhbGUgPSAoZmxvYXQpIE1BWF9ESU0gLyBtYXg7CiAgICAgICAgICAgIEJpdG1hcCBzY2FsZWQgPSBCaXRtYXAuY3JlYXRlU2NhbGVkQml0bWFwKGJtcCwgTWF0aC5yb3VuZCh3ICogc2NhbGUpLCBNYXRoLnJvdW5kKGggKiBzY2FsZSksIHRydWUpOwogICAgICAgICAgICBpZiAoc2NhbGVkICE9IGJtcCkgYm1wLnJlY3ljbGUoKTsKICAgICAgICAgICAgYm1wID0gc2NhbGVkOwogICAgICAgIH0KCiAgICAgICAgQnl0ZUFycmF5T3V0cHV0U3RyZWFtIG91dCA9IG5ldyBCeXRlQXJyYXlPdXRwdXRTdHJlYW0oKTsKICAgICAgICBibXAuY29tcHJlc3MoQml0bWFwLkNvbXByZXNzRm9ybWF0LkpQRUcsIEpQRUdfUVVBTElUWSwgb3V0KTsKICAgICAgICBibXAucmVjeWNsZSgpOwoKICAgICAgICBTdHJpbmcgYjY0ID0gQmFzZTY0LmVuY29kZVRvU3RyaW5nKG91dC50b0J5dGVBcnJheSgpLCBCYXNlNjQuTk9fV1JBUCk7CiAgICAgICAgcmV0dXJuICJkYXRhOmltYWdlL2pwZWc7YmFzZTY0LCIgKyBiNjQ7CiAgICB9Cn0K
+package com.gcxc.pro;
+
+import android.content.Context;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
+import android.graphics.Matrix;
+import android.net.Uri;
+import android.util.Base64;
+
+import androidx.exifinterface.media.ExifInterface;
+
+import java.io.ByteArrayInputStream;
+import java.io.ByteArrayOutputStream;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.InputStream;
+
+/** 图片读取 + 按 EXIF 摆正 + 压缩（长边≤1920）转 dataURL */
+final class ImageUtils {
+
+    private static final int MAX_DIM = 1920;
+    private static final int JPEG_QUALITY = 88;
+
+    private ImageUtils() {}
+
+    static String fileToDataUrl(File file) throws Exception {
+        byte[] bytes = new byte[(int) file.length()];
+        FileInputStream in = new FileInputStream(file);
+        try {
+            int off = 0;
+            while (off < bytes.length) {
+                int n = in.read(bytes, off, bytes.length - off);
+                if (n < 0) break;
+                off += n;
+            }
+        } finally {
+            in.close();
+        }
+        int orientation = ExifInterface.ORIENTATION_NORMAL;
+        try {
+            ExifInterface exif = new ExifInterface(file.getAbsolutePath());
+            orientation = exif.getAttributeInt(ExifInterface.TAG_ORIENTATION, ExifInterface.ORIENTATION_NORMAL);
+        } catch (Throwable ignored) {
+        }
+        return bytesToDataUrl(bytes, orientation);
+    }
+
+    static String uriToDataUrl(Context context, Uri uri) throws Exception {
+        InputStream in = context.getContentResolver().openInputStream(uri);
+        if (in == null) throw new IllegalStateException("无法打开所选图片");
+        ByteArrayOutputStream bos = new ByteArrayOutputStream();
+        try {
+            byte[] buf = new byte[16 * 1024];
+            int n;
+            while ((n = in.read(buf)) > 0) bos.write(buf, 0, n);
+        } finally {
+            in.close();
+        }
+        byte[] bytes = bos.toByteArray();
+        int orientation = ExifInterface.ORIENTATION_NORMAL;
+        try {
+            ExifInterface exif = new ExifInterface(new ByteArrayInputStream(bytes));
+            orientation = exif.getAttributeInt(ExifInterface.TAG_ORIENTATION, ExifInterface.ORIENTATION_NORMAL);
+        } catch (Throwable ignored) {
+        }
+        return bytesToDataUrl(bytes, orientation);
+    }
+
+    static String bytesToDataUrl(byte[] bytes, int exifOrientation) throws Exception {
+        BitmapFactory.Options bounds = new BitmapFactory.Options();
+        bounds.inJustDecodeBounds = true;
+        BitmapFactory.decodeByteArray(bytes, 0, bytes.length, bounds);
+        int sample = 1;
+        int maxSide = Math.max(bounds.outWidth, bounds.outHeight);
+        while (maxSide > 0 && maxSide / sample > MAX_DIM * 2) sample *= 2;
+
+        BitmapFactory.Options opts = new BitmapFactory.Options();
+        opts.inSampleSize = sample;
+        Bitmap bmp = BitmapFactory.decodeByteArray(bytes, 0, bytes.length, opts);
+        if (bmp == null) throw new IllegalStateException("图片解码失败（格式不支持）");
+
+        Matrix matrix = new Matrix();
+        boolean needTransform = true;
+        switch (exifOrientation) {
+            case ExifInterface.ORIENTATION_ROTATE_90:
+                matrix.postRotate(90);
+                break;
+            case ExifInterface.ORIENTATION_ROTATE_180:
+                matrix.postRotate(180);
+                break;
+            case ExifInterface.ORIENTATION_ROTATE_270:
+                matrix.postRotate(270);
+                break;
+            case ExifInterface.ORIENTATION_FLIP_HORIZONTAL:
+                matrix.postScale(-1f, 1f);
+                break;
+            case ExifInterface.ORIENTATION_FLIP_VERTICAL:
+                matrix.postScale(1f, -1f);
+                break;
+            case ExifInterface.ORIENTATION_TRANSPOSE:
+                matrix.postRotate(90);
+                matrix.postScale(-1f, 1f);
+                break;
+            case ExifInterface.ORIENTATION_TRANSVERSE:
+                matrix.postRotate(270);
+                matrix.postScale(-1f, 1f);
+                break;
+            default:
+                needTransform = false;
+                break;
+        }
+        if (needTransform) {
+            try {
+                Bitmap rotated = Bitmap.createBitmap(bmp, 0, 0, bmp.getWidth(), bmp.getHeight(), matrix, true);
+                if (rotated != bmp) {
+                    bmp.recycle();
+                    bmp = rotated;
+                }
+            } catch (Throwable ignored) {
+            }
+        }
+
+        int w = bmp.getWidth();
+        int h = bmp.getHeight();
+        int max = Math.max(w, h);
+        if (max > MAX_DIM) {
+            float scale = (float) MAX_DIM / max;
+            Bitmap scaled = Bitmap.createScaledBitmap(bmp, Math.round(w * scale), Math.round(h * scale), true);
+            if (scaled != bmp) bmp.recycle();
+            bmp = scaled;
+        }
+
+        ByteArrayOutputStream out = new ByteArrayOutputStream();
+        bmp.compress(Bitmap.CompressFormat.JPEG, JPEG_QUALITY, out);
+        bmp.recycle();
+
+        String b64 = Base64.encodeToString(out.toByteArray(), Base64.NO_WRAP);
+        return "data:image/jpeg;base64," + b64;
+    }
+}

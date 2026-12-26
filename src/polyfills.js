@@ -1,1 +1,128 @@
-LyoqCiAqIOaXp+eJiOWuieWNkyBXZWJWaWV3IOi/kOihjOaXtiBBUEkg5Z6r54mH44CCCiAqIOWcqOW6lOeUqOWFpeWPo+acgOWFiOW8leWFpe+8jOmBv+WFjeesrOS4ieaWueW6k++8iOWmgiBwZGYuanMg5paw54mI77yJ5Zyo5pen5YaF5qC45LiK5Zug57y65bCR5pawIEFQSSDnm7TmjqXmiqXplJnjgIIKICovCgovLyBFUzIwMjQgUHJvbWlzZS53aXRoUmVzb2x2ZXJz77yIQ2hyb21lL1dlYlZpZXcgMTE5KyDmiY3mnInvvIkKaWYgKHR5cGVvZiBQcm9taXNlLndpdGhSZXNvbHZlcnMgIT09ICdmdW5jdGlvbicpIHsKICBQcm9taXNlLndpdGhSZXNvbHZlcnMgPSBmdW5jdGlvbiB3aXRoUmVzb2x2ZXJzKCkgewogICAgbGV0IHJlc29sdmUKICAgIGxldCByZWplY3QKICAgIGNvbnN0IHByb21pc2UgPSBuZXcgdGhpcygocmVzLCByZWopID0+IHsKICAgICAgcmVzb2x2ZSA9IHJlcwogICAgICByZWplY3QgPSByZWoKICAgIH0pCiAgICByZXR1cm4geyBwcm9taXNlLCByZXNvbHZlLCByZWplY3QgfQogIH0KfQoKLy8gLS0tLS0tLS0tLSDku6XkuIvkuLrlhoXnva4gQ0FEIOWbvue6uOafpeeci+WZqO+8iHRocmVlIC8gbWxpZ2h0Y2Fk77yJ5Zyo5penIFdlYlZpZXcg5LiK55qE5YW85a655Z6r54mHIC0tLS0tLS0tLS0KCi8vIEVTMjAyMCBQcm9taXNlLmFsbFNldHRsZWQKaWYgKHR5cGVvZiBQcm9taXNlLmFsbFNldHRsZWQgIT09ICdmdW5jdGlvbicpIHsKICBQcm9taXNlLmFsbFNldHRsZWQgPSBmdW5jdGlvbiBhbGxTZXR0bGVkKGxpc3QpIHsKICAgIHJldHVybiBQcm9taXNlLmFsbChBcnJheS5mcm9tKGxpc3QgfHwgW10sIGl0ZW0gPT4gUHJvbWlzZS5yZXNvbHZlKGl0ZW0pLnRoZW4oCiAgICAgIHZhbHVlID0+ICh7IHN0YXR1czogJ2Z1bGZpbGxlZCcsIHZhbHVlIH0pLAogICAgICByZWFzb24gPT4gKHsgc3RhdHVzOiAncmVqZWN0ZWQnLCByZWFzb24gfSkKICAgICkpKQogIH0KfQoKLy8gRVMyMDIyIE9iamVjdC5oYXNPd24KaWYgKHR5cGVvZiBPYmplY3QuaGFzT3duICE9PSAnZnVuY3Rpb24nKSB7CiAgT2JqZWN0Lmhhc093biA9IGZ1bmN0aW9uIGhhc093bihvYmosIGtleSkgewogICAgcmV0dXJuIG9iaiAhPSBudWxsICYmIE9iamVjdC5wcm90b3R5cGUuaGFzT3duUHJvcGVydHkuY2FsbChPYmplY3Qob2JqKSwga2V5KQogIH0KfQoKLy8gRVMyMDIxIFN0cmluZy5wcm90b3R5cGUucmVwbGFjZUFsbAppZiAodHlwZW9mIFN0cmluZy5wcm90b3R5cGUucmVwbGFjZUFsbCAhPT0gJ2Z1bmN0aW9uJykgewogIFN0cmluZy5wcm90b3R5cGUucmVwbGFjZUFsbCA9IGZ1bmN0aW9uIHJlcGxhY2VBbGwoc2VhcmNoLCByZXBsYWNlbWVudCkgewogICAgaWYgKHNlYXJjaCBpbnN0YW5jZW9mIFJlZ0V4cCkgewogICAgICBpZiAoIXNlYXJjaC5nbG9iYWwpIHRocm93IG5ldyBUeXBlRXJyb3IoJ3JlcGxhY2VBbGwgbXVzdCBiZSBjYWxsZWQgd2l0aCBhIGdsb2JhbCBSZWdFeHAnKQogICAgICByZXR1cm4gdGhpcy5yZXBsYWNlKHNlYXJjaCwgcmVwbGFjZW1lbnQpCiAgICB9CiAgICByZXR1cm4gdGhpcy5zcGxpdChTdHJpbmcoc2VhcmNoKSkuam9pbihTdHJpbmcocmVwbGFjZW1lbnQpKQogIH0KfQoKLy8gRVMyMDE5IEFycmF5LnByb3RvdHlwZS5mbGF0IC8gZmxhdE1hcCAvIE9iamVjdC5mcm9tRW50cmllcyAvIFN0cmluZy50cmltU3RhcnQgLyB0cmltRW5kCmlmICh0eXBlb2YgQXJyYXkucHJvdG90eXBlLmZsYXQgIT09ICdmdW5jdGlvbicpIHsKICBBcnJheS5wcm90b3R5cGUuZmxhdCA9IGZ1bmN0aW9uIGZsYXQoZGVwdGgpIHsKICAgIGNvbnN0IGQgPSBkZXB0aCA9PT0gdW5kZWZpbmVkID8gMSA6IE51bWJlcihkZXB0aCkKICAgIHJldHVybiB0aGlzLnJlZHVjZSgoYWNjLCB2YWwpID0+IGFjYy5jb25jYXQoZCA+IDAgJiYgQXJyYXkuaXNBcnJheSh2YWwpID8gdmFsLmZsYXQoZCAtIDEpIDogdmFsKSwgW10pCiAgfQp9CmlmICh0eXBlb2YgQXJyYXkucHJvdG90eXBlLmZsYXRNYXAgIT09ICdmdW5jdGlvbicpIHsKICBBcnJheS5wcm90b3R5cGUuZmxhdE1hcCA9IGZ1bmN0aW9uIGZsYXRNYXAoZm4sIHRoaXNBcmcpIHsKICAgIHJldHVybiB0aGlzLm1hcChmbiwgdGhpc0FyZykuZmxhdCgpCiAgfQp9CmlmICh0eXBlb2YgT2JqZWN0LmZyb21FbnRyaWVzICE9PSAnZnVuY3Rpb24nKSB7CiAgT2JqZWN0LmZyb21FbnRyaWVzID0gZnVuY3Rpb24gZnJvbUVudHJpZXMoZW50cmllcykgewogICAgY29uc3Qgb3V0ID0ge30KICAgIGZvciAoY29uc3QgcGFpciBvZiBlbnRyaWVzKSBvdXRbcGFpclswXV0gPSBwYWlyWzFdCiAgICByZXR1cm4gb3V0CiAgfQp9CmlmICh0eXBlb2YgU3RyaW5nLnByb3RvdHlwZS50cmltU3RhcnQgIT09ICdmdW5jdGlvbicpIHsKICBTdHJpbmcucHJvdG90eXBlLnRyaW1TdGFydCA9IGZ1bmN0aW9uIHRyaW1TdGFydCgpIHsgcmV0dXJuIHRoaXMucmVwbGFjZSgvXlxzKy8sICcnKSB9Cn0KaWYgKHR5cGVvZiBTdHJpbmcucHJvdG90eXBlLnRyaW1FbmQgIT09ICdmdW5jdGlvbicpIHsKICBTdHJpbmcucHJvdG90eXBlLnRyaW1FbmQgPSBmdW5jdGlvbiB0cmltRW5kKCkgeyByZXR1cm4gdGhpcy5yZXBsYWNlKC9ccyskLywgJycpIH0KfQoKLy8gRVMyMDIyIEFycmF5LnByb3RvdHlwZS5hdCAvIFN0cmluZy5wcm90b3R5cGUuYXQKaWYgKHR5cGVvZiBBcnJheS5wcm90b3R5cGUuYXQgIT09ICdmdW5jdGlvbicpIHsKICBjb25zdCBhdCA9IGZ1bmN0aW9uIGF0KGluZGV4KSB7CiAgICBjb25zdCBsZW4gPSB0aGlzLmxlbmd0aCA+Pj4gMAogICAgY29uc3QgbiA9IE1hdGgudHJ1bmMoTnVtYmVyKGluZGV4KSkgfHwgMAogICAgcmV0dXJuIHRoaXNbbiA8IDAgPyBsZW4gKyBuIDogbl0KICB9CiAgQXJyYXkucHJvdG90eXBlLmF0ID0gYXQKICBpZiAodHlwZW9mIFN0cmluZy5wcm90b3R5cGUuYXQgIT09ICdmdW5jdGlvbicpIHsKICAgIFN0cmluZy5wcm90b3R5cGUuYXQgPSBmdW5jdGlvbiAoaW5kZXgpIHsKICAgICAgcmV0dXJuIGF0LmNhbGwodGhpcywgaW5kZXgpCiAgICB9CiAgfQp9CgovLyBzdHJ1Y3R1cmVkQ2xvbmXvvIjml6cgV2ViVmlldyDml6Dljp/nlJ/lrp7njrDvvJvnlKjkuo7mn6XnnIvlmajlhoXpg6jorrDlvZXmt7Hmi7fotJ3vvIkKaWYgKHR5cGVvZiB3aW5kb3cuc3RydWN0dXJlZENsb25lICE9PSAnZnVuY3Rpb24nKSB7CiAgd2luZG93LnN0cnVjdHVyZWRDbG9uZSA9IGZ1bmN0aW9uIHN0cnVjdHVyZWRDbG9uZSh2YWx1ZSkgewogICAgY29uc3Qgc2VlbiA9IG5ldyBXZWFrTWFwKCkKICAgIGNvbnN0IGNsb25lID0gKHYpID0+IHsKICAgICAgaWYgKHYgPT09IG51bGwgfHwgdHlwZW9mIHYgIT09ICdvYmplY3QnKSByZXR1cm4gdgogICAgICBpZiAoc2Vlbi5oYXModikpIHJldHVybiBzZWVuLmdldCh2KQogICAgICBpZiAodiBpbnN0YW5jZW9mIERhdGUpIHJldHVybiBuZXcgRGF0ZSh2LmdldFRpbWUoKSkKICAgICAgaWYgKHYgaW5zdGFuY2VvZiBSZWdFeHApIHJldHVybiBuZXcgUmVnRXhwKHYuc291cmNlLCB2LmZsYWdzKQogICAgICBpZiAoQXJyYXlCdWZmZXIuaXNWaWV3KHYpKSB7CiAgICAgICAgcmV0dXJuIG5ldyB2LmNvbnN0cnVjdG9yKHYuYnVmZmVyLnNsaWNlKHYuYnl0ZU9mZnNldCwgdi5ieXRlT2Zmc2V0ICsgdi5ieXRlTGVuZ3RoKSkKICAgICAgfQogICAgICBpZiAodiBpbnN0YW5jZW9mIEFycmF5QnVmZmVyKSByZXR1cm4gdi5zbGljZSgwKQogICAgICBpZiAoQXJyYXkuaXNBcnJheSh2KSkgewogICAgICAgIGNvbnN0IGFyciA9IFtdCiAgICAgICAgc2Vlbi5zZXQodiwgYXJyKQogICAgICAgIGZvciAobGV0IGkgPSAwOyBpIDwgdi5sZW5ndGg7IGkrKykgYXJyW2ldID0gY2xvbmUodltpXSkKICAgICAgICByZXR1cm4gYXJyCiAgICAgIH0KICAgICAgaWYgKHR5cGVvZiBNYXAgPT09ICdmdW5jdGlvbicgJiYgdiBpbnN0YW5jZW9mIE1hcCkgewogICAgICAgIGNvbnN0IG0gPSBuZXcgTWFwKCkKICAgICAgICBzZWVuLnNldCh2LCBtKQogICAgICAgIHYuZm9yRWFjaCgodmFsLCBrZXkpID0+IG0uc2V0KGNsb25lKGtleSksIGNsb25lKHZhbCkpKQogICAgICAgIHJldHVybiBtCiAgICAgIH0KICAgICAgaWYgKHR5cGVvZiBTZXQgPT09ICdmdW5jdGlvbicgJiYgdiBpbnN0YW5jZW9mIFNldCkgewogICAgICAgIGNvbnN0IHMgPSBuZXcgU2V0KCkKICAgICAgICBzZWVuLnNldCh2LCBzKQogICAgICAgIHYuZm9yRWFjaCh2YWwgPT4gcy5hZGQoY2xvbmUodmFsKSkpCiAgICAgICAgcmV0dXJuIHMKICAgICAgfQogICAgICBjb25zdCBvdXQgPSB7fQogICAgICBzZWVuLnNldCh2LCBvdXQpCiAgICAgIGZvciAoY29uc3Qga2V5IG9mIE9iamVjdC5rZXlzKHYpKSBvdXRba2V5XSA9IGNsb25lKHZba2V5XSkKICAgICAgcmV0dXJuIG91dAogICAgfQogICAgcmV0dXJuIGNsb25lKHZhbHVlKQogIH0KfQo=
+/**
+ * 旧版安卓 WebView 运行时 API 垫片。
+ * 在应用入口最先引入，避免第三方库（如 pdf.js 新版）在旧内核上因缺少新 API 直接报错。
+ */
+
+// ES2024 Promise.withResolvers（Chrome/WebView 119+ 才有）
+if (typeof Promise.withResolvers !== 'function') {
+  Promise.withResolvers = function withResolvers() {
+    let resolve
+    let reject
+    const promise = new this((res, rej) => {
+      resolve = res
+      reject = rej
+    })
+    return { promise, resolve, reject }
+  }
+}
+
+// ---------- 以下为内置 CAD 图纸查看器（three / mlightcad）在旧 WebView 上的兼容垫片 ----------
+
+// ES2020 Promise.allSettled
+if (typeof Promise.allSettled !== 'function') {
+  Promise.allSettled = function allSettled(list) {
+    return Promise.all(Array.from(list || [], item => Promise.resolve(item).then(
+      value => ({ status: 'fulfilled', value }),
+      reason => ({ status: 'rejected', reason })
+    )))
+  }
+}
+
+// ES2022 Object.hasOwn
+if (typeof Object.hasOwn !== 'function') {
+  Object.hasOwn = function hasOwn(obj, key) {
+    return obj != null && Object.prototype.hasOwnProperty.call(Object(obj), key)
+  }
+}
+
+// ES2021 String.prototype.replaceAll
+if (typeof String.prototype.replaceAll !== 'function') {
+  String.prototype.replaceAll = function replaceAll(search, replacement) {
+    if (search instanceof RegExp) {
+      if (!search.global) throw new TypeError('replaceAll must be called with a global RegExp')
+      return this.replace(search, replacement)
+    }
+    return this.split(String(search)).join(String(replacement))
+  }
+}
+
+// ES2019 Array.prototype.flat / flatMap / Object.fromEntries / String.trimStart / trimEnd
+if (typeof Array.prototype.flat !== 'function') {
+  Array.prototype.flat = function flat(depth) {
+    const d = depth === undefined ? 1 : Number(depth)
+    return this.reduce((acc, val) => acc.concat(d > 0 && Array.isArray(val) ? val.flat(d - 1) : val), [])
+  }
+}
+if (typeof Array.prototype.flatMap !== 'function') {
+  Array.prototype.flatMap = function flatMap(fn, thisArg) {
+    return this.map(fn, thisArg).flat()
+  }
+}
+if (typeof Object.fromEntries !== 'function') {
+  Object.fromEntries = function fromEntries(entries) {
+    const out = {}
+    for (const pair of entries) out[pair[0]] = pair[1]
+    return out
+  }
+}
+if (typeof String.prototype.trimStart !== 'function') {
+  String.prototype.trimStart = function trimStart() { return this.replace(/^\s+/, '') }
+}
+if (typeof String.prototype.trimEnd !== 'function') {
+  String.prototype.trimEnd = function trimEnd() { return this.replace(/\s+$/, '') }
+}
+
+// ES2022 Array.prototype.at / String.prototype.at
+if (typeof Array.prototype.at !== 'function') {
+  const at = function at(index) {
+    const len = this.length >>> 0
+    const n = Math.trunc(Number(index)) || 0
+    return this[n < 0 ? len + n : n]
+  }
+  Array.prototype.at = at
+  if (typeof String.prototype.at !== 'function') {
+    String.prototype.at = function (index) {
+      return at.call(this, index)
+    }
+  }
+}
+
+// structuredClone（旧 WebView 无原生实现；用于查看器内部记录深拷贝）
+if (typeof window.structuredClone !== 'function') {
+  window.structuredClone = function structuredClone(value) {
+    const seen = new WeakMap()
+    const clone = (v) => {
+      if (v === null || typeof v !== 'object') return v
+      if (seen.has(v)) return seen.get(v)
+      if (v instanceof Date) return new Date(v.getTime())
+      if (v instanceof RegExp) return new RegExp(v.source, v.flags)
+      if (ArrayBuffer.isView(v)) {
+        return new v.constructor(v.buffer.slice(v.byteOffset, v.byteOffset + v.byteLength))
+      }
+      if (v instanceof ArrayBuffer) return v.slice(0)
+      if (Array.isArray(v)) {
+        const arr = []
+        seen.set(v, arr)
+        for (let i = 0; i < v.length; i++) arr[i] = clone(v[i])
+        return arr
+      }
+      if (typeof Map === 'function' && v instanceof Map) {
+        const m = new Map()
+        seen.set(v, m)
+        v.forEach((val, key) => m.set(clone(key), clone(val)))
+        return m
+      }
+      if (typeof Set === 'function' && v instanceof Set) {
+        const s = new Set()
+        seen.set(v, s)
+        v.forEach(val => s.add(clone(val)))
+        return s
+      }
+      const out = {}
+      seen.set(v, out)
+      for (const key of Object.keys(v)) out[key] = clone(v[key])
+      return out
+    }
+    return clone(value)
+  }
+}

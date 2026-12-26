@@ -1,1 +1,22 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHtkYXRhLHVzZVN5c3RlbUZvbnRzOnRydWUsdmVyYm9zaXR5OjB9KS5wcm9taXNlCmNvbnN0IHJvd3MgPSBbXQpmb3IobGV0IGk9MTtpPD1wZGYubnVtUGFnZXM7aSsrKXt0cnl7Y29uc3QgYz1hd2FpdChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKTtyb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyPT4oey4uLnIscGFnZTppfSkpKX1jYXRjaHt9fQovLyDmib7miYDmnInmsYfmgLvooajmoIfpopjooYwKZm9yKGxldCBpPTA7aTxyb3dzLmxlbmd0aDtpKyspewogIGNvbnN0IGw9KHJvd3NbaV0uY2VsbHN8fFtdKS5tYXAoYz0+Yy5zKS5qb2luKCcnKS5yZXBsYWNlKC9ccy9nLCcnKQogIGlmKC/msYfmgLvooagvLnRlc3QobCkmJmwubGVuZ3RoPD0zMCl7CiAgICBjb25zb2xlLmxvZyhg5rGH5oC76KGoIFAke3Jvd3NbaV0ucGFnZX0gIyR7aX06ICR7bH1gKQogICAgLy8g5omT5Y2w5ZCONDXooYzph4zlkKsi5ouG6Zmk5bel56iLL+atpemBk+S4gCLnmoQKICAgIGZvcihsZXQgaj1pKzE7ajw9TWF0aC5taW4ocm93cy5sZW5ndGgtMSxpKzQ1KTtqKyspewogICAgICBjb25zdCBsbD0ocm93c1tqXS5jZWxsc3x8W10pLm1hcChjPT5jLnMpLmpvaW4oJycpLnJlcGxhY2UoL1xzL2csJycpCiAgICAgIGlmKC/mi4bpmaTlt6XnqIt85q2l6YGT5LiAfOatpemBk+S6jC8udGVzdChsbCkpIGNvbnNvbGUubG9nKGAgICAtPiDlkb3kuK0gUCR7cm93c1tqXS5wYWdlfSAjJHtqfSAo5YGP56e7JHtqLWl9KTogJHtsbC5zbGljZSgwLDYwKX1gKQogICAgfQogIH0KfQo=
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const p = process.argv[2]
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+const rows = []
+for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+// 找所有汇总表标题行
+for(let i=0;i<rows.length;i++){
+  const l=(rows[i].cells||[]).map(c=>c.s).join('').replace(/\s/g,'')
+  if(/汇总表/.test(l)&&l.length<=30){
+    console.log(`汇总表 P${rows[i].page} #${i}: ${l}`)
+    // 打印后45行里含"拆除工程/步道一"的
+    for(let j=i+1;j<=Math.min(rows.length-1,i+45);j++){
+      const ll=(rows[j].cells||[]).map(c=>c.s).join('').replace(/\s/g,'')
+      if(/拆除工程|步道一|步道二/.test(ll)) console.log(`   -> 命中 P${rows[j].page} #${j} (偏移${j-i}): ${ll.slice(0,60)}`)
+    }
+  }
+}

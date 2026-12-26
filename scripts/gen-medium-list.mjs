@@ -1,1 +1,50 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCB3cml0ZUZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKY29uc3QgbSA9IEpTT04ucGFyc2UocmVhZEZpbGVTeW5jKCdzY3JpcHRzL19tZWRpdW1faXRlbXMuanNvbicsICd1dGY4JykpCmNvbnN0IEwgPSBbXQpjb25zdCBwID0gKHMgPSAnJykgPT4gTC5wdXNoKHMpCnAoJyMg5bel56iL566h55CG55u45py6IMK3IOS4ree9ruS/oemhueWujOaVtOa4heWNle+8iHY3LjfvvIknKQpwKCcnKQpwKCc+IOS4ree9ruS/oe+8iGBjb25maWRlbmNlID09PSAibWVkaXVtImDvvIk9IOihpeWFhea4heWNleegge+8iGAwMUIwMDFgIC8gYDAzQjAwMWAg562J77yJ44CBOSDkvY3lm73moIfnoIHjgIHoh6rlrprkuYkv5YW25LuW56CB77yM5oyJIHY3LjMg6KeE5YiZ5Zyo5a+85YWl6aKE6KeI5Lit6auY5Lqu5b6F5Lq65bel5qC45a+544CCJykKcCgnPiDlhbEgKiozMTEg6aG5KirvvIzlhajpg6jkuLrmuIXljZXorqHku7fpg6jliIbvvJvlrprpop3orqHku7fpobnvvIh2Ny43IOaWsOWinu+8ieaMieWumuminee8luWPt+ehruWumuaAp+ivhuWIq++8jOWdh+S4uumrmOe9ruS/oe+8jOS4jei/m+WFpeacrOmYn+WIl+OAgicpCnAoJycpCnAoJyMjIOS4gOOAgeaMieaWh+S7tuaxh+aAuycpCnAoJycpCnAoJ3wg5paH5Lu2IHwg5Lit572u5L+h6aG55pWwIHwg57yW56CB57G75Z6LIHwnKQpwKCd8LS0tfC0tLTp8LS0tfCcpCmZvciAoY29uc3QgZiBvZiBtKSB7CiAgaWYgKCFmLm1lZGl1bUNvdW50KSBjb250aW51ZQogIGNvbnN0IHR5cGVzID0ge30KICBmb3IgKGNvbnN0IGl0IG9mIGYubWVkaXVtcykgdHlwZXNbaXQuY29kZVR5cGVdID0gKHR5cGVzW2l0LmNvZGVUeXBlXSB8fCAwKSArIDEKICBjb25zdCB0U3RyID0gT2JqZWN0LmVudHJpZXModHlwZXMpLm1hcCgoW2ssIHZdKSA9PiBgJHtrfToke3Z9YCkuam9pbignIC8gJykKICBwKGB8ICR7Zi5maWxlfSB8ICR7Zi5tZWRpdW1Db3VudH0gfCAke3RTdHJ9IHxgKQp9CnAoYHwgKirlkIjorqEqKiB8ICoqJHttLnJlZHVjZSgoYSwgYikgPT4gYSArIGIubWVkaXVtQ291bnQsIDApfSoqIHwgc3VwcGxlbWVudDoyNzMgLyBvdGhlcjozOCB8YCkKcCgnJykKcCgnIyMg5LqM44CB5oyJ44CM57yW56CBICsg5ZCN56ew44CN5b2S57G777yIMTI4IOe7hO+8iScpCnAoJycpCnAoJ3wg5qyh5pWwIHwg57yW56CBIHwg5ZCN56ewIHwg57G75Z6LIHwg5Y2V5L2NIHwg5Ye6546w5paH5Lu25pWwIHwnKQpwKCd8LS0tOnwtLS18LS0tfC0tLXwtLS06fC0tLXwnKQpjb25zdCBjb2RlTWFwID0gbmV3IE1hcCgpCmZvciAoY29uc3QgZiBvZiBtKSBmb3IgKGNvbnN0IGl0IG9mIGYubWVkaXVtcykgewogIGNvbnN0IGsgPSBpdC5jb2RlICsgJ3wnICsgaXQubmFtZSArICd8JyArIGl0LmNvZGVUeXBlCiAgaWYgKCFjb2RlTWFwLmhhcyhrKSkgY29kZU1hcC5zZXQoaywgeyAuLi5pdCwgY291bnQ6IDAsIGZpbGVzOiBuZXcgU2V0KCkgfSkKICBjb25zdCBlID0gY29kZU1hcC5nZXQoayk7IGUuY291bnQrKzsgZS5maWxlcy5hZGQoZi5maWxlKQp9CmNvbnN0IGFyciA9IFsuLi5jb2RlTWFwLnZhbHVlcygpXS5zb3J0KChhLCBiKSA9PiBiLmNvdW50IC0gYS5jb3VudCB8fCBhLmNvZGUubG9jYWxlQ29tcGFyZShiLmNvZGUpKQpmb3IgKGNvbnN0IGUgb2YgYXJyKSBwKGB8ICR7ZS5jb3VudH0gfCAke2UuY29kZX0gfCAke2UubmFtZSB8fCAnKOepuiknfSB8ICR7ZS5jb2RlVHlwZX0gfCAke2UudW5pdCB8fCAnLSd9IHwgJHtlLmZpbGVzLnNpemV9IHxgKQpwKCcnKQpwKCcjIyDkuInjgIHpgJDmlofku7bmmI7nu4YnKQpwKCcnKQpmb3IgKGNvbnN0IGYgb2YgbSkgewogIGlmICghZi5tZWRpdW1Db3VudCkgY29udGludWUKICBwKGAjIyMgJHtmLmZpbGV977yIJHtmLm1lZGl1bUNvdW50fSDpobnvvIlgKQogIHAoJycpCiAgcCgnfCDnvJbnoIEgfCDlkI3np7AgfCDljZXkvY0gfCDljZXku7cgfCDlkIjku7cgfCDliIbpg6ggfCDljZXkvY3lt6XnqIsgfCDnsbvlnosgfCcpCiAgcCgnfC0tLXwtLS18LS0tfC0tLTp8LS0tOnwtLS18LS0tfC0tLXwnKQogIGZvciAoY29uc3QgaXQgb2YgZi5tZWRpdW1zKSB7CiAgICBwKGB8ICR7aXQuY29kZX0gfCAke2l0Lm5hbWUgfHwgJyjnqbopJ30gfCAke2l0LnVuaXQgfHwgJy0nfSB8ICR7aXQudW5pdFByaWNlIHx8ICctJ30gfCAke2l0LnRvdGFsUHJpY2UgfHwgJy0nfSB8ICR7aXQuc2VjdGlvbiB8fCAnLSd9IHwgJHtpdC51bml0TmFtZSB8fCAnLSd9IHwgJHtpdC5jb2RlVHlwZX0gfGApCiAgfQogIHAoJycpCn0Kd3JpdGVGaWxlU3luYygnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/kuK3nva7kv6HpobnmuIXljZUubWQnLCBMLmpvaW4oJ1xuJyksICd1dGY4JykKY29uc29sZS5sb2coJ0RPTkUgLT4gRTovQVBQL+W3peeoi+euoeeQhuebuOacui/kuK3nva7kv6HpobnmuIXljZUubWQnLCBMLmxlbmd0aCwgJ2xpbmVzJykK
+import { readFileSync, writeFileSync } from 'node:fs'
+const m = JSON.parse(readFileSync('scripts/_medium_items.json', 'utf8'))
+const L = []
+const p = (s = '') => L.push(s)
+p('# 工程管理相机 · 中置信项完整清单（v7.7）')
+p('')
+p('> 中置信（`confidence === "medium"`）= 补充清单码（`01B001` / `03B001` 等）、9 位国标码、自定义/其他码，按 v7.3 规则在导入预览中高亮待人工核对。')
+p('> 共 **311 项**，全部为清单计价部分；定额计价项（v7.7 新增）按定额编号确定性识别，均为高置信，不进入本队列。')
+p('')
+p('## 一、按文件汇总')
+p('')
+p('| 文件 | 中置信项数 | 编码类型 |')
+p('|---|---:|---|')
+for (const f of m) {
+  if (!f.mediumCount) continue
+  const types = {}
+  for (const it of f.mediums) types[it.codeType] = (types[it.codeType] || 0) + 1
+  const tStr = Object.entries(types).map(([k, v]) => `${k}:${v}`).join(' / ')
+  p(`| ${f.file} | ${f.mediumCount} | ${tStr} |`)
+}
+p(`| **合计** | **${m.reduce((a, b) => a + b.mediumCount, 0)}** | supplement:273 / other:38 |`)
+p('')
+p('## 二、按「编码 + 名称」归类（128 组）')
+p('')
+p('| 次数 | 编码 | 名称 | 类型 | 单位 | 出现文件数 |')
+p('|---:|---|---|---|---:|---|')
+const codeMap = new Map()
+for (const f of m) for (const it of f.mediums) {
+  const k = it.code + '|' + it.name + '|' + it.codeType
+  if (!codeMap.has(k)) codeMap.set(k, { ...it, count: 0, files: new Set() })
+  const e = codeMap.get(k); e.count++; e.files.add(f.file)
+}
+const arr = [...codeMap.values()].sort((a, b) => b.count - a.count || a.code.localeCompare(b.code))
+for (const e of arr) p(`| ${e.count} | ${e.code} | ${e.name || '(空)'} | ${e.codeType} | ${e.unit || '-'} | ${e.files.size} |`)
+p('')
+p('## 三、逐文件明细')
+p('')
+for (const f of m) {
+  if (!f.mediumCount) continue
+  p(`### ${f.file}（${f.mediumCount} 项）`)
+  p('')
+  p('| 编码 | 名称 | 单位 | 单价 | 合价 | 分部 | 单位工程 | 类型 |')
+  p('|---|---|---|---:|---:|---|---|---|')
+  for (const it of f.mediums) {
+    p(`| ${it.code} | ${it.name || '(空)'} | ${it.unit || '-'} | ${it.unitPrice || '-'} | ${it.totalPrice || '-'} | ${it.section || '-'} | ${it.unitName || '-'} | ${it.codeType} |`)
+  }
+  p('')
+}
+writeFileSync('E:/APP/工程管理相机/中置信项清单.md', L.join('\n'), 'utf8')
+console.log('DONE -> E:/APP/工程管理相机/中置信项清单.md', L.length, 'lines')

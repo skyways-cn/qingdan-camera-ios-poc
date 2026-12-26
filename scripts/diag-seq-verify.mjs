@@ -1,1 +1,14 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVD1wcm9jZXNzLmN3ZCgpCmNvbnN0IGltcD1hd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwdD1hd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBESVI9J0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpjb25zdCBmPXJlYWRkaXJTeW5jKERJUikuZmluZCh4PT54LmluY2x1ZGVzKCfov5TkuaHliJvkuJrlm60nKSkKY29uc3QgZGF0YT1uZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7RElSfS8ke2Z9YCkpCmNvbnN0IHBkZj1hd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7ZGF0YSx1c2VTeXN0ZW1Gb250czp0cnVlLHZlcmJvc2l0eTowfSkucHJvbWlzZQpjb25zdCByb3dzPVtdCmZvcihsZXQgaT0xO2k8PXBkZi5udW1QYWdlcztpKyspe3RyeXtjb25zdCBjPWF3YWl0KGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpO3Jvd3MucHVzaCguLi5pbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykubWFwKHI9Pih7Li4ucixwYWdlOml9KSkpfWNhdGNoe319CmNvbnN0IG1vZGVsPXB0LmJ1aWxkVGFibGVNb2RlbChyb3dzKQpmb3IoY29uc3QgZCBvZiBbODU0LDg1OCw4NzMsODc3LDg4MF0pe2NvbnN0IGl0PXB0LnBhcnNlUm93Q2VsbHMocm93cyxkLG1vZGVsKTtjb25zb2xlLmxvZyhgaT0ke2R9IHNlcT0ke21vZGVsLnNlcUluZGV4Py5yb3dTZXEuZ2V0KGQpfSBjb2RlPSR7aXQ/LmNvZGV9IG5hbWU9WyR7aXQ/Lm5hbWV9XWApfQo=
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT=process.cwd()
+const imp=await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pt=await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const DIR='E:/APP/工程管理相机/批量测试用PDF'
+const f=readdirSync(DIR).find(x=>x.includes('返乡创业园'))
+const data=new Uint8Array(readFileSync(`${DIR}/${f}`))
+const pdf=await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+const rows=[]
+for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+const model=pt.buildTableModel(rows)
+for(const d of [854,858,873,877,880]){const it=pt.parseRowCells(rows,d,model);console.log(`i=${d} seq=${model.seqIndex?.rowSeq.get(d)} code=${it?.code} name=[${it?.name}]`)}

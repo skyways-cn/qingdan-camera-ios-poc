@@ -1,1 +1,104 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiLpgJrov4cgV2ViVmlldyBDRFAg5qCh6aqM55yf5py65p+Q5Liq5bel56iL55qE5riF5Y2V6aG55ZCN56ew6LSo6YeP77yI5bqP5Y+35Y+N5p+l57qg5YGP5piv5ZCm55Sf5pWI77yJ44CCIiIiCmltcG9ydCBhc3luY2lvCmltcG9ydCBqc29uCmltcG9ydCBzeXMKaW1wb3J0IG9zCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB1cmxsaWIucmVxdWVzdAppbXBvcnQgd2Vic29ja2V0cwoKQURCID0gciJFOlxBUFBc5bel56iL566h55CG55u45py6XC53b3JrYnVkZHlcdG1wXHNldHVwXGFuZHJvaWQtc2RrXHBsYXRmb3JtLXRvb2xzXGFkYi5leGUiCmVudiA9IG9zLmVudmlyb24uY29weSgpCmVudlsiTk9fUFJPWFkiXSA9ICIxMjcuMC4wLjEsbG9jYWxob3N0IgplbnZbIm5vX3Byb3h5Il0gPSAiMTI3LjAuMC4xLGxvY2FsaG9zdCIKCktFWSA9IHN5cy5hcmd2WzFdIGlmIGxlbihzeXMuYXJndikgPiAxIGVsc2UgIui/lOS5oSIKCgpkZWYgc2goY21kKToKICAgIHJldHVybiBzdWJwcm9jZXNzLnJ1bihjbWQsIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSkuc3Rkb3V0LnN0cmlwKCkKCgpkZWYgbWFpbigpOgogICAgcGlkID0gc2goW0FEQiwgInNoZWxsIiwgInBpZG9mIiwgImNvbS5nY3hjLnBybyJdKQogICAgaWYgbm90IHBpZDoKICAgICAgICBwcmludCgiQVBQIOacqui/kOihjCIpCiAgICAgICAgcmV0dXJuCiAgICBzdWJwcm9jZXNzLnJ1bihbQURCLCAiZm9yd2FyZCIsICJ0Y3A6OTIyMiIsICJsb2NhbGFic3RyYWN0OndlYnZpZXdfZGV2dG9vbHNfcmVtb3RlXyIgKyBwaWRdLAogICAgICAgICAgICAgICAgICAgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSkKICAgIHRhYnMgPSBqc29uLmxvYWQodXJsbGliLnJlcXVlc3QudXJsb3BlbigiaHR0cDovLzEyNy4wLjAuMTo5MjIyL2pzb24vbGlzdCIpKQogICAgcGFnZSA9IG5leHQodCBmb3IgdCBpbiB0YWJzIGlmIHQuZ2V0KCJ0eXBlIikgPT0gInBhZ2UiKQogICAgd3MgPSBwYWdlWyJ3ZWJTb2NrZXREZWJ1Z2dlclVybCJdCgogICAganMgPSByJycnKGFzeW5jKCk9PnsKICAgICAgY29uc3QgS0VZID0gJXM7CiAgICAgIGNvbnN0IHJlcSA9IGluZGV4ZWREQi5vcGVuKCdFbmdpbmVlcmluZ0NhbWVyYURCJyk7CiAgICAgIGNvbnN0IGRiID0gYXdhaXQgbmV3IFByb21pc2UoKHJlcyxyZWopPT57cmVxLm9uc3VjY2Vzcz0oKT0+cmVzKHJlcS5yZXN1bHQpO3JlcS5vbmVycm9yPSgpPT5yZWoocmVxLmVycm9yKX0pOwogICAgICBjb25zdCBhbGwgPSBhd2FpdCBuZXcgUHJvbWlzZSgocmVzLHJlaik9Pntjb25zdCBxPWRiLnRyYW5zYWN0aW9uKCdwcm9qZWN0cycsJ3JlYWRvbmx5Jykub2JqZWN0U3RvcmUoJ3Byb2plY3RzJykuZ2V0QWxsKCk7cS5vbnN1Y2Nlc3M9KCk9PnJlcyhxLnJlc3VsdCk7cS5vbmVycm9yPSgpPT5yZWoocS5lcnJvcil9KTsKICAgICAgY29uc3QgcCA9IGFsbC5maW5kKHggPT4gKHgubmFtZXx8JycpLmluY2x1ZGVzKEtFWSkpOwogICAgICBpZiAoIXApIHJldHVybiB7ZXJyOidwcm9qZWN0IG5vdCBmb3VuZCd9OwogICAgICBjb25zdCBpdGVtcyA9IFtdOwogICAgICBsZXQgc2VjdGlvbnMgPSAwLCB1bml0cyA9IDA7CiAgICAgIGxldCBtZWFzdXJlUGFyZW50cyA9IDAsIG1lYXN1cmVDaGlsZHJlbiA9IDAsIHRvcFNlY3Rpb25zID0gMCwgaW52YWxpZFBhcmVudCA9IDA7CiAgICAgIGNvbnN0IG1lYXN1cmVUcmVlID0gW107CiAgICAgIGNvbnN0IGNvbGxlY3QgPSAodSkgPT4gewogICAgICAgIGlmICh1LnNlY3Rpb25zICYmIHUuc2VjdGlvbnMubGVuZ3RoKSB7CiAgICAgICAgICBjb25zdCBpZHMgPSBuZXcgU2V0KHUuc2VjdGlvbnMubWFwKHMgPT4gcy5pZCkpOwogICAgICAgICAgZm9yIChjb25zdCBzIG9mIHUuc2VjdGlvbnMpIHsKICAgICAgICAgICAgc2VjdGlvbnMrKzsKICAgICAgICAgICAgaWYgKHMucGFyZW50SWQgJiYgIWlkcy5oYXMocy5wYXJlbnRJZCkpIGludmFsaWRQYXJlbnQrKzsKICAgICAgICAgICAgaWYgKCFzLnBhcmVudElkKSB0b3BTZWN0aW9ucysrOwogICAgICAgICAgICBpZiAocy5pc01lYXN1cmUpIG1lYXN1cmVQYXJlbnRzKys7CiAgICAgICAgICAgIGlmIChzLnN1Yk9mTWVhc3VyZSkgbWVhc3VyZUNoaWxkcmVuKys7CiAgICAgICAgICAgIGZvciAoY29uc3QgaXQgb2YgKHMuaXRlbXN8fFtdKSkgaXRlbXMucHVzaCh7Li4uaXQsIHNlYzogcy5uYW1lLCB1bml0OiB1Lm5hbWV9KTsKICAgICAgICAgIH0KICAgICAgICAgIGZvciAoY29uc3QgcyBvZiB1LnNlY3Rpb25zKSB7CiAgICAgICAgICAgIGlmICghcy5pc01lYXN1cmUpIGNvbnRpbnVlOwogICAgICAgICAgICBjb25zdCBraWRzID0gdS5zZWN0aW9ucy5maWx0ZXIoeCA9PiB4LnBhcmVudElkID09PSBzLmlkKTsKICAgICAgICAgICAgaWYgKGtpZHMubGVuZ3RoKSBtZWFzdXJlVHJlZS5wdXNoKHsgdW5pdDogdS5uYW1lLCBuYW1lOiBzLm5hbWUsIG93bkl0ZW1zOiAocy5pdGVtc3x8W10pLmxlbmd0aCwKICAgICAgICAgICAgICBjaGlsZHJlbjoga2lkcy5tYXAoayA9PiBgJHtrLm5hbWV9KCR7KGsuaXRlbXN8fFtdKS5sZW5ndGh9KWApIH0pOwogICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBlbHNlIGZvciAoY29uc3QgaXQgb2YgKHUuaXRlbXN8fFtdKSkgaXRlbXMucHVzaCh7Li4uaXQsIHNlYzogJycsIHVuaXQ6IHUubmFtZX0pOwogICAgICB9OwogICAgICBmb3IgKGNvbnN0IHNwIG9mIChwLnNpbmdsZVByb2plY3RzfHxwLnNpbmdsZXN8fFtdKSkgZm9yIChjb25zdCB1IG9mIChzcC51bml0c3x8W10pKSB7IHVuaXRzKys7IGNvbGxlY3QodSk7IH0KICAgICAgZm9yIChjb25zdCB1IG9mIChwLnVuaXRzfHxbXSkpIHsgdW5pdHMrKzsgY29sbGVjdCh1KTsgfQogICAgICBjb25zdCB0YWlsID0gaXRlbXMuZmlsdGVyKGl0ID0+IC8o5q+P5aKe5YqgfOavj+i2hei/h3zmr4/lop585q+P6LaFKSQvLnRlc3QoaXQubmFtZXx8JycpKTsKICAgICAgY29uc3QgbGVhZCA9IGl0ZW1zLmZpbHRlcihpdCA9PiAvXigxbemSouaUr+aSkXzmkpEkfOavj+WinuWKoHzmr4/otoXov4d8MW0pLy50ZXN0KGl0Lm5hbWV8fCcnKSk7CiAgICAgIGNvbnN0IGNvZGVOb3RlID0gaXRlbXMuZmlsdGVyKGl0ID0+IC/nvJbnoIFbOu+8ml18XChcZHszLDZ9XCkkLy50ZXN0KGl0Lm5hbWV8fCcnKSk7CiAgICAgIGNvbnN0IHNhbXBsZXMgPSBpdGVtcy5maWx0ZXIoaXQgPT4gL+afseaUr+aSkemrmOW6pui2hei/hzNcLjZtfOeUteair+S6leWjgXzmooHmlK/mkpHpq5jluqbotoXov4czXC42bXzmnb/mlK/mkpHpq5jluqbotoXov4czXC42bXzmr4/otoXov4cxbemSouaUr+aSkS8udGVzdChpdC5uYW1lfHwnJykpCiAgICAgICAgICAuc2xpY2UoMCwgMjQpLm1hcChpdCA9PiBgJHtpdC5jb2RlfSB8ICR7aXQubmFtZX0gfCAke2l0LnNlY31gKTsKICAgICAgcmV0dXJuIHsgaWQ6cC5pZCwgbmFtZTpwLm5hbWUsIHVuaXRzLCBzZWN0aW9ucywgaXRlbXM6IGl0ZW1zLmxlbmd0aCwKICAgICAgICAgICAgICAgdG9wU2VjdGlvbnMsIG1lYXN1cmVQYXJlbnRzLCBtZWFzdXJlQ2hpbGRyZW4sIGludmFsaWRQYXJlbnQsCiAgICAgICAgICAgICAgIG1lYXN1cmVUcmVlOiBtZWFzdXJlVHJlZS5zbGljZSgwLCAxMiksCiAgICAgICAgICAgICAgIHRhaWxDbnQ6IHRhaWwubGVuZ3RoLCB0YWlsOiB0YWlsLnNsaWNlKDAsOCkubWFwKGl0PT5gJHtpdC5jb2RlfSB8ICR7aXQubmFtZX0gfCAke2l0LnNlY31gKSwKICAgICAgICAgICAgICAgbGVhZENudDogbGVhZC5sZW5ndGgsIGxlYWQ6IGxlYWQuc2xpY2UoMCw4KS5tYXAoaXQ9PmAke2l0LmNvZGV9IHwgJHtpdC5uYW1lfSB8ICR7aXQuc2VjfWApLAogICAgICAgICAgICAgICBjb2RlTm90ZUNudDogY29kZU5vdGUubGVuZ3RoLCBjb2RlTm90ZTogY29kZU5vdGUuc2xpY2UoMCw1KS5tYXAoaXQ9PmAke2l0LmNvZGV9IHwgJHtpdC5uYW1lfWApLAogICAgICAgICAgICAgICBzYW1wbGVzIH07CiAgICB9KSgpJycnICUganNvbi5kdW1wcyhLRVksIGVuc3VyZV9hc2NpaT1GYWxzZSkKCiAgICBhc3luYyBkZWYgcnVuKCk6CiAgICAgICAgYXN5bmMgd2l0aCB3ZWJzb2NrZXRzLmNvbm5lY3Qod3MsIG1heF9zaXplPTUwICogMTAyNCAqIDEwMjQpIGFzIGM6CiAgICAgICAgICAgIGF3YWl0IGMuc2VuZChqc29uLmR1bXBzKHsKICAgICAgICAgICAgICAgICJpZCI6IDEsICJtZXRob2QiOiAiUnVudGltZS5ldmFsdWF0ZSIsCiAgICAgICAgICAgICAgICAicGFyYW1zIjogeyJleHByZXNzaW9uIjoganMsICJhd2FpdFByb21pc2UiOiBUcnVlLCAicmV0dXJuQnlWYWx1ZSI6IFRydWV9CiAgICAgICAgICAgIH0pKQogICAgICAgICAgICB3aGlsZSBUcnVlOgogICAgICAgICAgICAgICAgciA9IGpzb24ubG9hZHMoYXdhaXQgYy5yZWN2KCkpCiAgICAgICAgICAgICAgICBpZiByLmdldCgiaWQiKSA9PSAxOgogICAgICAgICAgICAgICAgICAgIHJlcyA9IHIuZ2V0KCJyZXN1bHQiLCB7fSkKICAgICAgICAgICAgICAgICAgICBpZiAiZXhjZXB0aW9uRGV0YWlscyIgaW4gcmVzOgogICAgICAgICAgICAgICAgICAgICAgICBwcmludCgiRVhDIiwganNvbi5kdW1wcyhyZXNbImV4Y2VwdGlvbkRldGFpbHMiXSwgZW5zdXJlX2FzY2lpPUZhbHNlKVs6NjAwXSkKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIE5vbmUKICAgICAgICAgICAgICAgICAgICByZXR1cm4gcmVzWyJyZXN1bHQiXS5nZXQoInZhbHVlIikKCiAgICB2ID0gYXN5bmNpby5ydW4ocnVuKCkpCiAgICBpZiBub3QgdjoKICAgICAgICByZXR1cm4KICAgIHByaW50KGpzb24uZHVtcHModiwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""通过 WebView CDP 校验真机某个工程的清单项名称质量（序号反查纠偏是否生效）。"""
+import asyncio
+import json
+import sys
+import os
+import subprocess
+import urllib.request
+import websockets
+
+ADB = r"E:\APP\工程管理相机\.workbuddy\tmp\setup\android-sdk\platform-tools\adb.exe"
+env = os.environ.copy()
+env["NO_PROXY"] = "127.0.0.1,localhost"
+env["no_proxy"] = "127.0.0.1,localhost"
+
+KEY = sys.argv[1] if len(sys.argv) > 1 else "返乡"
+
+
+def sh(cmd):
+    return subprocess.run(cmd, capture_output=True, text=True).stdout.strip()
+
+
+def main():
+    pid = sh([ADB, "shell", "pidof", "com.gcxc.pro"])
+    if not pid:
+        print("APP 未运行")
+        return
+    subprocess.run([ADB, "forward", "tcp:9222", "localabstract:webview_devtools_remote_" + pid],
+                   capture_output=True)
+    tabs = json.load(urllib.request.urlopen("http://127.0.0.1:9222/json/list"))
+    page = next(t for t in tabs if t.get("type") == "page")
+    ws = page["webSocketDebuggerUrl"]
+
+    js = r'''(async()=>{
+      const KEY = %s;
+      const req = indexedDB.open('EngineeringCameraDB');
+      const db = await new Promise((res,rej)=>{req.onsuccess=()=>res(req.result);req.onerror=()=>rej(req.error)});
+      const all = await new Promise((res,rej)=>{const q=db.transaction('projects','readonly').objectStore('projects').getAll();q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error)});
+      const p = all.find(x => (x.name||'').includes(KEY));
+      if (!p) return {err:'project not found'};
+      const items = [];
+      let sections = 0, units = 0;
+      let measureParents = 0, measureChildren = 0, topSections = 0, invalidParent = 0;
+      const measureTree = [];
+      const collect = (u) => {
+        if (u.sections && u.sections.length) {
+          const ids = new Set(u.sections.map(s => s.id));
+          for (const s of u.sections) {
+            sections++;
+            if (s.parentId && !ids.has(s.parentId)) invalidParent++;
+            if (!s.parentId) topSections++;
+            if (s.isMeasure) measureParents++;
+            if (s.subOfMeasure) measureChildren++;
+            for (const it of (s.items||[])) items.push({...it, sec: s.name, unit: u.name});
+          }
+          for (const s of u.sections) {
+            if (!s.isMeasure) continue;
+            const kids = u.sections.filter(x => x.parentId === s.id);
+            if (kids.length) measureTree.push({ unit: u.name, name: s.name, ownItems: (s.items||[]).length,
+              children: kids.map(k => `${k.name}(${(k.items||[]).length})`) });
+          }
+        }
+        else for (const it of (u.items||[])) items.push({...it, sec: '', unit: u.name});
+      };
+      for (const sp of (p.singleProjects||p.singles||[])) for (const u of (sp.units||[])) { units++; collect(u); }
+      for (const u of (p.units||[])) { units++; collect(u); }
+      const tail = items.filter(it => /(每增加|每超过|每增|每超)$/.test(it.name||''));
+      const lead = items.filter(it => /^(1m钢支撑|撑$|每增加|每超过|1m)/.test(it.name||''));
+      const codeNote = items.filter(it => /编码[:：]|\(\d{3,6}\)$/.test(it.name||''));
+      const samples = items.filter(it => /柱支撑高度超过3\.6m|电梯井壁|梁支撑高度超过3\.6m|板支撑高度超过3\.6m|每超过1m钢支撑/.test(it.name||''))
+          .slice(0, 24).map(it => `${it.code} | ${it.name} | ${it.sec}`);
+      return { id:p.id, name:p.name, units, sections, items: items.length,
+               topSections, measureParents, measureChildren, invalidParent,
+               measureTree: measureTree.slice(0, 12),
+               tailCnt: tail.length, tail: tail.slice(0,8).map(it=>`${it.code} | ${it.name} | ${it.sec}`),
+               leadCnt: lead.length, lead: lead.slice(0,8).map(it=>`${it.code} | ${it.name} | ${it.sec}`),
+               codeNoteCnt: codeNote.length, codeNote: codeNote.slice(0,5).map(it=>`${it.code} | ${it.name}`),
+               samples };
+    })()''' % json.dumps(KEY, ensure_ascii=False)
+
+    async def run():
+        async with websockets.connect(ws, max_size=50 * 1024 * 1024) as c:
+            await c.send(json.dumps({
+                "id": 1, "method": "Runtime.evaluate",
+                "params": {"expression": js, "awaitPromise": True, "returnByValue": True}
+            }))
+            while True:
+                r = json.loads(await c.recv())
+                if r.get("id") == 1:
+                    res = r.get("result", {})
+                    if "exceptionDetails" in res:
+                        print("EXC", json.dumps(res["exceptionDetails"], ensure_ascii=False)[:600])
+                        return None
+                    return res["result"].get("value")
+
+    v = asyncio.run(run())
+    if not v:
+        return
+    print(json.dumps(v, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

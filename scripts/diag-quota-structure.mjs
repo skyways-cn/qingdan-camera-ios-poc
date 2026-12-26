@@ -1,1 +1,32 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKY29uc3Qgcm93cyA9IEpTT04ucGFyc2UocmVhZEZpbGVTeW5jKCdzY3JpcHRzL190eDExOV9yb3dzLmpzb24nLCAndXRmOCcpKQpjb25zdCB0YmwgPSBhd2FpdCBpbXBvcnQoJy4uL3NyYy91dGlscy9wZGZUYWJsZS5qcycpCmNvbnN0IG1vZGVsID0gdGJsLmJ1aWxkVGFibGVNb2RlbChyb3dzKQpjb25zb2xlLmxvZygn5b2T5YmN5YiX5qih5Z6LJywgSlNPTi5zdHJpbmdpZnkoeyBjb2RlWDogbW9kZWw/LmNvZGVYLCBjb2RlQ29sczogbW9kZWw/LmNvZGVDb2xzLCBuYW1lWDogbW9kZWw/Lm5hbWVYLCBkZXNjWDogbW9kZWw/LmRlc2NYLCB1bml0WDogbW9kZWw/LnVuaXRYLCBxdHlYOiBtb2RlbD8ucXR5WCwgcHJpY2VYOiBtb2RlbD8ucHJpY2VYLCB0b3RhbFg6IG1vZGVsPy50b3RhbFgsIGRhdGFSb3dzOiBtb2RlbD8uZGF0YVJvd3M/LnNpemUgfSkpCgovLyDlrprpop3nvJblj7fmoLflvI/vvJrlh7rnjrDlnKggeOKJiDgwfjk1IOeahCBjZWxs77yM5b2i5aaCIEExLTEzMCAvIEExMS00MSAvIEIxLTIgLyA0N8OXajEuIC8gMDTmjaIg562JCmNvbnN0IHF1b3RhUmUgPSAvXltBLVphLXpdP1xkezEsM31bLe+8jeKAlF1bQS1aYS16MC05LsOXeFhdK3xeW0EtWmEtel1cZHsxLDN9Wy3vvI3igJRdP1xkKnxeW0EtWmEtel1cZCt8XGQr5o2ifOihpVxkKy8KY29uc3Qgc2VxQ291bnRlciA9IG5ldyBNYXAoKQpsZXQgcXVvdGFSb3dzID0gMApjb25zdCBjb2RlU2FtcGxlcyA9IFtdCmNvbnN0IGNoYXB0ZXJMaW5lcyA9IFtdCmNvbnN0IHVuaXRMaW5lcyA9IFtdCmNvbnN0IHByb2plY3RMaW5lcyA9IFtdCmZvciAobGV0IGkgPSAwOyBpIDwgcm93cy5sZW5ndGg7IGkrKykgewogIGNvbnN0IGNlbGxzID0gcm93c1tpXS5jZWxscyB8fCBbXQogIGNvbnN0IHMgPSBjZWxscy5tYXAoYyA9PiBjLnMpLmpvaW4oJycpCiAgLy8g56ug6IqC5qCH6aKY77ya56ysWOeroCAvIOesrFjoioIgLyDpmYTlvZUKICBpZiAoL+esrFvkuIDkuozkuInlm5vkupTlha3kuIPlhavkuZ3ljYHnmb5cZF0rW+eroOiKgl0vLnRlc3QocykgJiYgY2VsbHMubGVuZ3RoIDw9IDUpIHsKICAgIGNoYXB0ZXJMaW5lcy5wdXNoKHsgaSwgcGFnZTogcm93c1tpXS5wYWdlLCBsaW5lOiBjZWxscy5tYXAoYyA9PiBjLnMgKyAnQCcgKyBNYXRoLnJvdW5kKGMueCkpLmpvaW4oJyB8ICcpIH0pCiAgfQogIC8vIOWumuminee8luWPtyBjZWxsCiAgY29uc3QgcWMgPSBjZWxscy5maW5kKGMgPT4gYy54ID49IDcwICYmIGMueCA8PSAxMDUgJiYgcXVvdGFSZS50ZXN0KGMucy50cmltKCkpKQogIGlmIChxYykgewogICAgcXVvdGFSb3dzKysKICAgIGlmIChjb2RlU2FtcGxlcy5sZW5ndGggPCA0MCkgY29kZVNhbXBsZXMucHVzaChxYy5zICsgJ0AnICsgTWF0aC5yb3VuZChxYy54KSArICcgUCcgKyByb3dzW2ldLnBhZ2UpCiAgfQp9CmNvbnNvbGUubG9nKCfnq6DoioLmoIfpopjooYzmlbAnLCBjaGFwdGVyTGluZXMubGVuZ3RoKQpmb3IgKGNvbnN0IGMgb2YgY2hhcHRlckxpbmVzLnNsaWNlKDAsIDIwKSkgY29uc29sZS5sb2coJyAgUCcgKyBjLnBhZ2UgKyAnICMnICsgYy5pLCBjLmxpbmUuc2xpY2UoMCwgMTYwKSkKY29uc29sZS5sb2coJ+Wumuminee8luWPt+agt+W8j+ihjOaVsCcsIHF1b3RhUm93cykKY29uc29sZS5sb2coJ+e8luWPt+agt+acrCcsIGNvZGVTYW1wbGVzLnNsaWNlKDAsIDMwKS5qb2luKCcgOyAnKSkK
+import { readFileSync } from 'node:fs'
+const rows = JSON.parse(readFileSync('scripts/_tx119_rows.json', 'utf8'))
+const tbl = await import('../src/utils/pdfTable.js')
+const model = tbl.buildTableModel(rows)
+console.log('当前列模型', JSON.stringify({ codeX: model?.codeX, codeCols: model?.codeCols, nameX: model?.nameX, descX: model?.descX, unitX: model?.unitX, qtyX: model?.qtyX, priceX: model?.priceX, totalX: model?.totalX, dataRows: model?.dataRows?.size }))
+
+// 定额编号样式：出现在 x≈80~95 的 cell，形如 A1-130 / A11-41 / B1-2 / 47×j1. / 04换 等
+const quotaRe = /^[A-Za-z]?\d{1,3}[-－—][A-Za-z0-9.×xX]+|^[A-Za-z]\d{1,3}[-－—]?\d*|^[A-Za-z]\d+|\d+换|补\d+/
+const seqCounter = new Map()
+let quotaRows = 0
+const codeSamples = []
+const chapterLines = []
+const unitLines = []
+const projectLines = []
+for (let i = 0; i < rows.length; i++) {
+  const cells = rows[i].cells || []
+  const s = cells.map(c => c.s).join('')
+  // 章节标题：第X章 / 第X节 / 附录
+  if (/第[一二三四五六七八九十百\d]+[章节]/.test(s) && cells.length <= 5) {
+    chapterLines.push({ i, page: rows[i].page, line: cells.map(c => c.s + '@' + Math.round(c.x)).join(' | ') })
+  }
+  // 定额编号 cell
+  const qc = cells.find(c => c.x >= 70 && c.x <= 105 && quotaRe.test(c.s.trim()))
+  if (qc) {
+    quotaRows++
+    if (codeSamples.length < 40) codeSamples.push(qc.s + '@' + Math.round(qc.x) + ' P' + rows[i].page)
+  }
+}
+console.log('章节标题行数', chapterLines.length)
+for (const c of chapterLines.slice(0, 20)) console.log('  P' + c.page + ' #' + c.i, c.line.slice(0, 160))
+console.log('定额编号样式行数', quotaRows)
+console.log('编号样本', codeSamples.slice(0, 30).join(' ; '))

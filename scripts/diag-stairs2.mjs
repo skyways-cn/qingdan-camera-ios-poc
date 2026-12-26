@@ -1,1 +1,22 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgcHQgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBESVIgPSAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/mibnph4/mtYvor5XnlKhQREYnCmNvbnN0IGYgPSByZWFkZGlyU3luYyhESVIpLmZpbmQoeCA9PiB4LmluY2x1ZGVzKCfov5TkuaHliJvkuJrlm60nKSkKY29uc3QgZGF0YSA9IG5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhgJHtESVJ9LyR7Zn1gKSkKY29uc3QgcGRmID0gYXdhaXQgcGRmanNMaWIuZ2V0RG9jdW1lbnQoeyBkYXRhLCB1c2VTeXN0ZW1Gb250czogdHJ1ZSwgdmVyYm9zaXR5OiAwIH0pLnByb21pc2UKY29uc3Qgcm93cyA9IFtdCmZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7IHRyeSB7IGNvbnN0IGMgPSBhd2FpdCAoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCk7IHJvd3MucHVzaCguLi5pbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykubWFwKHIgPT4gKHsgLi4uciwgcGFnZTogaSB9KSkpIH0gY2F0Y2gge30gfQpjb25zdCBtb2RlbCA9IHB0LmJ1aWxkVGFibGVNb2RlbChyb3dzKQpsZXQgbiA9IDAKZm9yIChsZXQgaSA9IDA7IGkgPCByb3dzLmxlbmd0aDsgaSsrKSB7CiAgaWYgKCFtb2RlbC5kYXRhUm93cy5oYXMoaSkpIGNvbnRpbnVlCiAgaWYgKHJvd3NbaV0uY2VsbHMuc29tZShjID0+IFN0cmluZyhjLnMpLnRyaW0oKSA9PT0gJzAxMTcwMjAyNDAwMicpICYmIHJvd3NbaV0ucGFnZSA+PSAzNSAmJiByb3dzW2ldLnBhZ2UgPD0gNDApIHsKICAgIGNvbnNvbGUubG9nKGBcbj09PSBpPSR7aX0gcD0ke3Jvd3NbaV0ucGFnZX0gc2VxPSR7bW9kZWwuc2VxSW5kZXg/LnJvd1NlcS5nZXQoaSl9ID09PWApCiAgICBmb3IgKGxldCBrID0gaSAtIDM7IGsgPD0gaSArIDU7IGsrKykgY29uc29sZS5sb2coYCAgJHtrfSR7bW9kZWwuZGF0YVJvd3MuaGFzKGspPydbRF0nOicgICAnfTogJHtyb3dzW2tdLmNlbGxzLm1hcCh6PT5gJHt6LngudG9GaXhlZCgxKX06JHt6LnN9YCkuam9pbignIHwgJyl9YCkKICAgIGlmICgrK24gPj0gMSkgYnJlYWsKICB9Cn0K
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pt = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const f = readdirSync(DIR).find(x => x.includes('返乡创业园'))
+const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) { try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {} }
+const model = pt.buildTableModel(rows)
+let n = 0
+for (let i = 0; i < rows.length; i++) {
+  if (!model.dataRows.has(i)) continue
+  if (rows[i].cells.some(c => String(c.s).trim() === '011702024002') && rows[i].page >= 35 && rows[i].page <= 40) {
+    console.log(`\n=== i=${i} p=${rows[i].page} seq=${model.seqIndex?.rowSeq.get(i)} ===`)
+    for (let k = i - 3; k <= i + 5; k++) console.log(`  ${k}${model.dataRows.has(k)?'[D]':'   '}: ${rows[k].cells.map(z=>`${z.x.toFixed(1)}:${z.s}`).join(' | ')}`)
+    if (++n >= 1) break
+  }
+}

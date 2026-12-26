@@ -1,1 +1,22 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgRElSID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpmb3IgKGNvbnN0IHN1YiBvZiBbJ+W8i+mYs+WOv+auoeS7qummhuaUueaJqeW7uuW3peeoiy5QREYnLCAnMS7mu6jmsZ/niYfljLonLCAn5p+05qGR5Yy656ys5LiJ5Lit5a2mJywgJ+S4iumltuafkOWNleS9jeWBpei6q+aIvyddKSB7CiAgY29uc3QgZiA9IHJlYWRkaXJTeW5jKERJUikuZmluZCh4ID0+IHguaW5jbHVkZXMoc3ViKSkKICBjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKGAke0RJUn0vJHtmfWApKQogIGNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUsIHZlcmJvc2l0eTogMCB9KS5wcm9taXNlCiAgY29uc3Qgcm93cyA9IFtdCiAgZm9yIChsZXQgaSA9IDE7IGkgPD0gcGRmLm51bVBhZ2VzOyBpKyspIHsgdHJ5IHsgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKTsgcm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKS5tYXAociA9PiAoeyAuLi5yLCBwYWdlOiBpIH0pKSkgfSBjYXRjaCB7fSB9CiAgbGV0IGhpdCA9IC0xCiAgZm9yIChsZXQgaSA9IDA7IGkgPCByb3dzLmxlbmd0aDsgaSsrKSB7CiAgICBpZiAoL+aOquaWvemhueebri8udGVzdChyb3dzW2ldLmNlbGxzLm1hcChjID0+IGMucykuam9pbignJykpICYmIHJvd3NbaV0uY2VsbHMubGVuZ3RoIDw9IDMpIHsgaGl0ID0gaTsgYnJlYWsgfQogIH0KICBjb25zb2xlLmxvZyhgXG4jIyMjIyAke2Yuc2xpY2UoMCwgMzApfSDlkb3kuK1pPSR7aGl0fWApCiAgaWYgKGhpdCA8IDApIGNvbnRpbnVlCiAgZm9yIChsZXQgayA9IE1hdGgubWF4KDAsIGhpdCAtIDMpOyBrIDw9IE1hdGgubWluKHJvd3MubGVuZ3RoIC0gMSwgaGl0ICsgMTYpOyBrKyspIHsKICAgIGNvbnNvbGUubG9nKGAgICR7a30gcCR7cm93c1trXS5wYWdlfTogJHtyb3dzW2tdLmNlbGxzLm1hcCh6PT5gJHt6LngudG9GaXhlZCgxKX06JHt6LnN9YCkuam9pbignIHwgJyl9YCkKICB9Cn0K
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+for (const sub of ['弋阳县殡仪馆改扩建工程.PDF', '1.滨江片区', '柴桑区第三中学', '上饶某单位健身房']) {
+  const f = readdirSync(DIR).find(x => x.includes(sub))
+  const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+  const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+  const rows = []
+  for (let i = 1; i <= pdf.numPages; i++) { try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {} }
+  let hit = -1
+  for (let i = 0; i < rows.length; i++) {
+    if (/措施项目/.test(rows[i].cells.map(c => c.s).join('')) && rows[i].cells.length <= 3) { hit = i; break }
+  }
+  console.log(`\n##### ${f.slice(0, 30)} 命中i=${hit}`)
+  if (hit < 0) continue
+  for (let k = Math.max(0, hit - 3); k <= Math.min(rows.length - 1, hit + 16); k++) {
+    console.log(`  ${k} p${rows[k].page}: ${rows[k].cells.map(z=>`${z.x.toFixed(1)}:${z.s}`).join(' | ')}`)
+  }
+}

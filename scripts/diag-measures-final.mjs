@@ -1,1 +1,29 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwZGZQYXRoID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGL+i/lOS5oeWIm+S4muWbrS3mlrDog73mupDmoLjlv4Ppm7bpg6jku7bkuqfkuJrlm61B5Yy65bu66K6+6aG555uuLee7k+eul++8iOaMiei0ouWuoeS7t+iwg+aVtOaxh+aAuzIwMjQuNy4yMO+8iS3miZPljbDniYgucGRmJwpjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKHBkZlBhdGgpKQpjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlIH0pLnByb21pc2UKY29uc3Qgcm93cyA9IFtdCmZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKQogIGNvbnN0IHJzID0gaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpCiAgZm9yIChjb25zdCByIG9mIHJzKSByb3dzLnB1c2goeyAuLi5yLCBwYWdlOiBpIH0pCn0KY29uc3QgcGFyc2VkID0gaW1wLnBhcnNlUGRmU2VtYW50aWNWMihyb3dzLCAneC5wZGYnKQpsZXQgaXRlbXM9MCwgbG93PTAsIG1lZD0wLCBiYWRDb2RlTm90ZT0wLCBiYWRTZWM9MCwgc2VjVG90YWw9MApjb25zdCBzZWNOYW1lcyA9IG5ldyBTZXQoKQpmb3IgKGNvbnN0IHNwIG9mIHBhcnNlZC5zaW5nbGVQcm9qZWN0cykgZm9yIChjb25zdCB1IG9mIHNwLnVuaXRzKSBmb3IgKGNvbnN0IHMgb2YgdS5zZWN0aW9ucykgewogIHNlY1RvdGFsKys7IHNlY05hbWVzLmFkZChzLm5hbWUpCiAgaWYgKC/nvJbnoIFbOu+8ml185Y2V5Lu35o6q5pa96aG555uu6LS5fOW/g+WNleS7t3zotLnooahTfF5cZHszLDZ9XCkkfFwo57yW56CBLy50ZXN0KHMubmFtZSkpIHsgYmFkU2VjKys7IGNvbnNvbGUubG9nKCflvILluLjliIbpg6g6Jywgcy5uYW1lKSB9CiAgZm9yIChjb25zdCBpdCBvZiBzLml0ZW1zKSB7CiAgICBpdGVtcysrCiAgICBpZiAoaXQuY29uZmlkZW5jZT09PSdsb3cnKSBsb3crKwogICAgaWYgKGl0LmNvbmZpZGVuY2U9PT0nbWVkaXVtJykgbWVkKysKICAgIGlmICgv57yW56CBWzrvvJpdfFwoMDExXGR7M31cKXxcZHszfVwpJC8udGVzdChpdC5uYW1lKSkgeyBiYWRDb2RlTm90ZSsrOyBpZihiYWRDb2RlTm90ZTwxMCkgY29uc29sZS5sb2coJ+W8guW4uOWQjeensDonLCBpdC5jb2RlLCBpdC5uYW1lKSB9CiAgfQp9CmNvbnNvbGUubG9nKGDmgLvpobk9JHtpdGVtc30g5YiG6YOoPSR7c2VjVG90YWx9IOS9jj0ke2xvd30g5LitPSR7bWVkfSDlkI3np7DlkKvnvJbnoIHmoIfms6g9JHtiYWRDb2RlTm90ZX0g5byC5bi45YiG6YOoPSR7YmFkU2VjfWApCmNvbnNvbGUubG9nKCfmjqrmlr3lrZDliIbpg6jlkI06JywgWy4uLnNlY05hbWVzXS5maWx0ZXIobj0+L+a3t+WHneWcn+aooeadv3zohJrmiYvmnrblt6XnqIt85Z6C55u06L+Q6L6TfOWkp+Wei+acuuaisC8udGVzdChuKSkpCg==
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pdfPath = 'E:/APP/工程管理相机/批量测试用PDF/返乡创业园-新能源核心零部件产业园A区建设项目-结算（按财审价调整汇总2024.7.20）-打印版.pdf'
+const data = new Uint8Array(readFileSync(pdfPath))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  const c = await (await pdf.getPage(i)).getTextContent()
+  const rs = imp.pdfItemsToRows(c.items)
+  for (const r of rs) rows.push({ ...r, page: i })
+}
+const parsed = imp.parsePdfSemanticV2(rows, 'x.pdf')
+let items=0, low=0, med=0, badCodeNote=0, badSec=0, secTotal=0
+const secNames = new Set()
+for (const sp of parsed.singleProjects) for (const u of sp.units) for (const s of u.sections) {
+  secTotal++; secNames.add(s.name)
+  if (/编码[:：]|单价措施项目费|心单价|费表S|^\d{3,6}\)$|\(编码/.test(s.name)) { badSec++; console.log('异常分部:', s.name) }
+  for (const it of s.items) {
+    items++
+    if (it.confidence==='low') low++
+    if (it.confidence==='medium') med++
+    if (/编码[:：]|\(011\d{3}\)|\d{3}\)$/.test(it.name)) { badCodeNote++; if(badCodeNote<10) console.log('异常名称:', it.code, it.name) }
+  }
+}
+console.log(`总项=${items} 分部=${secTotal} 低=${low} 中=${med} 名称含编码标注=${badCodeNote} 异常分部=${badSec}`)
+console.log('措施子分部名:', [...secNames].filter(n=>/混凝土模板|脚手架工程|垂直运输|大型机械/.test(n)))

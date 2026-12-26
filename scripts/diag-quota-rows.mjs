@@ -1,1 +1,54 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKY29uc3Qgcm93cyA9IEpTT04ucGFyc2UocmVhZEZpbGVTeW5jKCdzY3JpcHRzL190eDExOV9yb3dzLmpzb24nLCAndXRmOCcpKQoKLy8g5a6a6aKd6KGoKOihqC0wMSnmlbDmja7ooYzvvJrluo/lj7dAfjYzICsg5a6a6aKd57yW5Y+3QH44M++8iOWQq+aNoi/Dly/lrZfmr43liY3nvIDvvIkKY29uc3QgUVVPVEFfQ09ERSA9IC9eW0EtWmEtel0/XGR7MSwzfShbLe+8jeKAlF1bQS1aYS16MC05Ll0rKT8o5o2ifOihpXzDl1tBLVphLXpdXGQrfFwuXGQrKT8kfF5bQS1aYS16XVxkK1st77yN4oCUXT9cZCokfF5cZCvmjaIkLwpjb25zdCBpc1F1b3RhQ29kZSA9IChzKSA9PiB7CiAgcyA9IChzIHx8ICcnKS50cmltKCkKICBpZiAoIS9bQS1aYS165o2iw5d4WFwt77yN4oCUXS8udGVzdChzKSkgcmV0dXJuIGZhbHNlICAvLyDlv4XpobvlkKvlrZfmr40v5o2iL8OXL+i/nuWtl+espu+8jOaOkumZpOe6r+aVsOWtl+W6j+WPt+S4juW3peeoi+mHjwogIGlmIChzLmxlbmd0aCA+IDE2KSByZXR1cm4gZmFsc2UKICByZXR1cm4gL15bQS1aYS16MC05XVtBLVphLXowLTkuXC3vvI3igJTDl3hY5o2iXSokLy50ZXN0KHMpICYmIC9cZC8udGVzdChzKQp9CmxldCBxdW90YVJvd3MgPSBbXQpsZXQgZ2JSb3dzID0gW10KZm9yIChsZXQgaSA9IDA7IGkgPCByb3dzLmxlbmd0aDsgaSsrKSB7CiAgY29uc3QgY3MgPSByb3dzW2ldLmNlbGxzIHx8IFtdCiAgY29uc3QgcWMgPSBjcy5maW5kKGMgPT4gYy54ID49IDc0ICYmIGMueCA8PSAxMDAgJiYgaXNRdW90YUNvZGUoYy5zKSkKICBjb25zdCBzZXEgPSBjcy5maW5kKGMgPT4gYy54ID49IDU1ICYmIGMueCA8PSA3MiAmJiAvXlxkezEsM30kLy50ZXN0KChjLnMgfHwgJycpLnRyaW0oKSkpCiAgaWYgKHFjICYmIHNlcSkgcXVvdGFSb3dzLnB1c2goeyBpLCBwYWdlOiByb3dzW2ldLnBhZ2UsIHNlcTogK3NlcS5zLnRyaW0oKSwgY29kZTogcWMucy50cmltKCksIGxpbmU6IGNzLm1hcChjID0+IGMucyArICdAJyArIE1hdGgucm91bmQoYy54KSkuam9pbignIHwgJykgfSkKICBjb25zdCBnYiA9IGNzLmZpbmQoYyA9PiAvXlxkezEyfSQvLnRlc3QoKGMucyB8fCAnJykudHJpbSgpKSkKICBpZiAoZ2IpIGdiUm93cy5wdXNoKHsgaSwgcGFnZTogcm93c1tpXS5wYWdlLCBjb2RlOiBnYi5zLnRyaW0oKSwgeDogTWF0aC5yb3VuZChnYi54KSB9KQp9CmNvbnNvbGUubG9nKCflrprpop3ooajooYwo5bqP5Y+3K+Wumuminee8luWPtyk6JywgcXVvdGFSb3dzLmxlbmd0aCkKY29uc29sZS5sb2coJ+a4heWNleihqOihjCgxMuS9jeWbveagh+eggSk6JywgZ2JSb3dzLmxlbmd0aCkKY29uc29sZS5sb2coJ+Wumuminee8luWPt+agt+acrDonLCBxdW90YVJvd3Muc2xpY2UoMCwgMTIpLm1hcChyID0+IHIuY29kZSkuam9pbignLCAnKSkKY29uc29sZS5sb2coJ+WumumineihqOmhteiMg+WbtDonLCBxdW90YVJvd3NbMF0/LnBhZ2UsICd+JywgcXVvdGFSb3dzW3F1b3RhUm93cy5sZW5ndGggLSAxXT8ucGFnZSkKY29uc29sZS5sb2coJ+a4heWNleihqOmhteiMg+WbtDonLCBnYlJvd3NbMF0/LnBhZ2UsICd+JywgZ2JSb3dzW2diUm93cy5sZW5ndGggLSAxXT8ucGFnZSkKCi8vIOaMiSLlt6XnqIvlkI3np7DvvJrlkIzlv4Pmma/oi5FYIyLliIbljZXkvY3lt6XnqIvvvIznu5/orqHmr4/kuKrljZXkvY3lt6XnqIvnmoTlrprpop3pobnmlbDkuI7luo/lj7fov57nu63mgKcKY29uc3QgdW5pdFJvd3MgPSBbXQpmb3IgKGxldCBpID0gMDsgaSA8IHJvd3MubGVuZ3RoOyBpKyspIHsKICBjb25zdCBjMCA9IChyb3dzW2ldLmNlbGxzIHx8IFtdKVswXQogIGlmIChjMCAmJiAvXuW3peeoi+WQjeensO+8mi8udGVzdChjMC5zKSkgewogICAgY29uc3Qgbm0gPSBjMC5zLnJlcGxhY2UoL17lt6XnqIvlkI3np7DvvJovLCAnJykudHJpbSgpCiAgICB1bml0Um93cy5wdXNoKHsgaSwgcGFnZTogcm93c1tpXS5wYWdlLCBubSB9KQogIH0KfQpjb25zb2xlLmxvZygn5bel56iL5ZCN56ew6KGM5oC75pWwOicsIHVuaXRSb3dzLmxlbmd0aCkKLy8g5LiN5ZCM5Y2V5L2N5bel56iL5ZCN77yI5Y676YeN5L+d5bqP77yJCmNvbnN0IHVuaXEgPSBbLi4ubmV3IFNldCh1bml0Um93cy5tYXAodSA9PiB1Lm5tKSldCmNvbnNvbGUubG9nKCfkuI3lkIzlt6XnqIvlkI3np7DmlbA6JywgdW5pcS5sZW5ndGgpCmNvbnNvbGUubG9nKCfliY0zMOS4quW3peeoi+WQjeensDonLCB1bmlxLnNsaWNlKDAsIDMwKS5qb2luKCcgOyAnKSkKCi8vIOW6j+WPt+i/nue7reaAp+agoemqjO+8muaKiuWumumineihjOaMieWHuueOsOmhuuW6j+WIhue7hO+8jOmBh+WIsCBzZXEg5Zue6YCAL+mHjeWkjeWNs+aWsOihqApsZXQgZ3JvdXBzID0gW10sIGN1ciA9IFtdCmZvciAoY29uc3QgciBvZiBxdW90YVJvd3MpIHsKICBpZiAoY3VyLmxlbmd0aCAmJiByLnNlcSA8PSBjdXJbY3VyLmxlbmd0aCAtIDFdLnNlcSkgeyBncm91cHMucHVzaChjdXIpOyBjdXIgPSBbXSB9CiAgY3VyLnB1c2gocikKfQppZiAoY3VyLmxlbmd0aCkgZ3JvdXBzLnB1c2goY3VyKQpjb25zb2xlLmxvZygn5a6a6aKd5bqP5Y+36L+e57ut5q615pWwOicsIGdyb3Vwcy5sZW5ndGgpCmNvbnNvbGUubG9nKCflkITmrrUg6aG55pWwL+i1t+atouW6j+WPtzonLCBncm91cHMuc2xpY2UoMCwgMzApLm1hcChnID0+IGAke2cubGVuZ3RofSgke2dbMF0uc2VxfX4ke2dbZy5sZW5ndGgtMV0uc2VxfSlgKS5qb2luKCcgJykpCmNvbnN0IGdhcHMgPSBbXQpmb3IgKGNvbnN0IGcgb2YgZ3JvdXBzKSBmb3IgKGxldCBrID0gMTsgayA8IGcubGVuZ3RoOyBrKyspIGlmIChnW2tdLnNlcSAhPT0gZ1trIC0gMV0uc2VxICsgMSkgZ2Fwcy5wdXNoKHsgcGFnZTogZ1trXS5wYWdlLCBmcm9tOiBnW2sgLSAxXS5zZXEsIHRvOiBnW2tdLnNlcSB9KQpjb25zb2xlLmxvZygn5bqP5Y+35q615YaF6Lez5Y+35pWwOicsIGdhcHMubGVuZ3RoLCBnYXBzLnNsaWNlKDAsIDE1KSkK
+import { readFileSync } from 'node:fs'
+const rows = JSON.parse(readFileSync('scripts/_tx119_rows.json', 'utf8'))
+
+// 定额表(表-01)数据行：序号@~63 + 定额编号@~83（含换/×/字母前缀）
+const QUOTA_CODE = /^[A-Za-z]?\d{1,3}([-－—][A-Za-z0-9.]+)?(换|补|×[A-Za-z]\d+|\.\d+)?$|^[A-Za-z]\d+[-－—]?\d*$|^\d+换$/
+const isQuotaCode = (s) => {
+  s = (s || '').trim()
+  if (!/[A-Za-z换×xX\-－—]/.test(s)) return false  // 必须含字母/换/×/连字符，排除纯数字序号与工程量
+  if (s.length > 16) return false
+  return /^[A-Za-z0-9][A-Za-z0-9.\-－—×xX换]*$/.test(s) && /\d/.test(s)
+}
+let quotaRows = []
+let gbRows = []
+for (let i = 0; i < rows.length; i++) {
+  const cs = rows[i].cells || []
+  const qc = cs.find(c => c.x >= 74 && c.x <= 100 && isQuotaCode(c.s))
+  const seq = cs.find(c => c.x >= 55 && c.x <= 72 && /^\d{1,3}$/.test((c.s || '').trim()))
+  if (qc && seq) quotaRows.push({ i, page: rows[i].page, seq: +seq.s.trim(), code: qc.s.trim(), line: cs.map(c => c.s + '@' + Math.round(c.x)).join(' | ') })
+  const gb = cs.find(c => /^\d{12}$/.test((c.s || '').trim()))
+  if (gb) gbRows.push({ i, page: rows[i].page, code: gb.s.trim(), x: Math.round(gb.x) })
+}
+console.log('定额表行(序号+定额编号):', quotaRows.length)
+console.log('清单表行(12位国标码):', gbRows.length)
+console.log('定额编号样本:', quotaRows.slice(0, 12).map(r => r.code).join(', '))
+console.log('定额表页范围:', quotaRows[0]?.page, '~', quotaRows[quotaRows.length - 1]?.page)
+console.log('清单表页范围:', gbRows[0]?.page, '~', gbRows[gbRows.length - 1]?.page)
+
+// 按"工程名称：同心景苑X#"分单位工程，统计每个单位工程的定额项数与序号连续性
+const unitRows = []
+for (let i = 0; i < rows.length; i++) {
+  const c0 = (rows[i].cells || [])[0]
+  if (c0 && /^工程名称：/.test(c0.s)) {
+    const nm = c0.s.replace(/^工程名称：/, '').trim()
+    unitRows.push({ i, page: rows[i].page, nm })
+  }
+}
+console.log('工程名称行总数:', unitRows.length)
+// 不同单位工程名（去重保序）
+const uniq = [...new Set(unitRows.map(u => u.nm))]
+console.log('不同工程名称数:', uniq.length)
+console.log('前30个工程名称:', uniq.slice(0, 30).join(' ; '))
+
+// 序号连续性校验：把定额行按出现顺序分组，遇到 seq 回退/重复即新表
+let groups = [], cur = []
+for (const r of quotaRows) {
+  if (cur.length && r.seq <= cur[cur.length - 1].seq) { groups.push(cur); cur = [] }
+  cur.push(r)
+}
+if (cur.length) groups.push(cur)
+console.log('定额序号连续段数:', groups.length)
+console.log('各段 项数/起止序号:', groups.slice(0, 30).map(g => `${g.length}(${g[0].seq}~${g[g.length-1].seq})`).join(' '))
+const gaps = []
+for (const g of groups) for (let k = 1; k < g.length; k++) if (g[k].seq !== g[k - 1].seq + 1) gaps.push({ page: g[k].page, from: g[k - 1].seq, to: g[k].seq })
+console.log('序号段内跳号数:', gaps.length, gaps.slice(0, 15))

@@ -1,1 +1,64 @@
-LyoqCiAqIOWHoOS9leWMheeUn+aIkOeahOS4u+e6v+eoi+WFnOW6le+8iFdvcmtlciDkuI3lj6/nlKjml7bkvb/nlKjvvJvop6PmnpDmnJ/pl7TnlYzpnaLkvJrnn63mmoLlgZzpob/vvIkKICogMy4wIOi1t++8mkxpYnJlRFdHIHdhc20g6Kej5p6Q77yM5pu/5LujIGFjYWQtdHPjgIIKICogNC4x77ya5Li757q/56iL5Lmf55SoIHdhc21Mb2FkZXIg6aKE5Yqg6L29IHdhc20g5bm2IHBhdGNoIGZldGNo77yM56Gu5L+d5LiH5peg5LiA5aSx44CCCiAqLwppbXBvcnQgeyBmcmllbmRseUVycm9yIH0gZnJvbSAnLi4vdXRpbHMvZHdnQ29udmVydGVyJwppbXBvcnQgeyBsb2FkV2FzbUJ5dGVzIH0gZnJvbSAnLi4vdXRpbHMvd2FzbUxvYWRlcicKCmxldCBfbGlicmVkd2cgPSBudWxsCmxldCBfZmV0Y2hQYXRjaGVkID0gZmFsc2UKCi8qKiDkuLvnur/nqIsgcGF0Y2ggZmV0Y2jvvIjkv53pmanmjqrmlr3vvIzmraPluLjmg4XlhrXkuIsgQ2FwYWNpdG9yIOS8muaLpuaIquS4u+e6v+eoi+ivt+axgu+8iSAqLwpmdW5jdGlvbiBwYXRjaEZldGNoKHU4KSB7CiAgaWYgKF9mZXRjaFBhdGNoZWQgfHwgIXU4KSByZXR1cm4KICBjb25zdCBvcmlnaW5hbEZldGNoID0gd2luZG93LmZldGNoCiAgd2luZG93LmZldGNoID0gZnVuY3Rpb24gKGlucHV0LCBpbml0KSB7CiAgICB0cnkgewogICAgICBjb25zdCB1cmwgPSB0eXBlb2YgaW5wdXQgPT09ICdzdHJpbmcnID8gaW5wdXQgOiAoaW5wdXQgJiYgaW5wdXQudXJsKSB8fCAnJwogICAgICBpZiAoL2xpYnJlZHdnLXdlYlwud2FzbShcP3wkKS8udGVzdCh1cmwpKSB7CiAgICAgICAgY29uc3QgY29weSA9IHU4LnNsaWNlKCkKICAgICAgICByZXR1cm4gUHJvbWlzZS5yZXNvbHZlKG5ldyBSZXNwb25zZShjb3B5LCB7CiAgICAgICAgICBzdGF0dXM6IDIwMCwKICAgICAgICAgIGhlYWRlcnM6IHsgJ0NvbnRlbnQtVHlwZSc6ICdhcHBsaWNhdGlvbi93YXNtJyB9CiAgICAgICAgfSkpCiAgICAgIH0KICAgIH0gY2F0Y2ggKGUpIHsgLyogZmFsbHRocm91Z2ggKi8gfQogICAgcmV0dXJuIG9yaWdpbmFsRmV0Y2guY2FsbCh3aW5kb3csIGlucHV0LCBpbml0KQogIH0KICBfZmV0Y2hQYXRjaGVkID0gdHJ1ZQp9Cgphc3luYyBmdW5jdGlvbiBnZXRMaWJyZUR3ZygpIHsKICBpZiAoIV9saWJyZWR3ZykgewogICAgLy8g6aKE5Yqg6L29IHdhc23vvIjkuLvnur/nqIsgZmV0Y2gg5Lya6KKrIENhcGFjaXRvciDmraPluLjmi6bmiKrvvInvvIxwYXRjaCBmZXRjaCDlhZzlupUKICAgIHRyeSB7CiAgICAgIGNvbnN0IHU4ID0gYXdhaXQgbG9hZFdhc21CeXRlcygpCiAgICAgIHBhdGNoRmV0Y2godTgpCiAgICB9IGNhdGNoIChlKSB7IC8qIOmihOWKoOi9veWksei0peaXtuS7jeWwneivleiuqSBMaWJyZUR3ZyDoh6rlt7EgZmV0Y2ggKi8gfQogICAgY29uc3QgeyBMaWJyZUR3ZyB9ID0gYXdhaXQgaW1wb3J0KCdAbWxpZ2h0Y2FkL2xpYnJlZHdnLXdlYicpCiAgICBfbGlicmVkd2cgPSBhd2FpdCBMaWJyZUR3Zy5jcmVhdGUoJy93YXNtLycpCiAgfQogIHJldHVybiBfbGlicmVkd2cKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGJ1aWxkUGFja09uTWFpbihraW5kLCBidWZmZXIsIG9uUHJvZ3Jlc3MpIHsKICBjb25zdCB7IER3Z19GaWxlX1R5cGUgfSA9IGF3YWl0IGltcG9ydCgnQG1saWdodGNhZC9saWJyZWR3Zy13ZWInKQogIGNvbnN0IHsgYnVpbGRQYWNrIH0gPSBhd2FpdCBpbXBvcnQoJy4vcGFjaycpCiAgY29uc3QgeyBhZGFwdERvYyB9ID0gYXdhaXQgaW1wb3J0KCcuL2xpYnJlZHdnRG9jJykKICBjb25zdCByZXBvcnQgPSAoc3RhZ2UsIHJhdGlvKSA9PiB7IGlmIChvblByb2dyZXNzKSB7IHRyeSB7IG9uUHJvZ3Jlc3Moc3RhZ2UsIHJhdGlvKSB9IGNhdGNoIChlKSB7IC8qIGlnbm9yZSAqLyB9IH0gfQogIGNvbnN0IGxpYnJlZHdnID0gYXdhaXQgZ2V0TGlicmVEd2coKQogIGxldCBkd2csIGRiCiAgdHJ5IHsKICAgIGNvbnN0IGZ0eXBlID0ga2luZCA9PT0gJ2R4ZicgPyBEd2dfRmlsZV9UeXBlLkRYRiA6IER3Z19GaWxlX1R5cGUuRFdHCiAgICBkd2cgPSBsaWJyZWR3Zy5kd2dfcmVhZF9kYXRhKGJ1ZmZlciwgZnR5cGUpCiAgICBkYiA9IGxpYnJlZHdnLmNvbnZlcnQoZHdnKQogIH0gY2F0Y2ggKGUpIHsKICAgIHRocm93IGZyaWVuZGx5RXJyb3IoZSwgJycpCiAgfSBmaW5hbGx5IHsKICAgIHRyeSB7IGlmIChkd2cpIGxpYnJlZHdnLmR3Z19mcmVlKGR3ZykgfSBjYXRjaCAoZSkgeyAvKiBpZ25vcmUgKi8gfQogIH0KICByZXBvcnQoJ3BhcnNlJywgMSkKICBjb25zdCBkb2MgPSBhZGFwdERvYyhkYikKICByZXR1cm4gYnVpbGRQYWNrKGRvYywgeyBvblByb2dyZXNzOiByZXBvcnQgfSkuYnVmZmVyCn0K
+/**
+ * 几何包生成的主线程兜底（Worker 不可用时使用；解析期间界面会短暂停顿）
+ * 3.0 起：LibreDWG wasm 解析，替代 acad-ts。
+ * 4.1：主线程也用 wasmLoader 预加载 wasm 并 patch fetch，确保万无一失。
+ */
+import { friendlyError } from '../utils/dwgConverter'
+import { loadWasmBytes } from '../utils/wasmLoader'
+
+let _libredwg = null
+let _fetchPatched = false
+
+/** 主线程 patch fetch（保险措施，正常情况下 Capacitor 会拦截主线程请求） */
+function patchFetch(u8) {
+  if (_fetchPatched || !u8) return
+  const originalFetch = window.fetch
+  window.fetch = function (input, init) {
+    try {
+      const url = typeof input === 'string' ? input : (input && input.url) || ''
+      if (/libredwg-web\.wasm(\?|$)/.test(url)) {
+        const copy = u8.slice()
+        return Promise.resolve(new Response(copy, {
+          status: 200,
+          headers: { 'Content-Type': 'application/wasm' }
+        }))
+      }
+    } catch (e) { /* fallthrough */ }
+    return originalFetch.call(window, input, init)
+  }
+  _fetchPatched = true
+}
+
+async function getLibreDwg() {
+  if (!_libredwg) {
+    // 预加载 wasm（主线程 fetch 会被 Capacitor 正常拦截），patch fetch 兜底
+    try {
+      const u8 = await loadWasmBytes()
+      patchFetch(u8)
+    } catch (e) { /* 预加载失败时仍尝试让 LibreDwg 自己 fetch */ }
+    const { LibreDwg } = await import('@mlightcad/libredwg-web')
+    _libredwg = await LibreDwg.create('/wasm/')
+  }
+  return _libredwg
+}
+
+export async function buildPackOnMain(kind, buffer, onProgress) {
+  const { Dwg_File_Type } = await import('@mlightcad/libredwg-web')
+  const { buildPack } = await import('./pack')
+  const { adaptDoc } = await import('./libredwgDoc')
+  const report = (stage, ratio) => { if (onProgress) { try { onProgress(stage, ratio) } catch (e) { /* ignore */ } } }
+  const libredwg = await getLibreDwg()
+  let dwg, db
+  try {
+    const ftype = kind === 'dxf' ? Dwg_File_Type.DXF : Dwg_File_Type.DWG
+    dwg = libredwg.dwg_read_data(buffer, ftype)
+    db = libredwg.convert(dwg)
+  } catch (e) {
+    throw friendlyError(e, '')
+  } finally {
+    try { if (dwg) libredwg.dwg_free(dwg) } catch (e) { /* ignore */ }
+  }
+  report('parse', 1)
+  const doc = adaptDoc(db)
+  return buildPack(doc, { onProgress: report }).buffer
+}

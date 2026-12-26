@@ -1,1 +1,20 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCB0YmwgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBwID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+S/oeW3nuWMuuW4guafk+e7h+WOguWuv+iIjeWcsOWdl+Wuiee9ruWwj+WMuuW7uuiuvumhueebrijnrKwxMOacnykucGRmJwpjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKHApKQpjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7ZGF0YSx1c2VTeXN0ZW1Gb250czp0cnVlLHZlcmJvc2l0eTowfSkucHJvbWlzZQpjb25zdCByb3dzPVtdCmZvcihsZXQgaT0xO2k8PXBkZi5udW1QYWdlcztpKyspe3RyeXtjb25zdCBjPWF3YWl0KGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpO3Jvd3MucHVzaCguLi5pbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykubWFwKHI9Pih7Li4ucixwYWdlOml9KSkpfWNhdGNoe319CmNvbnN0IG09dGJsLmJ1aWxkVGFibGVNb2RlbChyb3dzKQpmdW5jdGlvbiBjbHVzdGVyWFdpdGhDb3VudCh4cyx0b2wpe2NvbnN0IHM9Wy4uLnhzXS5zb3J0KChhLGIpPT5hLWIpO2NvbnN0IGc9W107bGV0IGM9W3NbMF1dO2ZvcihsZXQgaT0xO2k8cy5sZW5ndGg7aSsrKXtpZihzW2ldLWNbYy5sZW5ndGgtMV08PXRvbCljLnB1c2goc1tpXSk7ZWxzZXtnLnB1c2goYyk7Yz1bc1tpXV19fWcucHVzaChjKTtyZXR1cm4gZy5tYXAoYT0+KHt4OmFbTWF0aC5mbG9vcihhLmxlbmd0aC8yKV0sY291bnQ6YS5sZW5ndGh9KSl9CmNvbnN0IEhFQURFUl9XT1JEUz1bJ+W6j+WPtycsJ+mhueebrue8lueggScsJ+a4heWNlee8luWPtycsJ+Wumuminee8luWPtycsJ+mhueebruWQjeensCcsJ+mhueebrueJueW+gScsJ+eJueW+geaPj+i/sCcsJ+inhOagvOWei+WPtycsJ+iuoemHj+WNleS9jScsJ+W3peeoi+mHjycsJ+e7vOWQiOWNleS7tycsJ+e7vOWQiOWQiOS7tycsJ+WNleS7tycsJ+WQiOS7tycsJ+mHkeminScsJ+iuoeeul+WfuuehgCcsJ+i0ueeOhycsJ+Wkh+azqCcsJ+esrDPmnJ8nXQpjb25zdCBpc0hlYWRlclRleHQ9cz0+SEVBREVSX1dPUkRTLnNvbWUodz0+cy5pbmNsdWRlcyh3KSkKY29uc3QgaGFzQ249cz0+L1tcdTRlMDAtXHU5ZmE1XS8udGVzdChzKQpjb25zdCBuYW1lQ2FuZHM9W10KZm9yKGNvbnN0IGkgb2YgbS5kYXRhUm93cylmb3IoY29uc3QgYyBvZiAocm93c1tpXS5jZWxsc3x8W10pKXtjb25zdCBzPXRibC5jbGVhbihjLnMpO2lmKGhhc0NuKHMpJiYhdGJsLmlzVW5pdENlbGwocykmJiFpc0hlYWRlclRleHQocykmJmMueD5tLmNvZGVYKzgmJmMueDxtLnVuaXRYLTgpbmFtZUNhbmRzLnB1c2goYy54KX0KY29uc29sZS5sb2coJ2NvZGVYJyxtLmNvZGVYLCd1bml0WCcsbS51bml0WCwnbmFtZVgo5penKScsbS5uYW1lWCkKY29uc29sZS5sb2coJ+WvhuW6puewh1RvcDgnLGNsdXN0ZXJYV2l0aENvdW50KG5hbWVDYW5kcywyNikuc29ydCgoYSxiKT0+Yi5jb3VudC1hLmNvdW50KS5zbGljZSgwLDgpKQo=
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const p = 'E:/APP/工程管理相机/参考文件/信州区市染织厂宿舍地块安置小区建设项目(第10期).pdf'
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+const rows=[]
+for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+const m=tbl.buildTableModel(rows)
+function clusterXWithCount(xs,tol){const s=[...xs].sort((a,b)=>a-b);const g=[];let c=[s[0]];for(let i=1;i<s.length;i++){if(s[i]-c[c.length-1]<=tol)c.push(s[i]);else{g.push(c);c=[s[i]]}}g.push(c);return g.map(a=>({x:a[Math.floor(a.length/2)],count:a.length}))}
+const HEADER_WORDS=['序号','项目编码','清单编号','定额编号','项目名称','项目特征','特征描述','规格型号','计量单位','工程量','综合单价','综合合价','单价','合价','金额','计算基础','费率','备注','第3期']
+const isHeaderText=s=>HEADER_WORDS.some(w=>s.includes(w))
+const hasCn=s=>/[\u4e00-\u9fa5]/.test(s)
+const nameCands=[]
+for(const i of m.dataRows)for(const c of (rows[i].cells||[])){const s=tbl.clean(c.s);if(hasCn(s)&&!tbl.isUnitCell(s)&&!isHeaderText(s)&&c.x>m.codeX+8&&c.x<m.unitX-8)nameCands.push(c.x)}
+console.log('codeX',m.codeX,'unitX',m.unitX,'nameX(旧)',m.nameX)
+console.log('密度簇Top8',clusterXWithCount(nameCands,26).sort((a,b)=>b.count-a.count).slice(0,8))

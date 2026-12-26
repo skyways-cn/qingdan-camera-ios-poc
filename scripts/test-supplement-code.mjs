@@ -1,1 +1,107 @@
-LyoqCiAqIOihpeWFhea4heWNlee8lueggeS4k+mhuea1i+ivlQogKiDnlKjmiLfop4TliJnvvJoKICogIDEpIOWbveagh+ayoeacieeahOa4heWNleegge+8jOWPquimgeS9jeS6jue8lueggeWIl+S4lOWQjOihjOWFt+Wkh+OAjOmhueebruWQjeensC/orqHku7fljZXkvY0v6aG555uu54m55b6B44CN5LiJ6KaB57SgIOKGkiDliKTkuLrooaXlhYXmuIXljZXnvJbnoIEKICogIDIpIOihpeWFhea4heWNlee8lueggeWIl+S4uumrmOe9ruS/oe+8iGhpZ2jvvIkKICogIDMpIOe8lueggeWtl+espuS4jemZkOiLseaWh+aVsOWtl++8jOWFgeiuuOS4reaWh+WPguS4ju+8iOWmguOAjOihpTAwMeOAje+8iQogKi8KaW1wb3J0IGFzc2VydCBmcm9tICdub2RlOmFzc2VydC9zdHJpY3QnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgdGJsID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL3BkZlRhYmxlLmpzYCkuaHJlZikKY29uc3QgY3MgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvY29kZVNlbWFudGljcy5qc2ApLmhyZWYpCmNvbnN0IGltcCA9IGF3YWl0IGltcG9ydChwYXRoVG9GaWxlVVJMKGAke1JPT1R9L3NyYy91dGlscy9pbXBvcnRlci5qc2ApLmhyZWYpCgpsZXQgcGFzcyA9IDAsIGZhaWwgPSAwCmNvbnN0IG9rID0gKGxhYmVsLCBjb25kKSA9PiB7IGlmIChjb25kKSB7IHBhc3MrKyB9IGVsc2UgeyBmYWlsKys7IGNvbnNvbGUubG9nKCfinJcnLCBsYWJlbCkgfSB9CmNvbnN0IGVxID0gKGxhYmVsLCBhLCBiKSA9PiBvayhgJHtsYWJlbH0gKCR7SlNPTi5zdHJpbmdpZnkoYSl9IHZzICR7SlNPTi5zdHJpbmdpZnkoYil9KWAsIGEgPT09IGIpCgovLyDmnoTpgKDkuIDkuKogMyDooYznmoTmnIDlsI/muIXljZXooajmqKHlnovvvJrnvJbnoIHliJdANjDjgIHlkI3np7DliJdAMTQw44CB54m55b6B5YiXQDIxMOOAgeWNleS9jeWIl0AyOTDjgIHph49AMzMw44CB5Y2V5Lu3QDM4MOOAgeWQiOS7t0A0MzAKY29uc3QgbW9kZWwgPSB7CiAgY29kZVg6IDYwLCBjb2RlQ29sczogWzYwXSwgY29kZVRvbDogNDAsCiAgbmFtZVg6IDE0MCwgZGVzY1g6IDIxMCwgdW5pdFg6IDI5MCwKICBxdHlYOiAzMzAsIHByaWNlWDogMzgwLCB0b3RhbFg6IDQzMCwKICBkYXRhUm93czogbmV3IFNldCgpLCBuYW1lVG9sOiA0NiwgZGVzY1RvbDogNDYsIHVuaXRUb2w6IDQ2Cn0KY29uc3QgbWtSb3cgPSAoY29kZSwgbmFtZSwgZGVzYywgdW5pdCkgPT4gKHsKICBjZWxsczogWwogICAgeyB4OiA2MCwgczogY29kZSB9LCB7IHg6IDE0MCwgczogbmFtZSB9LCB7IHg6IDIxMCwgczogZGVzYyB9LAogICAgeyB4OiAyOTAsIHM6IHVuaXQgfSwgeyB4OiAzMzAsIHM6ICcxMCcgfSwgeyB4OiAzODAsIHM6ICcxMi41JyB9LCB7IHg6IDQzMCwgczogJzEyNS4wMCcgfQogIF0KfSkKCmNvbnNvbGUubG9nKCc9PT0gMS4g6Iux5paH6KGl5YWF56CBID09PScpCmZvciAoY29uc3QgY29kZSBvZiBbJ0IwMDEnLCAnQTAwNScsICdYMTInLCAnREIwMDIwMDEnLCAnMDNCMDAxJywgJzAxQjAwMTAwMSddKSB7CiAgY29uc3QgY2VsbHMgPSBta1Jvdyhjb2RlLCAn5rWL6K+V6aG555uuJywgJ+eJueW+geaPj+i/sCcsICdtJykuY2VsbHMKICBvayhgaXNTdXBwbGVtZW50Q29kZUNlbGwg5o6l5Y+XICR7Y29kZX1gLCB0YmwuaXNTdXBwbGVtZW50Q29kZUNlbGwoY2VsbHNbMF0sIGNlbGxzLCBtb2RlbCkgfHwgdGJsLmlzQ29kZUNlbGwoY29kZSkpCn0KCmNvbnNvbGUubG9nKCc9PT0gMi4g5Lit5paH5Y+C5LiO6KGl5YWF56CB77yI55So5oi35paw5aKe6KaB5rGC77yJPT09JykKZm9yIChjb25zdCBjb2RlIG9mIFsn6KGlMDAxJywgJ+ihpUIwMDEnLCAn6KGlMDEnLCAn6KGl5YWFMDAxJywgJ+W7uuihpTAwMScsICfooaUtMDAxJywgJ+ihpTEuMiddKSB7CiAgY29uc3QgY2VsbHMgPSBta1Jvdyhjb2RlLCAn5rWL6K+V6aG555uuJywgJ+eJueW+geaPj+i/sCcsICdtJykuY2VsbHMKICBvayhgaXNTdXBwbGVtZW50Q29kZUNlbGwg5o6l5Y+X5Lit5paH56CBICR7Y29kZX1gLCB0YmwuaXNTdXBwbGVtZW50Q29kZUNlbGwoY2VsbHNbMF0sIGNlbGxzLCBtb2RlbCkpCn0KLy8g5Lit5paH56CB5ZyoIGNsYXNzaWZ5Q29kZShzdXBwbGVtZW50QnlDb250ZXh0PXRydWUpIOS4i+W6lOWIpCBzdXBwbGVtZW50CmZvciAoY29uc3QgY29kZSBvZiBbJ+ihpTAwMScsICfooaVCMDAxJywgJ0RCMDAyMDAxJ10pIHsKICBlcShgJHtjb2RlfSBjbGFzc2lmeUNvZGXihpJzdXBwbGVtZW50YCwgY3MuY2xhc3NpZnlDb2RlKGNvZGUsIHRydWUpLnR5cGUsICdzdXBwbGVtZW50JykKfQoKY29uc29sZS5sb2coJz09PSAzLiDpmLLor6/liKTvvJrkuInopoHntKDnvLrlpLEgLyDpnZ7nvJbnoIHkuK3mlofmloflrZcgPT09JykKewogIC8vIOe8uuWNleS9jSDihpIg5LiN5piv6KGl5YWF56CBCiAgY29uc3QgY2VsbHMgPSBta1Jvdygn6KGlMDAxJywgJ+a1i+ivlemhueebricsICfnibnlvoHmj4/ov7AnLCAnJykuY2VsbHMKICBvaygn57y66K6h5Lu35Y2V5L2N5ouS57udJywgIXRibC5pc1N1cHBsZW1lbnRDb2RlQ2VsbChjZWxsc1swXSwgY2VsbHMsIG1vZGVsKSkKfQp7CiAgLy8g57y65ZCN56ewIOKGkiDkuI3mmK/ooaXlhYXnoIEKICBjb25zdCBjZWxscyA9IG1rUm93KCfooaUwMDEnLCAnJywgJ+eJueW+geaPj+i/sCcsICdtJykuY2VsbHMKICBvaygn57y66aG555uu5ZCN56ew5ouS57udJywgIXRibC5pc1N1cHBsZW1lbnRDb2RlQ2VsbChjZWxsc1swXSwgY2VsbHMsIG1vZGVsKSkKfQp7CiAgLy8g5peg6aG555uu54m55b6B5YiXIOKGkiDkuI3mmK/ooaXlhYXnoIEKICBjb25zdCBub0Rlc2NNb2RlbCA9IHsgLi4ubW9kZWwsIGRlc2NYOiBudWxsIH0KICBjb25zdCBjZWxscyA9IG1rUm93KCfooaUwMDEnLCAn5rWL6K+V6aG555uuJywgJ+eJueW+geaPj+i/sCcsICdtJykuY2VsbHMKICBvaygn5peg6aG555uu54m55b6B5YiX5ouS57udJywgIXRibC5pc1N1cHBsZW1lbnRDb2RlQ2VsbChjZWxsc1swXSwgY2VsbHMsIG5vRGVzY01vZGVsKSkKfQp7CiAgLy8g5LiN5Zyo57yW56CB5YiXIHgg5Yy66Ze077yI54m55b6B5YiX6YeM55qE5paH5a2X77yJ4oaSIOS4jeaYr+ihpeWFheeggQogIGNvbnN0IGNlbGxzID0gbWtSb3coJ+ihpTAwMScsICfmtYvor5Xpobnnm64nLCAn54m55b6B5o+P6L+wJywgJ20nKS5jZWxscwogIGNvbnN0IGZhckNlbGwgPSB7IHg6IDIxMCwgczogJ+ihpTAwMScgfQogIG9rKCfov5znprvnvJbnoIHliJfmi5Lnu50nLCAhdGJsLmlzU3VwcGxlbWVudENvZGVDZWxsKGZhckNlbGwsIGNlbGxzLCBtb2RlbCkpCn0KZm9yIChjb25zdCBzIG9mIFsn56ysM+acnycsICfmnKzpobUyJywgJ+WQiOiuoTEnLCAn5rOo77yaMScsICfmlbTkuKrpobnnm64nLCAn5YiG6YOo5YiG6aG55bel56iLJ10pIHsKICBjb25zdCBjZWxscyA9IG1rUm93KHMsICfmtYvor5Xpobnnm64nLCAn54m55b6B5o+P6L+wJywgJ20nKS5jZWxscwogIG9rKGDpnZ7nvJbnoIHkuK3mlofor43mi5Lnu50gJHtzfWAsICF0YmwuaXNTdXBwbGVtZW50Q29kZUNlbGwoY2VsbHNbMF0sIGNlbGxzLCBtb2RlbCkpCn0KCmNvbnNvbGUubG9nKCc9PT0gNC4g5YWo6ZO+6Lev77ya5Lit5paH6KGl5YWF56CB6L+bIHBhcnNlUGRmU2VtYW50aWNWMiDkuJQgaGlnaCA9PT0nKQp7CiAgLy8g5p6E6YCg5pyA5bCPIGFsbFJvd3PvvJrlm73moIfnoIHooYznoa7nq4vliJfmqKHlnosgKyDkuK3mlofooaXlhYXnoIHooYwKICBjb25zdCBoZWFkZXIgPSB7IGNlbGxzOiBbCiAgICB7IHg6IDYwLCBzOiAn6aG555uu57yW56CBJyB9LCB7IHg6IDE0MCwgczogJ+mhueebruWQjeensCcgfSwgeyB4OiAyMTAsIHM6ICfpobnnm67nibnlvoEnIH0sCiAgICB7IHg6IDI5MCwgczogJ+iuoemHj+WNleS9jScgfSwgeyB4OiAzMzAsIHM6ICflt6XnqIvph48nIH0sIHsgeDogMzgwLCBzOiAn57u85ZCI5Y2V5Lu3JyB9LCB7IHg6IDQzMCwgczogJ+e7vOWQiOWQiOS7tycgfQogIF0gfQogIGNvbnN0IGdiID0gbWtSb3coJzAxMDEwMTAwMTAwMScsICflubPmlbTlnLrlnLAnLCAn5Zyf5aOk57G75YirJywgJ20yJykKICBjb25zdCBzdXAgPSBta1Jvdygn6KGlMDAxJywgJ+mBv+mbt+e9keihpeWFhScsICfplYDplIzmiYHpkqInLCAnbScpCiAgY29uc3QgYWxsUm93cyA9IFtoZWFkZXIsIGdiLCBzdXBdCiAgY29uc3QgbSA9IHRibC5idWlsZFRhYmxlTW9kZWwoYWxsUm93cykKICBvaygnYnVpbGRUYWJsZU1vZGVsIOe6s+WFpeS4reaWh+ihpeWFheeggeihjCcsIG0uZGF0YVJvd3MuaGFzKDEpICYmIG0uZGF0YVJvd3MuaGFzKDIpKQogIGNvbnN0IHBhcnNlZEcgPSB0YmwucGFyc2VSb3dDZWxscyhhbGxSb3dzLCAxLCBtKQogIGNvbnN0IHBhcnNlZFMgPSB0YmwucGFyc2VSb3dDZWxscyhhbGxSb3dzLCAyLCBtKQogIGVxKCflm73moIfnoIHop6PmnpAnLCBwYXJzZWRHLmNvZGUsICcwMTAxMDEwMDEwMDEnKQogIGVxKCfkuK3mlofooaXlhYXnoIHop6PmnpAnLCBwYXJzZWRTLmNvZGUsICfooaUwMDEnKQogIGVxKCfkuK3mlofooaXlhYXnoIEgc3VwcGxlbWVudEJ5Q29udGV4dCcsIHBhcnNlZFMuc3VwcGxlbWVudEJ5Q29udGV4dCwgdHJ1ZSkKICAvLyDorqkgcGFyc2VQZGZTZW1hbnRpY1YyIOa2iOi0ue+8iOWKoOmhueebruWQjeihjOS7peeos+WumumhueebruWQje+8iQogIGNvbnN0IHRpdGxlID0geyBjZWxsczogW3sgeDogNDAsIHM6ICflt6XnqIvlkI3np7DvvJrmtYvor5Xlt6XnqIvpgKDku7cnIH1dIH0KICBjb25zdCBiaWxsVGl0bGUgPSB7IGNlbGxzOiBbeyB4OiA0MCwgczogJ+WIhumDqOWIhumhueW3peeoi+mHj+a4heWNleS4juiuoeS7t+ihqCcgfV0gfQogIGNvbnN0IHBhcnNlZCA9IGltcC5wYXJzZVBkZlNlbWFudGljVjIoW3RpdGxlLCBiaWxsVGl0bGUsIGhlYWRlciwgZ2IsIHN1cF0sICd0ZXN0LnBkZicpCiAgY29uc3QgaXRlbXMgPSBbXQogIGZvciAoY29uc3Qgc3Agb2YgcGFyc2VkLnNpbmdsZVByb2plY3RzKSBmb3IgKGNvbnN0IHUgb2Ygc3AudW5pdHMpIGZvciAoY29uc3QgcyBvZiB1LnNlY3Rpb25zKSBpdGVtcy5wdXNoKC4uLnMuaXRlbXMpCiAgY29uc3Qgc3VwSXRlbSA9IGl0ZW1zLmZpbmQoeCA9PiB4LmNvZGUgPT09ICfooaUwMDEnKQogIG9rKCfkuK3mlofooaXlhYXnoIHov5vlhaXor4bliKvnu5PmnpwnLCAhIXN1cEl0ZW0pCiAgZXEoJ+S4reaWh+ihpeWFheeggeWIl+S4uumrmOe9ruS/oScsIHN1cEl0ZW0/LmNvbmZpZGVuY2UsICdoaWdoJykKICBlcSgn5Lit5paH6KGl5YWF56CB5ZCN56ew5q2j56GuJywgc3VwSXRlbT8ubmFtZSwgJ+mBv+mbt+e9keihpeWFhScpCn0KCmNvbnNvbGUubG9nKGBcbue7k+aenO+8miR7cGFzc30g6YCa6L+HIC8gJHtmYWlsfSDlpLHotKVgKQpwcm9jZXNzLmV4aXQoZmFpbCA/IDEgOiAwKQo=
+/**
+ * 补充清单编码专项测试
+ * 用户规则：
+ *  1) 国标没有的清单码，只要位于编码列且同行具备「项目名称/计价单位/项目特征」三要素 → 判为补充清单编码
+ *  2) 补充清单编码列为高置信（high）
+ *  3) 编码字符不限英文数字，允许中文参与（如「补001」）
+ */
+import assert from 'node:assert/strict'
+import { pathToFileURL } from 'node:url'
+const ROOT = process.cwd()
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const cs = await import(pathToFileURL(`${ROOT}/src/utils/codeSemantics.js`).href)
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+
+let pass = 0, fail = 0
+const ok = (label, cond) => { if (cond) { pass++ } else { fail++; console.log('✗', label) } }
+const eq = (label, a, b) => ok(`${label} (${JSON.stringify(a)} vs ${JSON.stringify(b)})`, a === b)
+
+// 构造一个 3 行的最小清单表模型：编码列@60、名称列@140、特征列@210、单位列@290、量@330、单价@380、合价@430
+const model = {
+  codeX: 60, codeCols: [60], codeTol: 40,
+  nameX: 140, descX: 210, unitX: 290,
+  qtyX: 330, priceX: 380, totalX: 430,
+  dataRows: new Set(), nameTol: 46, descTol: 46, unitTol: 46
+}
+const mkRow = (code, name, desc, unit) => ({
+  cells: [
+    { x: 60, s: code }, { x: 140, s: name }, { x: 210, s: desc },
+    { x: 290, s: unit }, { x: 330, s: '10' }, { x: 380, s: '12.5' }, { x: 430, s: '125.00' }
+  ]
+})
+
+console.log('=== 1. 英文补充码 ===')
+for (const code of ['B001', 'A005', 'X12', 'DB002001', '03B001', '01B001001']) {
+  const cells = mkRow(code, '测试项目', '特征描述', 'm').cells
+  ok(`isSupplementCodeCell 接受 ${code}`, tbl.isSupplementCodeCell(cells[0], cells, model) || tbl.isCodeCell(code))
+}
+
+console.log('=== 2. 中文参与补充码（用户新增要求）===')
+for (const code of ['补001', '补B001', '补01', '补充001', '建补001', '补-001', '补1.2']) {
+  const cells = mkRow(code, '测试项目', '特征描述', 'm').cells
+  ok(`isSupplementCodeCell 接受中文码 ${code}`, tbl.isSupplementCodeCell(cells[0], cells, model))
+}
+// 中文码在 classifyCode(supplementByContext=true) 下应判 supplement
+for (const code of ['补001', '补B001', 'DB002001']) {
+  eq(`${code} classifyCode→supplement`, cs.classifyCode(code, true).type, 'supplement')
+}
+
+console.log('=== 3. 防误判：三要素缺失 / 非编码中文文字 ===')
+{
+  // 缺单位 → 不是补充码
+  const cells = mkRow('补001', '测试项目', '特征描述', '').cells
+  ok('缺计价单位拒绝', !tbl.isSupplementCodeCell(cells[0], cells, model))
+}
+{
+  // 缺名称 → 不是补充码
+  const cells = mkRow('补001', '', '特征描述', 'm').cells
+  ok('缺项目名称拒绝', !tbl.isSupplementCodeCell(cells[0], cells, model))
+}
+{
+  // 无项目特征列 → 不是补充码
+  const noDescModel = { ...model, descX: null }
+  const cells = mkRow('补001', '测试项目', '特征描述', 'm').cells
+  ok('无项目特征列拒绝', !tbl.isSupplementCodeCell(cells[0], cells, noDescModel))
+}
+{
+  // 不在编码列 x 区间（特征列里的文字）→ 不是补充码
+  const cells = mkRow('补001', '测试项目', '特征描述', 'm').cells
+  const farCell = { x: 210, s: '补001' }
+  ok('远离编码列拒绝', !tbl.isSupplementCodeCell(farCell, cells, model))
+}
+for (const s of ['第3期', '本页2', '合计1', '注：1', '整个项目', '分部分项工程']) {
+  const cells = mkRow(s, '测试项目', '特征描述', 'm').cells
+  ok(`非编码中文词拒绝 ${s}`, !tbl.isSupplementCodeCell(cells[0], cells, model))
+}
+
+console.log('=== 4. 全链路：中文补充码进 parsePdfSemanticV2 且 high ===')
+{
+  // 构造最小 allRows：国标码行确立列模型 + 中文补充码行
+  const header = { cells: [
+    { x: 60, s: '项目编码' }, { x: 140, s: '项目名称' }, { x: 210, s: '项目特征' },
+    { x: 290, s: '计量单位' }, { x: 330, s: '工程量' }, { x: 380, s: '综合单价' }, { x: 430, s: '综合合价' }
+  ] }
+  const gb = mkRow('010101001001', '平整场地', '土壤类别', 'm2')
+  const sup = mkRow('补001', '避雷网补充', '镀锌扁钢', 'm')
+  const allRows = [header, gb, sup]
+  const m = tbl.buildTableModel(allRows)
+  ok('buildTableModel 纳入中文补充码行', m.dataRows.has(1) && m.dataRows.has(2))
+  const parsedG = tbl.parseRowCells(allRows, 1, m)
+  const parsedS = tbl.parseRowCells(allRows, 2, m)
+  eq('国标码解析', parsedG.code, '010101001001')
+  eq('中文补充码解析', parsedS.code, '补001')
+  eq('中文补充码 supplementByContext', parsedS.supplementByContext, true)
+  // 让 parsePdfSemanticV2 消费（加项目名行以稳定项目名）
+  const title = { cells: [{ x: 40, s: '工程名称：测试工程造价' }] }
+  const billTitle = { cells: [{ x: 40, s: '分部分项工程量清单与计价表' }] }
+  const parsed = imp.parsePdfSemanticV2([title, billTitle, header, gb, sup], 'test.pdf')
+  const items = []
+  for (const sp of parsed.singleProjects) for (const u of sp.units) for (const s of u.sections) items.push(...s.items)
+  const supItem = items.find(x => x.code === '补001')
+  ok('中文补充码进入识别结果', !!supItem)
+  eq('中文补充码列为高置信', supItem?.confidence, 'high')
+  eq('中文补充码名称正确', supItem?.name, '避雷网补充')
+}
+
+console.log(`\n结果：${pass} 通过 / ${fail} 失败`)
+process.exit(fail ? 1 : 0)

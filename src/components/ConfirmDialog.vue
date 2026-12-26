@@ -1,1 +1,121 @@
-PHNjcmlwdCBzZXR1cD4KaW1wb3J0IHsgY29uZmlybVN0YXRlLCByZXNvbHZlQ29uZmlybSB9IGZyb20gJ0AvdXRpbHMvY29uZmlybScKPC9zY3JpcHQ+Cgo8dGVtcGxhdGU+CiAgPGRpdiB2LWlmPSJjb25maXJtU3RhdGUudmlzaWJsZSIgY2xhc3M9ImNvbmZpcm0tbWFzayIgQGNsaWNrLnNlbGY9InJlc29sdmVDb25maXJtKGZhbHNlKSI+CiAgICA8ZGl2IGNsYXNzPSJjb25maXJtLWNhcmQiIHJvbGU9ImFsZXJ0ZGlhbG9nIiBhcmlhLW1vZGFsPSJ0cnVlIj4KICAgICAgPGRpdiBjbGFzcz0iY29uZmlybS1pY29uIiA6Y2xhc3M9InsgZGFuZ2VyOiBjb25maXJtU3RhdGUuZGFuZ2VyIH0iPgogICAgICAgIDxzdmcgdi1pZj0iY29uZmlybVN0YXRlLmRhbmdlciIgdmlld0JveD0iMCAwIDI0IDI0IiB3aWR0aD0iMjYiIGhlaWdodD0iMjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICAgICAgICA8cGF0aCBkPSJNMTAuMyAzLjYgMS44IDE4YTIgMiAwIDAgMCAxLjcgM2gxN2EyIDIgMCAwIDAgMS43LTNMMTMuNyAzLjZhMiAyIDAgMCAwLTMuNCAwWiIgLz4KICAgICAgICAgIDxwYXRoIGQ9Ik0xMiA5djQiIC8+CiAgICAgICAgICA8cGF0aCBkPSJNMTIgMTdoLjAxIiAvPgogICAgICAgIDwvc3ZnPgogICAgICAgIDxzdmcgdi1lbHNlIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI2IiBoZWlnaHQ9IjI2IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgICAgICAgPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iOSIgLz4KICAgICAgICAgIDxwYXRoIGQ9Ik0xMiAxMXY1IiAvPgogICAgICAgICAgPHBhdGggZD0iTTEyIDhoLjAxIiAvPgogICAgICAgIDwvc3ZnPgogICAgICA8L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0iY29uZmlybS10aXRsZSI+e3sgY29uZmlybVN0YXRlLnRpdGxlIH19PC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9ImNvbmZpcm0tbWVzc2FnZSI+e3sgY29uZmlybVN0YXRlLm1lc3NhZ2UgfX08L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0iY29uZmlybS1hY3Rpb25zIj4KICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9ImNvbmZpcm0tYnRuIGNhbmNlbCIgQGNsaWNrPSJyZXNvbHZlQ29uZmlybShmYWxzZSkiPnt7IGNvbmZpcm1TdGF0ZS5jYW5jZWxUZXh0IH19PC9idXR0b24+CiAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzPSJjb25maXJtLWJ0biBvayIgOmNsYXNzPSJ7IGRhbmdlcjogY29uZmlybVN0YXRlLmRhbmdlciB9IiBAY2xpY2s9InJlc29sdmVDb25maXJtKHRydWUpIj57eyBjb25maXJtU3RhdGUuY29uZmlybVRleHQgfX08L2J1dHRvbj4KICAgICAgPC9kaXY+CiAgICA8L2Rpdj4KICA8L2Rpdj4KPC90ZW1wbGF0ZT4KCjxzdHlsZSBzY29wZWQ+Ci5jb25maXJtLW1hc2sgewogIHBvc2l0aW9uOiBmaXhlZDsKICBpbnNldDogMDsKICB6LWluZGV4OiA1MDA7CiAgYmFja2dyb3VuZDogcmdiYSgxMiwgMzAsIDYwLCAwLjU4KTsKICBkaXNwbGF5OiBmbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7CiAgcGFkZGluZzogY2FsYygyNHB4ICsgdmFyKC0tc2FmZS10b3ApKSBjYWxjKDI2cHggKyB2YXIoLS1zYWZlLXJpZ2h0KSkgY2FsYygyNHB4ICsgdmFyKC0tc2FmZS1ib3R0b20pKSBjYWxjKDI2cHggKyB2YXIoLS1zYWZlLWxlZnQpKTsKICBhbmltYXRpb246IGNvbmZpcm0tZmFkZSAuMTZzIGVhc2Utb3V0Owp9Ci5jb25maXJtLWNhcmQgewogIHdpZHRoOiAxMDAlOwogIG1heC13aWR0aDogMzIwcHg7CiAgYmFja2dyb3VuZDogI2ZmZjsKICBib3JkZXItcmFkaXVzOiAyMHB4OwogIHBhZGRpbmc6IDIycHggMjBweCAxNnB4OwogIHRleHQtYWxpZ246IGNlbnRlcjsKICBib3JkZXI6IDFweCBzb2xpZCByZ2JhKDI1NSwgMjU1LCAyNTUsIDAuNyk7CiAgYm94LXNoYWRvdzogMCAyMHB4IDUwcHggcmdiYSgxMiwgMzYsIDgwLCAwLjMyKTsKICBhbmltYXRpb246IGNvbmZpcm0tcG9wIC4ycyBjdWJpYy1iZXppZXIoLjIsIC45LCAuMywgMS4xNSk7Cn0KLmNvbmZpcm0taWNvbiB7CiAgd2lkdGg6IDU0cHg7CiAgaGVpZ2h0OiA1NHB4OwogIG1hcmdpbjogMCBhdXRvIDEycHg7CiAgYm9yZGVyLXJhZGl1czogMThweDsKICBkaXNwbGF5OiBmbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7CiAgY29sb3I6IHZhcigtLXByaW1hcnkpOwogIGJhY2tncm91bmQ6IGxpbmVhci1ncmFkaWVudCgxNDVkZWcsICNFQkYzRkYgMCUsICNEOEU4RkYgMTAwJSk7CiAgYm9yZGVyOiAxcHggc29saWQgI0QyRTNGQjsKfQouY29uZmlybS1pY29uLmRhbmdlciB7CiAgY29sb3I6IHZhcigtLWRhbmdlcik7CiAgYmFja2dyb3VuZDogbGluZWFyLWdyYWRpZW50KDE0NWRlZywgI0ZGRjBGMCAwJSwgI0ZGRTBFMSAxMDAlKTsKICBib3JkZXItY29sb3I6ICNGRkQwRDI7Cn0KLmNvbmZpcm0tdGl0bGUgewogIGZvbnQtc2l6ZTogMTdweDsKICBmb250LXdlaWdodDogNzAwOwogIGNvbG9yOiB2YXIoLS10ZXh0KTsKICBsZXR0ZXItc3BhY2luZzogLjJweDsKICBtYXJnaW4tYm90dG9tOiA4cHg7Cn0KLmNvbmZpcm0tbWVzc2FnZSB7CiAgZm9udC1zaXplOiAxMy41cHg7CiAgbGluZS1oZWlnaHQ6IDEuNzsKICBjb2xvcjogdmFyKC0tdGV4dC1zZWNvbmRhcnkpOwogIHdvcmQtYnJlYWs6IGJyZWFrLWFsbDsKICB3aGl0ZS1zcGFjZTogcHJlLXdyYXA7CiAgdGV4dC1hbGlnbjogY2VudGVyOwp9Ci5jb25maXJtLWFjdGlvbnMgewogIGRpc3BsYXk6IGZsZXg7CiAgZ2FwOiAxMHB4OwogIG1hcmdpbi10b3A6IDIwcHg7Cn0KLmNvbmZpcm0tYnRuIHsKICBmbGV4OiAxOwogIG1pbi1oZWlnaHQ6IDQ0cHg7CiAgYm9yZGVyLXJhZGl1czogMTJweDsKICBmb250LXNpemU6IDE1cHg7CiAgZm9udC13ZWlnaHQ6IDYwMDsKICBsZXR0ZXItc3BhY2luZzogLjVweDsKICB0cmFuc2l0aW9uOiBvcGFjaXR5IC4xNXMsIHRyYW5zZm9ybSAuMTJzOwp9Ci5jb25maXJtLWJ0bjphY3RpdmUgeyBvcGFjaXR5OiAuODU7IHRyYW5zZm9ybTogdHJhbnNsYXRlWSgxcHgpOyB9Ci5jb25maXJtLWJ0bi5jYW5jZWwgewogIGJhY2tncm91bmQ6ICNFRUY0RkM7CiAgY29sb3I6ICM1MjY0OEE7Cn0KLmNvbmZpcm0tYnRuLm9rIHsKICBjb2xvcjogI2ZmZjsKICBiYWNrZ3JvdW5kOiB2YXIoLS1wcmltYXJ5LWdyYWRpZW50KTsKICBib3gtc2hhZG93OiAwIDZweCAxNHB4IHJnYmEoMzAsIDkxLCAxOTAsIDAuMjYpOwp9Ci5jb25maXJtLWJ0bi5vay5kYW5nZXIgewogIGJhY2tncm91bmQ6IGxpbmVhci1ncmFkaWVudCgxMzVkZWcsICNGNDY1NkEgMCUsICNFNTQ4NEQgMTAwJSk7CiAgYm94LXNoYWRvdzogMCA2cHggMTRweCByZ2JhKDIyOSwgNzIsIDc3LCAwLjI4KTsKfQpAa2V5ZnJhbWVzIGNvbmZpcm0tZmFkZSB7CiAgZnJvbSB7IG9wYWNpdHk6IDA7IH0KICB0byB7IG9wYWNpdHk6IDE7IH0KfQpAa2V5ZnJhbWVzIGNvbmZpcm0tcG9wIHsKICBmcm9tIHsgb3BhY2l0eTogMDsgdHJhbnNmb3JtOiBzY2FsZSguOTIpIHRyYW5zbGF0ZVkoNnB4KTsgfQogIHRvIHsgb3BhY2l0eTogMTsgdHJhbnNmb3JtOiBzY2FsZSgxKSB0cmFuc2xhdGVZKDApOyB9Cn0KPC9zdHlsZT4K
+<script setup>
+import { confirmState, resolveConfirm } from '@/utils/confirm'
+</script>
+
+<template>
+  <div v-if="confirmState.visible" class="confirm-mask" @click.self="resolveConfirm(false)">
+    <div class="confirm-card" role="alertdialog" aria-modal="true">
+      <div class="confirm-icon" :class="{ danger: confirmState.danger }">
+        <svg v-if="confirmState.danger" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M10.3 3.6 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0Z" />
+          <path d="M12 9v4" />
+          <path d="M12 17h.01" />
+        </svg>
+        <svg v-else viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 11v5" />
+          <path d="M12 8h.01" />
+        </svg>
+      </div>
+      <div class="confirm-title">{{ confirmState.title }}</div>
+      <div class="confirm-message">{{ confirmState.message }}</div>
+      <div class="confirm-actions">
+        <button type="button" class="confirm-btn cancel" @click="resolveConfirm(false)">{{ confirmState.cancelText }}</button>
+        <button type="button" class="confirm-btn ok" :class="{ danger: confirmState.danger }" @click="resolveConfirm(true)">{{ confirmState.confirmText }}</button>
+      </div>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+.confirm-mask {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  background: rgba(12, 30, 60, 0.58);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(24px + var(--safe-top)) calc(26px + var(--safe-right)) calc(24px + var(--safe-bottom)) calc(26px + var(--safe-left));
+  animation: confirm-fade .16s ease-out;
+}
+.confirm-card {
+  width: 100%;
+  max-width: 320px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 22px 20px 16px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 20px 50px rgba(12, 36, 80, 0.32);
+  animation: confirm-pop .2s cubic-bezier(.2, .9, .3, 1.15);
+}
+.confirm-icon {
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 12px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  background: linear-gradient(145deg, #EBF3FF 0%, #D8E8FF 100%);
+  border: 1px solid #D2E3FB;
+}
+.confirm-icon.danger {
+  color: var(--danger);
+  background: linear-gradient(145deg, #FFF0F0 0%, #FFE0E1 100%);
+  border-color: #FFD0D2;
+}
+.confirm-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: .2px;
+  margin-bottom: 8px;
+}
+.confirm-message {
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  word-break: break-all;
+  white-space: pre-wrap;
+  text-align: center;
+}
+.confirm-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+.confirm-btn {
+  flex: 1;
+  min-height: 44px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: .5px;
+  transition: opacity .15s, transform .12s;
+}
+.confirm-btn:active { opacity: .85; transform: translateY(1px); }
+.confirm-btn.cancel {
+  background: #EEF4FC;
+  color: #52648A;
+}
+.confirm-btn.ok {
+  color: #fff;
+  background: var(--primary-gradient);
+  box-shadow: 0 6px 14px rgba(30, 91, 190, 0.26);
+}
+.confirm-btn.ok.danger {
+  background: linear-gradient(135deg, #F4656A 0%, #E5484D 100%);
+  box-shadow: 0 6px 14px rgba(229, 72, 77, 0.28);
+}
+@keyframes confirm-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes confirm-pop {
+  from { opacity: 0; transform: scale(.92) translateY(6px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+</style>

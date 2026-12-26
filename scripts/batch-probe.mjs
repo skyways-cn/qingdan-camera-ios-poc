@@ -1,1 +1,21 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFkZGlyU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgZGlyID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGZpbGVzID0gcmVhZGRpclN5bmMoZGlyKS5maWx0ZXIoZiA9PiAvXC4ocGRmfFBERikkLy50ZXN0KGYpKS5zb3J0KCkKZm9yIChjb25zdCBmIG9mIGZpbGVzKSB7CiAgY29uc3QgZGF0YSA9IG5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhgJHtkaXJ9LyR7Zn1gKSkKICB0cnkgewogICAgY29uc3QgcGRmID0gYXdhaXQgcGRmanNMaWIuZ2V0RG9jdW1lbnQoeyBkYXRhLCB1c2VTeXN0ZW1Gb250czogdHJ1ZSB9KS5wcm9taXNlCiAgICBsZXQgY2hhcnMgPSAwCiAgICBmb3IgKGxldCBpID0gMTsgaSA8PSBNYXRoLm1pbihwZGYubnVtUGFnZXMsIDgpOyBpKyspIHsKICAgICAgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKQogICAgICBjaGFycyArPSBjLml0ZW1zLnJlZHVjZSgocywgaXQpID0+IHMgKyAoaXQuc3RyID8gaXQuc3RyLmxlbmd0aCA6IDApLCAwKQogICAgfQogICAgY29uc29sZS5sb2coYCR7Zn1cdOmhteaVsD0ke3BkZi5udW1QYWdlc31cdOWJjTjpobXlrZfnrKY9JHtjaGFyc31cdCR7Y2hhcnMgPCAyMDAgPyAn55aR5Ly85omr5o+P5Lu2L+aXoOaWh+acrOWxgicgOiAn5pyJ5paH5pys5bGCJ31gKQogIH0gY2F0Y2ggKGUpIHsKICAgIGNvbnNvbGUubG9nKGAke2Z9XHRFUlJPUiAke2UubWVzc2FnZX1gKQogIH0KfQo=
+import { readFileSync, readdirSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const dir = process.argv[2]
+const files = readdirSync(dir).filter(f => /\.(pdf|PDF)$/.test(f)).sort()
+for (const f of files) {
+  const data = new Uint8Array(readFileSync(`${dir}/${f}`))
+  try {
+    const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+    let chars = 0
+    for (let i = 1; i <= Math.min(pdf.numPages, 8); i++) {
+      const c = await (await pdf.getPage(i)).getTextContent()
+      chars += c.items.reduce((s, it) => s + (it.str ? it.str.length : 0), 0)
+    }
+    console.log(`${f}\t页数=${pdf.numPages}\t前8页字符=${chars}\t${chars < 200 ? '疑似扫描件/无文本层' : '有文本层'}`)
+  } catch (e) {
+    console.log(`${f}\tERROR ${e.message}`)
+  }
+}

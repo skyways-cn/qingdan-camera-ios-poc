@@ -1,1 +1,25 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgRElSID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpjb25zdCBmaWxlcyA9IHJlYWRkaXJTeW5jKERJUikuZmlsdGVyKGYgPT4gZi5lbmRzV2l0aCgnLnBkZicpKS5zb3J0KCkKY29uc3QgUkUgPSAv5o6q5pa9fOaooeadv3zohJrmiYvmnrZ85Z6C55u06L+Q6L6TfOWkp+Wei+acuuaisHzotoXpq5h85a6J5YWo5paH5piOfOWknOmXtOaWveW3pXzkuozmrKHmkKzov5B85Yas6Zuo5a2jfOW3suWujOW3peeoi3zkuLTml7borr7mlr186LW25belfOS8mOi0qHzmjInotKjorrrku7d85oC75om/5YyF5pyN5YqhfOaOquaWvemhueebrui0uXzljZXku7fmjqrmlr0vCmZvciAoY29uc3QgZiBvZiBmaWxlcykgewogIGNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7RElSfS8ke2Z9YCkpCiAgY29uc3QgcGRmID0gYXdhaXQgcGRmanNMaWIuZ2V0RG9jdW1lbnQoeyBkYXRhLCB1c2VTeXN0ZW1Gb250czogdHJ1ZSwgdmVyYm9zaXR5OiAwIH0pLnByb21pc2UKICBjb25zdCByb3dzID0gW10KICBmb3IgKGxldCBpID0gMTsgaSA8PSBwZGYubnVtUGFnZXM7IGkrKykgeyB0cnkgeyBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpOyByb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyID0+ICh7IC4uLnIsIHBhZ2U6IGkgfSkpKSB9IGNhdGNoIHt9IH0KICBsZXQgcGFyc2VkCiAgdHJ5IHsgcGFyc2VkID0gaW1wLnBhcnNlUGRmU2VtYW50aWNWMihyb3dzLCBmKSB9IGNhdGNoIChlKSB7IGNvbnNvbGUubG9nKCdFUlInLCBmLCBlLm1lc3NhZ2UpOyBjb250aW51ZSB9CiAgY29uc3Qgc2VjcyA9IFtdCiAgbGV0IGl0ZW1zID0gMAogIGZvciAoY29uc3Qgc3Agb2YgcGFyc2VkLnNpbmdsZVByb2plY3RzKSBmb3IgKGNvbnN0IHUgb2Ygc3AudW5pdHMpIGZvciAoY29uc3QgcyBvZiB1LnNlY3Rpb25zKSB7CiAgICBpdGVtcyArPSBzLml0ZW1zLmxlbmd0aAogICAgaWYgKFJFLnRlc3Qocy5uYW1lKSkgc2Vjcy5wdXNoKGAke3UubmFtZS5zbGljZSgwLDE0KX06Olske3MubmFtZX1dKCR7cy5pdGVtcy5sZW5ndGh9KWApCiAgfQogIGNvbnNvbGUubG9nKGBcbiMjIyAke2Yuc2xpY2UoMCwyNil9IHwg6aG5JHtpdGVtc30gfCDmjqrmlr3nsbvliIbpg6gke3NlY3MubGVuZ3RofWApCiAgZm9yIChjb25zdCBzIG9mIHNlY3Muc2xpY2UoMCwgMTQpKSBjb25zb2xlLmxvZygnICAgJywgcykKICBpZiAoc2Vjcy5sZW5ndGggPiAxNCkgY29uc29sZS5sb2coJyAgICAuLi4g5YWxJywgc2Vjcy5sZW5ndGgpCn0K
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const files = readdirSync(DIR).filter(f => f.endsWith('.pdf')).sort()
+const RE = /措施|模板|脚手架|垂直运输|大型机械|超高|安全文明|夜间施工|二次搬运|冬雨季|已完工程|临时设施|赶工|优质|按质论价|总承包服务|措施项目费|单价措施/
+for (const f of files) {
+  const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+  const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+  const rows = []
+  for (let i = 1; i <= pdf.numPages; i++) { try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {} }
+  let parsed
+  try { parsed = imp.parsePdfSemanticV2(rows, f) } catch (e) { console.log('ERR', f, e.message); continue }
+  const secs = []
+  let items = 0
+  for (const sp of parsed.singleProjects) for (const u of sp.units) for (const s of u.sections) {
+    items += s.items.length
+    if (RE.test(s.name)) secs.push(`${u.name.slice(0,14)}::[${s.name}](${s.items.length})`)
+  }
+  console.log(`\n### ${f.slice(0,26)} | 项${items} | 措施类分部${secs.length}`)
+  for (const s of secs.slice(0, 14)) console.log('   ', s)
+  if (secs.length > 14) console.log('    ... 共', secs.length)
+}

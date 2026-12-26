@@ -1,1 +1,95 @@
-PHNjcmlwdCBzZXR1cD4KaW1wb3J0IHsgcmVmIH0gZnJvbSAndnVlJwppbXBvcnQgaGVyb0ltZyBmcm9tICcuLi9hc3NldHMvaGVyby5wbmcnCmltcG9ydCB2aXRlTG9nbyBmcm9tICcuLi9hc3NldHMvdml0ZS5zdmcnCmltcG9ydCB2dWVMb2dvIGZyb20gJy4uL2Fzc2V0cy92dWUuc3ZnJwoKY29uc3QgY291bnQgPSByZWYoMCkKPC9zY3JpcHQ+Cgo8dGVtcGxhdGU+CiAgPHNlY3Rpb24gaWQ9ImNlbnRlciI+CiAgICA8ZGl2IGNsYXNzPSJoZXJvIj4KICAgICAgPGltZyA6c3JjPSJoZXJvSW1nIiBjbGFzcz0iYmFzZSIgd2lkdGg9IjE3MCIgaGVpZ2h0PSIxNzkiIGFsdD0iIiAvPgogICAgICA8aW1nIDpzcmM9InZ1ZUxvZ28iIGNsYXNzPSJmcmFtZXdvcmsiIGFsdD0iVnVlIGxvZ28iIC8+CiAgICAgIDxpbWcgOnNyYz0idml0ZUxvZ28iIGNsYXNzPSJ2aXRlIiBhbHQ9IlZpdGUgbG9nbyIgLz4KICAgIDwvZGl2PgogICAgPGRpdj4KICAgICAgPGgxPkdldCBzdGFydGVkPC9oMT4KICAgICAgPHA+RWRpdCA8Y29kZT5zcmMvQXBwLnZ1ZTwvY29kZT4gYW5kIHNhdmUgdG8gdGVzdCA8Y29kZT5ITVI8L2NvZGU+PC9wPgogICAgPC9kaXY+CiAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9ImNvdW50ZXIiIEBjbGljaz0iY291bnQrKyI+CiAgICAgIENvdW50IGlzIHt7IGNvdW50IH19CiAgICA8L2J1dHRvbj4KICA8L3NlY3Rpb24+CgogIDxkaXYgY2xhc3M9InRpY2tzIj48L2Rpdj4KCiAgPHNlY3Rpb24gaWQ9Im5leHQtc3RlcHMiPgogICAgPGRpdiBpZD0iZG9jcyI+CiAgICAgIDxzdmcgY2xhc3M9Imljb24iIHJvbGU9InByZXNlbnRhdGlvbiIgYXJpYS1oaWRkZW49InRydWUiPgogICAgICAgIDx1c2UgaHJlZj0iL2ljb25zLnN2ZyNkb2N1bWVudGF0aW9uLWljb24iPjwvdXNlPgogICAgICA8L3N2Zz4KICAgICAgPGgyPkRvY3VtZW50YXRpb248L2gyPgogICAgICA8cD5Zb3VyIHF1ZXN0aW9ucywgYW5zd2VyZWQ8L3A+CiAgICAgIDx1bD4KICAgICAgICA8bGk+CiAgICAgICAgICA8YSBocmVmPSJodHRwczovL3ZpdGUuZGV2LyIgdGFyZ2V0PSJfYmxhbmsiPgogICAgICAgICAgICA8aW1nIGNsYXNzPSJsb2dvIiA6c3JjPSJ2aXRlTG9nbyIgYWx0PSIiIC8+CiAgICAgICAgICAgIEV4cGxvcmUgVml0ZQogICAgICAgICAgPC9hPgogICAgICAgIDwvbGk+CiAgICAgICAgPGxpPgogICAgICAgICAgPGEgaHJlZj0iaHR0cHM6Ly92dWVqcy5vcmcvIiB0YXJnZXQ9Il9ibGFuayI+CiAgICAgICAgICAgIDxpbWcgY2xhc3M9ImJ1dHRvbi1pY29uIiA6c3JjPSJ2dWVMb2dvIiBhbHQ9IiIgLz4KICAgICAgICAgICAgTGVhcm4gbW9yZQogICAgICAgICAgPC9hPgogICAgICAgIDwvbGk+CiAgICAgIDwvdWw+CiAgICA8L2Rpdj4KICAgIDxkaXYgaWQ9InNvY2lhbCI+CiAgICAgIDxzdmcgY2xhc3M9Imljb24iIHJvbGU9InByZXNlbnRhdGlvbiIgYXJpYS1oaWRkZW49InRydWUiPgogICAgICAgIDx1c2UgaHJlZj0iL2ljb25zLnN2ZyNzb2NpYWwtaWNvbiI+PC91c2U+CiAgICAgIDwvc3ZnPgogICAgICA8aDI+Q29ubmVjdCB3aXRoIHVzPC9oMj4KICAgICAgPHA+Sm9pbiB0aGUgVml0ZSBjb21tdW5pdHk8L3A+CiAgICAgIDx1bD4KICAgICAgICA8bGk+CiAgICAgICAgICA8YSBocmVmPSJodHRwczovL2dpdGh1Yi5jb20vdml0ZWpzL3ZpdGUiIHRhcmdldD0iX2JsYW5rIj4KICAgICAgICAgICAgPHN2ZyBjbGFzcz0iYnV0dG9uLWljb24iIHJvbGU9InByZXNlbnRhdGlvbiIgYXJpYS1oaWRkZW49InRydWUiPgogICAgICAgICAgICAgIDx1c2UgaHJlZj0iL2ljb25zLnN2ZyNnaXRodWItaWNvbiI+PC91c2U+CiAgICAgICAgICAgIDwvc3ZnPgogICAgICAgICAgICBHaXRIdWIKICAgICAgICAgIDwvYT4KICAgICAgICA8L2xpPgogICAgICAgIDxsaT4KICAgICAgICAgIDxhIGhyZWY9Imh0dHBzOi8vY2hhdC52aXRlLmRldi8iIHRhcmdldD0iX2JsYW5rIj4KICAgICAgICAgICAgPHN2ZyBjbGFzcz0iYnV0dG9uLWljb24iIHJvbGU9InByZXNlbnRhdGlvbiIgYXJpYS1oaWRkZW49InRydWUiPgogICAgICAgICAgICAgIDx1c2UgaHJlZj0iL2ljb25zLnN2ZyNkaXNjb3JkLWljb24iPjwvdXNlPgogICAgICAgICAgICA8L3N2Zz4KICAgICAgICAgICAgRGlzY29yZAogICAgICAgICAgPC9hPgogICAgICAgIDwvbGk+CiAgICAgICAgPGxpPgogICAgICAgICAgPGEgaHJlZj0iaHR0cHM6Ly94LmNvbS92aXRlX2pzIiB0YXJnZXQ9Il9ibGFuayI+CiAgICAgICAgICAgIDxzdmcgY2xhc3M9ImJ1dHRvbi1pY29uIiByb2xlPSJwcmVzZW50YXRpb24iIGFyaWEtaGlkZGVuPSJ0cnVlIj4KICAgICAgICAgICAgICA8dXNlIGhyZWY9Ii9pY29ucy5zdmcjeC1pY29uIj48L3VzZT4KICAgICAgICAgICAgPC9zdmc+CiAgICAgICAgICAgIFguY29tCiAgICAgICAgICA8L2E+CiAgICAgICAgPC9saT4KICAgICAgICA8bGk+CiAgICAgICAgICA8YSBocmVmPSJodHRwczovL2Jza3kuYXBwL3Byb2ZpbGUvdml0ZS5kZXYiIHRhcmdldD0iX2JsYW5rIj4KICAgICAgICAgICAgPHN2ZyBjbGFzcz0iYnV0dG9uLWljb24iIHJvbGU9InByZXNlbnRhdGlvbiIgYXJpYS1oaWRkZW49InRydWUiPgogICAgICAgICAgICAgIDx1c2UgaHJlZj0iL2ljb25zLnN2ZyNibHVlc2t5LWljb24iPjwvdXNlPgogICAgICAgICAgICA8L3N2Zz4KICAgICAgICAgICAgQmx1ZXNreQogICAgICAgICAgPC9hPgogICAgICAgIDwvbGk+CiAgICAgIDwvdWw+CiAgICA8L2Rpdj4KICA8L3NlY3Rpb24+CgogIDxkaXYgY2xhc3M9InRpY2tzIj48L2Rpdj4KICA8c2VjdGlvbiBpZD0ic3BhY2VyIj48L3NlY3Rpb24+CjwvdGVtcGxhdGU+Cg==
+<script setup>
+import { ref } from 'vue'
+import heroImg from '../assets/hero.png'
+import viteLogo from '../assets/vite.svg'
+import vueLogo from '../assets/vue.svg'
+
+const count = ref(0)
+</script>
+
+<template>
+  <section id="center">
+    <div class="hero">
+      <img :src="heroImg" class="base" width="170" height="179" alt="" />
+      <img :src="vueLogo" class="framework" alt="Vue logo" />
+      <img :src="viteLogo" class="vite" alt="Vite logo" />
+    </div>
+    <div>
+      <h1>Get started</h1>
+      <p>Edit <code>src/App.vue</code> and save to test <code>HMR</code></p>
+    </div>
+    <button type="button" class="counter" @click="count++">
+      Count is {{ count }}
+    </button>
+  </section>
+
+  <div class="ticks"></div>
+
+  <section id="next-steps">
+    <div id="docs">
+      <svg class="icon" role="presentation" aria-hidden="true">
+        <use href="/icons.svg#documentation-icon"></use>
+      </svg>
+      <h2>Documentation</h2>
+      <p>Your questions, answered</p>
+      <ul>
+        <li>
+          <a href="https://vite.dev/" target="_blank">
+            <img class="logo" :src="viteLogo" alt="" />
+            Explore Vite
+          </a>
+        </li>
+        <li>
+          <a href="https://vuejs.org/" target="_blank">
+            <img class="button-icon" :src="vueLogo" alt="" />
+            Learn more
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div id="social">
+      <svg class="icon" role="presentation" aria-hidden="true">
+        <use href="/icons.svg#social-icon"></use>
+      </svg>
+      <h2>Connect with us</h2>
+      <p>Join the Vite community</p>
+      <ul>
+        <li>
+          <a href="https://github.com/vitejs/vite" target="_blank">
+            <svg class="button-icon" role="presentation" aria-hidden="true">
+              <use href="/icons.svg#github-icon"></use>
+            </svg>
+            GitHub
+          </a>
+        </li>
+        <li>
+          <a href="https://chat.vite.dev/" target="_blank">
+            <svg class="button-icon" role="presentation" aria-hidden="true">
+              <use href="/icons.svg#discord-icon"></use>
+            </svg>
+            Discord
+          </a>
+        </li>
+        <li>
+          <a href="https://x.com/vite_js" target="_blank">
+            <svg class="button-icon" role="presentation" aria-hidden="true">
+              <use href="/icons.svg#x-icon"></use>
+            </svg>
+            X.com
+          </a>
+        </li>
+        <li>
+          <a href="https://bsky.app/profile/vite.dev" target="_blank">
+            <svg class="button-icon" role="presentation" aria-hidden="true">
+              <use href="/icons.svg#bluesky-icon"></use>
+            </svg>
+            Bluesky
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="ticks"></div>
+  <section id="spacer"></section>
+</template>

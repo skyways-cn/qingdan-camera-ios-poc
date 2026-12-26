@@ -1,1 +1,157 @@
-PHNjcmlwdCBzZXR1cD4KZGVmaW5lUHJvcHMoewogIGluZm86IHsgdHlwZTogT2JqZWN0LCByZXF1aXJlZDogdHJ1ZSB9LAp9KQpjb25zdCBlbWl0ID0gZGVmaW5lRW1pdHMoWydjbG9zZSddKQo8L3NjcmlwdD4KCjx0ZW1wbGF0ZT4KICA8ZGl2IGNsYXNzPSJ1cGdyYWRlLW1hc2siIEBjbGljay5zZWxmPSJlbWl0KCdjbG9zZScpIj4KICAgIDxkaXYgY2xhc3M9InVwZ3JhZGUtY2FyZCIgcm9sZT0iYWxlcnRkaWFsb2ciIGFyaWEtbW9kYWw9InRydWUiPgogICAgICA8ZGl2IGNsYXNzPSJ1cGdyYWRlLWljb24iPgogICAgICAgIDxzdmcgdmlld0JveD0iMCAwIDI0IDI0IiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICAgICAgICA8cGF0aCBkPSJNMTIgM3YxMyIgLz4KICAgICAgICAgIDxwYXRoIGQ9Im03IDExIDUgNSA1LTUiIC8+CiAgICAgICAgICA8cGF0aCBkPSJNNCAyMGgxNiIgLz4KICAgICAgICA8L3N2Zz4KICAgICAgPC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9InVwZ3JhZGUtdGl0bGUiPuW6lOeUqOW3suabtOaWsDwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJ1cGdyYWRlLWRlc2MiPuacrOasoeW3suaIkOWKn+imhuebluWuieijheaWsOeJiOacrO+8jOeJiOacrOWPmOWMluWmguS4i++8mjwvZGl2PgoKICAgICAgPGRpdiBjbGFzcz0idmVyc2lvbi1mbG93Ij4KICAgICAgICA8ZGl2IGNsYXNzPSJ2ZXItYm94IG9sZCI+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJ2ZXItbGFiZWwiPuaXp+eJiOacrDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0idmVyLXZhbHVlIj52e3sgaW5mby5mcm9tVmVyc2lvbiB9fTwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0idmVyLWNvZGUiPueJiOacrOWPtyB7eyBpbmZvLmZyb21Db2RlIH19PC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0idmVyLWFycm93Ij4KICAgICAgICAgIDxzdmcgdmlld0JveD0iMCAwIDI0IDI0IiB3aWR0aD0iMjIiIGhlaWdodD0iMjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgICAgICAgICAgPHBhdGggZD0iTTUgMTJoMTQiIC8+CiAgICAgICAgICAgIDxwYXRoIGQ9Im0xMyA2IDYgNi02IDYiIC8+CiAgICAgICAgICA8L3N2Zz4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJ2ZXItYm94IG5ldyI+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJ2ZXItbGFiZWwiPuaWsOeJiOacrDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0idmVyLXZhbHVlIj52e3sgaW5mby50b1ZlcnNpb24gfX08L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3M9InZlci1jb2RlIj7niYjmnKzlj7cge3sgaW5mby50b0NvZGUgfX08L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CgogICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9InVwZ3JhZGUtYnRuIiBAY2xpY2s9ImVtaXQoJ2Nsb3NlJykiPuefpemBk+S6hjwvYnV0dG9uPgogICAgPC9kaXY+CiAgPC9kaXY+CjwvdGVtcGxhdGU+Cgo8c3R5bGUgc2NvcGVkPgoudXBncmFkZS1tYXNrIHsKICBwb3NpdGlvbjogZml4ZWQ7CiAgaW5zZXQ6IDA7CiAgei1pbmRleDogMTIwMDsKICBiYWNrZ3JvdW5kOiByZ2JhKDEyLCAzMCwgNjAsIDAuNjIpOwogIGRpc3BsYXk6IGZsZXg7CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKICBwYWRkaW5nOiBjYWxjKDI0cHggKyB2YXIoLS1zYWZlLXRvcCkpIGNhbGMoMjZweCArIHZhcigtLXNhZmUtcmlnaHQpKSBjYWxjKDI0cHggKyB2YXIoLS1zYWZlLWJvdHRvbSkpIGNhbGMoMjZweCArIHZhcigtLXNhZmUtbGVmdCkpOwogIGFuaW1hdGlvbjogdXAtZmFkZSAuMTZzIGVhc2Utb3V0Owp9Ci51cGdyYWRlLWNhcmQgewogIHdpZHRoOiAxMDAlOwogIG1heC13aWR0aDogMzQwcHg7CiAgYmFja2dyb3VuZDogI2ZmZjsKICBib3JkZXItcmFkaXVzOiAyMHB4OwogIHBhZGRpbmc6IDI0cHggMjBweCAxOHB4OwogIHRleHQtYWxpZ246IGNlbnRlcjsKICBib3JkZXI6IDFweCBzb2xpZCByZ2JhKDI1NSwgMjU1LCAyNTUsIDAuNyk7CiAgYm94LXNoYWRvdzogMCAyMHB4IDUwcHggcmdiYSgxMiwgMzYsIDgwLCAwLjMyKTsKICBhbmltYXRpb246IHVwLXBvcCAuMnMgY3ViaWMtYmV6aWVyKC4yLCAuOSwgLjMsIDEuMTUpOwp9Ci51cGdyYWRlLWljb24gewogIHdpZHRoOiA1OHB4OwogIGhlaWdodDogNThweDsKICBtYXJnaW46IDAgYXV0byAxMnB4OwogIGJvcmRlci1yYWRpdXM6IDE4cHg7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGp1c3RpZnktY29udGVudDogY2VudGVyOwogIGNvbG9yOiB2YXIoLS1wcmltYXJ5KTsKICBiYWNrZ3JvdW5kOiBsaW5lYXItZ3JhZGllbnQoMTQ1ZGVnLCAjRUJGM0ZGIDAlLCAjRDhFOEZGIDEwMCUpOwogIGJvcmRlcjogMXB4IHNvbGlkICNEMkUzRkI7Cn0KLnVwZ3JhZGUtdGl0bGUgewogIGZvbnQtc2l6ZTogMThweDsKICBmb250LXdlaWdodDogNzAwOwogIGNvbG9yOiB2YXIoLS10ZXh0KTsKICBsZXR0ZXItc3BhY2luZzogLjJweDsKICBtYXJnaW4tYm90dG9tOiA4cHg7Cn0KLnVwZ3JhZGUtZGVzYyB7CiAgZm9udC1zaXplOiAxM3B4OwogIGxpbmUtaGVpZ2h0OiAxLjY7CiAgY29sb3I6IHZhcigtLXRleHQtc2Vjb25kYXJ5KTsKICBtYXJnaW4tYm90dG9tOiAxNnB4Owp9Ci52ZXJzaW9uLWZsb3cgewogIGRpc3BsYXk6IGZsZXg7CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKICBnYXA6IDhweDsKICBtYXJnaW4tYm90dG9tOiAxOHB4Owp9Ci52ZXItYm94IHsKICBmbGV4OiAxOwogIG1pbi13aWR0aDogMDsKICBib3JkZXItcmFkaXVzOiAxMnB4OwogIHBhZGRpbmc6IDEycHggNnB4OwogIGJvcmRlcjogMXB4IHNvbGlkICNFMUVDRkE7Cn0KLnZlci1ib3gub2xkIHsgYmFja2dyb3VuZDogI0Y0RjdGQjsgfQoudmVyLWJveC5uZXcgewogIGJhY2tncm91bmQ6ICNFQkYzRkY7CiAgYm9yZGVyLWNvbG9yOiAjQzlEREZBOwp9Ci52ZXItbGFiZWwgewogIGZvbnQtc2l6ZTogMTFweDsKICBjb2xvcjogdmFyKC0tdGV4dC1saWdodCk7CiAgbWFyZ2luLWJvdHRvbTogNHB4Owp9Ci52ZXItdmFsdWUgewogIGZvbnQtc2l6ZTogMTlweDsKICBmb250LXdlaWdodDogNzAwOwogIGNvbG9yOiB2YXIoLS10ZXh0KTsKICBsaW5lLWhlaWdodDogMS4yOwp9Ci52ZXItYm94Lm5ldyAudmVyLXZhbHVlIHsgY29sb3I6IHZhcigtLXByaW1hcnkpOyB9Ci52ZXItY29kZSB7CiAgZm9udC1zaXplOiAxMC41cHg7CiAgY29sb3I6IHZhcigtLXRleHQtbGlnaHQpOwogIG1hcmdpbi10b3A6IDRweDsKfQoudmVyLWFycm93IHsKICBmbGV4OiAwIDAgYXV0bzsKICBjb2xvcjogdmFyKC0tcHJpbWFyeSk7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGp1c3RpZnktY29udGVudDogY2VudGVyOwp9Ci51cGdyYWRlLWJ0biB7CiAgd2lkdGg6IDEwMCU7CiAgbWluLWhlaWdodDogNDRweDsKICBib3JkZXItcmFkaXVzOiAxMnB4OwogIGZvbnQtc2l6ZTogMTVweDsKICBmb250LXdlaWdodDogNjAwOwogIGxldHRlci1zcGFjaW5nOiAuNXB4OwogIGNvbG9yOiAjZmZmOwogIGJhY2tncm91bmQ6IHZhcigtLXByaW1hcnktZ3JhZGllbnQpOwogIGJveC1zaGFkb3c6IDAgNnB4IDE0cHggcmdiYSgzMCwgOTEsIDE5MCwgMC4yNik7CiAgdHJhbnNpdGlvbjogb3BhY2l0eSAuMTVzLCB0cmFuc2Zvcm0gLjEyczsKfQoudXBncmFkZS1idG46YWN0aXZlIHsgb3BhY2l0eTogLjg1OyB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoMXB4KTsgfQpAa2V5ZnJhbWVzIHVwLWZhZGUgewogIGZyb20geyBvcGFjaXR5OiAwOyB9CiAgdG8geyBvcGFjaXR5OiAxOyB9Cn0KQGtleWZyYW1lcyB1cC1wb3AgewogIGZyb20geyBvcGFjaXR5OiAwOyB0cmFuc2Zvcm06IHNjYWxlKC45MikgdHJhbnNsYXRlWSg2cHgpOyB9CiAgdG8geyBvcGFjaXR5OiAxOyB0cmFuc2Zvcm06IHNjYWxlKDEpIHRyYW5zbGF0ZVkoMCk7IH0KfQo8L3N0eWxlPgo=
+<script setup>
+defineProps({
+  info: { type: Object, required: true },
+})
+const emit = defineEmits(['close'])
+</script>
+
+<template>
+  <div class="upgrade-mask" @click.self="emit('close')">
+    <div class="upgrade-card" role="alertdialog" aria-modal="true">
+      <div class="upgrade-icon">
+        <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3v13" />
+          <path d="m7 11 5 5 5-5" />
+          <path d="M4 20h16" />
+        </svg>
+      </div>
+      <div class="upgrade-title">应用已更新</div>
+      <div class="upgrade-desc">本次已成功覆盖安装新版本，版本变化如下：</div>
+
+      <div class="version-flow">
+        <div class="ver-box old">
+          <div class="ver-label">旧版本</div>
+          <div class="ver-value">v{{ info.fromVersion }}</div>
+          <div class="ver-code">版本号 {{ info.fromCode }}</div>
+        </div>
+        <div class="ver-arrow">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14" />
+            <path d="m13 6 6 6-6 6" />
+          </svg>
+        </div>
+        <div class="ver-box new">
+          <div class="ver-label">新版本</div>
+          <div class="ver-value">v{{ info.toVersion }}</div>
+          <div class="ver-code">版本号 {{ info.toCode }}</div>
+        </div>
+      </div>
+
+      <button type="button" class="upgrade-btn" @click="emit('close')">知道了</button>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+.upgrade-mask {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: rgba(12, 30, 60, 0.62);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(24px + var(--safe-top)) calc(26px + var(--safe-right)) calc(24px + var(--safe-bottom)) calc(26px + var(--safe-left));
+  animation: up-fade .16s ease-out;
+}
+.upgrade-card {
+  width: 100%;
+  max-width: 340px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 24px 20px 18px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 20px 50px rgba(12, 36, 80, 0.32);
+  animation: up-pop .2s cubic-bezier(.2, .9, .3, 1.15);
+}
+.upgrade-icon {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 12px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  background: linear-gradient(145deg, #EBF3FF 0%, #D8E8FF 100%);
+  border: 1px solid #D2E3FB;
+}
+.upgrade-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: .2px;
+  margin-bottom: 8px;
+}
+.upgrade-desc {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+.version-flow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.ver-box {
+  flex: 1;
+  min-width: 0;
+  border-radius: 12px;
+  padding: 12px 6px;
+  border: 1px solid #E1ECFA;
+}
+.ver-box.old { background: #F4F7FB; }
+.ver-box.new {
+  background: #EBF3FF;
+  border-color: #C9DDFA;
+}
+.ver-label {
+  font-size: 11px;
+  color: var(--text-light);
+  margin-bottom: 4px;
+}
+.ver-value {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.2;
+}
+.ver-box.new .ver-value { color: var(--primary); }
+.ver-code {
+  font-size: 10.5px;
+  color: var(--text-light);
+  margin-top: 4px;
+}
+.ver-arrow {
+  flex: 0 0 auto;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.upgrade-btn {
+  width: 100%;
+  min-height: 44px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: .5px;
+  color: #fff;
+  background: var(--primary-gradient);
+  box-shadow: 0 6px 14px rgba(30, 91, 190, 0.26);
+  transition: opacity .15s, transform .12s;
+}
+.upgrade-btn:active { opacity: .85; transform: translateY(1px); }
+@keyframes up-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes up-pop {
+  from { opacity: 0; transform: scale(.92) translateY(6px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+</style>

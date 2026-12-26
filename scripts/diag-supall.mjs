@@ -1,1 +1,17 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUgfSkucHJvbWlzZQpjb25zdCByb3dzID0gW10KZm9yIChsZXQgaSA9IDE7IGkgPD0gcGRmLm51bVBhZ2VzOyBpKyspIHsgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKTsgcm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKSkgfQpjb25zdCByID0gaW1wLnBhcnNlUGRmU2VtYW50aWNWMihyb3dzLCBwKQpmb3IgKGNvbnN0IHNwIG9mIHIuc2luZ2xlUHJvamVjdHMpIGZvciAoY29uc3QgdSBvZiBzcC51bml0cykgewogIGZvciAoY29uc3QgcyBvZiB1LnNlY3Rpb25zKSB7CiAgICBjb25zdCBzdXAgPSBzLml0ZW1zLmZpbHRlcihpdCA9PiAvXlxkezJ9W0EtWmEtel0vLnRlc3QoaXQuY29kZSkpCiAgICBpZiAoc3VwLmxlbmd0aCkgY29uc29sZS5sb2coYCR7dS5uYW1lfSB8ICR7cy5uYW1lfSB8ICR7c3VwLm1hcChpdCA9PiBpdC5jb2RlICsgJyAnICsgaXQubmFtZSkuam9pbignIDsgJyl9YCkKICB9Cn0K
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const p = process.argv[2]
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items)) }
+const r = imp.parsePdfSemanticV2(rows, p)
+for (const sp of r.singleProjects) for (const u of sp.units) {
+  for (const s of u.sections) {
+    const sup = s.items.filter(it => /^\d{2}[A-Za-z]/.test(it.code))
+    if (sup.length) console.log(`${u.name} | ${s.name} | ${sup.map(it => it.code + ' ' + it.name).join(' ; ')}`)
+  }
+}

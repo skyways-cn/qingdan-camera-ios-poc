@@ -1,1 +1,61 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFkZGlyU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgdGJsID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL3BkZlRhYmxlLmpzYCkuaHJlZikKY29uc3QgRElSID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpjb25zdCBGID0gc3ViID0+IHJlYWRkaXJTeW5jKERJUikuZmluZChmID0+IGYuaW5jbHVkZXMoc3ViKSkKYXN5bmMgZnVuY3Rpb24gbG9hZChzdWIpIHsKICBjb25zdCBmID0gRihzdWIpCiAgY29uc3QgZGF0YSA9IG5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhgJHtESVJ9LyR7Zn1gKSkKICBjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlLCB2ZXJib3NpdHk6IDAgfSkucHJvbWlzZQogIGNvbnN0IHJvd3MgPSBbXQogIGZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgICB0cnkgeyBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpOyByb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyID0+ICh7IC4uLnIsIHBhZ2U6IGkgfSkpKSB9IGNhdGNoIHt9CiAgfQogIHJldHVybiB7IGYsIHJvd3MsIG1vZGVsOiB0YmwuYnVpbGRUYWJsZU1vZGVsKHJvd3MpLCBwYXJzZWQ6IGltcC5wYXJzZVBkZlNlbWFudGljVjIocm93cywgZikgfQp9CmNvbnN0IG1vZGUgPSBwcm9jZXNzLmFyZ3ZbMl0KaWYgKG1vZGUgPT09ICdiajEnKSB7CiAgLy8g5ruo5rGfMe+8mlBERiDmsYfmgLvooajliIbpg6jliIbpobnlkIjorqEgdnMg6K+G5Yir6aG55ZCI5Lu35ZCI6K6hCiAgY29uc3QgeyByb3dzLCBwYXJzZWQgfSA9IGF3YWl0IGxvYWQoJzEu5ruo5rGfJykKICBjb25zb2xlLmxvZygnPT09IOa7qOaxnzEg5rGH5oC76KGoL+WQiOiuoeihjOWOn+aWhyA9PT0nKQogIGZvciAobGV0IGkgPSAwOyBpIDwgcm93cy5sZW5ndGg7IGkrKykgewogICAgY29uc3QgbCA9IChyb3dzW2ldLmNlbGxzIHx8IFtdKS5tYXAoYyA9PiBjLnMpLmpvaW4oJycpLnJlcGxhY2UoL1xzL2csICcnKQogICAgaWYgKC/liIbpg6jliIbpobnlt6XnqIvph4/muIXljZXorqHku7flkIjorqF85YiG6YOo5YiG6aG55bel56iL6LS5fOWIhumDqOWIhumhueWQiOiuoXzlt6XnqIvmgLvpgKDku7d85Y2V5L2N5bel56iLLy50ZXN0KGwpICYmIC9cZHs1LH0vLnRlc3QobCkpIHsKICAgICAgaWYgKGkgPCAxMjApIGNvbnNvbGUubG9nKGBQJHtyb3dzW2ldLnBhZ2V9ICMke2l9OiAkeyhyb3dzW2ldLmNlbGxzIHx8IFtdKS5tYXAoYyA9PiBgJHtjLnN9QCR7TWF0aC5yb3VuZChjLngpfWApLmpvaW4oJyB8ICcpfWApCiAgICB9CiAgfQogIC8vIOe7n+iuoeivhuWIq+mhueWQiOS7t+WIhuW4g++8muaMieWIhumDqOaxguWSjAogIGNvbnNvbGUubG9nKCc9PT0g5ruo5rGfMSDliIbpg6jlkIjku7flkIjorqEgPT09JykKICBmb3IgKGNvbnN0IHNwIG9mIHBhcnNlZC5zaW5nbGVQcm9qZWN0cykgZm9yIChjb25zdCB1IG9mIHNwLnVuaXRzKSB7CiAgICBsZXQgc3VtID0gMAogICAgZm9yIChjb25zdCBzIG9mIHUuc2VjdGlvbnMpIHsKICAgICAgY29uc3Qgc3MgPSBzLml0ZW1zLnJlZHVjZSgoYSwgYikgPT4gYSArIChiLnRvdGFsUHJpY2UgfHwgMCksIDApCiAgICAgIHN1bSArPSBzcwogICAgICBjb25zb2xlLmxvZyhgICAke3MubmFtZX06ICR7c3MudG9GaXhlZCgyKX0gKCR7cy5pdGVtcy5sZW5ndGh96aG5KWApCiAgICB9CiAgICBjb25zb2xlLmxvZygnICDljZXkvY3lkIjorqE6Jywgc3VtLnRvRml4ZWQoMikpCiAgfQp9CmlmIChtb2RlID09PSAnYmoyMScpIHsKICBjb25zdCB7IHJvd3MsIHBhcnNlZCB9ID0gYXdhaXQgbG9hZCgnMi0xLua7qOaxnycpCiAgY29uc29sZS5sb2coJz09PSDmu6jmsZ8yLTEg5rGH5oC76KGoL+WQiOiuoeihjOWOn+aWhyA9PT0nKQogIGZvciAobGV0IGkgPSAwOyBpIDwgcm93cy5sZW5ndGg7IGkrKykgewogICAgY29uc3QgbCA9IChyb3dzW2ldLmNlbGxzIHx8IFtdKS5tYXAoYyA9PiBjLnMpLmpvaW4oJycpLnJlcGxhY2UoL1xzL2csICcnKQogICAgaWYgKC/liIbpg6jliIbpobnlt6XnqIvph4/muIXljZXorqHku7flkIjorqF85YiG6YOo5YiG6aG55bel56iL6LS5fOWIhumDqOWIhumhueWQiOiuoXzlt6XnqIvmgLvpgKDku7cvLnRlc3QobCkgJiYgL1xkezUsfS8udGVzdChsKSkgewogICAgICBpZiAoaSA8IDEyMCkgY29uc29sZS5sb2coYFAke3Jvd3NbaV0ucGFnZX0gIyR7aX06ICR7KHJvd3NbaV0uY2VsbHMgfHwgW10pLm1hcChjID0+IGAke2Muc31AJHtNYXRoLnJvdW5kKGMueCl9YCkuam9pbignIHwgJyl9YCkKICAgIH0KICB9CiAgY29uc29sZS5sb2coJz09PSDmu6jmsZ8yLTEg5YiG6YOo5ZCI5Lu35ZCI6K6hID09PScpCiAgZm9yIChjb25zdCBzcCBvZiBwYXJzZWQuc2luZ2xlUHJvamVjdHMpIGZvciAoY29uc3QgdSBvZiBzcC51bml0cykgewogICAgbGV0IHN1bSA9IDAKICAgIGZvciAoY29uc3QgcyBvZiB1LnNlY3Rpb25zKSB7CiAgICAgIGNvbnN0IHNzID0gcy5pdGVtcy5yZWR1Y2UoKGEsIGIpID0+IGEgKyAoYi50b3RhbFByaWNlIHx8IDApLCAwKQogICAgICBzdW0gKz0gc3MKICAgICAgY29uc29sZS5sb2coYCAgJHtzLm5hbWV9OiAke3NzLnRvRml4ZWQoMil9ICgke3MuaXRlbXMubGVuZ3RofemhuSlgKQogICAgfQogICAgY29uc29sZS5sb2coJyAg5Y2V5L2N5ZCI6K6hOicsIHN1bS50b0ZpeGVkKDIpKQogIH0KfQo=
+import { readFileSync, readdirSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const F = sub => readdirSync(DIR).find(f => f.includes(sub))
+async function load(sub) {
+  const f = F(sub)
+  const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+  const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+  const rows = []
+  for (let i = 1; i <= pdf.numPages; i++) {
+    try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {}
+  }
+  return { f, rows, model: tbl.buildTableModel(rows), parsed: imp.parsePdfSemanticV2(rows, f) }
+}
+const mode = process.argv[2]
+if (mode === 'bj1') {
+  // 滨江1：PDF 汇总表分部分项合计 vs 识别项合价合计
+  const { rows, parsed } = await load('1.滨江')
+  console.log('=== 滨江1 汇总表/合计行原文 ===')
+  for (let i = 0; i < rows.length; i++) {
+    const l = (rows[i].cells || []).map(c => c.s).join('').replace(/\s/g, '')
+    if (/分部分项工程量清单计价合计|分部分项工程费|分部分项合计|工程总造价|单位工程/.test(l) && /\d{5,}/.test(l)) {
+      if (i < 120) console.log(`P${rows[i].page} #${i}: ${(rows[i].cells || []).map(c => `${c.s}@${Math.round(c.x)}`).join(' | ')}`)
+    }
+  }
+  // 统计识别项合价分布：按分部求和
+  console.log('=== 滨江1 分部合价合计 ===')
+  for (const sp of parsed.singleProjects) for (const u of sp.units) {
+    let sum = 0
+    for (const s of u.sections) {
+      const ss = s.items.reduce((a, b) => a + (b.totalPrice || 0), 0)
+      sum += ss
+      console.log(`  ${s.name}: ${ss.toFixed(2)} (${s.items.length}项)`)
+    }
+    console.log('  单位合计:', sum.toFixed(2))
+  }
+}
+if (mode === 'bj21') {
+  const { rows, parsed } = await load('2-1.滨江')
+  console.log('=== 滨江2-1 汇总表/合计行原文 ===')
+  for (let i = 0; i < rows.length; i++) {
+    const l = (rows[i].cells || []).map(c => c.s).join('').replace(/\s/g, '')
+    if (/分部分项工程量清单计价合计|分部分项工程费|分部分项合计|工程总造价/.test(l) && /\d{5,}/.test(l)) {
+      if (i < 120) console.log(`P${rows[i].page} #${i}: ${(rows[i].cells || []).map(c => `${c.s}@${Math.round(c.x)}`).join(' | ')}`)
+    }
+  }
+  console.log('=== 滨江2-1 分部合价合计 ===')
+  for (const sp of parsed.singleProjects) for (const u of sp.units) {
+    let sum = 0
+    for (const s of u.sections) {
+      const ss = s.items.reduce((a, b) => a + (b.totalPrice || 0), 0)
+      sum += ss
+      console.log(`  ${s.name}: ${ss.toFixed(2)} (${s.items.length}项)`)
+    }
+    console.log('  单位合计:', sum.toFixed(2))
+  }
+}

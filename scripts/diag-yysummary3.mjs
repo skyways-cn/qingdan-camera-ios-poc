@@ -1,1 +1,21 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+axn+awuOWtpuagoe+8iOaZuuiDveWMluWuieijheW3peeoi++8iSgyKS5QREYnCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHtkYXRhLHVzZVN5c3RlbUZvbnRzOnRydWUsdmVyYm9zaXR5OjB9KS5wcm9taXNlCmNvbnN0IHJvd3MgPSBbXQpmb3IobGV0IGk9MTtpPD1wZGYubnVtUGFnZXM7aSsrKXt0cnl7Y29uc3QgYz1hd2FpdChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKTtyb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyPT4oey4uLnIscGFnZTppfSkpKX1jYXRjaHt9fQovLyDmib4gIjEuMSB8IOinhumikeebkeaOpyIg6KGM5LiK5LiL5paHCmZvcihsZXQgaT0wO2k8cm93cy5sZW5ndGg7aSsrKXsKICBjb25zdCBsPShyb3dzW2ldLmNlbGxzfHxbXSkubWFwKGM9PmMucykuam9pbignJykKICBpZigv6KeG6aKR55uR5o6nLy50ZXN0KGwpICYmIChyb3dzW2ldLmNlbGxzfHxbXSkuc29tZShjPT4vXjFcLjEkLy50ZXN0KFN0cmluZyhjLnMpLnRyaW0oKSkpKXsKICAgIGZvcihsZXQgaj1NYXRoLm1heCgwLGktOCk7ajw9TWF0aC5taW4ocm93cy5sZW5ndGgtMSxpKzQpO2orKyl7CiAgICAgIGNvbnN0IHI9cm93c1tqXQogICAgICBjb25zb2xlLmxvZyhgUCR7ci5wYWdlfSAjJHtqfSAkeyhyLmNlbGxzfHxbXSkubWFwKGM9PmAke2Muc31AJHtNYXRoLnJvdW5kKGMueCl9YCkuam9pbignIHwgJyl9YCkKICAgIH0KICAgIGJyZWFrCiAgfQp9Cg==
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const p = 'E:/APP/工程管理相机/参考文件/江永学校（智能化安装工程）(2).PDF'
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+const rows = []
+for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+// 找 "1.1 | 视频监控" 行上下文
+for(let i=0;i<rows.length;i++){
+  const l=(rows[i].cells||[]).map(c=>c.s).join('')
+  if(/视频监控/.test(l) && (rows[i].cells||[]).some(c=>/^1\.1$/.test(String(c.s).trim()))){
+    for(let j=Math.max(0,i-8);j<=Math.min(rows.length-1,i+4);j++){
+      const r=rows[j]
+      console.log(`P${r.page} #${j} ${(r.cells||[]).map(c=>`${c.s}@${Math.round(c.x)}`).join(' | ')}`)
+    }
+    break
+  }
+}

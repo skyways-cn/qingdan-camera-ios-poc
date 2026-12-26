@@ -1,1 +1,42 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwdCA9IGF3YWl0IGltcG9ydChwYXRoVG9GaWxlVVJMKGAke1JPT1R9L3NyYy91dGlscy9wZGZUYWJsZS5qc2ApLmhyZWYpCmNvbnN0IHBkZlBhdGggPSAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/mibnph4/mtYvor5XnlKhQREYv6L+U5Lmh5Yib5Lia5ZutLeaWsOiDvea6kOaguOW/g+mbtumDqOS7tuS6p+S4muWbrUHljLrlu7rorr7pobnnm64t57uT566X77yI5oyJ6LSi5a6h5Lu36LCD5pW05rGH5oC7MjAyNC43LjIw77yJLeaJk+WNsOeJiC5wZGYnCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocGRmUGF0aCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUgfSkucHJvbWlzZQpjb25zdCByb3dzID0gW10KZm9yIChsZXQgaSA9IDE7IGkgPD0gcGRmLm51bVBhZ2VzOyBpKyspIHsKICBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpCiAgY29uc3QgcnMgPSBpbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykKICBmb3IgKGNvbnN0IHIgb2YgcnMpIHJvd3MucHVzaCh7IC4uLnIsIHBhZ2U6IGkgfSkKfQpjb25zdCBtb2RlbCA9IHB0LmJ1aWxkVGFibGVNb2RlbChyb3dzKQpjb25zb2xlLmxvZygnTU9ERUwnLCBKU09OLnN0cmluZ2lmeSh7Y29kZVg6bW9kZWwuY29kZVgsbmFtZVg6bW9kZWwubmFtZVgsZGVzY1g6bW9kZWwuZGVzY1gsdW5pdFg6bW9kZWwudW5pdFgscXR5WDptb2RlbC5xdHlYLHRvdGFsWDptb2RlbC50b3RhbFgsY29kZUNvbHM6bW9kZWwuY29kZUNvbHMsZGF0YVJvd3M6bW9kZWwuZGF0YVJvd3Muc2l6ZX0pKQovLyDluo/lj7fliJfvvJrnvJbnoIHlt6bkvqfnmoTnuq/mraPmlbTmlbAgY2VsbCDnmoQgeCDogZrnsbsKY29uc3Qgc2VxWHM9W10KZm9yIChjb25zdCBpIG9mIG1vZGVsLmRhdGFSb3dzKSBmb3IgKGNvbnN0IGMgb2Ygcm93c1tpXS5jZWxscykgewogIGlmICgvXlxkezEsNH0kLy50ZXN0KGMucy50cmltKCkpICYmIGMueCA8IG1vZGVsLmNvZGVYIC0gOCkgc2VxWHMucHVzaChjLngpCn0KY29uc3QgY250PXt9CmZvciAoY29uc3QgeCBvZiBzZXFYcykgeyBjb25zdCBrPXgudG9GaXhlZCgxKTsgY250W2tdPShjbnRba118fDApKzEgfQpjb25zb2xlLmxvZygn5bqP5Y+35YiX5YCZ6YCJIHgg5YiG5biDJywgT2JqZWN0LmVudHJpZXMoY250KS5zb3J0KChhLGIpPT5iWzFdLWFbMV0pLnNsaWNlKDAsMTApKQovLyDmlbDmja7ooYzmnInluo/lj7fnmoTmr5TkvosgKyDluo/lj7fov57nu63mgKcKY29uc3Qgc2VxWCA9IHBhcnNlRmxvYXQoT2JqZWN0LmVudHJpZXMoY250KS5zb3J0KChhLGIpPT5iWzFdLWFbMV0pWzBdWzBdKQpsZXQgd2l0aFNlcT0wLCB3aXRob3V0U2VxPTAKZm9yIChjb25zdCBpIG9mIG1vZGVsLmRhdGFSb3dzKSB7CiAgY29uc3QgaGFzID0gcm93c1tpXS5jZWxscy5zb21lKGM9Pi9eXGR7MSw0fSQvLnRlc3QoYy5zLnRyaW0oKSkgJiYgTWF0aC5hYnMoYy54LXNlcVgpPDEyKQogIGlmKGhhcykgd2l0aFNlcSsrOyBlbHNlIHdpdGhvdXRTZXErKwp9CmNvbnNvbGUubG9nKGDmlbDmja7ooYwgJHttb2RlbC5kYXRhUm93cy5zaXplfe+8muacieW6j+WPtyAke3dpdGhTZXF977yM5peg5bqP5Y+3ICR7d2l0aG91dFNlcX1gKQovLyDmiZPljbAgUDE5IOW6j+WPtyA5MC0xMDAg5pWw5o2u6KGM55qE5bqP5Y+3L+e8lueggQpjb25zb2xlLmxvZygnXG49PT0gUDE5IOaVsOaNruihjOW6j+WPt+WvueeFpyA9PT0nKQpmb3IgKGNvbnN0IGkgb2YgbW9kZWwuZGF0YVJvd3MpIHsKICBpZihyb3dzW2ldLnBhZ2UhPT0xOSkgY29udGludWUKICBjb25zdCBzZXEgPSByb3dzW2ldLmNlbGxzLmZpbmQoYz0+L15cZHsxLDR9JC8udGVzdChjLnMudHJpbSgpKSAmJiBNYXRoLmFicyhjLngtc2VxWCk8MTIpCiAgY29uc3QgY29kZSA9IHJvd3NbaV0uY2VsbHMuZmluZChjPT5wdC5pc0NvZGVDZWxsKGMucykgJiYgTWF0aC5hYnMoYy54LW1vZGVsLmNvZGVYKTw0MCkKICBjb25zdCBuYW1lID0gcm93c1tpXS5jZWxscy5maWx0ZXIoYz0+TWF0aC5hYnMoYy54LW1vZGVsLm5hbWVYKTw0NikubWFwKGM9PmMucykuam9pbignJykKICBpZihzZXEgJiYgK3NlcS5zPj05MCAmJiArc2VxLnM8PTEwMikgY29uc29sZS5sb2coYCAgaT0ke2l9IHNlcT0ke3NlcS5zfSBjb2RlPSR7Y29kZT8uc30gbmFtZT1bJHtuYW1lfV1gKQp9Cg==
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pt = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const pdfPath = 'E:/APP/工程管理相机/批量测试用PDF/返乡创业园-新能源核心零部件产业园A区建设项目-结算（按财审价调整汇总2024.7.20）-打印版.pdf'
+const data = new Uint8Array(readFileSync(pdfPath))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  const c = await (await pdf.getPage(i)).getTextContent()
+  const rs = imp.pdfItemsToRows(c.items)
+  for (const r of rs) rows.push({ ...r, page: i })
+}
+const model = pt.buildTableModel(rows)
+console.log('MODEL', JSON.stringify({codeX:model.codeX,nameX:model.nameX,descX:model.descX,unitX:model.unitX,qtyX:model.qtyX,totalX:model.totalX,codeCols:model.codeCols,dataRows:model.dataRows.size}))
+// 序号列：编码左侧的纯正整数 cell 的 x 聚类
+const seqXs=[]
+for (const i of model.dataRows) for (const c of rows[i].cells) {
+  if (/^\d{1,4}$/.test(c.s.trim()) && c.x < model.codeX - 8) seqXs.push(c.x)
+}
+const cnt={}
+for (const x of seqXs) { const k=x.toFixed(1); cnt[k]=(cnt[k]||0)+1 }
+console.log('序号列候选 x 分布', Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,10))
+// 数据行有序号的比例 + 序号连续性
+const seqX = parseFloat(Object.entries(cnt).sort((a,b)=>b[1]-a[1])[0][0])
+let withSeq=0, withoutSeq=0
+for (const i of model.dataRows) {
+  const has = rows[i].cells.some(c=>/^\d{1,4}$/.test(c.s.trim()) && Math.abs(c.x-seqX)<12)
+  if(has) withSeq++; else withoutSeq++
+}
+console.log(`数据行 ${model.dataRows.size}：有序号 ${withSeq}，无序号 ${withoutSeq}`)
+// 打印 P19 序号 90-100 数据行的序号/编码
+console.log('\n=== P19 数据行序号对照 ===')
+for (const i of model.dataRows) {
+  if(rows[i].page!==19) continue
+  const seq = rows[i].cells.find(c=>/^\d{1,4}$/.test(c.s.trim()) && Math.abs(c.x-seqX)<12)
+  const code = rows[i].cells.find(c=>pt.isCodeCell(c.s) && Math.abs(c.x-model.codeX)<40)
+  const name = rows[i].cells.filter(c=>Math.abs(c.x-model.nameX)<46).map(c=>c.s).join('')
+  if(seq && +seq.s>=90 && +seq.s<=102) console.log(`  i=${i} seq=${seq.s} code=${code?.s} name=[${name}]`)
+}

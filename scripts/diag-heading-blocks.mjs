@@ -1,1 +1,49 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFkZGlyU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgdGJsID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL3BkZlRhYmxlLmpzYCkuaHJlZikKLy8g5omr5o+P5omA5pyJ5qC35pys5Lit44CM5ZCN56ew5YiX6L+e57ut5peg6YeR6aKd6KGMID49NCDkuJTmnKvlsL7luKbph5Hpop3jgI3nmoTlnZcKY29uc3QgZGlyID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGZpbGVzID0gcmVhZGRpclN5bmMoZGlyKS5maWx0ZXIoZiA9PiAvXC4ocGRmfFBERikkLy50ZXN0KGYpKS5zb3J0KCkKZm9yIChjb25zdCBmIG9mIGZpbGVzKSB7CiAgdHJ5IHsKICAgIGNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7ZGlyfS8ke2Z9YCkpCiAgICBjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7ZGF0YSx1c2VTeXN0ZW1Gb250czp0cnVlLHZlcmJvc2l0eTowfSkucHJvbWlzZQogICAgY29uc3Qgcm93cyA9IFtdCiAgICBmb3IobGV0IGk9MTtpPD1wZGYubnVtUGFnZXM7aSsrKXt0cnl7Y29uc3QgYz1hd2FpdChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKTtyb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyPT4oey4uLnIscGFnZTppfSkpKX1jYXRjaHt9fQogICAgY29uc3QgbSA9IHRibC5idWlsZFRhYmxlTW9kZWwocm93cykKICAgIGlmKCFtKSBjb250aW51ZQogICAgLy8g5om+6L+e57utIG5hbWUg5YiX5paH5pys6KGM77yI5peg57yW56CB44CB5pegIHRvdGFsWCDph5Hpop3jgIHkvY3kuo4gbmFtZVjCsTMw77yJCiAgICBsZXQgc2VxID0gW10KICAgIGxldCBoaXRzID0gMAogICAgZm9yIChsZXQgaT0wO2k8cm93cy5sZW5ndGg7aSsrKXsKICAgICAgY29uc3QgY2VsbHMgPSByb3dzW2ldLmNlbGxzfHxbXQogICAgICBpZighY2VsbHMubGVuZ3RoIHx8IG0uZGF0YVJvd3MuaGFzKGkpKXsgc2VxPVtdOyBjb250aW51ZSB9CiAgICAgIGNvbnN0IGZ1bGwgPSBjZWxscy5tYXAoYz0+dGJsLmNsZWFuKGMucykpLmpvaW4oJycpLnJlcGxhY2UoL1xzL2csJycpCiAgICAgIGNvbnN0IG5hbWVDZWxscyA9IGNlbGxzLmZpbHRlcihjPT5NYXRoLmFicyhjLngtbS5uYW1lWCk8PTMwICYmIC9bXHU0ZTAwLVx1OWZhNUEtWmEtel0vLnRlc3QodGJsLmNsZWFuKGMucykpICYmICF0YmwuaXNVbml0Q2VsbChjLnMpKQogICAgICBjb25zdCBhbXQgPSBjZWxscy5zb21lKGM9Pi9eLT9bXGQsXSsoXC5cZCspPyQvLnRlc3QodGJsLmNsZWFuKGMucykpICYmIE1hdGguYWJzKGMueC1tLnRvdGFsWCk8PTQ1ICYmIHRibC50b051bT8uKGMucykhPT0wKQogICAgICBpZihuYW1lQ2VsbHMubGVuZ3RoICYmIGNlbGxzLmV2ZXJ5KGM9PnsKICAgICAgICBjb25zdCBzPXRibC5jbGVhbihjLnMpCiAgICAgICAgaWYoIXMpIHJldHVybiB0cnVlCiAgICAgICAgaWYoTWF0aC5hYnMoYy54LW0ubmFtZVgpPD0zMCAmJiAvW1x1NGUwMC1cdTlmYTVBLVphLXpdLy50ZXN0KHMpICYmICF0YmwuaXNVbml0Q2VsbChzKSkgcmV0dXJuIHRydWUKICAgICAgICBpZigvXi0/W1xkLF0rKFwuXGQrKT8kLy50ZXN0KHMpICYmIE1hdGguYWJzKGMueC1tLnRvdGFsWCk8PTQ1KSByZXR1cm4gdHJ1ZQogICAgICAgIHJldHVybiBmYWxzZQogICAgICB9KSl7CiAgICAgICAgc2VxLnB1c2goe2kscGFnZTpyb3dzW2ldLnBhZ2UsdGV4dDpuYW1lQ2VsbHMubWFwKGM9PnRibC5jbGVhbihjLnMpKS5qb2luKCcnKSxhbXR9KQogICAgICB9IGVsc2UgewogICAgICAgIGlmKHNlcS5sZW5ndGg+PTQgJiYgc2VxLnNvbWUoeD0+eC5hbXQpKXsKICAgICAgICAgIGhpdHMrKwogICAgICAgICAgaWYoaGl0czw9MikgY29uc29sZS5sb2coYCR7Zi5zbGljZSgwLDM2KX0gfCDov57nu60ke3NlcS5sZW5ndGh96KGM5bim6YeR6aKdOiAke3NlcS5zbGljZSgwLDEyKS5tYXAoeD0+eC50ZXh0Kyh4LmFtdD8nW8KlXSc6JycpKS5qb2luKCcgLyAnKX1gKQogICAgICAgIH0KICAgICAgICBzZXE9W10KICAgICAgfQogICAgfQogICAgaWYoc2VxLmxlbmd0aD49NCAmJiBzZXEuc29tZSh4PT54LmFtdCkpewogICAgICBoaXRzKysKICAgICAgaWYoaGl0czw9MikgY29uc29sZS5sb2coYCR7Zi5zbGljZSgwLDM2KX0gfCDov57nu60ke3NlcS5sZW5ndGh96KGM5bim6YeR6aKdOiAke3NlcS5zbGljZSgwLDEyKS5tYXAoeD0+eC50ZXh0Kyh4LmFtdD8nW8KlXSc6JycpKS5qb2luKCcgLyAnKX1gKQogICAgfQogICAgaWYoaGl0cykgY29uc29sZS5sb2coYCAgID4+PiAke2Yuc2xpY2UoMCwzNil9IOWFsSR7aGl0c33lpIRgKQogIH1jYXRjaChlKXtjb25zb2xlLmxvZyhmLnNsaWNlKDAsMzYpLCdFUlInLGUubWVzc2FnZSl9Cn0K
+import { readFileSync, readdirSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+// 扫描所有样本中「名称列连续无金额行 >=4 且末尾带金额」的块
+const dir = process.argv[2]
+const files = readdirSync(dir).filter(f => /\.(pdf|PDF)$/.test(f)).sort()
+for (const f of files) {
+  try {
+    const data = new Uint8Array(readFileSync(`${dir}/${f}`))
+    const pdf = await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+    const rows = []
+    for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+    const m = tbl.buildTableModel(rows)
+    if(!m) continue
+    // 找连续 name 列文本行（无编码、无 totalX 金额、位于 nameX±30）
+    let seq = []
+    let hits = 0
+    for (let i=0;i<rows.length;i++){
+      const cells = rows[i].cells||[]
+      if(!cells.length || m.dataRows.has(i)){ seq=[]; continue }
+      const full = cells.map(c=>tbl.clean(c.s)).join('').replace(/\s/g,'')
+      const nameCells = cells.filter(c=>Math.abs(c.x-m.nameX)<=30 && /[\u4e00-\u9fa5A-Za-z]/.test(tbl.clean(c.s)) && !tbl.isUnitCell(c.s))
+      const amt = cells.some(c=>/^-?[\d,]+(\.\d+)?$/.test(tbl.clean(c.s)) && Math.abs(c.x-m.totalX)<=45 && tbl.toNum?.(c.s)!==0)
+      if(nameCells.length && cells.every(c=>{
+        const s=tbl.clean(c.s)
+        if(!s) return true
+        if(Math.abs(c.x-m.nameX)<=30 && /[\u4e00-\u9fa5A-Za-z]/.test(s) && !tbl.isUnitCell(s)) return true
+        if(/^-?[\d,]+(\.\d+)?$/.test(s) && Math.abs(c.x-m.totalX)<=45) return true
+        return false
+      })){
+        seq.push({i,page:rows[i].page,text:nameCells.map(c=>tbl.clean(c.s)).join(''),amt})
+      } else {
+        if(seq.length>=4 && seq.some(x=>x.amt)){
+          hits++
+          if(hits<=2) console.log(`${f.slice(0,36)} | 连续${seq.length}行带金额: ${seq.slice(0,12).map(x=>x.text+(x.amt?'[¥]':'')).join(' / ')}`)
+        }
+        seq=[]
+      }
+    }
+    if(seq.length>=4 && seq.some(x=>x.amt)){
+      hits++
+      if(hits<=2) console.log(`${f.slice(0,36)} | 连续${seq.length}行带金额: ${seq.slice(0,12).map(x=>x.text+(x.amt?'[¥]':'')).join(' / ')}`)
+    }
+    if(hits) console.log(`   >>> ${f.slice(0,36)} 共${hits}处`)
+  }catch(e){console.log(f.slice(0,36),'ERR',e.message)}
+}

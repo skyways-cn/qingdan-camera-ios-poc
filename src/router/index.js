@@ -1,1 +1,27 @@
-aW1wb3J0IHsgY3JlYXRlUm91dGVyLCBjcmVhdGVXZWJIYXNoSGlzdG9yeSB9IGZyb20gJ3Z1ZS1yb3V0ZXInCgpjb25zdCByb3V0ZXMgPSBbCiAgeyBwYXRoOiAnLycsIG5hbWU6ICdob21lJywgY29tcG9uZW50OiAoKSA9PiBpbXBvcnQoJ0Avdmlld3MvSG9tZVZpZXcudnVlJyksIG1ldGE6IHsgdGl0bGU6ICfmiJHnmoTlt6XnqIsnIH0gfSwKICB7IHBhdGg6ICcvaW1wb3J0JywgbmFtZTogJ2ltcG9ydCcsIGNvbXBvbmVudDogKCkgPT4gaW1wb3J0KCdAL3ZpZXdzL0ltcG9ydFZpZXcudnVlJyksIG1ldGE6IHsgdGl0bGU6ICflr7zlhaXmuIXljZUnIH0gfSwKICB7IHBhdGg6ICcvZHJhd2luZy1pbXBvcnQnLCBuYW1lOiAnZHJhd2luZ0ltcG9ydCcsIGNvbXBvbmVudDogKCkgPT4gaW1wb3J0KCdAL3ZpZXdzL0RyYXdpbmdJbXBvcnRWaWV3LnZ1ZScpLCBtZXRhOiB7IHRpdGxlOiAn5a+85YWl5Zu+57q4JyB9IH0sCiAgeyBwYXRoOiAnL3Byb2plY3QvOmlkJywgbmFtZTogJ3Byb2plY3QnLCBjb21wb25lbnQ6ICgpID0+IGltcG9ydCgnQC92aWV3cy9Qcm9qZWN0Vmlldy52dWUnKSwgbWV0YTogeyB0aXRsZTogJ+W3peeoi+ivpuaDhScgfSB9LAogIHsgcGF0aDogJy9wcm9qZWN0LzppZC9kcmF3aW5ncycsIG5hbWU6ICdkcmF3aW5nQnJvd3NlJywgY29tcG9uZW50OiAoKSA9PiBpbXBvcnQoJ0Avdmlld3MvRHJhd2luZ0Jyb3dzZVZpZXcudnVlJyksIG1ldGE6IHsgdGl0bGU6ICfmnKzlt6XnqIvlm77nurgnIH0gfSwKICB7IHBhdGg6ICcvcHJvamVjdC86aWQvc2luZ2xlLzpzaW5nbGVJZCcsIG5hbWU6ICdzaW5nbGUnLCBjb21wb25lbnQ6ICgpID0+IGltcG9ydCgnQC92aWV3cy9TaW5nbGVWaWV3LnZ1ZScpLCBtZXRhOiB7IHRpdGxlOiAn5Y2V6aG55bel56iLJyB9IH0sCiAgeyBwYXRoOiAnL3Byb2plY3QvOmlkL3NpbmdsZS86c2luZ2xlSWQvZHJhd2luZ3MnLCBuYW1lOiAnZHJhd2luZ0Jyb3dzZVNpbmdsZScsIGNvbXBvbmVudDogKCkgPT4gaW1wb3J0KCdAL3ZpZXdzL0RyYXdpbmdCcm93c2VWaWV3LnZ1ZScpLCBtZXRhOiB7IHRpdGxlOiAn5pys5Y2V6aG55bel56iL5Zu+57q4JyB9IH0sCiAgeyBwYXRoOiAnL3Byb2plY3QvOmlkL3NpbmdsZS86c2luZ2xlSWQvdW5pdC86dW5pdElkJywgbmFtZTogJ3VuaXQnLCBjb21wb25lbnQ6ICgpID0+IGltcG9ydCgnQC92aWV3cy9Vbml0Vmlldy52dWUnKSwgbWV0YTogeyB0aXRsZTogJ+WNleS9jeW3peeoiycgfSB9LAogIHsgcGF0aDogJy9wcm9qZWN0LzppZC9zaW5nbGUvOnNpbmdsZUlkL3VuaXQvOnVuaXRJZC9kcmF3aW5ncycsIG5hbWU6ICdkcmF3aW5nQnJvd3NlVW5pdCcsIGNvbXBvbmVudDogKCkgPT4gaW1wb3J0KCdAL3ZpZXdzL0RyYXdpbmdCcm93c2VWaWV3LnZ1ZScpLCBtZXRhOiB7IHRpdGxlOiAn5pys5Y2V5L2N5bel56iL5Zu+57q4JyB9IH0sCiAgeyBwYXRoOiAnL2l0ZW0vOnByb2plY3RJZC86ZGl2aXNpb25JZC86c2VjdGlvbklkLzppdGVtSWQnLCBuYW1lOiAnaXRlbScsIGNvbXBvbmVudDogKCkgPT4gaW1wb3J0KCdAL3ZpZXdzL0l0ZW1WaWV3LnZ1ZScpLCBtZXRhOiB7IHRpdGxlOiAn5riF5Y2V6aG5JyB9IH0sCiAgeyBwYXRoOiAnL2dhbGxlcnknLCBuYW1lOiAnZ2FsbGVyeScsIGNvbXBvbmVudDogKCkgPT4gaW1wb3J0KCdAL3ZpZXdzL0dhbGxlcnlWaWV3LnZ1ZScpLCBtZXRhOiB7IHRpdGxlOiAn5Zu+5bqTJyB9IH0sCiAgeyBwYXRoOiAnL3NldHRpbmdzJywgbmFtZTogJ3NldHRpbmdzJywgY29tcG9uZW50OiAoKSA9PiBpbXBvcnQoJ0Avdmlld3MvU2V0dGluZ3NWaWV3LnZ1ZScpLCBtZXRhOiB7IHRpdGxlOiAn6K6+572uJyB9IH0sCiAgeyBwYXRoOiAnL3Bob3RvLzppZCcsIG5hbWU6ICdwaG90bycsIGNvbXBvbmVudDogKCkgPT4gaW1wb3J0KCdAL3ZpZXdzL1Bob3RvVmlldy52dWUnKSwgbWV0YTogeyB0aXRsZTogJ+eFp+eJh+ivpuaDhScgfSB9Cl0KCmV4cG9ydCBkZWZhdWx0IGNyZWF0ZVJvdXRlcih7CiAgaGlzdG9yeTogY3JlYXRlV2ViSGFzaEhpc3RvcnkoKSwKICByb3V0ZXMsCiAgc2Nyb2xsQmVoYXZpb3IodG8sIGZyb20sIHNhdmVkUG9zaXRpb24pIHsKICAgIC8vIOi/lOWbnuS4iuS4gOmhteaXtuaBouWkjeWOn+a7muWKqOS9jee9ru+8iFNpbmdsZVZpZXcg6L+Y5Lya5oyJ57yT5a2Y5YaN5YGa5LiA5qyh57K+56Gu5oGi5aSN77yJCiAgICBpZiAoc2F2ZWRQb3NpdGlvbikgcmV0dXJuIHNhdmVkUG9zaXRpb24KICAgIHJldHVybiB7IHRvcDogMCB9CiAgfQp9KQo=
+import { createRouter, createWebHashHistory } from 'vue-router'
+
+const routes = [
+  { path: '/', name: 'home', component: () => import('@/views/HomeView.vue'), meta: { title: '我的工程' } },
+  { path: '/import', name: 'import', component: () => import('@/views/ImportView.vue'), meta: { title: '导入清单' } },
+  { path: '/drawing-import', name: 'drawingImport', component: () => import('@/views/DrawingImportView.vue'), meta: { title: '导入图纸' } },
+  { path: '/project/:id', name: 'project', component: () => import('@/views/ProjectView.vue'), meta: { title: '工程详情' } },
+  { path: '/project/:id/drawings', name: 'drawingBrowse', component: () => import('@/views/DrawingBrowseView.vue'), meta: { title: '本工程图纸' } },
+  { path: '/project/:id/single/:singleId', name: 'single', component: () => import('@/views/SingleView.vue'), meta: { title: '单项工程' } },
+  { path: '/project/:id/single/:singleId/drawings', name: 'drawingBrowseSingle', component: () => import('@/views/DrawingBrowseView.vue'), meta: { title: '本单项工程图纸' } },
+  { path: '/project/:id/single/:singleId/unit/:unitId', name: 'unit', component: () => import('@/views/UnitView.vue'), meta: { title: '单位工程' } },
+  { path: '/project/:id/single/:singleId/unit/:unitId/drawings', name: 'drawingBrowseUnit', component: () => import('@/views/DrawingBrowseView.vue'), meta: { title: '本单位工程图纸' } },
+  { path: '/item/:projectId/:divisionId/:sectionId/:itemId', name: 'item', component: () => import('@/views/ItemView.vue'), meta: { title: '清单项' } },
+  { path: '/gallery', name: 'gallery', component: () => import('@/views/GalleryView.vue'), meta: { title: '图库' } },
+  { path: '/settings', name: 'settings', component: () => import('@/views/SettingsView.vue'), meta: { title: '设置' } },
+  { path: '/photo/:id', name: 'photo', component: () => import('@/views/PhotoView.vue'), meta: { title: '照片详情' } }
+]
+
+export default createRouter({
+  history: createWebHashHistory(),
+  routes,
+  scrollBehavior(to, from, savedPosition) {
+    // 返回上一页时恢复原滚动位置（SingleView 还会按缓存再做一次精确恢复）
+    if (savedPosition) return savedPosition
+    return { top: 0 }
+  }
+})

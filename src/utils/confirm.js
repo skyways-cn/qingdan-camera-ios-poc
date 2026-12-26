@@ -1,1 +1,47 @@
-aW1wb3J0IHsgcmVhY3RpdmUgfSBmcm9tICd2dWUnCgovKioKICog5YWo5bGA5Lit5paH56Gu6K6k5by556qX54q25oCB44CCCiAqIOWuieWNkyBXZWJWaWV3IOeahOWOn+eUnyBjb25maXJtKCkg5oyJ6ZKu5piv57O757uf6Iux5paHICJPSyAvIENhbmNlbCLvvIwKICog5Zug5q2k5omA5pyJ5Yig6Zmk562J5LqM5qyh56Gu6K6k57uf5LiA5pS555So5bqU55So5YaF5by556qX77yIQ29uZmlybURpYWxvZy52dWXvvInvvIzmjInpkq7lm7rlrprkuLrkuK3mlofjgIIKICovCmV4cG9ydCBjb25zdCBjb25maXJtU3RhdGUgPSByZWFjdGl2ZSh7CiAgdmlzaWJsZTogZmFsc2UsCiAgdGl0bGU6ICfmj5DnpLonLAogIG1lc3NhZ2U6ICcnLAogIGNvbmZpcm1UZXh0OiAn56Gu5a6aJywKICBjYW5jZWxUZXh0OiAn5Y+W5raIJywKICBkYW5nZXI6IGZhbHNlLAogIHJlc29sdmU6IG51bGwKfSkKCi8qKgogKiDmiZPlvIDnoa7orqTlvLnnqpfvvIzov5Tlm54gUHJvbWlzZTxib29sZWFuPu+8mueCueWHu+ehruWumiByZXNvbHZlKHRydWUp77yM5Y+W5raIL+i/lOWbnumUriByZXNvbHZlKGZhbHNlKeOAggogKiBAcGFyYW0ge3t0aXRsZT86IHN0cmluZywgbWVzc2FnZT86IHN0cmluZywgY29uZmlybVRleHQ/OiBzdHJpbmcsIGNhbmNlbFRleHQ/OiBzdHJpbmcsIGRhbmdlcj86IGJvb2xlYW59fHN0cmluZ30gb3B0aW9ucwogKi8KZXhwb3J0IGZ1bmN0aW9uIGFza0NvbmZpcm0ob3B0aW9ucykgewogIGNvbnN0IG9wdHMgPSB0eXBlb2Ygb3B0aW9ucyA9PT0gJ3N0cmluZycgPyB7IG1lc3NhZ2U6IG9wdGlvbnMgfSA6IChvcHRpb25zIHx8IHt9KQogIC8vIOiLpeS4iuS4gOasoeW8ueeql+WwmuacquWFs+mXre+8jOWFiOaMieWPlua2iOWkhOeQhu+8jOmBv+WFjSBQcm9taXNlIOawuOi/nOaCrOepugogIGlmIChjb25maXJtU3RhdGUucmVzb2x2ZSkgewogICAgY29uc3QgcHJldiA9IGNvbmZpcm1TdGF0ZS5yZXNvbHZlCiAgICBjb25maXJtU3RhdGUucmVzb2x2ZSA9IG51bGwKICAgIHByZXYoZmFsc2UpCiAgfQogIHJldHVybiBuZXcgUHJvbWlzZShyZXNvbHZlID0+IHsKICAgIGNvbmZpcm1TdGF0ZS50aXRsZSA9IG9wdHMudGl0bGUgfHwgJ+aPkOekuicKICAgIGNvbmZpcm1TdGF0ZS5tZXNzYWdlID0gb3B0cy5tZXNzYWdlIHx8ICcnCiAgICBjb25maXJtU3RhdGUuY29uZmlybVRleHQgPSBvcHRzLmNvbmZpcm1UZXh0IHx8ICfnoa7lrponCiAgICBjb25maXJtU3RhdGUuY2FuY2VsVGV4dCA9IG9wdHMuY2FuY2VsVGV4dCB8fCAn5Y+W5raIJwogICAgY29uZmlybVN0YXRlLmRhbmdlciA9ICEhb3B0cy5kYW5nZXIKICAgIGNvbmZpcm1TdGF0ZS5yZXNvbHZlID0gcmVzb2x2ZQogICAgY29uZmlybVN0YXRlLnZpc2libGUgPSB0cnVlCiAgfSkKfQoKZXhwb3J0IGZ1bmN0aW9uIHJlc29sdmVDb25maXJtKG9rKSB7CiAgaWYgKCFjb25maXJtU3RhdGUudmlzaWJsZSAmJiAhY29uZmlybVN0YXRlLnJlc29sdmUpIHJldHVybgogIGNvbnN0IHJlc29sdmUgPSBjb25maXJtU3RhdGUucmVzb2x2ZQogIGNvbmZpcm1TdGF0ZS52aXNpYmxlID0gZmFsc2UKICBjb25maXJtU3RhdGUucmVzb2x2ZSA9IG51bGwKICBpZiAocmVzb2x2ZSkgcmVzb2x2ZSghIW9rKQp9Cg==
+import { reactive } from 'vue'
+
+/**
+ * 全局中文确认弹窗状态。
+ * 安卓 WebView 的原生 confirm() 按钮是系统英文 "OK / Cancel"，
+ * 因此所有删除等二次确认统一改用应用内弹窗（ConfirmDialog.vue），按钮固定为中文。
+ */
+export const confirmState = reactive({
+  visible: false,
+  title: '提示',
+  message: '',
+  confirmText: '确定',
+  cancelText: '取消',
+  danger: false,
+  resolve: null
+})
+
+/**
+ * 打开确认弹窗，返回 Promise<boolean>：点击确定 resolve(true)，取消/返回键 resolve(false)。
+ * @param {{title?: string, message?: string, confirmText?: string, cancelText?: string, danger?: boolean}|string} options
+ */
+export function askConfirm(options) {
+  const opts = typeof options === 'string' ? { message: options } : (options || {})
+  // 若上一次弹窗尚未关闭，先按取消处理，避免 Promise 永远悬空
+  if (confirmState.resolve) {
+    const prev = confirmState.resolve
+    confirmState.resolve = null
+    prev(false)
+  }
+  return new Promise(resolve => {
+    confirmState.title = opts.title || '提示'
+    confirmState.message = opts.message || ''
+    confirmState.confirmText = opts.confirmText || '确定'
+    confirmState.cancelText = opts.cancelText || '取消'
+    confirmState.danger = !!opts.danger
+    confirmState.resolve = resolve
+    confirmState.visible = true
+  })
+}
+
+export function resolveConfirm(ok) {
+  if (!confirmState.visible && !confirmState.resolve) return
+  const resolve = confirmState.resolve
+  confirmState.visible = false
+  confirmState.resolve = null
+  if (resolve) resolve(!!ok)
+}

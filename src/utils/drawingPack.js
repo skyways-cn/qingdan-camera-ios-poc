@@ -1,1 +1,272 @@
-LyoqCiAqIOWbvue6uOWHoOS9leWMheeahOaehOW7uuS4jue8k+WtmAogKiAtIOS7peWOn+Wni+Wbvue6uOWtl+iKgueahCBoYXNoIOS4uumUru+8jOe8k+WtmOWIsCBJbmRleGVkREIgYGRyYXdpbmdQYWNrc2DvvIhCbG9i77yM5oyJ5pWw6YePICsg5oC75a656YeP5reY5rGw77yM6KeBIGRiLmpz77yJCiAqIC0g55Sf5oiQ5Zyo54us56uLIFdvcmtlcu+8iGNhZGZhc3QvcGFjay53b3JrZXIuanPvvInkuK3miafooYzlubblm57miqXov5vluqbvvJtXb3JrZXIg5LiN5Y+v55So5pe26Ieq5Yqo6YCA5Zue5Li757q/56iLCiAqIC0g5ZCM5LiAIGhhc2gg5q2j5Zyo55Sf5oiQ5pe25YWx5Lqr5ZCM5LiA5LiqIFByb21pc2XvvIjlr7zlhaXpooTovazmjaLkuI7nq4vljbPmiZPlvIDkuI3kvJrph43lpI3nlJ/miJDvvIkKICogLSDlr7zlhaXlkI7nmoTpooTovazmjaLmjpLpmJ/kuLLooYzmiafooYzvvIzov5vluqbpgJrov4cgcGFja1N0YXRlLnByb2dyZXNzW2RyYXdpbmdJZF0g5pq06Zyy57uZ5YiX6KGo5pi+56S6CiAqLwppbXBvcnQgeyByZWFjdGl2ZSB9IGZyb20gJ3Z1ZScKaW1wb3J0IHsgZ2V0RHJhd2luZ1BhY2ssIHNhdmVEcmF3aW5nUGFjaywgc2V0RHJhd2luZ1BhY2tIYXNoIH0gZnJvbSAnLi9kYicKaW1wb3J0IHsgd2FzbVRyYW5zZmVyQ29weSB9IGZyb20gJy4vd2FzbUxvYWRlcicKCi8qKiDlkITlm77nurjnmoTlh6DkvZXljIXnlJ/miJDov5vluqbvvJpkcmF3aW5nSWQg4oaSIHsgc3RhZ2UsIHJhdGlvIH0gKi8KZXhwb3J0IGNvbnN0IHBhY2tTdGF0ZSA9IHJlYWN0aXZlKHsgcHJvZ3Jlc3M6IHt9IH0pCgpjb25zdCBoYW5kbGVzID0gbmV3IE1hcCgpIC8vIGhhc2gg4oaSIEJsb2LvvIjlj6rkv53nlZnlj6Xmn4TvvIzkuI3ljaDlrZfoioLmlbDnu4TlhoXlrZjvvIkKY29uc3QgaW5mbGlnaHQgPSBuZXcgTWFwKCkKbGV0IHF1ZXVlID0gUHJvbWlzZS5yZXNvbHZlKCkKCi8qKiDorqHnrpfljp/lp4vlm77nurjlrZfoioLnmoQgaGFzaO+8iEZOVi0xYSArIGRqYjLvvJvlpKfmlofku7bmjInmraXplb/mir3moLfvvIzmnKvlsL4gNjQg5a2X6IqC5b+F5Y+C5LiO77yJICovCmV4cG9ydCBmdW5jdGlvbiBoYXNoRHJhd2luZ0J5dGVzKGJ1ZmZlcikgewogIGNvbnN0IHZpZXcgPSBidWZmZXIgaW5zdGFuY2VvZiBVaW50OEFycmF5ID8gYnVmZmVyIDogbmV3IFVpbnQ4QXJyYXkoYnVmZmVyKQogIGNvbnN0IGxlbiA9IHZpZXcubGVuZ3RoCiAgbGV0IGgxID0gMHg4MTFjOWRjNQogIGxldCBoMiA9IDUzODEKICBjb25zdCBzdGVwID0gbGVuID4gOCAqIDEwMjQgKiAxMDI0ID8gTWF0aC5tYXgoMSwgTWF0aC5mbG9vcihsZW4gLyAoNCAqIDEwMjQgKiAxMDI0KSkpIDogMQogIGZvciAobGV0IGkgPSAwOyBpIDwgbGVuOyBpICs9IHN0ZXApIHsKICAgIGNvbnN0IGIgPSB2aWV3W2ldCiAgICBoMSBePSBiCiAgICBoMSA9IE1hdGguaW11bChoMSwgMHgwMTAwMDE5MykKICAgIGgyID0gKE1hdGguaW11bChoMiwgMzMpICsgYikgfCAwCiAgfQogIGZvciAobGV0IGkgPSBNYXRoLm1heCgwLCBsZW4gLSA2NCk7IGkgPCBsZW47IGkrKykgewogICAgY29uc3QgYiA9IHZpZXdbaV0KICAgIGgxIF49IGIKICAgIGgxID0gTWF0aC5pbXVsKGgxLCAweDAxMDAwMTkzKQogICAgaDIgPSAoTWF0aC5pbXVsKGgyLCAzMykgKyBiKSB8IDAKICB9CiAgcmV0dXJuIGAke2xlbi50b1N0cmluZygxNil9LSR7KGgxID4+PiAwKS50b1N0cmluZygxNil9LSR7KGgyID4+PiAwKS50b1N0cmluZygxNil9YAp9CgovKiog55Sf5oiQ5Yeg5L2V5YyF55qE6LaF5pe25pe26Ze077ya6ZqP5Zu+57q45L2T56ev5aKe5Yqg77yINTBNQiDnuqYgNyDliIbpkp/vvIkgKi8KZXhwb3J0IGZ1bmN0aW9uIHBhY2tUaW1lb3V0Rm9yKHNpemVCeXRlcykgewogIGNvbnN0IG1iID0gTWF0aC5tYXgoMSwgTWF0aC5jZWlsKChOdW1iZXIoc2l6ZUJ5dGVzKSB8fCAwKSAvICgxMDI0ICogMTAyNCkpKQogIHJldHVybiBNYXRoLm1pbig5MDAwMDAsIE1hdGgubWF4KDYwMDAwLCAxNTAwMCArIG1iICogODAwMCkpCn0KCmZ1bmN0aW9uIHRvQnVmZmVyKGIpIHsKICBpZiAoIWIpIHJldHVybiBudWxsCiAgaWYgKGIgaW5zdGFuY2VvZiBBcnJheUJ1ZmZlcikgcmV0dXJuIGIKICBpZiAoYi5idWZmZXIgaW5zdGFuY2VvZiBBcnJheUJ1ZmZlcikgcmV0dXJuIGIuYnVmZmVyLnNsaWNlKGIuYnl0ZU9mZnNldCB8fCAwLCAoYi5ieXRlT2Zmc2V0IHx8IDApICsgKGIuYnl0ZUxlbmd0aCB8fCAwKSkKICByZXR1cm4gbnVsbAp9CgovLyAtLS0g5YWo5bGA5Y2V5L6LIFdvcmtlcu+8muWkjeeUqCBMaWJyZURXRyB3YXNtIOWunuS+i++8jOmBv+WFjeavj+asoeaJk+W8gOWbvue6uOmDvSBXZWJBc3NlbWJseS5pbnN0YW50aWF0ZSAtLS0KLy8g6IOM5pmv77yaNC4yIOecn+acuuaKpSAiV2ViQXNzZW1ibHkuaW5zdGFudGlhdGUoKTogT3V0IG9mIG1lbW9yeTogQ2Fubm90IGFsbG9jYXRlIFdhc20gbWVtb3J5Ci8vIGZvciBuZXcgaW5zdGFuY2Ui44CC5qC55Zug5piv5q+P5qyhIGJ1aWxkSW5Xb3JrZXIg6YO9IG5ldyBXb3JrZXIgKyBMaWJyZUR3Zy5jcmVhdGUoKe+8jOavj+asoemDveWIhumFjQovLyDmlrDnmoQgd2FzbSDnur/mgKflhoXlrZjvvIjlj6/lop7plb/vvIzop6PmnpDlpKflm77og73mtqjliLDkuIrnmb4gTULvvInvvIzlpJrmrKHmiZPlvIDlm77nurjlkI7lhoXlrZjntK/np68gT09N44CCCi8vIOaUueS4uuWNleS+iyBXb3JrZXLvvJp3YXNtIOWPquWunuS+i+WMluS4gOasoe+8jOaJgOacieWbvue6uOWkjeeUqOWQjOS4gCB3YXNtIOWunuS+i+S4jue6v+aAp+WGheWtmOOAggpsZXQgX3dvcmtlciA9IG51bGwKbGV0IF93b3JrZXJFbnN1cmluZyA9IG51bGwKbGV0IF93YXNtU3RhdGUgPSAnaWRsZScgLy8gJ2lkbGUnIHwgJ2xvYWRpbmcnIHwgJ3JlYWR5JwpsZXQgX3dhc21CdWYgPSBudWxsCmxldCBfd2FzbUxvYWRpbmdQID0gbnVsbApsZXQgX2NvbnNlY3V0aXZlVGltZW91dHMgPSAwCmxldCBfc2VxID0gMApjb25zdCBfcGVuZGluZyA9IG5ldyBNYXAoKSAvLyBpZCAtPiB7IHJlc29sdmUsIHJlamVjdCwgb25Qcm9ncmVzcywgdGltZXIgfQoKYXN5bmMgZnVuY3Rpb24gZW5zdXJlV29ya2VyKCkgewogIGlmIChfd29ya2VyICYmICFfd29ya2VyLl9kZWFkKSByZXR1cm4gX3dvcmtlcgogIGlmIChfd29ya2VyRW5zdXJpbmcpIHJldHVybiBfd29ya2VyRW5zdXJpbmcKICBfd29ya2VyRW5zdXJpbmcgPSAoYXN5bmMgKCkgPT4gewogICAgY29uc3QgdyA9IG5ldyBXb3JrZXIobmV3IFVSTCgnLi4vY2FkZmFzdC9wYWNrLndvcmtlci5qcycsIGltcG9ydC5tZXRhLnVybCkpCiAgICB3Ll9kZWFkID0gZmFsc2UKICAgIHcub25tZXNzYWdlID0gKGV2KSA9PiB7CiAgICAgIGNvbnN0IG1zZyA9IGV2LmRhdGEgfHwge30KICAgICAgY29uc3QgcCA9IF9wZW5kaW5nLmdldChtc2cuaWQpCiAgICAgIGlmICghcCkgcmV0dXJuCiAgICAgIGlmIChtc2cudHlwZSA9PT0gJ3Byb2dyZXNzJykgeyBpZiAocC5vblByb2dyZXNzKSBwLm9uUHJvZ3Jlc3MobXNnLnN0YWdlLCBtc2cucmF0aW8pOyByZXR1cm4gfQogICAgICBjbGVhclRpbWVvdXQocC50aW1lcikKICAgICAgX3BlbmRpbmcuZGVsZXRlKG1zZy5pZCkKICAgICAgX2NvbnNlY3V0aXZlVGltZW91dHMgPSAwCiAgICAgIGlmIChtc2cub2sgJiYgbXNnLmJ1ZmZlcikgcC5yZXNvbHZlKG1zZy5idWZmZXIpCiAgICAgIGVsc2UgcC5yZWplY3QobmV3IEVycm9yKG1zZy5lcnJvciB8fCAn5Zu+57q46Kej5p6Q5aSx6LSlJykpCiAgICB9CiAgICB3Lm9uZXJyb3IgPSAoKSA9PiB7CiAgICAgIHcuX2RlYWQgPSB0cnVlCiAgICAgIF93YXNtU3RhdGUgPSAnaWRsZScgLy8gV29ya2VyIOmHjeW7uuWQjumcgOimgemHjeaWsOS8oCB3YXNtCiAgICAgIF93YXNtQnVmID0gbnVsbAogICAgICBfd2FzbUxvYWRpbmdQID0gbnVsbAogICAgICBmb3IgKGNvbnN0IFssIHBdIG9mIF9wZW5kaW5nKSB7CiAgICAgICAgY2xlYXJUaW1lb3V0KHAudGltZXIpCiAgICAgICAgcC5yZWplY3QoT2JqZWN0LmFzc2lnbihuZXcgRXJyb3IoJ1dvcmtlciDkuI3lj6/nlKgnKSwgeyB3b3JrZXJGYWlsZWQ6IHRydWUgfSkpCiAgICAgIH0KICAgICAgX3BlbmRpbmcuY2xlYXIoKQogICAgfQogICAgdy5vbm1lc3NhZ2VlcnJvciA9ICgpID0+IHsgLyog5Y2V5p2h5raI5oGv6ZSZ6K+v77yM5LiN5p2AIFdvcmtlciAqLyB9CiAgICBfd29ya2VyID0gdwogICAgcmV0dXJuIHcKICB9KSgpCiAgdHJ5IHsgcmV0dXJuIGF3YWl0IF93b3JrZXJFbnN1cmluZyB9IGZpbmFsbHkgeyBfd29ya2VyRW5zdXJpbmcgPSBudWxsIH0KfQoKLyoqIOmmluasoeiwg+eUqOi/lOWbniB3YXNtIGJ1ZmZlcu+8iOS+myB0cmFuc2ZlciDnu5kgV29ya2Vy77yJ77yb5bm25Y+RL+WQjue7reiwg+eUqOi/lOWbniBudWxs77yIV29ya2VyIOWGheW3sue8k+WtmO+8iSAqLwphc3luYyBmdW5jdGlvbiBjbGFpbVdhc21Gb3JXb3JrZXIoKSB7CiAgaWYgKF93YXNtU3RhdGUgPT09ICdyZWFkeScpIHJldHVybiBudWxsCiAgaWYgKF93YXNtU3RhdGUgPT09ICdsb2FkaW5nJykgeyBhd2FpdCBfd2FzbUxvYWRpbmdQOyByZXR1cm4gbnVsbCB9CiAgX3dhc21TdGF0ZSA9ICdsb2FkaW5nJwogIF93YXNtTG9hZGluZ1AgPSAoYXN5bmMgKCkgPT4gewogICAgdHJ5IHsgX3dhc21CdWYgPSBhd2FpdCB3YXNtVHJhbnNmZXJDb3B5KCkgfSBjYXRjaCAoZSkgeyBfd2FzbUJ1ZiA9IG51bGwgfQogICAgX3dhc21TdGF0ZSA9ICdyZWFkeScKICAgIF93YXNtTG9hZGluZ1AgPSBudWxsCiAgfSkoKQogIGF3YWl0IF93YXNtTG9hZGluZ1AKICBjb25zdCBidWYgPSBfd2FzbUJ1ZgogIF93YXNtQnVmID0gbnVsbAogIHJldHVybiBidWYKfQoKLyoqIOWcqOWNleS+iyBXb3JrZXIg5Lit55Sf5oiQ5Yeg5L2V5YyF77ybV29ya2VyIOS4jeWPr+eUqOaXtuaKm+WHuuW4piB3b3JrZXJGYWlsZWQg5qCH6K6w55qE6ZSZ6K+v44CCCiAqICDlhbPplK7vvJrkuI0gdGVybWluYXRlIFdvcmtlcu+8iOS/neeVmSB3YXNtIOWunuS+i++8ie+8jOi2heaXtuWPqua4heeQhiBwZW5kaW5n77yb6L+e57ut6LaF5pe2IDIg5qyh5omN6YeN5bu6IFdvcmtlcuOAggogKiAgYnVmZmVyIOS4jSB0cmFuc2Zlcu+8iOe7k+aehOWMluWFi+mahuaLt+i0nee7mSBXb3JrZXLvvInvvIzkuLvnur/nqIvkv53nlZnlia/mnKzku6Xkvr/lpLHotKXph43or5Uv5Li757q/56iL5YWc5bqV44CCICovCmZ1bmN0aW9uIGJ1aWxkSW5Xb3JrZXIoa2luZCwgYnVmZmVyLCB0aW1lb3V0TXMsIG9uUHJvZ3Jlc3MpIHsKICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgY29uc3QgaWQgPSAncCcgKyAoKytfc2VxKQogICAgbGV0IGRvbmUgPSBmYWxzZQogICAgY29uc3QgY2xlYW51cCA9ICgpID0+IHsKICAgICAgaWYgKGRvbmUpIHJldHVybgogICAgICBkb25lID0gdHJ1ZQogICAgICBjb25zdCBwID0gX3BlbmRpbmcuZ2V0KGlkKQogICAgICBpZiAocCkgeyBjbGVhclRpbWVvdXQocC50aW1lcik7IF9wZW5kaW5nLmRlbGV0ZShpZCkgfQogICAgfQogICAgY29uc3QgdGltZXIgPSBzZXRUaW1lb3V0KCgpID0+IHsKICAgICAgY2xlYW51cCgpCiAgICAgIF9jb25zZWN1dGl2ZVRpbWVvdXRzKysKICAgICAgLy8g6L+e57ut6LaF5pe2IDIg5qyh77yM6K6k5Li6IFdvcmtlciDljaHmrbvvvIx0ZXJtaW5hdGUg6YeN5bu677yId2FzbSDlrp7kvovpmo/kuYvph4rmlL7vvIzkuIvmrKHph43lu7rkvJrph43mlrDlrp7kvovljJbvvIkKICAgICAgaWYgKF9jb25zZWN1dGl2ZVRpbWVvdXRzID49IDIgJiYgX3dvcmtlciAmJiAhX3dvcmtlci5fZGVhZCkgewogICAgICAgIHRyeSB7IF93b3JrZXIudGVybWluYXRlKCkgfSBjYXRjaCAoZSkgeyAvKiBpZ25vcmUgKi8gfQogICAgICAgIF93b3JrZXIuX2RlYWQgPSB0cnVlCiAgICAgICAgX3dhc21TdGF0ZSA9ICdpZGxlJwogICAgICAgIF93YXNtQnVmID0gbnVsbAogICAgICAgIF93YXNtTG9hZGluZ1AgPSBudWxsCiAgICAgICAgX2NvbnNlY3V0aXZlVGltZW91dHMgPSAwCiAgICAgIH0KICAgICAgcmVqZWN0KG5ldyBFcnJvcign5Zu+57q45aSE55CG6LaF5pe277yM5paH5Lu25Y+v6IO96L+H5aSn5oiW6L+H5LqO5aSN5p2C77yM6K+355So5aSW6YOoIENBRCDlupTnlKjmiZPlvIAnKSkKICAgIH0sIHRpbWVvdXRNcykKICAgIF9wZW5kaW5nLnNldChpZCwgewogICAgICByZXNvbHZlOiAodikgPT4geyBjbGVhbnVwKCk7IHJlc29sdmUodikgfSwKICAgICAgcmVqZWN0OiAoZSkgPT4geyBjbGVhbnVwKCk7IHJlamVjdChlKSB9LAogICAgICBvblByb2dyZXNzLCB0aW1lcgogICAgfSkKCiAgICBQcm9taXNlLnJlc29sdmUoKS50aGVuKGFzeW5jICgpID0+IHsKICAgICAgaWYgKGRvbmUpIHJldHVybgogICAgICBsZXQgd29ya2VyCiAgICAgIHRyeSB7IHdvcmtlciA9IGF3YWl0IGVuc3VyZVdvcmtlcigpIH0gY2F0Y2ggKGUpIHsKICAgICAgICBjbGVhbnVwKCkKICAgICAgICByZWplY3QoT2JqZWN0LmFzc2lnbihuZXcgRXJyb3IoJ1dvcmtlciDkuI3lj6/nlKgnKSwgeyB3b3JrZXJGYWlsZWQ6IHRydWUgfSkpCiAgICAgICAgcmV0dXJuCiAgICAgIH0KICAgICAgaWYgKGRvbmUpIHJldHVybgogICAgICAvLyDlj6rlnKjpppbmrKHvvIhXb3JrZXIg5Yia5Yib5bu644CBd2FzbSDmnKrlsLHnu6rvvInliqDovb3lubYgdHJhbnNmZXIgd2Fzbe+8m+WQjue7reWkjeeUqCBXb3JrZXIg5YaF57yT5a2YCiAgICAgIGxldCB3YXNtQnVmID0gbnVsbAogICAgICB0cnkgeyB3YXNtQnVmID0gYXdhaXQgY2xhaW1XYXNtRm9yV29ya2VyKCkgfSBjYXRjaCAoZSkgeyAvKiBpZ25vcmUgKi8gfQogICAgICBpZiAoZG9uZSkgcmV0dXJuCiAgICAgIC8vIGJ1ZmZlciDkuI0gdHJhbnNmZXLvvJrkv53nlZnkuLvnur/nqIvlia/mnKzvvIxXb3JrZXIg5aSx6LSl5Y+v5Zue5Li757q/56iL5YWc5bqV5oiW6YeN6K+VCiAgICAgIGNvbnN0IHRyYW5zZmVyID0gW10KICAgICAgaWYgKHdhc21CdWYpIHRyYW5zZmVyLnB1c2god2FzbUJ1ZikKICAgICAgdHJ5IHsKICAgICAgICB3b3JrZXIucG9zdE1lc3NhZ2UoeyBpZCwga2luZCwgYnVmZmVyLCB3YXNtOiB3YXNtQnVmIH0sIHRyYW5zZmVyKQogICAgICB9IGNhdGNoIChlKSB7CiAgICAgICAgLy8gdHJhbnNmZXIgd2FzbSDlpLHotKXml7bpgIDlm57kuI0gdHJhbnNmZXLvvIhidWZmZXIg6LWw57uT5p6E5YyW5YWL6ZqG77yJCiAgICAgICAgdHJ5IHsgd29ya2VyLnBvc3RNZXNzYWdlKHsgaWQsIGtpbmQsIGJ1ZmZlciB9KSB9IGNhdGNoIChlMikgewogICAgICAgICAgY2xlYW51cCgpCiAgICAgICAgICByZWplY3QoT2JqZWN0LmFzc2lnbihuZXcgRXJyb3IoJ1dvcmtlciDkuI3lj6/nlKgnKSwgeyB3b3JrZXJGYWlsZWQ6IHRydWUgfSkpCiAgICAgICAgfQogICAgICB9CiAgICB9KQogIH0pCn0KCmFzeW5jIGZ1bmN0aW9uIHJlYWRDYWNoZWQoaGFzaCkgewogIGNvbnN0IGggPSBoYW5kbGVzLmdldChoYXNoKQogIGlmIChoKSByZXR1cm4geyBibG9iOiBoLCBzb3VyY2U6ICdtZW0nIH0KICB0cnkgewogICAgY29uc3Qgcm93ID0gYXdhaXQgZ2V0RHJhd2luZ1BhY2soaGFzaCkKICAgIGlmIChyb3cgJiYgcm93LmJsb2IgJiYgcm93LmJsb2Iuc2l6ZSA9PT0gcm93LnNpemUpIHsKICAgICAgaGFuZGxlcy5zZXQoaGFzaCwgcm93LmJsb2IpCiAgICAgIHJldHVybiB7IGJsb2I6IHJvdy5ibG9iLCBzb3VyY2U6ICdpZGInIH0KICAgIH0KICB9IGNhdGNoIChlKSB7IC8qIGlnbm9yZSAqLyB9CiAgcmV0dXJuIG51bGwKfQoKZnVuY3Rpb24gc2V0UHJvZ3Jlc3MoZHJhd2luZ0lkLCBzdGFnZSwgcmF0aW8pIHsKICBpZiAoIWRyYXdpbmdJZCkgcmV0dXJuCiAgaWYgKHN0YWdlID09PSBudWxsKSBkZWxldGUgcGFja1N0YXRlLnByb2dyZXNzW2RyYXdpbmdJZF0KICBlbHNlIHBhY2tTdGF0ZS5wcm9ncmVzc1tkcmF3aW5nSWRdID0geyBzdGFnZSwgcmF0aW8gfQp9CgpmdW5jdGlvbiBidWlsZChraW5kLCBidWZmZXIsIHRpbWVvdXRNcywgb25Qcm9ncmVzcywgb25GYWxsYmFjaykgewogIHJldHVybiBidWlsZEluV29ya2VyKGtpbmQsIGJ1ZmZlciwgdGltZW91dE1zLCBvblByb2dyZXNzKS5jYXRjaCgoZSkgPT4gewogICAgaWYgKCEoZSAmJiBlLndvcmtlckZhaWxlZCkpIHRocm93IGUKICAgIGlmIChvbkZhbGxiYWNrKSBvbkZhbGxiYWNrKCkKICAgIHJldHVybiBpbXBvcnQoJy4uL2NhZGZhc3QvcGFja01haW4nKS50aGVuKChtKSA9PiBidWlsZEZhbGxiYWNrKG0sIGtpbmQsIGJ1ZmZlciwgb25Qcm9ncmVzcykpCiAgfSkKfQoKZnVuY3Rpb24gYnVpbGRGYWxsYmFjayhtb2QsIGtpbmQsIGJ1ZmZlciwgb25Qcm9ncmVzcykgewogIC8vIOWFiOiuqeWHuuS4gOW4p++8jOS/neivgeKAnOWFvOWuueaooeW8j+KAneaPkOekuuiDvee7mOWItuWHuuadpQogIHJldHVybiBuZXcgUHJvbWlzZSgocikgPT4gc2V0VGltZW91dChyLCAzMCkpLnRoZW4oKCkgPT4gbW9kLmJ1aWxkUGFja09uTWFpbihraW5kLCBidWZmZXIsIG9uUHJvZ3Jlc3MpKQp9CgovKioKICog6I635Y+W5Zu+57q45Yeg5L2V5YyF77yIQmxvYu+8ie+8mue8k+WtmOWRveS4reebtOaOpei/lOWbnu+8jOWQpuWImeeUn+aIkOW5tuWGmeWFpee8k+WtmOOAggogKiBAcmV0dXJucyB7UHJvbWlzZTx7YmxvYjogQmxvYiwgc291cmNlOiAnbWVtJ3wnaWRiJ3wnc2hhcmVkJ3wnYnVpbGQnfT59CiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZ2V0T3JCdWlsZFBhY2socmF3LCBraW5kID0gJ2R3ZycsIG9wdGlvbnMgPSB7fSkgewogIGNvbnN0IHsgZHJhd2luZ0lkID0gJycsIG9uUHJvZ3Jlc3MsIG9uRmFsbGJhY2sgfSA9IG9wdGlvbnMKICBjb25zdCBidWZmZXIgPSB0b0J1ZmZlcihyYXcpCiAgaWYgKCFidWZmZXIgfHwgIWJ1ZmZlci5ieXRlTGVuZ3RoKSB0aHJvdyBuZXcgRXJyb3IoJ+Wbvue6uOaWh+S7tuaVsOaNruS4jeWtmOWcqOaIluW3suaNn+Wdj++8jOivt+mHjeaWsOWvvOWFpScpCiAgY29uc3QgaGFzaCA9IGhhc2hEcmF3aW5nQnl0ZXMoYnVmZmVyKQogIGNvbnN0IGNhY2hlZCA9IGF3YWl0IHJlYWRDYWNoZWQoaGFzaCkKICBpZiAoY2FjaGVkKSByZXR1cm4gY2FjaGVkCgogIGNvbnN0IHJ1bm5pbmcgPSBpbmZsaWdodC5nZXQoaGFzaCkKICBpZiAocnVubmluZykgcmV0dXJuIHsgYmxvYjogYXdhaXQgcnVubmluZywgc291cmNlOiAnc2hhcmVkJyB9CgogIGNvbnN0IHRhc2sgPSAoYXN5bmMgKCkgPT4gewogICAgY29uc3Qgb3V0ID0gYXdhaXQgYnVpbGQoa2luZCwgYnVmZmVyLCBwYWNrVGltZW91dEZvcihidWZmZXIuYnl0ZUxlbmd0aCksIG9uUHJvZ3Jlc3MsIG9uRmFsbGJhY2spCiAgICBjb25zdCBibG9iID0gbmV3IEJsb2IoW291dF0sIHsgdHlwZTogJ2FwcGxpY2F0aW9uL29jdGV0LXN0cmVhbScgfSkKICAgIGhhbmRsZXMuc2V0KGhhc2gsIGJsb2IpCiAgICB0cnkgewogICAgICBhd2FpdCBzYXZlRHJhd2luZ1BhY2soeyBoYXNoLCBibG9iLCBzaXplOiBibG9iLnNpemUsIGtpbmQsIGNyZWF0ZWRBdDogRGF0ZS5ub3coKSB9KQogICAgICBpZiAoZHJhd2luZ0lkKSBhd2FpdCBzZXREcmF3aW5nUGFja0hhc2goZHJhd2luZ0lkLCBoYXNoKQogICAgfSBjYXRjaCAoZSkgeyAvKiDlrZjlgqjnqbrpl7TkuI3otrMgLyDlhpnlhaXlpLHotKXkuI3lvbHlk43mnKzmrKHmiZPlvIAgKi8gfQogICAgcmV0dXJuIGJsb2IKICB9KSgpCiAgaW5mbGlnaHQuc2V0KGhhc2gsIHRhc2spCiAgdHJ5IHsKICAgIHJldHVybiB7IGJsb2I6IGF3YWl0IHRhc2ssIHNvdXJjZTogJ2J1aWxkJyB9CiAgfSBmaW5hbGx5IHsKICAgIGlmIChpbmZsaWdodC5nZXQoaGFzaCkgPT09IHRhc2spIGluZmxpZ2h0LmRlbGV0ZShoYXNoKQogIH0KfQoKLyoqCiAqIOWvvOWFpeWQjueahOWQjuWPsOmihOi9rOaNou+8muaKiuWHoOS9leWMheaPkOWJjeeUn+aIkOWFpeW6k++8jOS5i+WQjuaJk+W8gOebtOaOpeivu+WPluOAggogKiDlpJrkuKrku7vliqHmjpLpmJ/kuLLooYzmiafooYzvvIzpgb/lhY3lkIzml7bop6PmnpDlpJrlvKDlpKflm77ogJflsL3lhoXlrZjvvJvlpLHotKXpnZnpu5jvvIjmiZPlvIDml7bkvJrph43mlrDnlJ/miJDlubblsZXnpLrljp/lm6DvvInjgIIKICogNC4yIEUy77ya6aKE6L2s5o2i5oiQ5Yqf5ZCO6aG65L6/5o+Q5Y+W57yp55Wl5Zu+5a2Y5YWlIGRyYXdpbmdzIOihqO+8jOS+m+WIl+ihqOmhteaYvuekuuOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIHByZWNvbnZlcnRQYWNrKHJhdywga2luZCA9ICdkd2cnLCBkcmF3aW5nSWQgPSAnJykgewogIGNvbnN0IHJ1biA9ICgpID0+IGdldE9yQnVpbGRQYWNrKHJhdywga2luZCwgewogICAgZHJhd2luZ0lkLAogICAgb25Qcm9ncmVzczogKHN0YWdlLCByYXRpbykgPT4gc2V0UHJvZ3Jlc3MoZHJhd2luZ0lkLCBzdGFnZSwgcmF0aW8pCiAgfSkudGhlbigKICAgIGFzeW5jIChyZXMpID0+IHsKICAgICAgc2V0UHJvZ3Jlc3MoZHJhd2luZ0lkLCBudWxsKQogICAgICAvLyBFMu+8muaPkOWPlue8qeeVpeWbvuWtmCBkYu+8iOWksei0pemdmem7mO+8iQogICAgICBpZiAoZHJhd2luZ0lkICYmIHJlcyAmJiByZXMuYmxvYikgewogICAgICAgIHRyeSB7CiAgICAgICAgICBjb25zdCB7IGV4dHJhY3RUaHVtYm5haWwgfSA9IGF3YWl0IGltcG9ydCgnLi9kcmF3aW5nVGh1bWInKQogICAgICAgICAgY29uc3QgeyBzZXREcmF3aW5nVGh1bWJuYWlsIH0gPSBhd2FpdCBpbXBvcnQoJy4vZGInKQogICAgICAgICAgY29uc3QgdGh1bWIgPSBhd2FpdCBleHRyYWN0VGh1bWJuYWlsKHJlcy5ibG9iKQogICAgICAgICAgaWYgKHRodW1iKSBhd2FpdCBzZXREcmF3aW5nVGh1bWJuYWlsKGRyYXdpbmdJZCwgdGh1bWIpCiAgICAgICAgfSBjYXRjaCAoZSkgeyAvKiBpZ25vcmUgKi8gfQogICAgICB9CiAgICB9LAogICAgKCkgPT4gc2V0UHJvZ3Jlc3MoZHJhd2luZ0lkLCBudWxsKQogICkKICBxdWV1ZSA9IHF1ZXVlLnRoZW4ocnVuLCBydW4pCiAgcmV0dXJuIHF1ZXVlCn0K
+/**
+ * 图纸几何包的构建与缓存
+ * - 以原始图纸字节的 hash 为键，缓存到 IndexedDB `drawingPacks`（Blob，按数量 + 总容量淘汰，见 db.js）
+ * - 生成在独立 Worker（cadfast/pack.worker.js）中执行并回报进度；Worker 不可用时自动退回主线程
+ * - 同一 hash 正在生成时共享同一个 Promise（导入预转换与立即打开不会重复生成）
+ * - 导入后的预转换排队串行执行，进度通过 packState.progress[drawingId] 暴露给列表显示
+ */
+import { reactive } from 'vue'
+import { getDrawingPack, saveDrawingPack, setDrawingPackHash } from './db'
+import { wasmTransferCopy } from './wasmLoader'
+
+/** 各图纸的几何包生成进度：drawingId → { stage, ratio } */
+export const packState = reactive({ progress: {} })
+
+const handles = new Map() // hash → Blob（只保留句柄，不占字节数组内存）
+const inflight = new Map()
+let queue = Promise.resolve()
+
+/** 计算原始图纸字节的 hash（FNV-1a + djb2；大文件按步长抽样，末尾 64 字节必参与） */
+export function hashDrawingBytes(buffer) {
+  const view = buffer instanceof Uint8Array ? buffer : new Uint8Array(buffer)
+  const len = view.length
+  let h1 = 0x811c9dc5
+  let h2 = 5381
+  const step = len > 8 * 1024 * 1024 ? Math.max(1, Math.floor(len / (4 * 1024 * 1024))) : 1
+  for (let i = 0; i < len; i += step) {
+    const b = view[i]
+    h1 ^= b
+    h1 = Math.imul(h1, 0x01000193)
+    h2 = (Math.imul(h2, 33) + b) | 0
+  }
+  for (let i = Math.max(0, len - 64); i < len; i++) {
+    const b = view[i]
+    h1 ^= b
+    h1 = Math.imul(h1, 0x01000193)
+    h2 = (Math.imul(h2, 33) + b) | 0
+  }
+  return `${len.toString(16)}-${(h1 >>> 0).toString(16)}-${(h2 >>> 0).toString(16)}`
+}
+
+/** 生成几何包的超时时间：随图纸体积增加（50MB 约 7 分钟） */
+export function packTimeoutFor(sizeBytes) {
+  const mb = Math.max(1, Math.ceil((Number(sizeBytes) || 0) / (1024 * 1024)))
+  return Math.min(900000, Math.max(60000, 15000 + mb * 8000))
+}
+
+function toBuffer(b) {
+  if (!b) return null
+  if (b instanceof ArrayBuffer) return b
+  if (b.buffer instanceof ArrayBuffer) return b.buffer.slice(b.byteOffset || 0, (b.byteOffset || 0) + (b.byteLength || 0))
+  return null
+}
+
+// --- 全局单例 Worker：复用 LibreDWG wasm 实例，避免每次打开图纸都 WebAssembly.instantiate ---
+// 背景：4.2 真机报 "WebAssembly.instantiate(): Out of memory: Cannot allocate Wasm memory
+// for new instance"。根因是每次 buildInWorker 都 new Worker + LibreDwg.create()，每次都分配
+// 新的 wasm 线性内存（可增长，解析大图能涨到上百 MB），多次打开图纸后内存累积 OOM。
+// 改为单例 Worker：wasm 只实例化一次，所有图纸复用同一 wasm 实例与线性内存。
+let _worker = null
+let _workerEnsuring = null
+let _wasmState = 'idle' // 'idle' | 'loading' | 'ready'
+let _wasmBuf = null
+let _wasmLoadingP = null
+let _consecutiveTimeouts = 0
+let _seq = 0
+const _pending = new Map() // id -> { resolve, reject, onProgress, timer }
+
+async function ensureWorker() {
+  if (_worker && !_worker._dead) return _worker
+  if (_workerEnsuring) return _workerEnsuring
+  _workerEnsuring = (async () => {
+    const w = new Worker(new URL('../cadfast/pack.worker.js', import.meta.url))
+    w._dead = false
+    w.onmessage = (ev) => {
+      const msg = ev.data || {}
+      const p = _pending.get(msg.id)
+      if (!p) return
+      if (msg.type === 'progress') { if (p.onProgress) p.onProgress(msg.stage, msg.ratio); return }
+      clearTimeout(p.timer)
+      _pending.delete(msg.id)
+      _consecutiveTimeouts = 0
+      if (msg.ok && msg.buffer) p.resolve(msg.buffer)
+      else p.reject(new Error(msg.error || '图纸解析失败'))
+    }
+    w.onerror = () => {
+      w._dead = true
+      _wasmState = 'idle' // Worker 重建后需要重新传 wasm
+      _wasmBuf = null
+      _wasmLoadingP = null
+      for (const [, p] of _pending) {
+        clearTimeout(p.timer)
+        p.reject(Object.assign(new Error('Worker 不可用'), { workerFailed: true }))
+      }
+      _pending.clear()
+    }
+    w.onmessageerror = () => { /* 单条消息错误，不杀 Worker */ }
+    _worker = w
+    return w
+  })()
+  try { return await _workerEnsuring } finally { _workerEnsuring = null }
+}
+
+/** 首次调用返回 wasm buffer（供 transfer 给 Worker）；并发/后续调用返回 null（Worker 内已缓存） */
+async function claimWasmForWorker() {
+  if (_wasmState === 'ready') return null
+  if (_wasmState === 'loading') { await _wasmLoadingP; return null }
+  _wasmState = 'loading'
+  _wasmLoadingP = (async () => {
+    try { _wasmBuf = await wasmTransferCopy() } catch (e) { _wasmBuf = null }
+    _wasmState = 'ready'
+    _wasmLoadingP = null
+  })()
+  await _wasmLoadingP
+  const buf = _wasmBuf
+  _wasmBuf = null
+  return buf
+}
+
+/** 在单例 Worker 中生成几何包；Worker 不可用时抛出带 workerFailed 标记的错误。
+ *  关键：不 terminate Worker（保留 wasm 实例），超时只清理 pending；连续超时 2 次才重建 Worker。
+ *  buffer 不 transfer（结构化克隆拷贝给 Worker），主线程保留副本以便失败重试/主线程兜底。 */
+function buildInWorker(kind, buffer, timeoutMs, onProgress) {
+  return new Promise((resolve, reject) => {
+    const id = 'p' + (++_seq)
+    let done = false
+    const cleanup = () => {
+      if (done) return
+      done = true
+      const p = _pending.get(id)
+      if (p) { clearTimeout(p.timer); _pending.delete(id) }
+    }
+    const timer = setTimeout(() => {
+      cleanup()
+      _consecutiveTimeouts++
+      // 连续超时 2 次，认为 Worker 卡死，terminate 重建（wasm 实例随之释放，下次重建会重新实例化）
+      if (_consecutiveTimeouts >= 2 && _worker && !_worker._dead) {
+        try { _worker.terminate() } catch (e) { /* ignore */ }
+        _worker._dead = true
+        _wasmState = 'idle'
+        _wasmBuf = null
+        _wasmLoadingP = null
+        _consecutiveTimeouts = 0
+      }
+      reject(new Error('图纸处理超时，文件可能过大或过于复杂，请用外部 CAD 应用打开'))
+    }, timeoutMs)
+    _pending.set(id, {
+      resolve: (v) => { cleanup(); resolve(v) },
+      reject: (e) => { cleanup(); reject(e) },
+      onProgress, timer
+    })
+
+    Promise.resolve().then(async () => {
+      if (done) return
+      let worker
+      try { worker = await ensureWorker() } catch (e) {
+        cleanup()
+        reject(Object.assign(new Error('Worker 不可用'), { workerFailed: true }))
+        return
+      }
+      if (done) return
+      // 只在首次（Worker 刚创建、wasm 未就绪）加载并 transfer wasm；后续复用 Worker 内缓存
+      let wasmBuf = null
+      try { wasmBuf = await claimWasmForWorker() } catch (e) { /* ignore */ }
+      if (done) return
+      // buffer 不 transfer：保留主线程副本，Worker 失败可回主线程兜底或重试
+      const transfer = []
+      if (wasmBuf) transfer.push(wasmBuf)
+      try {
+        worker.postMessage({ id, kind, buffer, wasm: wasmBuf }, transfer)
+      } catch (e) {
+        // transfer wasm 失败时退回不 transfer（buffer 走结构化克隆）
+        try { worker.postMessage({ id, kind, buffer }) } catch (e2) {
+          cleanup()
+          reject(Object.assign(new Error('Worker 不可用'), { workerFailed: true }))
+        }
+      }
+    })
+  })
+}
+
+async function readCached(hash) {
+  const h = handles.get(hash)
+  if (h) return { blob: h, source: 'mem' }
+  try {
+    const row = await getDrawingPack(hash)
+    if (row && row.blob && row.blob.size === row.size) {
+      handles.set(hash, row.blob)
+      return { blob: row.blob, source: 'idb' }
+    }
+  } catch (e) { /* ignore */ }
+  return null
+}
+
+function setProgress(drawingId, stage, ratio) {
+  if (!drawingId) return
+  if (stage === null) delete packState.progress[drawingId]
+  else packState.progress[drawingId] = { stage, ratio }
+}
+
+function build(kind, buffer, timeoutMs, onProgress, onFallback) {
+  return buildInWorker(kind, buffer, timeoutMs, onProgress).catch((e) => {
+    if (!(e && e.workerFailed)) throw e
+    if (onFallback) onFallback()
+    return import('../cadfast/packMain').then((m) => buildFallback(m, kind, buffer, onProgress))
+  })
+}
+
+function buildFallback(mod, kind, buffer, onProgress) {
+  // 先让出一帧，保证“兼容模式”提示能绘制出来
+  return new Promise((r) => setTimeout(r, 30)).then(() => mod.buildPackOnMain(kind, buffer, onProgress))
+}
+
+/**
+ * 获取图纸几何包（Blob）：缓存命中直接返回，否则生成并写入缓存。
+ * @returns {Promise<{blob: Blob, source: 'mem'|'idb'|'shared'|'build'}>}
+ */
+export async function getOrBuildPack(raw, kind = 'dwg', options = {}) {
+  const { drawingId = '', onProgress, onFallback } = options
+  const buffer = toBuffer(raw)
+  if (!buffer || !buffer.byteLength) throw new Error('图纸文件数据不存在或已损坏，请重新导入')
+  const hash = hashDrawingBytes(buffer)
+  const cached = await readCached(hash)
+  if (cached) return cached
+
+  const running = inflight.get(hash)
+  if (running) return { blob: await running, source: 'shared' }
+
+  const task = (async () => {
+    const out = await build(kind, buffer, packTimeoutFor(buffer.byteLength), onProgress, onFallback)
+    const blob = new Blob([out], { type: 'application/octet-stream' })
+    handles.set(hash, blob)
+    try {
+      await saveDrawingPack({ hash, blob, size: blob.size, kind, createdAt: Date.now() })
+      if (drawingId) await setDrawingPackHash(drawingId, hash)
+    } catch (e) { /* 存储空间不足 / 写入失败不影响本次打开 */ }
+    return blob
+  })()
+  inflight.set(hash, task)
+  try {
+    return { blob: await task, source: 'build' }
+  } finally {
+    if (inflight.get(hash) === task) inflight.delete(hash)
+  }
+}
+
+/**
+ * 导入后的后台预转换：把几何包提前生成入库，之后打开直接读取。
+ * 多个任务排队串行执行，避免同时解析多张大图耗尽内存；失败静默（打开时会重新生成并展示原因）。
+ * 4.2 E2：预转换成功后顺便提取缩略图存入 drawings 表，供列表页显示。
+ */
+export function preconvertPack(raw, kind = 'dwg', drawingId = '') {
+  const run = () => getOrBuildPack(raw, kind, {
+    drawingId,
+    onProgress: (stage, ratio) => setProgress(drawingId, stage, ratio)
+  }).then(
+    async (res) => {
+      setProgress(drawingId, null)
+      // E2：提取缩略图存 db（失败静默）
+      if (drawingId && res && res.blob) {
+        try {
+          const { extractThumbnail } = await import('./drawingThumb')
+          const { setDrawingThumbnail } = await import('./db')
+          const thumb = await extractThumbnail(res.blob)
+          if (thumb) await setDrawingThumbnail(drawingId, thumb)
+        } catch (e) { /* ignore */ }
+      }
+    },
+    () => setProgress(drawingId, null)
+  )
+  queue = queue.then(run, run)
+  return queue
+}

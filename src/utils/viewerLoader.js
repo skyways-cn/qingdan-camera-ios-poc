@@ -1,1 +1,47 @@
-LyoqCiAqIOafpeeci+WZqOaooeWdl+WKoOi9veWZqO+8iOW4pue8k+WtmCAvIOepuumXsumihOWKoOi9ve+8iQogKiAtIGxvYWRWaWV3ZXIgLyBsb2FkRGF0YU1vZGVsIOWFseS6q+WQjOS4gOS4qiBpbXBvcnQoKSBQcm9taXNl77yM5omT5byA5Zu+57q45LiO6aKE5Yqg6L295LiN5Lya6YeN5aSN5Yqg6L2977ybCiAqIC0gcHJlbG9hZFZpZXdlciDlnKjmtY/op4jlmajnqbrpl7Lml7blkI7lj7DliqDovb3mn6XnnIvlmaggY2h1bmvvvIjnuqYgNE1C77yJ5LiO57O757uf5Y+Y6YeP5qih5Z2X77yMCiAqICAg6K6p6aaW5qyh54K55Ye75omT5byA5Zu+57q45pe25peg6ZyA5YaN562J5b6F6ISa5pys5LiL6L295LiO6Kej5p6Q77ybCiAqIC0g5LiN6aKE5Yib5bu65p+l55yL5Zmo5a6e5L6L77yM5LiN5Y2gIFdlYkdMIC8g55S75biD6LWE5rqQ77yM5Yqg6L295aSx6LSl5pe25LiL5qyh5Lya6YeN6K+V44CCCiAqLwpsZXQgdmlld2VyUHJvbWlzZSA9IG51bGwKbGV0IGRhdGFNb2RlbFByb21pc2UgPSBudWxsCmxldCBwcmVsb2FkZWQgPSBmYWxzZQoKZXhwb3J0IGZ1bmN0aW9uIGxvYWRWaWV3ZXIoKSB7CiAgaWYgKCF2aWV3ZXJQcm9taXNlKSB7CiAgICB2aWV3ZXJQcm9taXNlID0gaW1wb3J0KCdAbWxpZ2h0Y2FkL2NhZC1zaW1wbGUtdmlld2VyJykuY2F0Y2goKGUpID0+IHsKICAgICAgdmlld2VyUHJvbWlzZSA9IG51bGwKICAgICAgdGhyb3cgZQogICAgfSkKICB9CiAgcmV0dXJuIHZpZXdlclByb21pc2UKfQoKZXhwb3J0IGZ1bmN0aW9uIGxvYWREYXRhTW9kZWwoKSB7CiAgaWYgKCFkYXRhTW9kZWxQcm9taXNlKSB7CiAgICBkYXRhTW9kZWxQcm9taXNlID0gaW1wb3J0KCdAbWxpZ2h0Y2FkL2RhdGEtbW9kZWwnKS5jYXRjaCgoZSkgPT4gewogICAgICBkYXRhTW9kZWxQcm9taXNlID0gbnVsbAogICAgICB0aHJvdyBlCiAgICB9KQogIH0KICByZXR1cm4gZGF0YU1vZGVsUHJvbWlzZQp9CgpleHBvcnQgZnVuY3Rpb24gcHJlbG9hZFZpZXdlcigpIHsKICBpZiAocHJlbG9hZGVkIHx8IHZpZXdlclByb21pc2UpIHJldHVybgogIHByZWxvYWRlZCA9IHRydWUKICBjb25zdCBydW4gPSAoKSA9PiB7CiAgICBsb2FkVmlld2VyKCkKICAgICAgLnRoZW4oKCkgPT4gbG9hZERhdGFNb2RlbCgpKQogICAgICAuY2F0Y2goKCkgPT4geyBwcmVsb2FkZWQgPSBmYWxzZSB9KQogIH0KICB0cnkgewogICAgaWYgKHR5cGVvZiB3aW5kb3cgIT09ICd1bmRlZmluZWQnICYmIHR5cGVvZiB3aW5kb3cucmVxdWVzdElkbGVDYWxsYmFjayA9PT0gJ2Z1bmN0aW9uJykgewogICAgICB3aW5kb3cucmVxdWVzdElkbGVDYWxsYmFjaygoKSA9PiBydW4oKSwgeyB0aW1lb3V0OiA0MDAwIH0pCiAgICAgIHJldHVybgogICAgfQogIH0gY2F0Y2ggKGUpIHsgLyogaWdub3JlICovIH0KICBzZXRUaW1lb3V0KHJ1biwgMTIwMCkKfQo=
+/**
+ * 查看器模块加载器（带缓存 / 空闲预加载）
+ * - loadViewer / loadDataModel 共享同一个 import() Promise，打开图纸与预加载不会重复加载；
+ * - preloadViewer 在浏览器空闲时后台加载查看器 chunk（约 4MB）与系统变量模块，
+ *   让首次点击打开图纸时无需再等待脚本下载与解析；
+ * - 不预创建查看器实例，不占 WebGL / 画布资源，加载失败时下次会重试。
+ */
+let viewerPromise = null
+let dataModelPromise = null
+let preloaded = false
+
+export function loadViewer() {
+  if (!viewerPromise) {
+    viewerPromise = import('@mlightcad/cad-simple-viewer').catch((e) => {
+      viewerPromise = null
+      throw e
+    })
+  }
+  return viewerPromise
+}
+
+export function loadDataModel() {
+  if (!dataModelPromise) {
+    dataModelPromise = import('@mlightcad/data-model').catch((e) => {
+      dataModelPromise = null
+      throw e
+    })
+  }
+  return dataModelPromise
+}
+
+export function preloadViewer() {
+  if (preloaded || viewerPromise) return
+  preloaded = true
+  const run = () => {
+    loadViewer()
+      .then(() => loadDataModel())
+      .catch(() => { preloaded = false })
+  }
+  try {
+    if (typeof window !== 'undefined' && typeof window.requestIdleCallback === 'function') {
+      window.requestIdleCallback(() => run(), { timeout: 4000 })
+      return
+    }
+  } catch (e) { /* ignore */ }
+  setTimeout(run, 1200)
+}

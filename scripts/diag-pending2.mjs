@@ -1,1 +1,43 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFkZGlyU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgRElSID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpjb25zdCBGID0gc3ViID0+IHJlYWRkaXJTeW5jKERJUikuZmluZChmID0+IGYuaW5jbHVkZXMoc3ViKSkKYXN5bmMgZnVuY3Rpb24gbG9hZChzdWIpIHsKICBjb25zdCBmID0gRihzdWIpCiAgY29uc3QgZGF0YSA9IG5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhgJHtESVJ9LyR7Zn1gKSkKICBjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlLCB2ZXJib3NpdHk6IDAgfSkucHJvbWlzZQogIGNvbnN0IHJvd3MgPSBbXQogIGZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgICB0cnkgeyBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpOyByb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyID0+ICh7IC4uLnIsIHBhZ2U6IGkgfSkpKSB9IGNhdGNoIHt9CiAgfQogIHJldHVybiB7IGYsIHJvd3MsIHBhcnNlZDogaW1wLnBhcnNlUGRmU2VtYW50aWNWMihyb3dzLCBmKSB9Cn0KY29uc3QgbW9kZSA9IHByb2Nlc3MuYXJndlsyXQppZiAobW9kZSA9PT0gJ2pqJykgewogIGNvbnN0IHsgcGFyc2VkIH0gPSBhd2FpdCBsb2FkKCfkuZ3msZ/lh7rlhaXlooMnKQogIGZvciAoY29uc3Qgc3Agb2YgcGFyc2VkLnNpbmdsZVByb2plY3RzKSBmb3IgKGNvbnN0IHUgb2Ygc3AudW5pdHMpIGZvciAoY29uc3QgcyBvZiB1LnNlY3Rpb25zKSBmb3IgKGNvbnN0IGl0IG9mIHMuaXRlbXMpCiAgICBjb25zb2xlLmxvZygn5Lmd5rGf6K+G5Yir6aG5OicsIEpTT04uc3RyaW5naWZ5KGl0KSkKfQppZiAobW9kZSA9PT0gJ2Jjb2RlJykgewogIC8vIOajgOafpeaJgOaciTE55Lu95LitIEJcZHsyLDN9IOWNleWtl+avjeihpeWFheeggeWHuueOsOasoeaVsOS4juS9jee9rgogIGZvciAoY29uc3QgZiBvZiByZWFkZGlyU3luYyhESVIpLmZpbHRlcih4PT4vXC4ocGRmfFBERikkLy50ZXN0KHgpKS5zb3J0KCkpIHsKICAgIGNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7RElSfS8ke2Z9YCkpCiAgICBjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlLCB2ZXJib3NpdHk6IDAgfSkucHJvbWlzZQogICAgY29uc3Qgcm93cyA9IFtdCiAgICBmb3IgKGxldCBpID0gMTsgaSA8PSBwZGYubnVtUGFnZXM7IGkrKykgeyB0cnkgeyBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpOyByb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyPT4oey4uLnIscGFnZTppfSkpKSB9IGNhdGNoIHt9IH0KICAgIGNvbnN0IGhpdHMgPSBbXQogICAgZm9yIChsZXQgaT0wO2k8cm93cy5sZW5ndGg7aSsrKSBmb3IgKGNvbnN0IGMgb2YgKHJvd3NbaV0uY2VsbHN8fFtdKSkgaWYgKC9eW0EtWl1cZHsyLDN9JC8udGVzdChTdHJpbmcoYy5zKS50cmltKCkpKSBoaXRzLnB1c2goe3BhZ2U6cm93c1tpXS5wYWdlLHM6U3RyaW5nKGMucykudHJpbSgpLHg6TWF0aC5yb3VuZChjLngpfSkKICAgIGlmIChoaXRzLmxlbmd0aCkgY29uc29sZS5sb2coZi5zbGljZSgwLDMwKSwn5Y2V5a2X5q+N56CBJyxoaXRzLmxlbmd0aCwn5qC35L6LOicsaGl0cy5zbGljZSgwLDYpLm1hcChoPT5gJHtoLnN9QCR7aC54fVAke2gucGFnZX1gKS5qb2luKCcsJykpCiAgfQp9CmlmIChtb2RlID09PSAndG9uZ3hpbicpIHsKICBjb25zdCB7IHBhcnNlZCB9ID0gYXdhaXQgbG9hZCgn5ZCM5b+D5pmv6IuR5YWs5YWx56ef6LWB5oi/6aG555uu5bel56iL6YCg5Lu36Ym05a6a5oSP6KeB5LmmMS0xOeWPt+alvCcpCiAgY29uc29sZS5sb2coJ+WNlemhueaVsDonLCBwYXJzZWQuc2luZ2xlUHJvamVjdHMubGVuZ3RoKQogIGZvciAoY29uc3Qgc3Agb2YgcGFyc2VkLnNpbmdsZVByb2plY3RzLnNsaWNlKDAsNSkpIHsKICAgIGNvbnNvbGUubG9nKCfljZXpobk6Jywgc3AubmFtZSwgJ+WNleS9jeaVsDonLCBzcC51bml0cy5sZW5ndGgpCiAgICBmb3IgKGNvbnN0IHUgb2Ygc3AudW5pdHMuc2xpY2UoMCwzKSkgY29uc29sZS5sb2coJyAgIOWNleS9jTonLCB1Lm5hbWUsICfliIbpg6jmlbA6JywgdS5zZWN0aW9ucy5sZW5ndGgsICfpobk6JywgdS5zZWN0aW9ucy5yZWR1Y2UoKGEscyk9PmErcy5pdGVtcy5sZW5ndGgsMCksICfliIbpg6jlkI06JywgdS5zZWN0aW9ucy5zbGljZSgwLDQpLm1hcChzPT5zLm5hbWUpLmpvaW4oJy8nKSkKICB9Cn0K
+import { readFileSync, readdirSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const F = sub => readdirSync(DIR).find(f => f.includes(sub))
+async function load(sub) {
+  const f = F(sub)
+  const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+  const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+  const rows = []
+  for (let i = 1; i <= pdf.numPages; i++) {
+    try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {}
+  }
+  return { f, rows, parsed: imp.parsePdfSemanticV2(rows, f) }
+}
+const mode = process.argv[2]
+if (mode === 'jj') {
+  const { parsed } = await load('九江出入境')
+  for (const sp of parsed.singleProjects) for (const u of sp.units) for (const s of u.sections) for (const it of s.items)
+    console.log('九江识别项:', JSON.stringify(it))
+}
+if (mode === 'bcode') {
+  // 检查所有19份中 B\d{2,3} 单字母补充码出现次数与位置
+  for (const f of readdirSync(DIR).filter(x=>/\.(pdf|PDF)$/.test(x)).sort()) {
+    const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+    const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+    const rows = []
+    for (let i = 1; i <= pdf.numPages; i++) { try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i}))) } catch {} }
+    const hits = []
+    for (let i=0;i<rows.length;i++) for (const c of (rows[i].cells||[])) if (/^[A-Z]\d{2,3}$/.test(String(c.s).trim())) hits.push({page:rows[i].page,s:String(c.s).trim(),x:Math.round(c.x)})
+    if (hits.length) console.log(f.slice(0,30),'单字母码',hits.length,'样例:',hits.slice(0,6).map(h=>`${h.s}@${h.x}P${h.page}`).join(','))
+  }
+}
+if (mode === 'tongxin') {
+  const { parsed } = await load('同心景苑公共租赁房项目工程造价鉴定意见书1-19号楼')
+  console.log('单项数:', parsed.singleProjects.length)
+  for (const sp of parsed.singleProjects.slice(0,5)) {
+    console.log('单项:', sp.name, '单位数:', sp.units.length)
+    for (const u of sp.units.slice(0,3)) console.log('   单位:', u.name, '分部数:', u.sections.length, '项:', u.sections.reduce((a,s)=>a+s.items.length,0), '分部名:', u.sections.slice(0,4).map(s=>s.name).join('/'))
+  }
+}

@@ -1,1 +1,88 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovKioKICog54mI5pys5Y+35Y2H57qn6ISa5pys77yI6YG15b6q55So5oi357qm5a6a77yJCiAqICAg5bCP5pS55Yqo77yI5pel5bi45pu05pawL+S/ruWkje+8ie+8muWwj+aVsOeCueWQjiArMe+8jOS+i+WmgiAxLjAg4oaSIDEuMeOAgTEuMSDihpIgMS4yIOKApiAxLjkg4oaSIDIuMAogKiAgIOWkp+aUueWKqO+8iOaetuaehC/ku6PpmYXljYfnuqfvvInvvJrmlbTmlbDkvY0gKzEg5LiU5bCP5pWw5L2N5b2SIDDvvIzkvovlpoIgMS54IOKGkiAyLjAKICoKICog55So5rOV77yaCiAqICAgbm9kZSBzY3JpcHRzL2J1bXAtdmVyc2lvbi5tanMgbWlub3IgICAgICMg5bCP5pS55YqoICswLjHvvIjpu5jorqTvvIkKICogICBub2RlIHNjcmlwdHMvYnVtcC12ZXJzaW9uLm1qcyBtYWpvciAgICAgIyDlpKfmlLnliqgg5pW05pWw5L2NICsxCiAqICAgbm9kZSBzY3JpcHRzL2J1bXAtdmVyc2lvbi5tanMgc2hvdyAgICAgICMg5LuF5p+l55yL5b2T5YmN54mI5pysCiAqCiAqIOWQjOatpeaWh+S7tu+8mgogKiAgIHNyYy92ZXJzaW9uLmpzICAgICAgICAgICAgICAgICAgQVBQX1ZFUlNJT04gLyBBUFBfVkVSU0lPTl9DT0RF77yI5ZSv5LiA5p2l5rqQ77yJCiAqICAgcGFja2FnZS5qc29uICAgICAgICAgICAgICAgICAgICB2ZXJzaW9u77yI5pig5bCE5Li6IHgueS4w77yM56ym5ZCIIHNlbXZlcu+8iQogKgogKiDms6jmhI/vvJrlronljZPniYjmnKzlj7fvvIhhbmRyb2lkL2FwcC9idWlsZC5ncmFkbGUg55qEIHZlcnNpb25OYW1lIC8gdmVyc2lvbkNvZGXvvInoh6ogMjAyNi0xMi0yNgogKiDotbflt7LkuI7ljY7kuLrlr7npvZDlubblm7rlrprkuLogMS4wLjAgLyA1Mu+8jOS4jeWGjemaj+acrOiEmuacrOiHquWKqOWNh+e6p++8m+WmgumcgOiwg+aVtOmhu+aJi+WKqOS/ruaUueOAggogKi8KaW1wb3J0IHsgcmVhZEZpbGVTeW5jLCB3cml0ZUZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgeyBkaXJuYW1lLCBqb2luIH0gZnJvbSAnbm9kZTpwYXRoJwoKY29uc3Qgcm9vdCA9IGpvaW4oZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpLCAnLi4nKQpjb25zdCBhcmdzID0gcHJvY2Vzcy5hcmd2LnNsaWNlKDIpCmNvbnN0IG1vZGUgPSAoYXJnc1swXSB8fCAnbWlub3InKS50b0xvd2VyQ2FzZSgpCgpjb25zdCB2ZXJzaW9uRmlsZSA9IGpvaW4ocm9vdCwgJ3NyYycsICd2ZXJzaW9uLmpzJykKY29uc3Qgc3JjID0gcmVhZEZpbGVTeW5jKHZlcnNpb25GaWxlLCAndXRmOCcpCmNvbnN0IHZlck1hdGNoID0gc3JjLm1hdGNoKC9BUFBfVkVSU0lPTlxzKj1ccyonKFteJ10rKScvKQpjb25zdCBjb2RlTWF0Y2ggPSBzcmMubWF0Y2goL0FQUF9WRVJTSU9OX0NPREVccyo9XHMqKFxkKykvKQppZiAoIXZlck1hdGNoKSB7CiAgY29uc29sZS5lcnJvcign5peg5rOV5LuOIHNyYy92ZXJzaW9uLmpzIOivu+WPliBBUFBfVkVSU0lPTicpCiAgcHJvY2Vzcy5leGl0KDEpCn0KY29uc3QgY3VycmVudCA9IHZlck1hdGNoWzFdCmNvbnN0IGN1cnJlbnRDb2RlID0gY29kZU1hdGNoID8gTnVtYmVyKGNvZGVNYXRjaFsxXSkgOiAxCgppZiAobW9kZSA9PT0gJ3Nob3cnKSB7CiAgY29uc29sZS5sb2coYOW9k+WJjeeJiOacrO+8miR7Y3VycmVudH3vvIh2ZXJzaW9uQ29kZSAke2N1cnJlbnRDb2Rlfe+8iWApCiAgcHJvY2Vzcy5leGl0KDApCn0KCmNvbnN0IFttYWpvclN0ciwgbWlub3JTdHIgPSAnMCddID0gY3VycmVudC5zcGxpdCgnLicpCmxldCBtYWpvciA9IHBhcnNlSW50KG1ham9yU3RyLCAxMCkKbGV0IG1pbm9yID0gcGFyc2VJbnQobWlub3JTdHIsIDEwKQppZiAoIU51bWJlci5pc0Zpbml0ZShtYWpvcikgfHwgIU51bWJlci5pc0Zpbml0ZShtaW5vcikpIHsKICBjb25zb2xlLmVycm9yKGDml6Dms5Xop6PmnpDlvZPliY3niYjmnKzlj7fvvJoke2N1cnJlbnR9YCkKICBwcm9jZXNzLmV4aXQoMSkKfQoKaWYgKG1vZGUgPT09ICdtYWpvcicpIHsKICBtYWpvciArPSAxCiAgbWlub3IgPSAwCn0gZWxzZSBpZiAobW9kZSA9PT0gJ21pbm9yJykgewogIG1pbm9yICs9IDEKICBpZiAobWlub3IgPiA5KSB7CiAgICAvLyDlsI/mlbDngrnlkI7lj6rkv53nlZnkuIDkvY3vvIzotoXov4cgOSDov5vkvY3kuLrmlbTmlbDkvY0gKzEKICAgIG1ham9yICs9IDEKICAgIG1pbm9yID0gMAogIH0KfSBlbHNlIHsKICBjb25zb2xlLmVycm9yKGDmnKrnn6Xlj4LmlbDvvJoke21vZGV977yI5Y+v55So77yabWlub3IgfCBtYWpvciB8IHNob3fvvIlgKQogIHByb2Nlc3MuZXhpdCgxKQp9Cgpjb25zdCBuZXh0ID0gYCR7bWFqb3J9LiR7bWlub3J9YApjb25zdCBuZXh0Q29kZSA9IGN1cnJlbnRDb2RlICsgMQoKLy8gMSkgc3JjL3ZlcnNpb24uanMKd3JpdGVGaWxlU3luYygKICB2ZXJzaW9uRmlsZSwKICBzcmMKICAgIC5yZXBsYWNlKC9BUFBfVkVSU0lPTlxzKj1ccyonW14nXSsnLywgYEFQUF9WRVJTSU9OID0gJyR7bmV4dH0nYCkKICAgIC5yZXBsYWNlKC9BUFBfVkVSU0lPTl9DT0RFXHMqPVxzKlxkKy8sIGBBUFBfVkVSU0lPTl9DT0RFID0gJHtuZXh0Q29kZX1gKSwKICAndXRmOCcKKQoKLy8gMikgcGFja2FnZS5qc29u77yI5pig5bCE5Li6IHNlbXZlcu+8muS4uy7mrKEu5L+u6K6iIOKGkiB4LnkuMO+8iQpjb25zdCBwa2dGaWxlID0gam9pbihyb290LCAncGFja2FnZS5qc29uJykKY29uc3QgcGtnID0gSlNPTi5wYXJzZShyZWFkRmlsZVN5bmMocGtnRmlsZSwgJ3V0ZjgnKSkKcGtnLnZlcnNpb24gPSBgJHttYWpvcn0uJHttaW5vcn0uMGAKd3JpdGVGaWxlU3luYyhwa2dGaWxlLCBKU09OLnN0cmluZ2lmeShwa2csIG51bGwsIDIpICsgJ1xuJywgJ3V0ZjgnKQoKLy8gMykg5a6J5Y2T54mI5pys5Y+35bey5Zu65a6a77yI5LiO5Y2O5Li65a+56b2QIDEuMC4wIC8gNTLvvInvvIzkuI3lho3oh6rliqjljYfnuqcKCmNvbnNvbGUubG9nKGDniYjmnKzlt7LljYfnuqfvvJoke2N1cnJlbnR9IOKGkiAke25leHR977yIdmVyc2lvbkNvZGUgJHtjdXJyZW50Q29kZX0g4oaSICR7bmV4dENvZGV977yJYCkKY29uc29sZS5sb2coJ+W3suWQjOatpe+8mnNyYy92ZXJzaW9uLmpz44CBcGFja2FnZS5qc29u77yI5a6J5Y2T54mI5pys5Y+35bey5Zu65a6a77yM5LiN5YaN6Ieq5Yqo5Y2H57qn77yJJykKY29uc29sZS5sb2coJ+aPkOekuu+8mumHjeaWsOaehOW7uuWJjeivt+ehruiupCBTZXR0aW5nc1ZpZXcg6YCa6L+HIEFQUF9WRVJTSU9OIOaYvuekuueJiOacrOWPt++8jOaXoOmcgOaJi+WKqOaUueWQhOWkhOaWh+ahiOOAgicpCg==
+#!/usr/bin/env node
+/**
+ * 版本号升级脚本（遵循用户约定）
+ *   小改动（日常更新/修复）：小数点后 +1，例如 1.0 → 1.1、1.1 → 1.2 … 1.9 → 2.0
+ *   大改动（架构/代际升级）：整数位 +1 且小数位归 0，例如 1.x → 2.0
+ *
+ * 用法：
+ *   node scripts/bump-version.mjs minor     # 小改动 +0.1（默认）
+ *   node scripts/bump-version.mjs major     # 大改动 整数位 +1
+ *   node scripts/bump-version.mjs show      # 仅查看当前版本
+ *
+ * 同步文件：
+ *   src/version.js                  APP_VERSION / APP_VERSION_CODE（唯一来源）
+ *   package.json                    version（映射为 x.y.0，符合 semver）
+ *
+ * 注意：安卓版本号（android/app/build.gradle 的 versionName / versionCode）自 2026-12-26
+ * 起已与华为对齐并固定为 1.0.0 / 52，不再随本脚本自动升级；如需调整须手动修改。
+ */
+import { readFileSync, writeFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
+import { dirname, join } from 'node:path'
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..')
+const args = process.argv.slice(2)
+const mode = (args[0] || 'minor').toLowerCase()
+
+const versionFile = join(root, 'src', 'version.js')
+const src = readFileSync(versionFile, 'utf8')
+const verMatch = src.match(/APP_VERSION\s*=\s*'([^']+)'/)
+const codeMatch = src.match(/APP_VERSION_CODE\s*=\s*(\d+)/)
+if (!verMatch) {
+  console.error('无法从 src/version.js 读取 APP_VERSION')
+  process.exit(1)
+}
+const current = verMatch[1]
+const currentCode = codeMatch ? Number(codeMatch[1]) : 1
+
+if (mode === 'show') {
+  console.log(`当前版本：${current}（versionCode ${currentCode}）`)
+  process.exit(0)
+}
+
+const [majorStr, minorStr = '0'] = current.split('.')
+let major = parseInt(majorStr, 10)
+let minor = parseInt(minorStr, 10)
+if (!Number.isFinite(major) || !Number.isFinite(minor)) {
+  console.error(`无法解析当前版本号：${current}`)
+  process.exit(1)
+}
+
+if (mode === 'major') {
+  major += 1
+  minor = 0
+} else if (mode === 'minor') {
+  minor += 1
+  if (minor > 9) {
+    // 小数点后只保留一位，超过 9 进位为整数位 +1
+    major += 1
+    minor = 0
+  }
+} else {
+  console.error(`未知参数：${mode}（可用：minor | major | show）`)
+  process.exit(1)
+}
+
+const next = `${major}.${minor}`
+const nextCode = currentCode + 1
+
+// 1) src/version.js
+writeFileSync(
+  versionFile,
+  src
+    .replace(/APP_VERSION\s*=\s*'[^']+'/, `APP_VERSION = '${next}'`)
+    .replace(/APP_VERSION_CODE\s*=\s*\d+/, `APP_VERSION_CODE = ${nextCode}`),
+  'utf8'
+)
+
+// 2) package.json（映射为 semver：主.次.修订 → x.y.0）
+const pkgFile = join(root, 'package.json')
+const pkg = JSON.parse(readFileSync(pkgFile, 'utf8'))
+pkg.version = `${major}.${minor}.0`
+writeFileSync(pkgFile, JSON.stringify(pkg, null, 2) + '\n', 'utf8')
+
+// 3) 安卓版本号已固定（与华为对齐 1.0.0 / 52），不再自动升级
+
+console.log(`版本已升级：${current} → ${next}（versionCode ${currentCode} → ${nextCode}）`)
+console.log('已同步：src/version.js、package.json（安卓版本号已固定，不再自动升级）')
+console.log('提示：重新构建前请确认 SettingsView 通过 APP_VERSION 显示版本号，无需手动改各处文案。')

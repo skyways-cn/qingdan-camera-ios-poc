@@ -1,1 +1,23 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgRElSID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpjb25zdCBmID0gcmVhZGRpclN5bmMoRElSKS5maW5kKHggPT4geC5pbmNsdWRlcygn6L+U5Lmh5Yib5Lia5ZutJykpCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7RElSfS8ke2Z9YCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUsIHZlcmJvc2l0eTogMCB9KS5wcm9taXNlCmNvbnN0IHJvd3MgPSBbXQpmb3IgKGxldCBpID0gMTsgaSA8PSBwZGYubnVtUGFnZXM7IGkrKykgewogIHRyeSB7IGNvbnN0IGMgPSBhd2FpdCAoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCk7IHJvd3MucHVzaCguLi5pbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykubWFwKHIgPT4gKHsgLi4uciwgcGFnZTogaSB9KSkpIH0gY2F0Y2gge30KfQpjb25zdCBwYXJzZWQgPSBpbXAucGFyc2VQZGZTZW1hbnRpY1YyKHJvd3MsIGYpCmxldCBoaXQgPSAwLCBzYW1wbGUgPSBbXQpmb3IgKGNvbnN0IHNwIG9mIHBhcnNlZC5zaW5nbGVQcm9qZWN0cykgZm9yIChjb25zdCB1IG9mIHNwLnVuaXRzKSBmb3IgKGNvbnN0IHMgb2YgdS5zZWN0aW9ucykgZm9yIChjb25zdCBpdCBvZiBzLml0ZW1zKSB7CiAgaWYgKC/ooahccypbU1NUVF1cLj9ccypcZHzooahTL2kudGVzdChpdC5uYW1lIHx8ICcnKSkgewogICAgaGl0KysKICAgIGlmIChzYW1wbGUubGVuZ3RoIDwgMjUpIHNhbXBsZS5wdXNoKHsgcDogaXQucGFnZSwgY29kZTogaXQuY29kZSwgbmFtZTogaXQubmFtZSwgc2VjOiBzLm5hbWUsIHVuaXQ6IHUubmFtZSB9KQogIH0KfQpjb25zb2xlLmxvZygn5ZCN56ew5ZCr6KGo5Y+36aG55pWwJywgaGl0KQpmb3IgKGNvbnN0IHMgb2Ygc2FtcGxlKSBjb25zb2xlLmxvZyhKU09OLnN0cmluZ2lmeShzKSkK
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const f = readdirSync(DIR).find(x => x.includes('返乡创业园'))
+const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {}
+}
+const parsed = imp.parsePdfSemanticV2(rows, f)
+let hit = 0, sample = []
+for (const sp of parsed.singleProjects) for (const u of sp.units) for (const s of u.sections) for (const it of s.items) {
+  if (/表\s*[SSTT]\.?\s*\d|表S/i.test(it.name || '')) {
+    hit++
+    if (sample.length < 25) sample.push({ p: it.page, code: it.code, name: it.name, sec: s.name, unit: u.name })
+  }
+}
+console.log('名称含表号项数', hit)
+for (const s of sample) console.log(JSON.stringify(s))

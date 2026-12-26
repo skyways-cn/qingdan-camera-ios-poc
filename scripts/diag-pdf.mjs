@@ -1,1 +1,77 @@
-LyoqCiAqIFBERiDor4bliKvor4rmlq3vvJrnlKjnnJ/lrp7moLfmnKzot5HnjrDmnIkgcGFyc2VQZGZTZW1hbnRpY++8jOi+k+WHuuWxgue6p+e7n+iuoeS4juaKveagt++8jAogKiDlr7nmr5Tnu4/pqozmlofmoaPln7rlh4bvvIzlrprkvY3liIbpg6jliIbpobkv5riF5Y2V6aG56K+G5Yir6Zeu6aKY44CCCiAqIOi/kOihjO+8mm5vZGUgc2NyaXB0cy9kaWFnLXBkZi5tanMKICovCmltcG9ydCB7IHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKCmNvbnN0IFJPT1QgPSBwcm9jZXNzLmN3ZCgpCmNvbnN0IGltcCA9IGF3YWl0IGltcG9ydChwYXRoVG9GaWxlVVJMKGAke1JPT1R9L3NyYy91dGlscy9pbXBvcnRlci5qc2ApLmhyZWYpCgpjb25zdCBTQU1QTEVTID0gWwogIHsgbmFtZTogJ+axn+awuOWtpuagoScsIHBhdGg6ICdFOi9BUFAv5bel56iL566h55CG55u45py6L+WPguiAg+aWh+S7ti/msZ/msLjlrabmoKHvvIjmmbrog73ljJblronoo4Xlt6XnqIvvvIkoMikuUERGJywgYmFzZTogJzHljZXkvY0vNjTliIbpg6gvNTEx6aG5JyB9LAogIHsgbmFtZTogJ+mTheWxseW3peS4muWbrScsIHBhdGg6ICdFOi9BUFAv5bel56iL566h55CG55u45py6L+WPguiAg+aWh+S7ti/pk4XlsbHljr/lt6XkuJrlm63ljLrmlrDotKjnlJ/kuqflipvmoIflh4bljoLmiL/lj4rphY3lpZfpobnnm64o5LiA5pyf5bel56iLKS/pk4XlsbHljr/lt6XkuJrlm63ljLrmlrDotKjnlJ/kuqflipvmoIflh4bljoLmiL/lj4rphY3lpZfpobnnm64o5LiA5pyf5bel56iLKS5QREYnLCBiYXNlOiAnNuWNleS9jScgfSwKICB7IG5hbWU6ICfkv6Hlt57lronnva7lsI/ljLonLCBwYXRoOiAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/lj4LogIPmlofku7Yv5L+h5bee5Yy65biC5p+T57uH5Y6C5a6/6IiN5Zyw5Z2X5a6J572u5bCP5Yy65bu66K6+6aG555uuKOesrDEw5pyfKS5wZGYnLCBiYXNlOiAnMTLljZXpobknIH0sCiAgeyBuYW1lOiAn6ZOF5bGx55S15qKv5ryP5rC05oql5Lu3JywgcGF0aDogJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+mTheWxseWfjuWNl+aWsOiLkeeUteair+WxgumXqOa8j+awtOino+WGs+aWueahiOS4juaKpeS7ty5QREYnLCBiYXNlOiAnLScgfQpdCgpmdW5jdGlvbiBicmllZihzLCBuID0gMjYpIHsgcyA9IFN0cmluZyhzIHx8ICcnKTsgcmV0dXJuIHMubGVuZ3RoID4gbiA/IHMuc2xpY2UoMCwgbikgKyAn4oCmJyA6IHMgfQoKYXN5bmMgZnVuY3Rpb24gZXh0cmFjdFJvd3MocGF0aCkgewogIGNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocGF0aCkpCiAgY29uc3QgcGRmID0gYXdhaXQgcGRmanNMaWIuZ2V0RG9jdW1lbnQoeyBkYXRhLCB1c2VTeXN0ZW1Gb250czogdHJ1ZSB9KS5wcm9taXNlCiAgY29uc3QgYWxsUm93cyA9IFtdCiAgZm9yIChsZXQgaSA9IDE7IGkgPD0gcGRmLm51bVBhZ2VzOyBpKyspIHsKICAgIGNvbnN0IGNvbnRlbnQgPSBhd2FpdCAoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCkKICAgIGFsbFJvd3MucHVzaCguLi5pbXAucGRmSXRlbXNUb1Jvd3MoY29udGVudC5pdGVtcykpCiAgfQogIHJldHVybiB7IGFsbFJvd3MsIG51bVBhZ2VzOiBwZGYubnVtUGFnZXMgfQp9Cgpmb3IgKGNvbnN0IHMgb2YgU0FNUExFUykgewogIGNvbnNvbGUubG9nKCdcbicgKyAnPScucmVwZWF0KDcwKSkKICBjb25zb2xlLmxvZyhg5qC35pys77yaJHtzLm5hbWV9ICDln7rlh4bvvJoke3MuYmFzZX1gKQogIHRyeSB7CiAgICBjb25zdCB7IGFsbFJvd3MsIG51bVBhZ2VzIH0gPSBhd2FpdCBleHRyYWN0Um93cyhzLnBhdGgpCiAgICBjb25zdCBwYXJzZWQgPSBpbXAucGFyc2VQZGZTZW1hbnRpYyhhbGxSb3dzLCBzLnBhdGgpCiAgICBjb25zdCBzaW5nbGVzID0gcGFyc2VkLnNpbmdsZVByb2plY3RzIHx8IFtdCiAgICBsZXQgdW5pdHMgPSAwLCBzZWNzID0gMCwgaXRlbXMgPSAwCiAgICBmb3IgKGNvbnN0IHNwIG9mIHNpbmdsZXMpIGZvciAoY29uc3QgdSBvZiAoc3AudW5pdHMgfHwgW10pKSB7CiAgICAgIHVuaXRzKysKICAgICAgY29uc3QgdXNlY3MgPSB1LnNlY3Rpb25zIHx8IFtdCiAgICAgIHNlY3MgKz0gdXNlY3MubGVuZ3RoCiAgICAgIGl0ZW1zICs9IHVzZWNzLnJlZHVjZSgobiwgc2VjKSA9PiBuICsgKHNlYy5pdGVtcyB8fCBbXSkubGVuZ3RoLCAwKQogICAgfQogICAgY29uc29sZS5sb2coYOmhteaVsCAke251bVBhZ2VzfSB8IOaWh+acrOihjCAke2FsbFJvd3MubGVuZ3RofWApCiAgICBjb25zb2xlLmxvZyhg6K+G5Yir77ya5Y2V6aG5ICR7c2luZ2xlcy5sZW5ndGh9IC8g5Y2V5L2NICR7dW5pdHN9IC8g5YiG6YOo5YiG6aG5ICR7c2Vjc30gLyDmuIXljZXpobkgJHtpdGVtc31gKQogICAgY29uc29sZS5sb2coYOW3peeoi+WQje+8miR7YnJpZWYocGFyc2VkLnByb2plY3ROYW1lLCA0MCl9YCkKICAgIC8vIOaKveagt+Wxgue6pwogICAgc2luZ2xlcy5zbGljZSgwLCAzKS5mb3JFYWNoKChzcCwgc2kpID0+IHsKICAgICAgY29uc29sZS5sb2coYCAgW+WNlemhuSR7c2l9XSAke2JyaWVmKHNwLm5hbWUsIDMwKX0gIOWNleS9jeaVsD0keyhzcC51bml0cyB8fCBbXSkubGVuZ3RofWApCiAgICAgIDsoc3AudW5pdHMgfHwgW10pLnNsaWNlKDAsIDIpLmZvckVhY2goKHUsIHVpKSA9PiB7CiAgICAgICAgY29uc3QgdXNlY3MgPSB1LnNlY3Rpb25zIHx8IFtdCiAgICAgICAgY29uc3QgY250ID0gdXNlY3MucmVkdWNlKChuLCBzZWMpID0+IG4gKyAoc2VjLml0ZW1zIHx8IFtdKS5sZW5ndGgsIDApCiAgICAgICAgY29uc29sZS5sb2coYCAgICBb5Y2V5L2NJHt1aX1dICR7YnJpZWYodS5uYW1lLCAzMCl9ICDliIbpg6g9JHt1c2Vjcy5sZW5ndGh9IOmhuT0ke2NudH1gKQogICAgICAgIHVzZWNzLnNsaWNlKDAsIDMpLmZvckVhY2goKHNlYywgY2kpID0+IHsKICAgICAgICAgIGNvbnN0IGZpcnN0ID0gKHNlYy5pdGVtcyB8fCBbXSlbMF0gfHwge30KICAgICAgICAgIGNvbnNvbGUubG9nKGAgICAgICBb5YiG6YOoJHtjaX1dICR7YnJpZWYoc2VjLm5hbWUsIDI0KX0gIOmhuT0keyhzZWMuaXRlbXMgfHwgW10pLmxlbmd0aH0gIOmmlumhuTogJHtmaXJzdC5jb2RlIHx8ICctJ30gJHticmllZihmaXJzdC5uYW1lLCAyMCl9IOWNleS9jT0ke2ZpcnN0LnVuaXQgfHwgJy0nfSDph489JHtmaXJzdC5xdWFudGl0eSA/PyAnLSd9YCkKICAgICAgICB9KQogICAgICB9KQogICAgfSkKICAgIC8vIOajgOafpeW8guW4uO+8muaXoOWQjeensOWIhumDqOOAgeaXoOWQjeensOa4heWNlemhueOAgee8lueggeWPr+eWkQogICAgbGV0IGJsYW5rU2VjID0gMCwgYmxhbmtJdGVtID0gMCwgYmFkQ29kZSA9IDAsIHRvdGFsSXRlbSA9IDAKICAgIGZvciAoY29uc3Qgc3Agb2Ygc2luZ2xlcykgZm9yIChjb25zdCB1IG9mIChzcC51bml0cyB8fCBbXSkpIGZvciAoY29uc3Qgc2VjIG9mICh1LnNlY3Rpb25zIHx8IFtdKSkgewogICAgICBpZiAoIXNlYy5uYW1lKSBibGFua1NlYysrCiAgICAgIGZvciAoY29uc3QgaXQgb2YgKHNlYy5pdGVtcyB8fCBbXSkpIHsKICAgICAgICB0b3RhbEl0ZW0rKwogICAgICAgIGlmICghaXQubmFtZSB8fCBpdC5uYW1lID09PSAn5pyq5ZG95ZCN5riF5Y2V6aG5JykgYmxhbmtJdGVtKysKICAgICAgICBpZiAoIS9eXGR7OSwxMn0kLy50ZXN0KFN0cmluZyhpdC5jb2RlIHx8ICcnKSkpIGJhZENvZGUrKwogICAgICB9CiAgICB9CiAgICBjb25zb2xlLmxvZyhgICDotKjph4/vvJrml6DlkI3liIbpg6ggJHtibGFua1NlY30gfCDml6DlkI3muIXljZXpobkgJHtibGFua0l0ZW19LyR7dG90YWxJdGVtfSB8IOmdnuagh+WHhue8lueggSAke2JhZENvZGV9LyR7dG90YWxJdGVtfWApCiAgfSBjYXRjaCAoZSkgewogICAgY29uc29sZS5sb2coJyAg6K+K5pat5aSx6LSl77yaJyArIChlICYmIGUuc3RhY2sgfHwgZSkpCiAgfQp9Cg==
+/**
+ * PDF 识别诊断：用真实样本跑现有 parsePdfSemantic，输出层级统计与抽样，
+ * 对比经验文档基准，定位分部分项/清单项识别问题。
+ * 运行：node scripts/diag-pdf.mjs
+ */
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+
+const SAMPLES = [
+  { name: '江永学校', path: 'E:/APP/工程管理相机/参考文件/江永学校（智能化安装工程）(2).PDF', base: '1单位/64分部/511项' },
+  { name: '铅山工业园', path: 'E:/APP/工程管理相机/参考文件/铅山县工业园区新质生产力标准厂房及配套项目(一期工程)/铅山县工业园区新质生产力标准厂房及配套项目(一期工程).PDF', base: '6单位' },
+  { name: '信州安置小区', path: 'E:/APP/工程管理相机/参考文件/信州区市染织厂宿舍地块安置小区建设项目(第10期).pdf', base: '12单项' },
+  { name: '铅山电梯漏水报价', path: 'E:/APP/工程管理相机/参考文件/铅山城南新苑电梯层门漏水解决方案与报价.PDF', base: '-' }
+]
+
+function brief(s, n = 26) { s = String(s || ''); return s.length > n ? s.slice(0, n) + '…' : s }
+
+async function extractRows(path) {
+  const data = new Uint8Array(readFileSync(path))
+  const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+  const allRows = []
+  for (let i = 1; i <= pdf.numPages; i++) {
+    const content = await (await pdf.getPage(i)).getTextContent()
+    allRows.push(...imp.pdfItemsToRows(content.items))
+  }
+  return { allRows, numPages: pdf.numPages }
+}
+
+for (const s of SAMPLES) {
+  console.log('\n' + '='.repeat(70))
+  console.log(`样本：${s.name}  基准：${s.base}`)
+  try {
+    const { allRows, numPages } = await extractRows(s.path)
+    const parsed = imp.parsePdfSemantic(allRows, s.path)
+    const singles = parsed.singleProjects || []
+    let units = 0, secs = 0, items = 0
+    for (const sp of singles) for (const u of (sp.units || [])) {
+      units++
+      const usecs = u.sections || []
+      secs += usecs.length
+      items += usecs.reduce((n, sec) => n + (sec.items || []).length, 0)
+    }
+    console.log(`页数 ${numPages} | 文本行 ${allRows.length}`)
+    console.log(`识别：单项 ${singles.length} / 单位 ${units} / 分部分项 ${secs} / 清单项 ${items}`)
+    console.log(`工程名：${brief(parsed.projectName, 40)}`)
+    // 抽样层级
+    singles.slice(0, 3).forEach((sp, si) => {
+      console.log(`  [单项${si}] ${brief(sp.name, 30)}  单位数=${(sp.units || []).length}`)
+      ;(sp.units || []).slice(0, 2).forEach((u, ui) => {
+        const usecs = u.sections || []
+        const cnt = usecs.reduce((n, sec) => n + (sec.items || []).length, 0)
+        console.log(`    [单位${ui}] ${brief(u.name, 30)}  分部=${usecs.length} 项=${cnt}`)
+        usecs.slice(0, 3).forEach((sec, ci) => {
+          const first = (sec.items || [])[0] || {}
+          console.log(`      [分部${ci}] ${brief(sec.name, 24)}  项=${(sec.items || []).length}  首项: ${first.code || '-'} ${brief(first.name, 20)} 单位=${first.unit || '-'} 量=${first.quantity ?? '-'}`)
+        })
+      })
+    })
+    // 检查异常：无名称分部、无名称清单项、编码可疑
+    let blankSec = 0, blankItem = 0, badCode = 0, totalItem = 0
+    for (const sp of singles) for (const u of (sp.units || [])) for (const sec of (u.sections || [])) {
+      if (!sec.name) blankSec++
+      for (const it of (sec.items || [])) {
+        totalItem++
+        if (!it.name || it.name === '未命名清单项') blankItem++
+        if (!/^\d{9,12}$/.test(String(it.code || ''))) badCode++
+      }
+    }
+    console.log(`  质量：无名分部 ${blankSec} | 无名清单项 ${blankItem}/${totalItem} | 非标准编码 ${badCode}/${totalItem}`)
+  } catch (e) {
+    console.log('  诊断失败：' + (e && e.stack || e))
+  }
+}

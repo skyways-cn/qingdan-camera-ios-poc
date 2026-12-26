@@ -1,1 +1,46 @@
-ew0KICAibmFtZSI6ICJlbmdpbmVlcmluZy1tYW5hZ2VtZW50LWNhbWVyYSIsDQogICJwcml2YXRlIjogdHJ1ZSwNCiAgInZlcnNpb24iOiAiMS4wLjAiLA0KICAidHlwZSI6ICJtb2R1bGUiLA0KICAic2NyaXB0cyI6IHsNCiAgICAiZGV2IjogInZpdGUgLS1ob3N0IDAuMC4wLjAiLA0KICAgICJidWlsZCI6ICJ2aXRlIGJ1aWxkIiwNCiAgICAicHJldmlldyI6ICJ2aXRlIHByZXZpZXcgLS1ob3N0IDAuMC4wLjAiLA0KICAgICJidW1wOm1pbm9yIjogIm5vZGUgc2NyaXB0cy9idW1wLXZlcnNpb24ubWpzIG1pbm9yIiwNCiAgICAiYnVtcDptYWpvciI6ICJub2RlIHNjcmlwdHMvYnVtcC12ZXJzaW9uLm1qcyBtYWpvciIsDQogICAgImNhcDpzeW5jIjogImNhcCBzeW5jIGFuZHJvaWQiLA0KICAgICJjYXA6b3BlbiI6ICJjYXAgb3BlbiBhbmRyb2lkIiwNCiAgICAiY2FwOmJ1aWxkIjogImNhcCBidWlsZCBhbmRyb2lkIg0KICB9LA0KICAiZGVwZW5kZW5jaWVzIjogew0KICAgICJAY2FwYWNpdG9yL2FuZHJvaWQiOiAiXjYuMi40IiwNCiAgICAiQGNhcGFjaXRvci9jYW1lcmEiOiAiXjYuMS4zIiwNCiAgICAiQGNhcGFjaXRvci9jb3JlIjogIl42LjIuNCIsDQogICAgIkBjYXBhY2l0b3IvZmlsZXN5c3RlbSI6ICJeNi4wLjQiLA0KICAgICJAY2FwYWNpdG9yL3ByZWZlcmVuY2VzIjogIl42LjAuNCIsDQogICAgIkBjYXBhY2l0b3Ivc2hhcmUiOiAiXjYuMC40IiwNCiAgICAiQG1saWdodGNhZC9jYWQtc2ltcGxlLXZpZXdlciI6ICJeMS44LjYiLA0KICAgICJAbWxpZ2h0Y2FkL2RhdGEtbW9kZWwiOiAiXjEuMTYuMjEiLA0KICAgICJAbWxpZ2h0Y2FkL2xpYnJlZHdnLXdlYiI6ICJeMC45LjE2IiwNCiAgICAiQG1saWdodGNhZC9tdGV4dC1wYXJzZXIiOiAiXjEuNS44IiwNCiAgICAiQG1saWdodGNhZC9tdGV4dC1yZW5kZXJlciI6ICJeMC4xMy4xNSIsDQogICAgIkBtbGlnaHRjYWQvdGhyZWUtcmVuZGVyZXIiOiAiXjEuOC42IiwNCiAgICAiQG5vZGUtcHJvamVjdHMvYWNhZC10cyI6ICJeMy4xMC4wIiwNCiAgICAiZGF5anMiOiAiXjEuMTEuMTMiLA0KICAgICJmZmxhdGUiOiAiXjAuOC40IiwNCiAgICAiaWRiIjogIl44LjAuMCIsDQogICAgImxvZGFzaC1lcyI6ICJeNC4xNy4yMSIsDQogICAgInBkZmpzLWRpc3QiOiAiXjQuMTAuMzgiLA0KICAgICJwaW5pYSI6ICJeMi4zLjAiLA0KICAgICJ0aHJlZSI6ICJeMC4xODYuMSIsDQogICAgInZ1ZSI6ICJeMy41LjEzIiwNCiAgICAidnVlLXJvdXRlciI6ICJeNC41LjAiLA0KICAgICJ4bHN4IjogIl4wLjE4LjUiDQogIH0sDQogICJkZXZEZXBlbmRlbmNpZXMiOiB7DQogICAgIkBjYXBhY2l0b3IvY2xpIjogIl42LjIuNCIsDQogICAgIkB2aXRlanMvcGx1Z2luLXZ1ZSI6ICJeNS4yLjEiLA0KICAgICJ2aXRlIjogIl42LjAuMTEiDQogIH0NCn0=
+{
+  "name": "engineering-management-camera",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "bump:minor": "node scripts/bump-version.mjs minor",
+    "bump:major": "node scripts/bump-version.mjs major",
+    "cap:sync": "cap sync android",
+    "cap:open": "cap open android",
+    "cap:build": "cap build android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.4",
+    "@capacitor/camera": "^6.1.3",
+    "@capacitor/core": "^6.2.4",
+    "@capacitor/filesystem": "^6.0.4",
+    "@capacitor/preferences": "^6.0.4",
+    "@capacitor/share": "^6.0.4",
+    "@mlightcad/cad-simple-viewer": "^1.8.6",
+    "@mlightcad/data-model": "^1.16.21",
+    "@mlightcad/libredwg-web": "^0.9.16",
+    "@mlightcad/mtext-parser": "^1.5.8",
+    "@mlightcad/mtext-renderer": "^0.13.15",
+    "@mlightcad/three-renderer": "^1.8.6",
+    "@node-projects/acad-ts": "^3.10.0",
+    "dayjs": "^1.11.13",
+    "fflate": "^0.8.4",
+    "idb": "^8.0.0",
+    "lodash-es": "^4.17.21",
+    "pdfjs-dist": "^4.10.38",
+    "pinia": "^2.3.0",
+    "three": "^0.186.1",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.4",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.11"
+  }
+}

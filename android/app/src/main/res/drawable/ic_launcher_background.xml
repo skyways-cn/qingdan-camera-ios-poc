@@ -1,1 +1,14 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjx2ZWN0b3IgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIg0KICAgIGFuZHJvaWQ6d2lkdGg9IjEwOGRwIg0KICAgIGFuZHJvaWQ6aGVpZ2h0PSIxMDhkcCINCiAgICBhbmRyb2lkOnZpZXdwb3J0SGVpZ2h0PSIxMDgiDQogICAgYW5kcm9pZDp2aWV3cG9ydFdpZHRoPSIxMDgiPg0KICAgIDxwYXRoIGFuZHJvaWQ6ZmlsbENvbG9yPSIjMDIzOEE5IiBhbmRyb2lkOnBhdGhEYXRhPSJNMCwwaDEwOHYxMDhoLTEwOHoiIC8+DQogICAgPHBhdGggYW5kcm9pZDpmaWxsQ29sb3I9IiMwMDAwMDAwMCIgYW5kcm9pZDpzdHJva2VDb2xvcj0iIzI2RkZGRkZGIiBhbmRyb2lkOnN0cm9rZVdpZHRoPSIwLjYiIGFuZHJvaWQ6cGF0aERhdGE9Ik0yNy4wLDBMMjcuMCwxMDgiLz4NCiAgICA8cGF0aCBhbmRyb2lkOmZpbGxDb2xvcj0iIzAwMDAwMDAwIiBhbmRyb2lkOnN0cm9rZUNvbG9yPSIjMjZGRkZGRkYiIGFuZHJvaWQ6c3Ryb2tlV2lkdGg9IjAuNiIgYW5kcm9pZDpwYXRoRGF0YT0iTTAsMjcuMEwxMDgsMjcuMCIvPg0KICAgIDxwYXRoIGFuZHJvaWQ6ZmlsbENvbG9yPSIjMDAwMDAwMDAiIGFuZHJvaWQ6c3Ryb2tlQ29sb3I9IiMyNkZGRkZGRiIgYW5kcm9pZDpzdHJva2VXaWR0aD0iMC42IiBhbmRyb2lkOnBhdGhEYXRhPSJNNTQuMCwwTDU0LjAsMTA4Ii8+DQogICAgPHBhdGggYW5kcm9pZDpmaWxsQ29sb3I9IiMwMDAwMDAwMCIgYW5kcm9pZDpzdHJva2VDb2xvcj0iIzI2RkZGRkZGIiBhbmRyb2lkOnN0cm9rZVdpZHRoPSIwLjYiIGFuZHJvaWQ6cGF0aERhdGE9Ik0wLDU0LjBMMTA4LDU0LjAiLz4NCiAgICA8cGF0aCBhbmRyb2lkOmZpbGxDb2xvcj0iIzAwMDAwMDAwIiBhbmRyb2lkOnN0cm9rZUNvbG9yPSIjMjZGRkZGRkYiIGFuZHJvaWQ6c3Ryb2tlV2lkdGg9IjAuNiIgYW5kcm9pZDpwYXRoRGF0YT0iTTgxLjAsMEw4MS4wLDEwOCIvPg0KICAgIDxwYXRoIGFuZHJvaWQ6ZmlsbENvbG9yPSIjMDAwMDAwMDAiIGFuZHJvaWQ6c3Ryb2tlQ29sb3I9IiMyNkZGRkZGRiIgYW5kcm9pZDpzdHJva2VXaWR0aD0iMC42IiBhbmRyb2lkOnBhdGhEYXRhPSJNMCw4MS4wTDEwOCw4MS4wIi8+DQo8L3ZlY3Rvcj4NCg==
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportHeight="108"
+    android:viewportWidth="108">
+    <path android:fillColor="#0238A9" android:pathData="M0,0h108v108h-108z" />
+    <path android:fillColor="#00000000" android:strokeColor="#26FFFFFF" android:strokeWidth="0.6" android:pathData="M27.0,0L27.0,108"/>
+    <path android:fillColor="#00000000" android:strokeColor="#26FFFFFF" android:strokeWidth="0.6" android:pathData="M0,27.0L108,27.0"/>
+    <path android:fillColor="#00000000" android:strokeColor="#26FFFFFF" android:strokeWidth="0.6" android:pathData="M54.0,0L54.0,108"/>
+    <path android:fillColor="#00000000" android:strokeColor="#26FFFFFF" android:strokeWidth="0.6" android:pathData="M0,54.0L108,54.0"/>
+    <path android:fillColor="#00000000" android:strokeColor="#26FFFFFF" android:strokeWidth="0.6" android:pathData="M81.0,0L81.0,108"/>
+    <path android:fillColor="#00000000" android:strokeColor="#26FFFFFF" android:strokeWidth="0.6" android:pathData="M0,81.0L108,81.0"/>
+</vector>

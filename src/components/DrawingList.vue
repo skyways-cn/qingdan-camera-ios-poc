@@ -1,1 +1,274 @@
-PHNjcmlwdCBzZXR1cD4KaW1wb3J0IHsgcmVmIH0gZnJvbSAndnVlJwppbXBvcnQgeyBmb3JtYXREcmF3aW5nU2l6ZSwgZm9ybWF0RHJhd2luZ1RpbWUsIHNoYXJlRHJhd2luZ0V4dGVybmFsLCBvcGVuRHJhd2luZ0V4dGVybmFsIH0gZnJvbSAnQC91dGlscy9kcmF3aW5nJwppbXBvcnQgeyBkZWxldGVEcmF3aW5nIH0gZnJvbSAnQC91dGlscy9kYicKaW1wb3J0IHsgYXNrQ29uZmlybSB9IGZyb20gJ0AvdXRpbHMvY29uZmlybScKCmNvbnN0IHByb3BzID0gZGVmaW5lUHJvcHMoewogIGRyYXdpbmdzOiB7IHR5cGU6IEFycmF5LCBkZWZhdWx0OiAoKSA9PiBbXSB9LAogIHRpdGxlOiB7IHR5cGU6IFN0cmluZywgZGVmYXVsdDogJ+Wbvue6uCcgfSwKICBzY29wZTogeyB0eXBlOiBPYmplY3QsIGRlZmF1bHQ6ICgpID0+ICh7fSkgfSwKICAvLyDliKTmlq3lm77nurjmmK/lkKbnlLHlvZPliY3lsYLnuqfljp/nlJ/mi6XmnInvvJvov5Tlm54gZmFsc2Ug5pe25Yig6Zmk5oyJ6ZKu5pS55Li644CM5Y+W5raI5byV55So44CNCiAgaXNPd25lZDogeyB0eXBlOiBGdW5jdGlvbiwgZGVmYXVsdDogbnVsbCB9Cn0pCmNvbnN0IGVtaXQgPSBkZWZpbmVFbWl0cyhbJ25vdGlmeScsICdjaGFuZ2VkJywgJ3JlbW92ZSddKQpjb25zdCBidXN5SWQgPSByZWYoJycpCgpmdW5jdGlvbiBpc1JlZmVyZW5jZShkKSB7CiAgaWYgKCFwcm9wcy5pc093bmVkKSByZXR1cm4gZmFsc2UKICB0cnkgeyByZXR1cm4gIXByb3BzLmlzT3duZWQoZCkgfSBjYXRjaCAoZSkgeyByZXR1cm4gZmFsc2UgfQp9CgovLyBFMu+8muaKiue8qeeVpeWbvue0p+WHkeaVsOe7hOi9rOaIkCBTVkcgbGluZSDmrrXvvIjmr48gNyDkuKrmlbDlrZfkuIDnu4TvvJp4MSx5MSx4Mix5MixyLGcsYu+8iQpjb25zdCB0aHVtYkxpbmVDYWNoZSA9IG5ldyBXZWFrTWFwKCkKZnVuY3Rpb24gdGh1bWJMaW5lcyh0aHVtYikgewogIGlmICghdGh1bWIgfHwgIXRodW1iLmxpbmVzKSByZXR1cm4gW10KICBsZXQgYXJyID0gdGh1bWJMaW5lQ2FjaGUuZ2V0KHRodW1iKQogIGlmICghYXJyKSB7CiAgICBjb25zdCBMID0gdGh1bWIubGluZXMKICAgIGFyciA9IFtdCiAgICBmb3IgKGxldCBpID0gMDsgaSArIDYgPCBMLmxlbmd0aDsgaSArPSA3KSB7CiAgICAgIGFyci5wdXNoKHsKICAgICAgICB4MTogTFtpXSwgeTE6IExbaSArIDFdLCB4MjogTFtpICsgMl0sIHkyOiBMW2kgKyAzXSwKICAgICAgICBjb2xvcjogJ3JnYignICsgTFtpICsgNF0gKyAnLCcgKyBMW2kgKyA1XSArICcsJyArIExbaSArIDZdICsgJyknCiAgICAgIH0pCiAgICB9CiAgICB0aHVtYkxpbmVDYWNoZS5zZXQodGh1bWIsIGFycikKICB9CiAgcmV0dXJuIGFycgp9CgpmdW5jdGlvbiB0aXAobXNnKSB7IGVtaXQoJ25vdGlmeScsIG1zZykgfQoKLyoqIOeUqOezu+e7n+W3suWuieijheeahCBDQUQg55yL5Zu+5bqU55So5omT5byA5Zu+57q477yI6aaW5qyh6YCJ5oup5ZCO5bCG6buY6K6k5L2/55So6K+l5bqU55So77yJICovCmFzeW5jIGZ1bmN0aW9uIG9uT3BlbihkKSB7CiAgaWYgKCFkIHx8ICFkLmlkKSByZXR1cm4KICBpZiAoYnVzeUlkLnZhbHVlKSByZXR1cm4KICBidXN5SWQudmFsdWUgPSBkLmlkCiAgdHJ5IHsKICAgIGF3YWl0IG9wZW5EcmF3aW5nRXh0ZXJuYWwoZCkKICB9IGNhdGNoIChlKSB7CiAgICB0aXAoJ+aJk+W8gOWbvue6uOWksei0pe+8micgKyAoKGUgJiYgZS5tZXNzYWdlKSB8fCBlKSkKICB9IGZpbmFsbHkgewogICAgYnVzeUlkLnZhbHVlID0gJycKICB9Cn0KCmFzeW5jIGZ1bmN0aW9uIG9uU2hhcmUoZCkgewogIGlmIChidXN5SWQudmFsdWUpIHJldHVybgogIGJ1c3lJZC52YWx1ZSA9IGQuaWQKICB0cnkgewogICAgY29uc3QgcmVzID0gYXdhaXQgc2hhcmVEcmF3aW5nRXh0ZXJuYWwoZCkKICAgIGlmIChyZXMgJiYgcmVzLnNoYXJlZCkgdGlwKCflt7LmiZPlvIDliIbkuqvpnaLmnb/vvIzlj6/lj5HpgIHlm77nurjliLAgUVEgLyDlvq7kv6HmiJbkv53lrZjliLDmlofku7bnrqHnkIYnKQogIH0gY2F0Y2ggKGUpIHsKICAgIHRpcCgn5YiG5Lqr5Zu+57q45aSx6LSl77yaJyArICgoZSAmJiBlLm1lc3NhZ2UpIHx8IGUpKQogIH0gZmluYWxseSB7CiAgICBidXN5SWQudmFsdWUgPSAnJwogIH0KfQoKYXN5bmMgZnVuY3Rpb24gb25EZWxldGUoZCkgewogIGlmIChidXN5SWQudmFsdWUpIHJldHVybgogIC8vIOS7juS4iue6p+W8leeUqOeahOWbvue6uO+8muS7heWPlua2iOacrOWxgue6p+W8leeUqO+8jOS4jeWIoOmZpOWbvue6uOaWh+S7tuS4juWFtuWug+Wxgue6pwogIGlmIChpc1JlZmVyZW5jZShkKSkgewogICAgY29uc3Qgb2sgPSBhd2FpdCBhc2tDb25maXJtKHsKICAgICAgdGl0bGU6ICflj5bmtojlvJXnlKgnLAogICAgICBtZXNzYWdlOiBg56Gu5a6a5bCG5Zu+57q444CMJHtkLm5hbWUgfHwgJ+Wbvue6uCd944CN5LuO5pys5bGC57qn56e76Zmk77yf5Zu+57q45pys6Lqr5ZKM5YW25a6D5bGC57qn5LiN5Y+X5b2x5ZON44CCYCwKICAgICAgY29uZmlybVRleHQ6ICflj5bmtojlvJXnlKgnLAogICAgICBjYW5jZWxUZXh0OiAn6L+U5ZueJywKICAgICAgZGFuZ2VyOiBmYWxzZQogICAgfSkKICAgIGlmICghb2spIHJldHVybgogICAgYnVzeUlkLnZhbHVlID0gZC5pZAogICAgdHJ5IHsKICAgICAgZW1pdCgncmVtb3ZlJywgZCkKICAgICAgdGlwKCflt7Llj5bmtojlvJXnlKgnKQogICAgfSBmaW5hbGx5IHsKICAgICAgYnVzeUlkLnZhbHVlID0gJycKICAgIH0KICAgIHJldHVybgogIH0KICBjb25zdCBvayA9IGF3YWl0IGFza0NvbmZpcm0oewogICAgdGl0bGU6ICfliKDpmaTlm77nurgnLAogICAgbWVzc2FnZTogYOehruWumuWIoOmZpOWbvue6uOOAjCR7ZC5uYW1lIHx8ICflm77nurgnfeOAje+8n+WIoOmZpOWQjuaJgOacieWxgue6p+mDveaXoOazleaBouWkjeOAgmAsCiAgICBjb25maXJtVGV4dDogJ+WIoOmZpCcsCiAgICBjYW5jZWxUZXh0OiAn5Y+W5raIJywKICAgIGRhbmdlcjogdHJ1ZQogIH0pCiAgaWYgKCFvaykgcmV0dXJuCiAgYnVzeUlkLnZhbHVlID0gZC5pZAogIHRyeSB7CiAgICBhd2FpdCBkZWxldGVEcmF3aW5nKGQuaWQpCiAgICB0aXAoJ+Wbvue6uOW3suWIoOmZpCcpCiAgICBlbWl0KCdjaGFuZ2VkJywgZC5pZCkKICB9IGNhdGNoIChlKSB7CiAgICB0aXAoJ+WIoOmZpOWbvue6uOWksei0pe+8micgKyAoKGUgJiYgZS5tZXNzYWdlKSB8fCBlKSkKICB9IGZpbmFsbHkgewogICAgYnVzeUlkLnZhbHVlID0gJycKICB9Cn0KPC9zY3JpcHQ+Cgo8dGVtcGxhdGU+CiAgPGRpdiB2LWlmPSJwcm9wcy5kcmF3aW5ncy5sZW5ndGgiIGNsYXNzPSJkcmF3aW5nLWNhcmQiPgogICAgPGRpdiBjbGFzcz0iZHJhd2luZy1oZWFkIj4KICAgICAgPHNwYW4gY2xhc3M9ImRyYXdpbmctdGl0bGUiPnt7IHByb3BzLnRpdGxlIH19PC9zcGFuPgogICAgICA8c3BhbiBjbGFzcz0iZHJhd2luZy1jb3VudCI+e3sgcHJvcHMuZHJhd2luZ3MubGVuZ3RoIH19IOW8oDwvc3Bhbj4KICAgIDwvZGl2PgogICAgPGRpdiB2LWZvcj0iZCBpbiBwcm9wcy5kcmF3aW5ncyIgOmtleT0iZC5pZCIgY2xhc3M9ImRyYXdpbmctcm93Ij4KICAgICAgPCEtLSBFMu+8muaciee8qeeVpeWbvuaXtuaYvuekuiBTVkcg57q/5qGG6aKE6KeI77yM5ZCm5YiZIGZhbGxiYWNrIOaWh+Wtl+WbvuaghyAtLT4KICAgICAgPHN2ZyB2LWlmPSJkLnRodW1iIiBjbGFzcz0iZHdnLXRodW1iIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ieE1pZFlNaWQgbWVldCIgQGNsaWNrPSJvbk9wZW4oZCkiPgogICAgICAgIDxyZWN0IHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiBmaWxsPSIjMGQxNDFjIiAvPgogICAgICAgIDxsaW5lIHYtZm9yPSIoc2VnLCBpKSBpbiB0aHVtYkxpbmVzKGQudGh1bWIpIiA6a2V5PSJpIgogICAgICAgICAgOngxPSJzZWcueDEgKiAxMDAiIDp5MT0ic2VnLnkxICogMTAwIiA6eDI9InNlZy54MiAqIDEwMCIgOnkyPSJzZWcueTIgKiAxMDAiCiAgICAgICAgICA6c3Ryb2tlPSJzZWcuY29sb3IiIHN0cm9rZS13aWR0aD0iMC42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+CiAgICAgIDwvc3ZnPgogICAgICA8ZGl2IHYtZWxzZSBjbGFzcz0iZHdnLWJhZGdlIiA6Y2xhc3M9ImQuZXh0ID09PSAnZHhmJyA/ICdkeGYnIDogJ2R3ZyciIEBjbGljaz0ib25PcGVuKGQpIj57eyAoZC5leHQgfHwgJ2R3ZycpLnRvVXBwZXJDYXNlKCkgfX08L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0iZC1pbmZvIiBAY2xpY2s9Im9uT3BlbihkKSI+CiAgICAgICAgPGRpdiBjbGFzcz0iZC1uYW1lIj57eyBkLm5hbWUgfHwgJ+acquWRveWQjeWbvue6uCcgfX08L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJkLW1ldGEiPgogICAgICAgICAgPHNwYW4+e3sgZC52ZXJzaW9uIHx8IGQuZm9ybWF0IHx8ICflm77nurgnIH19PC9zcGFuPgogICAgICAgICAgPHNwYW4+wrc8L3NwYW4+CiAgICAgICAgICA8c3Bhbj57eyBmb3JtYXREcmF3aW5nU2l6ZShkLnNpemUpIH19PC9zcGFuPgogICAgICAgICAgPHNwYW4+wrc8L3NwYW4+CiAgICAgICAgICA8c3Bhbj57eyBmb3JtYXREcmF3aW5nVGltZShkLmltcG9ydGVkQXQpIH19IOWvvOWFpTwvc3Bhbj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9ImQtYWN0aW9ucyI+CiAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzPSJkLWJ0biIgOmRpc2FibGVkPSJidXN5SWQgPT09IGQuaWQiIEBjbGljaz0ib25PcGVuKGQpIj7miZPlvIA8L2J1dHRvbj4KICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9ImQtYnRuIiA6ZGlzYWJsZWQ9ImJ1c3lJZCA9PT0gZC5pZCIgQGNsaWNrPSJvblNoYXJlKGQpIj7liIbkuqs8L2J1dHRvbj4KICAgICAgICA8YnV0dG9uIHYtaWY9ImlzUmVmZXJlbmNlKGQpIiB0eXBlPSJidXR0b24iIGNsYXNzPSJkLWJ0biB1bmxpbmsiIDpkaXNhYmxlZD0iYnVzeUlkID09PSBkLmlkIiBhcmlhLWxhYmVsPSLlj5bmtojlvJXnlKgiIEBjbGljaz0ib25EZWxldGUoZCkiPuWPlua2iOW8leeUqDwvYnV0dG9uPgogICAgICAgIDxidXR0b24gdi1lbHNlIHR5cGU9ImJ1dHRvbiIgY2xhc3M9ImQtYnRuIGRhbmdlciIgOmRpc2FibGVkPSJidXN5SWQgPT09IGQuaWQiIGFyaWEtbGFiZWw9IuWIoOmZpOWbvue6uCIgQGNsaWNrPSJvbkRlbGV0ZShkKSI+4pyVPC9idXR0b24+CiAgICAgIDwvZGl2PgogICAgPC9kaXY+CiAgICA8ZGl2IGNsYXNzPSJkcmF3aW5nLXRpcCI+54K55Ye75Zu+57q455SoIENBRCDnnIvlm77lupTnlKjmiZPlvIDvvIjpppbmrKHpgInmi6nlkI7lsIbpu5jorqTkvb/nlKjor6XlupTnlKjvvInvvJvjgIzliIbkuqvjgI3lj6/lj5HpgIHliLAgUVEgLyDlvq7kv6HmiJblj6blrZjjgII8L2Rpdj4KICA8L2Rpdj4KPC90ZW1wbGF0ZT4KCjxzdHlsZSBzY29wZWQ+Ci5kcmF3aW5nLWNhcmQgewogIG1hcmdpbjogMTBweCAxMnB4IDZweDsKICBiYWNrZ3JvdW5kOiAjZmZmOwogIGJvcmRlcjogMXB4IHNvbGlkICNFMUVCRjk7CiAgYm9yZGVyLXJhZGl1czogMTVweDsKICBwYWRkaW5nOiAxMnB4IDEycHggMTBweDsKICBib3gtc2hhZG93OiB2YXIoLS1zaGFkb3ctY2FyZCk7Cn0KLmRyYXdpbmctaGVhZCB7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IGdhcDogNnB4OyBtYXJnaW4tYm90dG9tOiA0cHg7IH0KLmRyYXdpbmctdGl0bGUgewogIGRpc3BsYXk6IGZsZXg7CiAgYWxpZ24taXRlbXM6IGNlbnRlcjsKICBmb250LXNpemU6IDEzcHg7CiAgZm9udC13ZWlnaHQ6IDcwMDsKICBjb2xvcjogdmFyKC0tdGV4dC1zZWNvbmRhcnkpOwogIGxldHRlci1zcGFjaW5nOiAuMnB4Owp9Ci5kcmF3aW5nLXRpdGxlOjpiZWZvcmUgewogIGNvbnRlbnQ6ICcnOwogIGRpc3BsYXk6IGlubGluZS1ibG9jazsKICB3aWR0aDogNHB4OwogIGhlaWdodDogMTNweDsKICBib3JkZXItcmFkaXVzOiAycHg7CiAgYmFja2dyb3VuZDogdmFyKC0tcHJpbWFyeS1ncmFkaWVudCk7CiAgbWFyZ2luLXJpZ2h0OiA2cHg7Cn0KLmRyYXdpbmctY291bnQgewogIGZvbnQtc2l6ZTogMTBweDsKICBmb250LXdlaWdodDogNjAwOwogIGNvbG9yOiB2YXIoLS1wcmltYXJ5KTsKICBiYWNrZ3JvdW5kOiB2YXIoLS1wcmltYXJ5LWxpZ2h0KTsKICBib3JkZXItcmFkaXVzOiA5OTlweDsKICBwYWRkaW5nOiAxcHggN3B4Owp9Ci5kcmF3aW5nLXJvdyB7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IGdhcDogOXB4OyBwYWRkaW5nOiA5cHggMDsgfQouZHJhd2luZy1yb3cgKyAuZHJhd2luZy1yb3cgeyBib3JkZXItdG9wOiAxcHggc29saWQgI0VERjNGQjsgfQouZHdnLWJhZGdlLCAuZHdnLXRodW1iIHsKICB3aWR0aDogNDJweDsKICBoZWlnaHQ6IDQycHg7CiAgYm9yZGVyLXJhZGl1czogMTBweDsKICBmbGV4LXNocmluazogMDsKICBkaXNwbGF5OiBmbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7CiAgZm9udC1zaXplOiAxMHB4OwogIGZvbnQtd2VpZ2h0OiA4MDA7CiAgbGV0dGVyLXNwYWNpbmc6IC4ycHg7CiAgY29sb3I6ICNmZmY7CiAgYmFja2dyb3VuZDogbGluZWFyLWdyYWRpZW50KDEzNWRlZywgIzJFNkZFOCAwJSwgIzFGNUJCNSAxMDAlKTsKICBib3gtc2hhZG93OiAwIDRweCAxMHB4IHJnYmEoMzEsIDkxLCAxODEsIDAuMjIpOwogIG92ZXJmbG93OiBoaWRkZW47Cn0KLmR3Zy10aHVtYiB7CiAgYmFja2dyb3VuZDogIzBkMTQxYzsKICBjdXJzb3I6IHBvaW50ZXI7Cn0KLmR3Zy1iYWRnZS5keGYgewogIGJhY2tncm91bmQ6IGxpbmVhci1ncmFkaWVudCgxMzVkZWcsICMxNkEzNkEgMCUsICMwRTdGNTEgMTAwJSk7CiAgYm94LXNoYWRvdzogMCA0cHggMTBweCByZ2JhKDIyLCAxNjMsIDEwNiwgMC4yMik7Cn0KLmR3Zy1iYWRnZSB7IGN1cnNvcjogcG9pbnRlcjsgfQouZC1pbmZvIHsgZmxleDogMTsgbWluLXdpZHRoOiAwOyB9Ci5kLW5hbWUgewogIGZvbnQtc2l6ZTogMTMuNXB4OwogIGZvbnQtd2VpZ2h0OiA2MDA7CiAgY29sb3I6IHZhcigtLXRleHQpOwogIGxpbmUtaGVpZ2h0OiAxLjQ7CiAgd29yZC1icmVhazogYnJlYWstYWxsOwogIGRpc3BsYXk6IC13ZWJraXQtYm94OwogIC13ZWJraXQtbGluZS1jbGFtcDogMjsKICAtd2Via2l0LWJveC1vcmllbnQ6IHZlcnRpY2FsOwogIG92ZXJmbG93OiBoaWRkZW47Cn0KLmQtbWV0YSB7CiAgbWFyZ2luLXRvcDogM3B4OwogIGZvbnQtc2l6ZTogMTAuNXB4OwogIGNvbG9yOiB2YXIoLS10ZXh0LWxpZ2h0KTsKICBsaW5lLWhlaWdodDogMS40NTsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtd3JhcDogd3JhcDsKICBnYXA6IDRweDsKICB3b3JkLWJyZWFrOiBicmVhay1hbGw7Cn0KLmQtYWN0aW9ucyB7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IGdhcDogNHB4OyBmbGV4LXNocmluazogMDsgfQouZC1idG4gewogIG1pbi13aWR0aDogMzZweDsKICBoZWlnaHQ6IDI4cHg7CiAgcGFkZGluZzogMCA3cHg7CiAgYm9yZGVyLXJhZGl1czogOHB4OwogIGZvbnQtc2l6ZTogMTFweDsKICBmb250LXdlaWdodDogNjAwOwogIGNvbG9yOiB2YXIoLS1wcmltYXJ5KTsKICBiYWNrZ3JvdW5kOiAjRUVGNUZGOwogIGJvcmRlcjogMXB4IHNvbGlkICNEOEU3RkI7CiAgd2hpdGUtc3BhY2U6IG5vd3JhcDsKfQouZC1idG46YWN0aXZlIHsgYmFja2dyb3VuZDogI0RDRUJGRjsgfQouZC1idG4uZGFuZ2VyIHsKICBtaW4td2lkdGg6IDI4cHg7CiAgcGFkZGluZzogMCA2cHg7CiAgY29sb3I6ICNDOTNBM0Y7CiAgYmFja2dyb3VuZDogI0ZGRjNGMzsKICBib3JkZXItY29sb3I6ICNGRkQ5REI7Cn0KLmQtYnRuLnVubGluayB7CiAgbWluLXdpZHRoOiA1NnB4OwogIHBhZGRpbmc6IDAgNnB4OwogIGNvbG9yOiAjQjQ3NjFCOwogIGJhY2tncm91bmQ6ICNGRkY4RUE7CiAgYm9yZGVyLWNvbG9yOiAjRjVERkI2Owp9Ci5kLWJ0bjpkaXNhYmxlZCB7IG9wYWNpdHk6IC40NTsgfQouZHJhd2luZy10aXAgewogIG1hcmdpbi10b3A6IDZweDsKICBwYWRkaW5nLXRvcDogN3B4OwogIGJvcmRlci10b3A6IDFweCBkYXNoZWQgI0U2RUVGQTsKICBmb250LXNpemU6IDEwLjVweDsKICBjb2xvcjogdmFyKC0tdGV4dC1saWdodCk7CiAgbGluZS1oZWlnaHQ6IDEuNjsKfQouZC1wcm9ncmVzcyB7CiAgbWFyZ2luLXRvcDogM3B4OwogIGZvbnQtc2l6ZTogMTFweDsKICBjb2xvcjogIzJFNkZFODsKfQo8L3N0eWxlPgo=
+<script setup>
+import { ref } from 'vue'
+import { formatDrawingSize, formatDrawingTime, shareDrawingExternal, openDrawingExternal } from '@/utils/drawing'
+import { deleteDrawing } from '@/utils/db'
+import { askConfirm } from '@/utils/confirm'
+
+const props = defineProps({
+  drawings: { type: Array, default: () => [] },
+  title: { type: String, default: '图纸' },
+  scope: { type: Object, default: () => ({}) },
+  // 判断图纸是否由当前层级原生拥有；返回 false 时删除按钮改为「取消引用」
+  isOwned: { type: Function, default: null }
+})
+const emit = defineEmits(['notify', 'changed', 'remove'])
+const busyId = ref('')
+
+function isReference(d) {
+  if (!props.isOwned) return false
+  try { return !props.isOwned(d) } catch (e) { return false }
+}
+
+// E2：把缩略图紧凑数组转成 SVG line 段（每 7 个数字一组：x1,y1,x2,y2,r,g,b）
+const thumbLineCache = new WeakMap()
+function thumbLines(thumb) {
+  if (!thumb || !thumb.lines) return []
+  let arr = thumbLineCache.get(thumb)
+  if (!arr) {
+    const L = thumb.lines
+    arr = []
+    for (let i = 0; i + 6 < L.length; i += 7) {
+      arr.push({
+        x1: L[i], y1: L[i + 1], x2: L[i + 2], y2: L[i + 3],
+        color: 'rgb(' + L[i + 4] + ',' + L[i + 5] + ',' + L[i + 6] + ')'
+      })
+    }
+    thumbLineCache.set(thumb, arr)
+  }
+  return arr
+}
+
+function tip(msg) { emit('notify', msg) }
+
+/** 用系统已安装的 CAD 看图应用打开图纸（首次选择后将默认使用该应用） */
+async function onOpen(d) {
+  if (!d || !d.id) return
+  if (busyId.value) return
+  busyId.value = d.id
+  try {
+    await openDrawingExternal(d)
+  } catch (e) {
+    tip('打开图纸失败：' + ((e && e.message) || e))
+  } finally {
+    busyId.value = ''
+  }
+}
+
+async function onShare(d) {
+  if (busyId.value) return
+  busyId.value = d.id
+  try {
+    const res = await shareDrawingExternal(d)
+    if (res && res.shared) tip('已打开分享面板，可发送图纸到 QQ / 微信或保存到文件管理')
+  } catch (e) {
+    tip('分享图纸失败：' + ((e && e.message) || e))
+  } finally {
+    busyId.value = ''
+  }
+}
+
+async function onDelete(d) {
+  if (busyId.value) return
+  // 从上级引用的图纸：仅取消本层级引用，不删除图纸文件与其它层级
+  if (isReference(d)) {
+    const ok = await askConfirm({
+      title: '取消引用',
+      message: `确定将图纸「${d.name || '图纸'}」从本层级移除？图纸本身和其它层级不受影响。`,
+      confirmText: '取消引用',
+      cancelText: '返回',
+      danger: false
+    })
+    if (!ok) return
+    busyId.value = d.id
+    try {
+      emit('remove', d)
+      tip('已取消引用')
+    } finally {
+      busyId.value = ''
+    }
+    return
+  }
+  const ok = await askConfirm({
+    title: '删除图纸',
+    message: `确定删除图纸「${d.name || '图纸'}」？删除后所有层级都无法恢复。`,
+    confirmText: '删除',
+    cancelText: '取消',
+    danger: true
+  })
+  if (!ok) return
+  busyId.value = d.id
+  try {
+    await deleteDrawing(d.id)
+    tip('图纸已删除')
+    emit('changed', d.id)
+  } catch (e) {
+    tip('删除图纸失败：' + ((e && e.message) || e))
+  } finally {
+    busyId.value = ''
+  }
+}
+</script>
+
+<template>
+  <div v-if="props.drawings.length" class="drawing-card">
+    <div class="drawing-head">
+      <span class="drawing-title">{{ props.title }}</span>
+      <span class="drawing-count">{{ props.drawings.length }} 张</span>
+    </div>
+    <div v-for="d in props.drawings" :key="d.id" class="drawing-row">
+      <!-- E2：有缩略图时显示 SVG 线框预览，否则 fallback 文字图标 -->
+      <svg v-if="d.thumb" class="dwg-thumb" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet" @click="onOpen(d)">
+        <rect width="100" height="100" fill="#0d141c" />
+        <line v-for="(seg, i) in thumbLines(d.thumb)" :key="i"
+          :x1="seg.x1 * 100" :y1="seg.y1 * 100" :x2="seg.x2 * 100" :y2="seg.y2 * 100"
+          :stroke="seg.color" stroke-width="0.6" stroke-linecap="round" />
+      </svg>
+      <div v-else class="dwg-badge" :class="d.ext === 'dxf' ? 'dxf' : 'dwg'" @click="onOpen(d)">{{ (d.ext || 'dwg').toUpperCase() }}</div>
+      <div class="d-info" @click="onOpen(d)">
+        <div class="d-name">{{ d.name || '未命名图纸' }}</div>
+        <div class="d-meta">
+          <span>{{ d.version || d.format || '图纸' }}</span>
+          <span>·</span>
+          <span>{{ formatDrawingSize(d.size) }}</span>
+          <span>·</span>
+          <span>{{ formatDrawingTime(d.importedAt) }} 导入</span>
+        </div>
+      </div>
+      <div class="d-actions">
+        <button type="button" class="d-btn" :disabled="busyId === d.id" @click="onOpen(d)">打开</button>
+        <button type="button" class="d-btn" :disabled="busyId === d.id" @click="onShare(d)">分享</button>
+        <button v-if="isReference(d)" type="button" class="d-btn unlink" :disabled="busyId === d.id" aria-label="取消引用" @click="onDelete(d)">取消引用</button>
+        <button v-else type="button" class="d-btn danger" :disabled="busyId === d.id" aria-label="删除图纸" @click="onDelete(d)">✕</button>
+      </div>
+    </div>
+    <div class="drawing-tip">点击图纸用 CAD 看图应用打开（首次选择后将默认使用该应用）；「分享」可发送到 QQ / 微信或另存。</div>
+  </div>
+</template>
+
+<style scoped>
+.drawing-card {
+  margin: 10px 12px 6px;
+  background: #fff;
+  border: 1px solid #E1EBF9;
+  border-radius: 15px;
+  padding: 12px 12px 10px;
+  box-shadow: var(--shadow-card);
+}
+.drawing-head { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; }
+.drawing-title {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  letter-spacing: .2px;
+}
+.drawing-title::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 13px;
+  border-radius: 2px;
+  background: var(--primary-gradient);
+  margin-right: 6px;
+}
+.drawing-count {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--primary);
+  background: var(--primary-light);
+  border-radius: 999px;
+  padding: 1px 7px;
+}
+.drawing-row { display: flex; align-items: center; gap: 9px; padding: 9px 0; }
+.drawing-row + .drawing-row { border-top: 1px solid #EDF3FB; }
+.dwg-badge, .dwg-thumb {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .2px;
+  color: #fff;
+  background: linear-gradient(135deg, #2E6FE8 0%, #1F5BB5 100%);
+  box-shadow: 0 4px 10px rgba(31, 91, 181, 0.22);
+  overflow: hidden;
+}
+.dwg-thumb {
+  background: #0d141c;
+  cursor: pointer;
+}
+.dwg-badge.dxf {
+  background: linear-gradient(135deg, #16A36A 0%, #0E7F51 100%);
+  box-shadow: 0 4px 10px rgba(22, 163, 106, 0.22);
+}
+.dwg-badge { cursor: pointer; }
+.d-info { flex: 1; min-width: 0; }
+.d-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.4;
+  word-break: break-all;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.d-meta {
+  margin-top: 3px;
+  font-size: 10.5px;
+  color: var(--text-light);
+  line-height: 1.45;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  word-break: break-all;
+}
+.d-actions { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+.d-btn {
+  min-width: 36px;
+  height: 28px;
+  padding: 0 7px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--primary);
+  background: #EEF5FF;
+  border: 1px solid #D8E7FB;
+  white-space: nowrap;
+}
+.d-btn:active { background: #DCEBFF; }
+.d-btn.danger {
+  min-width: 28px;
+  padding: 0 6px;
+  color: #C93A3F;
+  background: #FFF3F3;
+  border-color: #FFD9DB;
+}
+.d-btn.unlink {
+  min-width: 56px;
+  padding: 0 6px;
+  color: #B4761B;
+  background: #FFF8EA;
+  border-color: #F5DFB6;
+}
+.d-btn:disabled { opacity: .45; }
+.drawing-tip {
+  margin-top: 6px;
+  padding-top: 7px;
+  border-top: 1px dashed #E6EEFA;
+  font-size: 10.5px;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+.d-progress {
+  margin-top: 3px;
+  font-size: 11px;
+  color: #2E6FE8;
+}
+</style>

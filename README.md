@@ -1,1 +1,24 @@
-IyDlt6XnqIvnrqHnkIbnm7jmnLoNCg0K5bel56iL546w5Zy644CM5riF5Y2V566h55CGICsg5ouN54Wn55WZ6K+B44CN5a6J5Y2TIEFQUO+8muWvvOWFpSBQREYgLyBFeGNlbCAvIENTViAvIFhNTCAvIOaxn+ilv+eUteWtkOagh+S5piBgLmp4enRic2AgLyBgLmtjYCDmuIXljZXvvIzoh6rliqjnlJ/miJAgYOWNlemhueW3peeoiyDihpIg5Y2V5L2N5bel56iLIOKGkiDliIbpg6jliIbpobkg4oaSIOa4heWNlemhuWAg5bGC57qn77yb6YCQ6aG5546w5Zy65ouN54Wn77yI5bqU55So5YaFIENhbWVyYVgg55u45py6ICsg5rC05Y2wIC8g5pe26Ze0IC8g5Y+v6YCJ5a6a5L2N77yJ77yb5p+l55yL44CB5a+85Ye654Wn54mHIFpJUCDkuI7lt6XnqIsgYC5LQ2DjgIHlhajpg6jlpIfku73kuI7mgaLlpI3vvJvmlK/mjIHlr7zlhaXlvZLmoaMgRFdHIC8gRFhGIOWbvue6uOW5tioq5Zyo5bqU55So5YaF55u05o6l5p+l55yLKirvvIjnvKnmlL7lubPnp7vjgIHlm77lsYLlvIDlhbPjgIHmtYvph4/jgIHmloflrZfmn6Xmib7jgIHmibnms6jmoIforrDjgIHluIPlsYDliIfmjaLvvJvkuI3ogZTnvZHjgIHlhoXnva7lrZfkvZPkuI7op6PmnpDlvJXmk47vvInvvIzku43kv53nlZnosIPnlKjmnKzmnLogQ0FEIOW6lOeUqOeahOOAjOWklumDqOaJk+W8gOOAje+8m+aUr+aMgeW+ruS/oSAvIFFR44CM55So5YW25LuW5bqU55So5omT5byA44CN55u05o6l5a+85YWl44CCDQoNCi0g5b2T5YmN54mI5pys77yaKio0LjAqKu+8iHZlcnNpb25Db2RlIDEy77yJ77yM6K6+572u6aG144CM5YWz5LqO44CN5Y+v6KeB44CCMi4wIOi1t+eci+Wbvum7mOiupOS4uuiHqueglOi9u+mHj+OAjOW/q+mAn+aooeW8j+OAje+8iOWPque7mOWItuWxj+W5leiMg+WbtOWGheWbvuWFg++8jOWkp+WbvuS4jeWNoemhv+OAgeS4jeaYk+mXqumAgO+8ie+8jOWOn+afpeeci+WZqOS/neeVmeS4uuOAjOS4k+S4muaooeW8j+OAjeOAgg0KLSDmioDmnK/moIjvvJpWdWUgMyArIFZpdGUgNiArIFBpbmlhICsgdnVlLXJvdXRlciArIEluZGV4ZWREQu+8iGlkYu+8iSsgQ2FwYWNpdG9yIDYgKyDljp/nlJ8gSmF2YSDmoaXvvIhgR2NOYXRpdmVgIC8gYENhbWVyYUFjdGl2aXR5YO+8ie+8m+Wbvue6uOafpeeci+S9v+eUqCBgQG1saWdodGNhZC9jYWQtc2ltcGxlLXZpZXdlcmDvvIhNSVTvvIkrIGBAbm9kZS1wcm9qZWN0cy9hY2FkLXRzYO+8iE1JVO+8jERXR+KGkkRYRiDop6PmnpDvvIzni6znq4sgV29ya2VyIOS4lOWksei0peiHquWKqOWbnuS4u+e6v+eoi++8iSsgdGhyZWUuanPjgIIqKuWFqOmDqOS+nei1luS4uuWuveadvuiuuOWPr++8iE1JVCDnrYnvvInvvIzlj6/pl63mupDlj5HluIPvvIzml6AgR1BMIOe7hOS7tuOAgioqDQotIOWMheWQje+8mmBjb20uZ2N4Yy5wcm9g77yI5L+d5oyB5LiN5Y+Y77yM6YG/5YWN5peg5rOV6KaG55uW5a6J6KOF5LiO5pWw5o2u5Lii5aSx77yJ44CCDQoNCiMjIOW/q+mAn+WRveS7pA0KDQpgYGBiYXNoDQpucG0gcnVuIGJ1bXA6bWlub3IgICAjIOWwj+aUueWKqO+8mueJiOacrOWPtyArMC4x77yI5q+P5qyh5pS55Yqo5Yqf6IO9L+WGheWuuemDvemcgOimgeWNh+eJiOacrO+8iQ0KbnBtIHJ1biBidW1wOm1ham9yICAgIyDlpKfmlLnliqjvvJrmlbTmlbDkvY0gKzHjgIHlsI/mlbDkvY3lvZIgMA0KbnBtIHJ1biBidWlsZCAgICAgICAgIyDliY3nq6/mnoTlu7rliLAgZGlzdC8NCm5weCBjYXAgY29weSBhbmRyb2lkICMg5aSN5Yi26Z2Z5oCB6LWE5rqQ5Yiw5a6J5Y2T5bel56iLDQpgYGANCg0K5a6J5Y2TIEFQSyDnvJbor5HpnIDlnKggYEM6XGdjeGMtYnVpbGRcYW5kcm9pZGAg6L+b6KGM77yI5Lit5paH6Lev5b6E6KeE6YG/77yJ77yM5a6M5pW05p6E5bu6IC8g5qCh6aqMIC8g5Lqk5LuY5q2l6aqk6KeBIGAuLi/lvIDlj5Hnu4/pqowubWRgIOesrCAzIOiKguOAgg0KDQojIyDnuqblrpoNCg0KLSDmraPlvI/lkI3np7Dku4Xkvb/nlKjjgIzlt6XnqIvnrqHnkIbnm7jmnLrjgI3vvJvml6flkI3jgIzlt6XnqIvnm7jmnLpQcm/jgI3lt7Llup/lvIPvvIzkuI3lho3mm7TmlrDmiJbkuqTku5ggYOW3peeoi+ebuOaculByby5hcGtg44CCDQotIGDkvb/nlKjor7TmmI4ubWRgIC8gYOW3peeoi+euoeeQhuebuOacuuS9v+eUqOivtOaYji5kb2N4YCDku4XlnKjnlKjmiLfmmI7noa7opoHmsYLml7bmm7TmlrDjgIINCi0g5a6M5pW06KeE5YiZ44CB5p625p6E44CB6Lip5Z2R5LiO5rWL6K+V5pa55rOV6KeBIGAuLi/lvIDlj5Hnu4/pqowubWRg77yI6aG555uu5YaFIGDlvIDlj5Hnu4/pqowubWRgIOS4uuWQjOS4gOS7veWJr+acrO+8ieOAgg0K
+# 工程管理相机
+
+工程现场「清单管理 + 拍照留证」安卓 APP：导入 PDF / Excel / CSV / XML / 江西电子标书 `.jxztbs` / `.kc` 清单，自动生成 `单项工程 → 单位工程 → 分部分项 → 清单项` 层级；逐项现场拍照（应用内 CameraX 相机 + 水印 / 时间 / 可选定位）；查看、导出照片 ZIP 与工程 `.KC`、全部备份与恢复；支持导入归档 DWG / DXF 图纸并**在应用内直接查看**（缩放平移、图层开关、测量、文字查找、批注标记、布局切换；不联网、内置字体与解析引擎），仍保留调用本机 CAD 应用的「外部打开」；支持微信 / QQ「用其他应用打开」直接导入。
+
+- 当前版本：**4.0**（versionCode 12），设置页「关于」可见。2.0 起看图默认为自研轻量「快速模式」（只绘制屏幕范围内图元，大图不卡顿、不易闪退），原查看器保留为「专业模式」。
+- 技术栈：Vue 3 + Vite 6 + Pinia + vue-router + IndexedDB（idb）+ Capacitor 6 + 原生 Java 桥（`GcNative` / `CameraActivity`）；图纸查看使用 `@mlightcad/cad-simple-viewer`（MIT）+ `@node-projects/acad-ts`（MIT，DWG→DXF 解析，独立 Worker 且失败自动回主线程）+ three.js。**全部依赖为宽松许可（MIT 等），可闭源发布，无 GPL 组件。**
+- 包名：`com.gcxc.pro`（保持不变，避免无法覆盖安装与数据丢失）。
+
+## 快速命令
+
+```bash
+npm run bump:minor   # 小改动：版本号 +0.1（每次改动功能/内容都需要升版本）
+npm run bump:major   # 大改动：整数位 +1、小数位归 0
+npm run build        # 前端构建到 dist/
+npx cap copy android # 复制静态资源到安卓工程
+```
+
+安卓 APK 编译需在 `C:\gcxc-build\android` 进行（中文路径规避），完整构建 / 校验 / 交付步骤见 `../开发经验.md` 第 3 节。
+
+## 约定
+
+- 正式名称仅使用「工程管理相机」；旧名「工程相机Pro」已废弃，不再更新或交付 `工程相机Pro.apk`。
+- `使用说明.md` / `工程管理相机使用说明.docx` 仅在用户明确要求时更新。
+- 完整规则、架构、踩坑与测试方法见 `../开发经验.md`（项目内 `开发经验.md` 为同一份副本）。

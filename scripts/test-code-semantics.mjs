@@ -1,1 +1,52 @@
-LyoqIEwzIOe8lueggeivreS5ieWxgua1i+ivle+8muecn+Wunue8lueggeWIhuexuyArIOWIhumDqOWQjeaYoOWwhCArIOi0ueeUqOivhuWIqyAqLwppbXBvcnQgeyBwYXRoVG9GaWxlVVJMIH0gZnJvbSAnbm9kZTp1cmwnCmNvbnN0IFJPT1QgPSBwcm9jZXNzLmN3ZCgpCmNvbnN0IGNzID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2NvZGVTZW1hbnRpY3MuanNgKS5ocmVmKQoKbGV0IHBhc3MgPSAwLCBmYWlsID0gMApmdW5jdGlvbiBvayhjb25kLCBtc2cpIHsgaWYgKGNvbmQpIHsgcGFzcysrOyBjb25zb2xlLmxvZygnICDinJMgJyArIG1zZykgfSBlbHNlIHsgZmFpbCsrOyBjb25zb2xlLmxvZygnICDinJcgJyArIG1zZykgfSB9Cgpjb25zb2xlLmxvZygnPT09IOWbveaghyAxMiDkvY3noIEgPT09JykKY29uc3QgY2FzZXMgPSBbCiAgWycwMTA0MDEwMDEwMDEnLCAnc3RhbmRhcmQnLCAn56CW56CM5L2TJywgJzAxMDQwMScsICfnoIznrZHlt6XnqIsnXSwKICBbJzAxMDEwMTAwMTAwMScsICdzdGFuZGFyZCcsICflnJ/mlrnlt6XnqIsnLCAnMDEwMTAxJywgJ+Wcn+efs+aWueW3peeoiyddLAogIFsnMDMwNTA3MDA4MDE5JywgJ3N0YW5kYXJkJywgJ+WuieWFqOmYsuiMg+ezu+e7n+W3peeoiycsICcwMzA1MDcnLCAn5bu6562R5pm66IO95YyW5bel56iLJ10sCiAgWycwMzA0MTEwMDEwMDEnLCAnc3RhbmRhcmQnLCAn6YWN566hJywgJzAzMDQxMScsICfnlLXmsJTorr7lpIflronoo4Xlt6XnqIsnXSwKICBbJzAxMTcwMjAwMTAwMScsICdzdGFuZGFyZCcsICfmt7flh53lnJ/mqKHmnb/lj4rmlK/mnrbvvIjmkpHvvIknLCAnMDExNzAyJywgJ+aOquaWvemhueebriddLAogIFsnMDQwNTAxMDAxMDAxJywgJ3N0YW5kYXJkJywgJ+euoemBk+mTuuiuvicsICcwNDA1MDEnLCAn5biC5pS/566h572R5bel56iLJ10KXQpmb3IgKGNvbnN0IFtjb2RlLCB0eXBlLCBzbmFtZSwgc2tleSwgYW5hbWVdIG9mIGNhc2VzKSB7CiAgY29uc3QgciA9IGNzLmNsYXNzaWZ5Q29kZShjb2RlKQogIG9rKHIudHlwZSA9PT0gdHlwZSwgYCR7Y29kZX0g57G75Z6LPSR7ci50eXBlfWApCiAgb2soci5zZWN0aW9uS2V5ID09PSBza2V5LCBgJHtjb2RlfSDliIbpg6jplK49JHtyLnNlY3Rpb25LZXl977yI5pyf5pybICR7c2tleX3vvIlgKQogIG9rKHIuc2VjdGlvbk5hbWUgPT09IHNuYW1lLCBgJHtjb2RlfSDliIbpg6jlkI09JHtyLnNlY3Rpb25OYW1lfe+8iOacn+acmyAke3NuYW1lfe+8iWApCiAgb2soci5hcHBlbmRpeE5hbWUgPT09IGFuYW1lLCBgJHtjb2RlfSDpmYTlvZU9JHtyLmFwcGVuZGl4TmFtZX3vvIjmnJ/mnJsgJHthbmFtZX3vvIlgKQp9Cgpjb25zb2xlLmxvZygnXG49PT0g6KGl5YWF56CBID09PScpCmZvciAoY29uc3QgY29kZSBvZiBbJzAzQjAwMScsICcwM0IwMDknLCAnMDFCMDA1J10pIHsKICBjb25zdCByID0gY3MuY2xhc3NpZnlDb2RlKGNvZGUpCiAgb2soci50eXBlID09PSAnc3VwcGxlbWVudCcsIGAke2NvZGV9IOexu+Weiz0ke3IudHlwZX1gKQogIG9rKCEhci5zZWN0aW9uS2V5ICYmIHIuc2VjdGlvbktleS5zdGFydHNXaXRoKCdTVVAtJyksIGAke2NvZGV9IOWIhumDqOmUrj0ke3Iuc2VjdGlvbktleX1gKQp9Cgpjb25zb2xlLmxvZygnXG49PT0g6LS555So56CBID09PScpCmZvciAoY29uc3QgY29kZSBvZiBbJ0NTMDAwMDEnLCAnQ1MwMDAwMicsICdBUVNHRi1BJywgJ0FRU0dGLUUnXSkgewogIGNvbnN0IHIgPSBjcy5jbGFzc2lmeUNvZGUoY29kZSkKICBvayhyLnR5cGUgPT09ICdmZWUnLCBgJHtjb2RlfSDnsbvlnos9JHtyLnR5cGV9YCkKICBvayhyLnNlY3Rpb25LZXkgPT09ICdGRUUnLCBgJHtjb2RlfSDliIbpg6jplK49JHtyLnNlY3Rpb25LZXl9YCkKfQoKY29uc29sZS5sb2coJ1xuPT09IOi0ueeUqOWQjeivhuWIqyA9PT0nKQpvayhjcy5pc0ZlZUl0ZW0oJ0NTMDAwMDEnLCAn5a6J5YWo5paH5piO546v5L+d6LS5JyksICdDUzAwMDAxIOWuieWFqOaWh+aYjueOr+S/nei0uSDihpIg6LS555So6aG5JykKb2soY3MuaXNGZWVJdGVtKCcnLCAn5Li05pe26K6+5pa96LS5JyksICfkuLTml7borr7mlr3otLkg4oaSIOi0ueeUqOmhuScpCm9rKCFjcy5pc0ZlZUl0ZW0oJzAxMTcwMTAwMTAwMScsICfnu7zlkIjohJrmiYvmnrYnKSwgJ+e7vOWQiOiEmuaJi+aetu+8iOWbveagh+aOquaWveegge+8ieKGkiDmjInliIbpg6jor63kuYnogZrnsbvvvIzpnZ7otLnnlKjpobknKQpvayghY3MuaXNGZWVJdGVtKCcwMTA0MDEwMDEwMDEnLCAn56CW5Z+656GAJyksICfnoJbln7rnoYAg4oaSIOmdnui0ueeUqOmhuScpCgpjb25zb2xlLmxvZygnXG49PT0g5YiG6YOo5o6S5bqPID09PScpCmNvbnN0IGtleXMgPSBbJzAxMDQwMScsICcwMzA1MDcnLCAnRkVFJywgJ1NVUC0wM0InLCAnMDExNzAyJ10Ka2V5cy5zb3J0KChhLCBiKSA9PiBjcy5zZWN0aW9uU29ydEtleShhKS5sb2NhbGVDb21wYXJlKGNzLnNlY3Rpb25Tb3J0S2V5KGIpKSkKb2soa2V5c1trZXlzLmxlbmd0aCAtIDFdID09PSAnRkVFJywgJ+i0ueeUqOWIhumDqOaOkuacgOWQju+8micgKyBrZXlzLmpvaW4oJyA8ICcpKQoKY29uc29sZS5sb2coYFxu57uT5p6c77yaJHtwYXNzfSDpgJrov4cgLyAke2ZhaWx9IOWksei0pWApCnByb2Nlc3MuZXhpdChmYWlsID8gMSA6IDApCg==
+/** L3 编码语义层测试：真实编码分类 + 分部名映射 + 费用识别 */
+import { pathToFileURL } from 'node:url'
+const ROOT = process.cwd()
+const cs = await import(pathToFileURL(`${ROOT}/src/utils/codeSemantics.js`).href)
+
+let pass = 0, fail = 0
+function ok(cond, msg) { if (cond) { pass++; console.log('  ✓ ' + msg) } else { fail++; console.log('  ✗ ' + msg) } }
+
+console.log('=== 国标 12 位码 ===')
+const cases = [
+  ['010401001001', 'standard', '砖砌体', '010401', '砌筑工程'],
+  ['010101001001', 'standard', '土方工程', '010101', '土石方工程'],
+  ['030507008019', 'standard', '安全防范系统工程', '030507', '建筑智能化工程'],
+  ['030411001001', 'standard', '配管', '030411', '电气设备安装工程'],
+  ['011702001001', 'standard', '混凝土模板及支架（撑）', '011702', '措施项目'],
+  ['040501001001', 'standard', '管道铺设', '040501', '市政管网工程']
+]
+for (const [code, type, sname, skey, aname] of cases) {
+  const r = cs.classifyCode(code)
+  ok(r.type === type, `${code} 类型=${r.type}`)
+  ok(r.sectionKey === skey, `${code} 分部键=${r.sectionKey}（期望 ${skey}）`)
+  ok(r.sectionName === sname, `${code} 分部名=${r.sectionName}（期望 ${sname}）`)
+  ok(r.appendixName === aname, `${code} 附录=${r.appendixName}（期望 ${aname}）`)
+}
+
+console.log('\n=== 补充码 ===')
+for (const code of ['03B001', '03B009', '01B005']) {
+  const r = cs.classifyCode(code)
+  ok(r.type === 'supplement', `${code} 类型=${r.type}`)
+  ok(!!r.sectionKey && r.sectionKey.startsWith('SUP-'), `${code} 分部键=${r.sectionKey}`)
+}
+
+console.log('\n=== 费用码 ===')
+for (const code of ['CS00001', 'CS00002', 'AQSGF-A', 'AQSGF-E']) {
+  const r = cs.classifyCode(code)
+  ok(r.type === 'fee', `${code} 类型=${r.type}`)
+  ok(r.sectionKey === 'FEE', `${code} 分部键=${r.sectionKey}`)
+}
+
+console.log('\n=== 费用名识别 ===')
+ok(cs.isFeeItem('CS00001', '安全文明环保费'), 'CS00001 安全文明环保费 → 费用项')
+ok(cs.isFeeItem('', '临时设施费'), '临时设施费 → 费用项')
+ok(!cs.isFeeItem('011701001001', '综合脚手架'), '综合脚手架（国标措施码）→ 按分部语义聚类，非费用项')
+ok(!cs.isFeeItem('010401001001', '砖基础'), '砖基础 → 非费用项')
+
+console.log('\n=== 分部排序 ===')
+const keys = ['010401', '030507', 'FEE', 'SUP-03B', '011702']
+keys.sort((a, b) => cs.sectionSortKey(a).localeCompare(cs.sectionSortKey(b)))
+ok(keys[keys.length - 1] === 'FEE', '费用分部排最后：' + keys.join(' < '))
+
+console.log(`\n结果：${pass} 通过 / ${fail} 失败`)
+process.exit(fail ? 1 : 0)

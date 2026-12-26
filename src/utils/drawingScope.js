@@ -1,1 +1,116 @@
-Ly8g5Zu+57q46Leo5bGC57qn5byV55So77yaCi8vIC0g6auY5bGC57qn5Zu+57q477yI5bel56iL57qnIC8g5Y2V6aG557qn77yJ5Y+v6KKr5L2O5bGC57qn77yI5Y2V6aG5IC8g5Y2V5L2N5bel56iL77yJ44CM5byV55So44CN6L+b6Ieq5bex55qE5Zu+57q45YiX6KGo77yMCi8vICAg5aSN55So5ZCM5LiA5Lu95Zu+57q45paH5Lu25LiO57Si5byV77yM5LiN6YeN5aSN5a+85YWl44CB5LiN5Lqn55Sf5paH5Lu25Ymv5pys44CCCi8vIC0g5byV55So5Y+q5pS55Zu+57q4IG1ldGEg55qEIHNpbmdsZUlkcyAvIHVuaXRJZHMg57Si5byV77yb5Yig6Zmk5Y6f5Zu+57q45pe25omA5pyJ5bGC57qn55qE5YiX6KGo5ZCM5pe25raI5aSx44CCCi8vIC0g5L2O5bGC57qn5a+85YWl5Zu+57q45pe277yMc2F2ZURyYXdpbmcg5Lya5oqK5Y6f5b2S5bGe5bGC57qn5YaZ5YWl57Si5byV77yM5a6e546w44CM6auY5bGC57qn5ZCM5q2l5pu05paw44CN44CCCmltcG9ydCB7CiAgZ2V0RHJhd2luZ3NCeVByb2plY3RBbGwsIGdldFByb2plY3REcmF3aW5ncywgZ2V0U2luZ2xlRHJhd2luZ3MsCiAgaXNEcmF3aW5nVmlzaWJsZUF0LCBnZXREcmF3aW5nTWV0YSwgdXBkYXRlRHJhd2luZ1Njb3BlSW5kZXgKfSBmcm9tICdAL3V0aWxzL2RiJwppbXBvcnQgeyBhdXRvTGlua0RyYXdpbmdUb0l0ZW1zLCB1bmxpbmtEcmF3aW5nRnJvbVNjb3BlIH0gZnJvbSAnQC91dGlscy9kcmF3aW5nTGluaycKCi8qKiDlm77nurjmmK/lkKbnlLHor6XlsYLnuqfjgIzljp/nlJ/mi6XmnInjgI3vvIjlnKjor6XlsYLnuqflr7zlhaXvvInvvIzogIzpnZ7ku47kuIrnuqflvJXnlKjov5vmnaUgKi8KZXhwb3J0IGZ1bmN0aW9uIGlzT3duZWRBdFNjb3BlKGQsIHNjb3BlID0ge30pIHsKICBpZiAoIWQpIHJldHVybiBmYWxzZQogIGlmIChzY29wZS51bml0SWQpIHJldHVybiBkLnVuaXRJZCA9PT0gc2NvcGUudW5pdElkCiAgaWYgKHNjb3BlLnNpbmdsZUlkKSByZXR1cm4gZC5zaW5nbGVJZCA9PT0gc2NvcGUuc2luZ2xlSWQKICByZXR1cm4gdHJ1ZSAvLyDlt6XnqIvpobXvvJrlt6XnqIvkuIvlhajpg6jlm77nurjpg73nrpfmnKzlt6XnqIvmi6XmnIkKfQoKLyoqCiAqIOWPluW+l+WPr+W8leeUqOWIsOebruagh+Wxgue6p+eahOWbvue6uOWAmemAie+8jOaMieadpea6kOWIhue7hOOAggogKiAtIOWNleS9jeW3peeoi++8muWPr+W8leeUqOOAjOacrOWNlemhueW3peeoi+Wbvue6uOOAje+8iOWQq+WFtuS4i+WQhOWNleS9jeW3peeoi+WvvOWFpeeahOWbvue6uO+8ieS4juOAjOacrOW3peeoi+Wbvue6uOOAje+8iOW3peeoi+e6p++8iQogKiAtIOWNlemhueW3peeoi++8muWPr+W8leeUqOOAjOacrOW3peeoi+Wbvue6uOOAje+8iOW3peeoi+e6p++8iQogKiAtIOW3peeoi++8muaXoOabtOmrmOWxgue6p++8jOi/lOWbnuepugogKiDlt7Lnu4/lnKjmnKzlsYLnuqflj6/op4HnmoTlm77nurjkvJrooqvmjpLpmaTjgIIKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBnZXRSZWZlcmVuY2VDYW5kaWRhdGVzKHsgcHJvamVjdElkLCBzaW5nbGVJZCA9ICcnLCB1bml0SWQgPSAnJyB9ID0ge30pIHsKICBjb25zdCBncm91cHMgPSBbXQogIGlmICghcHJvamVjdElkKSByZXR1cm4gZ3JvdXBzCiAgaWYgKHVuaXRJZCkgewogICAgaWYgKHNpbmdsZUlkKSB7CiAgICAgIGdyb3Vwcy5wdXNoKHsKICAgICAgICBrZXk6ICdzaW5nbGUnLAogICAgICAgIGxhYmVsOiAn5pys5Y2V6aG55bel56iL5Zu+57q4JywKICAgICAgICBsaXN0OiAoYXdhaXQgZ2V0U2luZ2xlRHJhd2luZ3Moc2luZ2xlSWQpKS5maWx0ZXIoZCA9PiAhaXNEcmF3aW5nVmlzaWJsZUF0KGQsIHsgdW5pdElkIH0pKQogICAgICB9KQogICAgfQogICAgZ3JvdXBzLnB1c2goewogICAgICBrZXk6ICdwcm9qZWN0JywKICAgICAgbGFiZWw6ICfmnKzlt6XnqIvlm77nurjvvIjlt6XnqIvnuqfvvIknLAogICAgICBsaXN0OiAoYXdhaXQgZ2V0UHJvamVjdERyYXdpbmdzKHByb2plY3RJZCkpLmZpbHRlcihkID0+ICFpc0RyYXdpbmdWaXNpYmxlQXQoZCwgeyB1bml0SWQgfSkpCiAgICB9KQogIH0gZWxzZSBpZiAoc2luZ2xlSWQpIHsKICAgIGdyb3Vwcy5wdXNoKHsKICAgICAga2V5OiAncHJvamVjdCcsCiAgICAgIGxhYmVsOiAn5pys5bel56iL5Zu+57q477yI5bel56iL57qn77yJJywKICAgICAgbGlzdDogKGF3YWl0IGdldFByb2plY3REcmF3aW5ncyhwcm9qZWN0SWQpKS5maWx0ZXIoZCA9PiAhaXNEcmF3aW5nVmlzaWJsZUF0KGQsIHsgc2luZ2xlSWQgfSkpCiAgICB9KQogIH0KICByZXR1cm4gZ3JvdXBzCn0KCi8qKgogKiDlvJXnlKjkuIDlvKDlm77nurjliLDnm67moIflsYLnuqfjgIIKICogLSDljZXkvY3lt6XnqIvvvJrlhpnlhaUgdW5pdElkc++8jOW5tuWQjOatpeaKiueItuWNlemhueW3peeoi+WKoOWFpSBzaW5nbGVJZHPvvIjkv53mjIHjgIzljZXkvY3lt6XnqIvlm77nurjlnKjljZXpobnliJfooajlj6/op4HjgI3kuI3lj5jlvI/vvIkKICogLSDljZXpobnlt6XnqIvvvJrlhpnlhaUgc2luZ2xlSWRzCiAqIC0g5byV55So5Yiw5Y2V5L2N5bel56iL5pe277yM5oyJ546w5pyJ6KeE5YiZ6Ieq5Yqo5YWz6IGU5Yiw6K+l5Y2V5L2N5bel56iL5LiL5YWo6YOo5riF5Y2V6aG5CiAqIEByZXR1cm5zIHtQcm9taXNlPHtvaywgbGlua2VkLCBhbHJlYWR5LCBuYW1lfT59CiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gcmVmZXJlbmNlRHJhd2luZ1RvU2NvcGUoZHJhd2luZ0lkLCBzY29wZSA9IHt9KSB7CiAgY29uc3QgbWV0YSA9IGF3YWl0IGdldERyYXdpbmdNZXRhKGRyYXdpbmdJZCkKICBpZiAoIW1ldGEpIHJldHVybiB7IG9rOiBmYWxzZSwgbGlua2VkOiAwLCBhbHJlYWR5OiBmYWxzZSwgbmFtZTogJycgfQogIGNvbnN0IGFscmVhZHkgPSBpc0RyYXdpbmdWaXNpYmxlQXQobWV0YSwgc2NvcGUpCiAgY29uc3QgYWRkID0ge30KICBpZiAoc2NvcGUudW5pdElkKSB7CiAgICBhZGQudW5pdElkID0gc2NvcGUudW5pdElkCiAgICAvLyDkv53mjIHkuI3lj5jlvI/vvJrljZXkvY3lt6XnqIvlj6/op4HnmoTlm77nurjvvIzlhbbniLbljZXpobnlt6XnqIvliJfooajkuZ/lj6/op4EKICAgIGlmIChzY29wZS5zaW5nbGVJZCkgYWRkLnNpbmdsZUlkID0gc2NvcGUuc2luZ2xlSWQKICB9IGVsc2UgaWYgKHNjb3BlLnNpbmdsZUlkKSB7CiAgICBhZGQuc2luZ2xlSWQgPSBzY29wZS5zaW5nbGVJZAogIH0KICBjb25zdCB1cGRhdGVkID0gYXdhaXQgdXBkYXRlRHJhd2luZ1Njb3BlSW5kZXgoZHJhd2luZ0lkLCB7IGFkZCB9KQogIGxldCBsaW5rZWQgPSAwCiAgLy8g5byV55So5Yiw5Y2V5L2N5bel56iL77ya5LiO55u05o6l5a+85YWl5Y2V5L2N5bel56iL5LiA6Ie077yM6Ieq5Yqo5YWz6IGU5pys5Y2V5L2N5bel56iL5LiL5YWo6YOo5riF5Y2V6aG5CiAgaWYgKHNjb3BlLnVuaXRJZCAmJiB1cGRhdGVkICYmICFhbHJlYWR5KSB7CiAgICB0cnkgeyBsaW5rZWQgPSBhd2FpdCBhdXRvTGlua0RyYXdpbmdUb0l0ZW1zKHsgLi4udXBkYXRlZCwgdW5pdElkOiBzY29wZS51bml0SWQgfSkgfSBjYXRjaCAoZSkgeyAvKiDlhbPogZTlpLHotKXkuI3lvbHlk43lvJXnlKggKi8gfQogIH0KICByZXR1cm4geyBvazogdHJ1ZSwgbGlua2VkLCBhbHJlYWR5LCBuYW1lOiBtZXRhLm5hbWUgfHwgJ+Wbvue6uCcgfQp9CgovKioKICog5Y+W5raI55uu5qCH5bGC57qn5a+56K+l5Zu+57q455qE5byV55So77yI5Y+q56e76Zmk57Si5byV77yM5LiN5Yig6Zmk5Zu+57q45paH5Lu277yJ44CCCiAqIOWvueWOn+eUn+aLpeacieeahOWbvue6uOiwg+eUqOaXoOaEj+S5ie+8jOiwg+eUqOaWueW6lOWFiOWIpOaWrSBpc093bmVkQXRTY29wZeOAggogKiDljZXkvY3lt6XnqIvlj5bmtojlvJXnlKjml7bvvIzlkIzmraXmuIXnkIbor6XljZXkvY3lt6XnqIvmuIXljZXpobnph4zoh6rliqjlhbPogZTnmoTlm77nurggaWTjgIIKICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiB1bnJlZmVyZW5jZURyYXdpbmdGcm9tU2NvcGUoZHJhd2luZ0lkLCBzY29wZSA9IHt9LCBvcHRpb25zID0ge30pIHsKICBjb25zdCBtZXRhID0gYXdhaXQgZ2V0RHJhd2luZ01ldGEoZHJhd2luZ0lkKQogIGlmICghbWV0YSkgcmV0dXJuIG51bGwKICBjb25zdCByZW1vdmUgPSB7fQogIGlmIChzY29wZS51bml0SWQpIHsKICAgIHJlbW92ZS51bml0SWQgPSBzY29wZS51bml0SWQKICAgIC8vIOiLpeeItuWNlemhueW3peeoi+S4i+ayoeacieWFtuWug+WNleS9jeW3peeoi+S7jeW8leeUqOivpeWbvue6uO+8jOS4lOWbvue6uOW5tumdnuWOn+eUn+W9kuWxnuivpeWNlemhue+8jAogICAgLy8g5YiZ5ZCM5q2l56e76Zmk54i25Y2V6aG555qE57Si5byV77yM6YG/5YWN5Y2V6aG55YiX6KGo5q6L55WZ5bey5peg5p2l5rqQ55qE5byV55So44CCCiAgICBjb25zdCBzaWJsaW5ncyA9IEFycmF5LmlzQXJyYXkob3B0aW9ucy5zaWJsaW5nVW5pdElkcykgPyBvcHRpb25zLnNpYmxpbmdVbml0SWRzIDogW10KICAgIGNvbnN0IHJlbWFpblVuaXRzID0gKEFycmF5LmlzQXJyYXkobWV0YS51bml0SWRzKSA/IG1ldGEudW5pdElkcyA6IChtZXRhLnVuaXRJZCA/IFttZXRhLnVuaXRJZF0gOiBbXSkpCiAgICAgIC5maWx0ZXIodSA9PiB1ICE9PSBzY29wZS51bml0SWQgJiYgc2libGluZ3MuaW5jbHVkZXModSkpCiAgICBpZiAoc2NvcGUuc2luZ2xlSWQgJiYgIXJlbWFpblVuaXRzLmxlbmd0aCAmJiBtZXRhLnNpbmdsZUlkICE9PSBzY29wZS5zaW5nbGVJZCkgewogICAgICByZW1vdmUuc2luZ2xlSWQgPSBzY29wZS5zaW5nbGVJZAogICAgfQogIH0gZWxzZSBpZiAoc2NvcGUuc2luZ2xlSWQpIHsKICAgIHJlbW92ZS5zaW5nbGVJZCA9IHNjb3BlLnNpbmdsZUlkCiAgfQogIGNvbnN0IHVwZGF0ZWQgPSBhd2FpdCB1cGRhdGVEcmF3aW5nU2NvcGVJbmRleChkcmF3aW5nSWQsIHsgcmVtb3ZlIH0pCiAgaWYgKHNjb3BlLnVuaXRJZCkgewogICAgdHJ5IHsgYXdhaXQgdW5saW5rRHJhd2luZ0Zyb21TY29wZShzY29wZS5wcm9qZWN0SWQgfHwgbWV0YS5wcm9qZWN0SWQsIGRyYXdpbmdJZCwgeyB1bml0SWQ6IHNjb3BlLnVuaXRJZCB9KSB9IGNhdGNoIChlKSB7IC8qIGlnbm9yZSAqLyB9CiAgfQogIHJldHVybiB1cGRhdGVkCn0KCi8qKiDlgJnpgInlm77nurjnmoTmnaXmupDor7TmmI7vvIjlsZXnpLrlnKjlvJXnlKjlvLnnqpfph4zvvIkgKi8KZXhwb3J0IGZ1bmN0aW9uIGNhbmRpZGF0ZVNvdXJjZUxhYmVsKGQpIHsKICBpZiAoIWQpIHJldHVybiAnJwogIGlmIChkLnVuaXRJZCkgcmV0dXJuICfljZXkvY3lt6XnqIvlm77nurgnCiAgaWYgKGQuc2luZ2xlSWQpIHJldHVybiAn5Y2V6aG55bel56iL5Zu+57q4JwogIHJldHVybiAn5bel56iL57qn5Zu+57q4Jwp9Cg==
+// 图纸跨层级引用：
+// - 高层级图纸（工程级 / 单项级）可被低层级（单项 / 单位工程）「引用」进自己的图纸列表，
+//   复用同一份图纸文件与索引，不重复导入、不产生文件副本。
+// - 引用只改图纸 meta 的 singleIds / unitIds 索引；删除原图纸时所有层级的列表同时消失。
+// - 低层级导入图纸时，saveDrawing 会把原归属层级写入索引，实现「高层级同步更新」。
+import {
+  getDrawingsByProjectAll, getProjectDrawings, getSingleDrawings,
+  isDrawingVisibleAt, getDrawingMeta, updateDrawingScopeIndex
+} from '@/utils/db'
+import { autoLinkDrawingToItems, unlinkDrawingFromScope } from '@/utils/drawingLink'
+
+/** 图纸是否由该层级「原生拥有」（在该层级导入），而非从上级引用进来 */
+export function isOwnedAtScope(d, scope = {}) {
+  if (!d) return false
+  if (scope.unitId) return d.unitId === scope.unitId
+  if (scope.singleId) return d.singleId === scope.singleId
+  return true // 工程页：工程下全部图纸都算本工程拥有
+}
+
+/**
+ * 取得可引用到目标层级的图纸候选，按来源分组。
+ * - 单位工程：可引用「本单项工程图纸」（含其下各单位工程导入的图纸）与「本工程图纸」（工程级）
+ * - 单项工程：可引用「本工程图纸」（工程级）
+ * - 工程：无更高层级，返回空
+ * 已经在本层级可见的图纸会被排除。
+ */
+export async function getReferenceCandidates({ projectId, singleId = '', unitId = '' } = {}) {
+  const groups = []
+  if (!projectId) return groups
+  if (unitId) {
+    if (singleId) {
+      groups.push({
+        key: 'single',
+        label: '本单项工程图纸',
+        list: (await getSingleDrawings(singleId)).filter(d => !isDrawingVisibleAt(d, { unitId }))
+      })
+    }
+    groups.push({
+      key: 'project',
+      label: '本工程图纸（工程级）',
+      list: (await getProjectDrawings(projectId)).filter(d => !isDrawingVisibleAt(d, { unitId }))
+    })
+  } else if (singleId) {
+    groups.push({
+      key: 'project',
+      label: '本工程图纸（工程级）',
+      list: (await getProjectDrawings(projectId)).filter(d => !isDrawingVisibleAt(d, { singleId }))
+    })
+  }
+  return groups
+}
+
+/**
+ * 引用一张图纸到目标层级。
+ * - 单位工程：写入 unitIds，并同步把父单项工程加入 singleIds（保持「单位工程图纸在单项列表可见」不变式）
+ * - 单项工程：写入 singleIds
+ * - 引用到单位工程时，按现有规则自动关联到该单位工程下全部清单项
+ * @returns {Promise<{ok, linked, already, name}>}
+ */
+export async function referenceDrawingToScope(drawingId, scope = {}) {
+  const meta = await getDrawingMeta(drawingId)
+  if (!meta) return { ok: false, linked: 0, already: false, name: '' }
+  const already = isDrawingVisibleAt(meta, scope)
+  const add = {}
+  if (scope.unitId) {
+    add.unitId = scope.unitId
+    // 保持不变式：单位工程可见的图纸，其父单项工程列表也可见
+    if (scope.singleId) add.singleId = scope.singleId
+  } else if (scope.singleId) {
+    add.singleId = scope.singleId
+  }
+  const updated = await updateDrawingScopeIndex(drawingId, { add })
+  let linked = 0
+  // 引用到单位工程：与直接导入单位工程一致，自动关联本单位工程下全部清单项
+  if (scope.unitId && updated && !already) {
+    try { linked = await autoLinkDrawingToItems({ ...updated, unitId: scope.unitId }) } catch (e) { /* 关联失败不影响引用 */ }
+  }
+  return { ok: true, linked, already, name: meta.name || '图纸' }
+}
+
+/**
+ * 取消目标层级对该图纸的引用（只移除索引，不删除图纸文件）。
+ * 对原生拥有的图纸调用无意义，调用方应先判断 isOwnedAtScope。
+ * 单位工程取消引用时，同步清理该单位工程清单项里自动关联的图纸 id。
+ */
+export async function unreferenceDrawingFromScope(drawingId, scope = {}, options = {}) {
+  const meta = await getDrawingMeta(drawingId)
+  if (!meta) return null
+  const remove = {}
+  if (scope.unitId) {
+    remove.unitId = scope.unitId
+    // 若父单项工程下没有其它单位工程仍引用该图纸，且图纸并非原生归属该单项，
+    // 则同步移除父单项的索引，避免单项列表残留已无来源的引用。
+    const siblings = Array.isArray(options.siblingUnitIds) ? options.siblingUnitIds : []
+    const remainUnits = (Array.isArray(meta.unitIds) ? meta.unitIds : (meta.unitId ? [meta.unitId] : []))
+      .filter(u => u !== scope.unitId && siblings.includes(u))
+    if (scope.singleId && !remainUnits.length && meta.singleId !== scope.singleId) {
+      remove.singleId = scope.singleId
+    }
+  } else if (scope.singleId) {
+    remove.singleId = scope.singleId
+  }
+  const updated = await updateDrawingScopeIndex(drawingId, { remove })
+  if (scope.unitId) {
+    try { await unlinkDrawingFromScope(scope.projectId || meta.projectId, drawingId, { unitId: scope.unitId }) } catch (e) { /* ignore */ }
+  }
+  return updated
+}
+
+/** 候选图纸的来源说明（展示在引用弹窗里） */
+export function candidateSourceLabel(d) {
+  if (!d) return ''
+  if (d.unitId) return '单位工程图纸'
+  if (d.singleId) return '单项工程图纸'
+  return '工程级图纸'
+}

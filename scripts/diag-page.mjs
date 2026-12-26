@@ -1,1 +1,23 @@
-Ly8g6K+K5pat77ya6YCQ6KGM5omT5Y2w5oyH5a6a6aG155qE5omA5pyJIHJvd++8iOWQqyBjZWxsIOaWh+acrOS4jiB477yJ77yM55So5LqO6KeC5a+f5YiG6YOo5qCH6aKY6KGM5b2i5oCBCmltcG9ydCB7IHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgcCA9IHByb2Nlc3MuYXJndlsyXQpjb25zdCBmcm9tID0gTnVtYmVyKHByb2Nlc3MuYXJndlszXSB8fCAxKQpjb25zdCB0byA9IE51bWJlcihwcm9jZXNzLmFyZ3ZbNF0gfHwgMykKY29uc3Qga3cgPSBwcm9jZXNzLmFyZ3ZbNV0gfHwgJycKY29uc3QgZGF0YSA9IG5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhwKSkKY29uc3QgcGRmID0gYXdhaXQgcGRmanNMaWIuZ2V0RG9jdW1lbnQoeyBkYXRhLCB1c2VTeXN0ZW1Gb250czogdHJ1ZSB9KS5wcm9taXNlCmNvbnNvbGUubG9nKCfpobXmlbAnLCBwZGYubnVtUGFnZXMpCmZvciAobGV0IGkgPSBmcm9tOyBpIDw9IE1hdGgubWluKHRvLCBwZGYubnVtUGFnZXMpOyBpKyspIHsKICBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpCiAgY29uc3QgcnMgPSBpbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykKICBjb25zb2xlLmxvZyhgXG49PT09PT09PT09IFBBR0UgJHtpfSAoJHtycy5sZW5ndGh9IHJvd3MpID09PT09PT09PT1gKQogIGZvciAoY29uc3QgciBvZiBycykgewogICAgY29uc3QgbGluZSA9IChyLmNlbGxzIHx8IFtdKS5tYXAoY2MgPT4gYCR7SlNPTi5zdHJpbmdpZnkoY2Mucyl9QCR7TWF0aC5yb3VuZChjYy54KX1gKS5qb2luKCcgICcpCiAgICBpZiAoa3cgJiYgIWxpbmUuaW5jbHVkZXMoa3cpKSBjb250aW51ZQogICAgY29uc29sZS5sb2cobGluZSkKICB9Cn0K
+// 诊断：逐行打印指定页的所有 row（含 cell 文本与 x），用于观察分部标题行形态
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const p = process.argv[2]
+const from = Number(process.argv[3] || 1)
+const to = Number(process.argv[4] || 3)
+const kw = process.argv[5] || ''
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+console.log('页数', pdf.numPages)
+for (let i = from; i <= Math.min(to, pdf.numPages); i++) {
+  const c = await (await pdf.getPage(i)).getTextContent()
+  const rs = imp.pdfItemsToRows(c.items)
+  console.log(`\n========== PAGE ${i} (${rs.length} rows) ==========`)
+  for (const r of rs) {
+    const line = (r.cells || []).map(cc => `${JSON.stringify(cc.s)}@${Math.round(cc.x)}`).join('  ')
+    if (kw && !line.includes(kw)) continue
+    console.log(line)
+  }
+}

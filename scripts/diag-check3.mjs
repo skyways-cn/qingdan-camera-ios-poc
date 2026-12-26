@@ -1,1 +1,18 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCB0YmwgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBwID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHtkYXRhLHVzZVN5c3RlbUZvbnRzOnRydWUsdmVyYm9zaXR5OjB9KS5wcm9taXNlCmNvbnN0IHJvd3M9W10KZm9yKGxldCBpPTE7aTw9cGRmLm51bVBhZ2VzO2krKyl7dHJ5e2NvbnN0IGM9YXdhaXQoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCk7cm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKS5tYXAocj0+KHsuLi5yLHBhZ2U6aX0pKSl9Y2F0Y2h7fX0KY29uc3QgbT10YmwuYnVpbGRUYWJsZU1vZGVsKHJvd3MpCmNvbnNvbGUubG9nKCdNT0RFTCcsSlNPTi5zdHJpbmdpZnkoe2NvZGVYOm0uY29kZVgsY29kZUNvbHM6bS5jb2RlQ29scyxuYW1lWDptLm5hbWVYLGRlc2NYOm0uZGVzY1gsZGF0YVJvd3M6bS5kYXRhUm93cy5zaXplfSkpCmNvbnN0IHBhcnNlZD1pbXAucGFyc2VQZGZTZW1hbnRpY1YyKHJvd3MscC5zcGxpdCgnLycpLnBvcCgpKQpsZXQgbG93PVtdLHRvdGFsPTAKZm9yKGNvbnN0IHNwIG9mIHBhcnNlZC5zaW5nbGVQcm9qZWN0cylmb3IoY29uc3QgdSBvZiBzcC51bml0cylmb3IoY29uc3QgcyBvZiB1LnNlY3Rpb25zKWZvcihjb25zdCBpdCBvZiBzLml0ZW1zKXt0b3RhbCsrO2lmKGl0LmNvbmZpZGVuY2U9PT0nbG93Jylsb3cucHVzaChgJHtpdC5jb2RlfXwke2l0Lm5hbWV9fCR7cy5uYW1lfWApfQpjb25zb2xlLmxvZygn6aG5PScsdG90YWwsJ2xvdz0nLGxvdy5sZW5ndGgpCmNvbnNvbGUubG9nKCfkvY7nva7kv6E6Jyxsb3cuam9pbignXG4gICcpKQo=
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const p = process.argv[2]
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+const rows=[]
+for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+const m=tbl.buildTableModel(rows)
+console.log('MODEL',JSON.stringify({codeX:m.codeX,codeCols:m.codeCols,nameX:m.nameX,descX:m.descX,dataRows:m.dataRows.size}))
+const parsed=imp.parsePdfSemanticV2(rows,p.split('/').pop())
+let low=[],total=0
+for(const sp of parsed.singleProjects)for(const u of sp.units)for(const s of u.sections)for(const it of s.items){total++;if(it.confidence==='low')low.push(`${it.code}|${it.name}|${s.name}`)}
+console.log('项=',total,'low=',low.length)
+console.log('低置信:',low.join('\n  '))

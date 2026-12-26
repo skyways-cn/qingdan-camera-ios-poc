@@ -1,1 +1,24 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgRElSID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpjb25zdCBmID0gcmVhZGRpclN5bmMoRElSKS5maW5kKHggPT4geC5pbmNsdWRlcygn6L+U5Lmh5Yib5Lia5ZutJykpCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7RElSfS8ke2Z9YCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUsIHZlcmJvc2l0eTogMCB9KS5wcm9taXNlCmNvbnN0IHJvd3MgPSBbXQpmb3IgKGxldCBpID0gMTsgaSA8PSBwZGYubnVtUGFnZXM7IGkrKykgeyB0cnkgeyBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpOyByb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyID0+ICh7IC4uLnIsIHBhZ2U6IGkgfSkpKSB9IGNhdGNoIHt9IH0KY29uc3QgcGFnZXMgPSBuZXcgU2V0KCkKZm9yIChjb25zdCByIG9mIHJvd3MpIGlmIChyLmNlbGxzLnNvbWUoYyA9PiAv5bel56iL5ZCN56ewLirpo5/loIIuKuepuuiwg+W3peeoiy8udGVzdChjLnMpKSkgcGFnZXMuYWRkKHIucGFnZSkKY29uc29sZS5sb2coJ+mjn+WggijnqbrosIPlt6XnqIspIOmhtScsIFsuLi5wYWdlc10pCmNvbnN0IHBnID0gWy4uLnBhZ2VzXS5zb3J0KChhLGIpPT5hLWIpCmZvciAoY29uc3QgcCBvZiBwZykgewogIGNvbnN0IHJzID0gcm93cy5tYXAoKHIsaSk9PltpLHJdKS5maWx0ZXIoKFtpLHJdKSA9PiByLnBhZ2UgPT09IHApCiAgaWYgKHJzLnNvbWUoKFtpLHJdKSA9PiAvMDMxMzAxMDE3MDAxLy50ZXN0KHIuY2VsbHMubWFwKGM9PmMucykuam9pbignJykpKSkgewogICAgY29uc3QgaWkgPSBycy5maW5kKChbaSxyXSkgPT4gLzAzMTMwMTAxNzAwMS8udGVzdChyLmNlbGxzLm1hcChjPT5jLnMpLmpvaW4oJycpKSlbMF0KICAgIGNvbnNvbGUubG9nKGBcbj09PSBwPSR7cH0gaT0ke2lpfSA9PT1gKQogICAgZm9yIChsZXQgayA9IGlpIC0gODsgayA8PSBpaSArIDI7IGsrKykgY29uc29sZS5sb2coYCAgJHtrfSBwJHtyb3dzW2tdLnBhZ2V9OiAke3Jvd3Nba10uY2VsbHMubWFwKHo9PmAke3oueC50b0ZpeGVkKDEpfToke3ouc31gKS5qb2luKCcgfCAnKX1gKQogICAgYnJlYWsKICB9Cn0K
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const f = readdirSync(DIR).find(x => x.includes('返乡创业园'))
+const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) { try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {} }
+const pages = new Set()
+for (const r of rows) if (r.cells.some(c => /工程名称.*食堂.*空调工程/.test(c.s))) pages.add(r.page)
+console.log('食堂(空调工程) 页', [...pages])
+const pg = [...pages].sort((a,b)=>a-b)
+for (const p of pg) {
+  const rs = rows.map((r,i)=>[i,r]).filter(([i,r]) => r.page === p)
+  if (rs.some(([i,r]) => /031301017001/.test(r.cells.map(c=>c.s).join('')))) {
+    const ii = rs.find(([i,r]) => /031301017001/.test(r.cells.map(c=>c.s).join('')))[0]
+    console.log(`\n=== p=${p} i=${ii} ===`)
+    for (let k = ii - 8; k <= ii + 2; k++) console.log(`  ${k} p${rows[k].page}: ${rows[k].cells.map(z=>`${z.x.toFixed(1)}:${z.s}`).join(' | ')}`)
+    break
+  }
+}

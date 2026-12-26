@@ -1,1 +1,21 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCB0YmwgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBwID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUgfSkucHJvbWlzZQpjb25zdCByb3dzID0gW10KZm9yIChsZXQgaSA9IDE7IGkgPD0gcGRmLm51bVBhZ2VzOyBpKyspIHsgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKTsgcm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKSkgfQpjb25zdCBtb2RlbCA9IHRibC5idWlsZFRhYmxlTW9kZWwocm93cykKY29uc3QgciA9IGltcC5wYXJzZVBkZlNlbWFudGljVjIocm93cywgcCkKbGV0IHRvdGFsID0gMCwgaXRlbXMgPSAwCmZvciAoY29uc3Qgc3Agb2Ygci5zaW5nbGVQcm9qZWN0cykgZm9yIChjb25zdCB1IG9mIHNwLnVuaXRzKSB7CiAgbGV0IHVzdW0gPSAwLCB1YyA9IDAKICBmb3IgKGNvbnN0IHMgb2YgdS5zZWN0aW9ucykgZm9yIChjb25zdCBpdCBvZiBzLml0ZW1zKSB7IHVzdW0gKz0gaXQudG90YWxQcmljZTsgdWMrKyB9CiAgdG90YWwgKz0gdXN1bTsgaXRlbXMgKz0gdWMKICBjb25zb2xlLmxvZyhgJHtzcC5uYW1lLnNsaWNlKDAsMTApfSB8ICR7dS5uYW1lLnNsaWNlKDAsMjIpLnBhZEVuZCgyMil9IOWIhumDqCR7U3RyaW5nKHUuc2VjdGlvbnMubGVuZ3RoKS5wYWRTdGFydCgyKX0g6aG5JHtTdHJpbmcodWMpLnBhZFN0YXJ0KDMpfSDlkIjorqE9JHt1c3VtLnRvRml4ZWQoMil9YCkKfQpjb25zb2xlLmxvZyhg5oC76K6hOiDmlbDmja7ooYw9JHttb2RlbD9tb2RlbC5kYXRhUm93cy5zaXplOjB9IOino+aekOmhuT0ke2l0ZW1zfSDmgLvku7c9JHt0b3RhbC50b0ZpeGVkKDIpfWApCg==
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const p = process.argv[2]
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items)) }
+const model = tbl.buildTableModel(rows)
+const r = imp.parsePdfSemanticV2(rows, p)
+let total = 0, items = 0
+for (const sp of r.singleProjects) for (const u of sp.units) {
+  let usum = 0, uc = 0
+  for (const s of u.sections) for (const it of s.items) { usum += it.totalPrice; uc++ }
+  total += usum; items += uc
+  console.log(`${sp.name.slice(0,10)} | ${u.name.slice(0,22).padEnd(22)} 分部${String(u.sections.length).padStart(2)} 项${String(uc).padStart(3)} 合计=${usum.toFixed(2)}`)
+}
+console.log(`总计: 数据行=${model?model.dataRows.size:0} 解析项=${items} 总价=${total.toFixed(2)}`)

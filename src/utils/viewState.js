@@ -1,1 +1,48 @@
-aW1wb3J0IHsgcmVhY3RpdmUgfSBmcm9tICd2dWUnCgovKioKICog5Y2V6aG55bel56iL6aG177yI5riF5Y2V55WM6Z2i77yJ55qE55WM6Z2i54q25oCB57yT5a2Y77yaCiAqIOi/m+WFpea4heWNlemhueaLjeeFp+mhteWGjei/lOWbnuaXtu+8jOS/neaMgeeUqOaIt+emu+W8gOWJjeeahOWNleS9jeW3peeoiy/liIbpg6jliIbpobnmipjlj6DnirbmgIHjgIEKICog6aG555uu54m55b6BL+Wkh+azqOWxleW8gOeKtuaAgeS7peWPiua7muWKqOS9jee9ru+8jOS4jeWGjeWFqOmDqOaUtui1t+OAggogKi8KZXhwb3J0IGNvbnN0IHNpbmdsZVZpZXdTdGF0ZXMgPSByZWFjdGl2ZSh7fSkKCmV4cG9ydCBmdW5jdGlvbiBnZXRTaW5nbGVWaWV3U3RhdGUoc2luZ2xlSWQpIHsKICBjb25zdCBrZXkgPSBzaW5nbGVJZCB8fCAnX2RlZmF1bHQnCiAgaWYgKCFzaW5nbGVWaWV3U3RhdGVzW2tleV0pIHsKICAgIHNpbmdsZVZpZXdTdGF0ZXNba2V5XSA9IHsKICAgICAgZXhwYW5kZWQ6IHt9LAogICAgICBleHBhbmRlZERlc2M6IHt9LAogICAgICBleHBhbmRlZE5vdGU6IHt9LAogICAgICBzY3JvbGxUb3A6IDAKICAgIH0KICB9CiAgcmV0dXJuIHNpbmdsZVZpZXdTdGF0ZXNba2V5XQp9CgpleHBvcnQgZnVuY3Rpb24gY2xlYXJTaW5nbGVWaWV3U3RhdGUoc2luZ2xlSWQpIHsKICBpZiAoc2luZ2xlSWQgJiYgc2luZ2xlVmlld1N0YXRlc1tzaW5nbGVJZF0pIGRlbGV0ZSBzaW5nbGVWaWV3U3RhdGVzW3NpbmdsZUlkXQp9CgovKioKICog5Y2V5L2N5bel56iL6aG177yIVW5pdFZpZXfvvInnmoTnlYzpnaLnirbmgIHnvJPlrZjvvJrmjIkgdW5pdElkIOWMuuWIhuOAggogKiDov5vlhaXmuIXljZXpobnmi43nhafpobXlho3ov5Tlm57ml7bvvIzkv53mjIHliIbpg6jliIbpobnlsZXlvIDnirbmgIHjgIHpobnnm67nibnlvoEv5aSH5rOo5bGV5byA54q25oCB5LiO5rua5Yqo5L2N572u44CCCiAqLwpleHBvcnQgY29uc3QgdW5pdFZpZXdTdGF0ZXMgPSByZWFjdGl2ZSh7fSkKCmV4cG9ydCBmdW5jdGlvbiBnZXRVbml0Vmlld1N0YXRlKHVuaXRJZCkgewogIGNvbnN0IGtleSA9IHVuaXRJZCB8fCAnX2RlZmF1bHQnCiAgaWYgKCF1bml0Vmlld1N0YXRlc1trZXldKSB7CiAgICB1bml0Vmlld1N0YXRlc1trZXldID0gewogICAgICBleHBhbmRlZDoge30sCiAgICAgIGV4cGFuZGVkRGVzYzoge30sCiAgICAgIGV4cGFuZGVkTm90ZToge30sCiAgICAgIHNjcm9sbFRvcDogMAogICAgfQogIH0KICByZXR1cm4gdW5pdFZpZXdTdGF0ZXNba2V5XQp9CgpleHBvcnQgZnVuY3Rpb24gY2xlYXJVbml0Vmlld1N0YXRlKHVuaXRJZCkgewogIGlmICh1bml0SWQgJiYgdW5pdFZpZXdTdGF0ZXNbdW5pdElkXSkgZGVsZXRlIHVuaXRWaWV3U3RhdGVzW3VuaXRJZF0KfQo=
+import { reactive } from 'vue'
+
+/**
+ * 单项工程页（清单界面）的界面状态缓存：
+ * 进入清单项拍照页再返回时，保持用户离开前的单位工程/分部分项折叠状态、
+ * 项目特征/备注展开状态以及滚动位置，不再全部收起。
+ */
+export const singleViewStates = reactive({})
+
+export function getSingleViewState(singleId) {
+  const key = singleId || '_default'
+  if (!singleViewStates[key]) {
+    singleViewStates[key] = {
+      expanded: {},
+      expandedDesc: {},
+      expandedNote: {},
+      scrollTop: 0
+    }
+  }
+  return singleViewStates[key]
+}
+
+export function clearSingleViewState(singleId) {
+  if (singleId && singleViewStates[singleId]) delete singleViewStates[singleId]
+}
+
+/**
+ * 单位工程页（UnitView）的界面状态缓存：按 unitId 区分。
+ * 进入清单项拍照页再返回时，保持分部分项展开状态、项目特征/备注展开状态与滚动位置。
+ */
+export const unitViewStates = reactive({})
+
+export function getUnitViewState(unitId) {
+  const key = unitId || '_default'
+  if (!unitViewStates[key]) {
+    unitViewStates[key] = {
+      expanded: {},
+      expandedDesc: {},
+      expandedNote: {},
+      scrollTop: 0
+    }
+  }
+  return unitViewStates[key]
+}
+
+export function clearUnitViewState(unitId) {
+  if (unitId && unitViewStates[unitId]) delete unitViewStates[unitId]
+}

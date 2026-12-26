@@ -1,1 +1,42 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCB3cml0ZUZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwZGZQYXRoID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGL+i/lOS5oeWIm+S4muWbrS3mlrDog73mupDmoLjlv4Ppm7bpg6jku7bkuqfkuJrlm61B5Yy65bu66K6+6aG555uuLee7k+eul++8iOaMiei0ouWuoeS7t+iwg+aVtOaxh+aAuzIwMjQuNy4yMO+8iS3miZPljbDniYgucGRmJwpjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKHBkZlBhdGgpKQpjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlIH0pLnByb21pc2UKY29uc3Qgcm93cyA9IFtdCmZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKQogIGNvbnN0IHJzID0gaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpCiAgZm9yIChjb25zdCByIG9mIHJzKSByb3dzLnB1c2goeyAuLi5yLCBwYWdlOiBpIH0pCn0KY29uc3QgcGFyc2VkID0gaW1wLnBhcnNlUGRmU2VtYW50aWNWMihyb3dzLCBwZGZQYXRoLnNwbGl0KCcvJykucG9wKCkpCmNvbnNvbGUubG9nKCdwcm9qZWN0TmFtZScsIHBhcnNlZC5wcm9qZWN0TmFtZSwgJ3NpbmdsZXMnLCBwYXJzZWQuc2luZ2xlUHJvamVjdHMubGVuZ3RoKQpsZXQgdG90YWxJdGVtcyA9IDAKY29uc3Qgc2VjTGlzdCA9IFtdCmZvciAoY29uc3Qgc3Agb2YgcGFyc2VkLnNpbmdsZVByb2plY3RzKSB7CiAgZm9yIChjb25zdCB1IG9mIHNwLnVuaXRzKSB7CiAgICBmb3IgKGNvbnN0IHMgb2YgdS5zZWN0aW9ucykgewogICAgICB0b3RhbEl0ZW1zICs9IHMuaXRlbXMubGVuZ3RoCiAgICAgIHNlY0xpc3QucHVzaCh7IHNpbmdsZTogc3AubmFtZSwgdW5pdDogdS5uYW1lLCBzZWM6IHMubmFtZSwgbjogcy5pdGVtcy5sZW5ndGgsCiAgICAgICAgZmlyc3RDb2Rlczogcy5pdGVtcy5zbGljZSgwLDMpLm1hcChpPT5pLmNvZGUpLmpvaW4oJ3wnKSwKICAgICAgICBmaXJzdE5hbWVzOiBzLml0ZW1zLnNsaWNlKDAsMikubWFwKGk9PmkubmFtZSkuam9pbignfCcpIH0pCiAgICB9CiAgfQp9CmNvbnNvbGUubG9nKCd0b3RhbEl0ZW1zJywgdG90YWxJdGVtcywgJ3NlY3Rpb25zJywgc2VjTGlzdC5sZW5ndGgpCi8vIOaJvuWHuuaOquaWveebuOWFs+WIhumDqApjb25zb2xlLmxvZygnXG49PT0g5o6q5pa955u45YWz5YiG6YOoID09PScpCmZvciAoY29uc3QgcyBvZiBzZWNMaXN0KSBpZiAoL+aOquaWvS8udGVzdChzLnNlYykgfHwgL+aOquaWvS8udGVzdChzLnVuaXQpKSBjb25zb2xlLmxvZyhKU09OLnN0cmluZ2lmeShzKSkKLy8g5om+5Ye657yW56CB5byC5bi4L+WQjeensOWQq+e8lueggeeahOmhuQpjb25zb2xlLmxvZygnXG49PT0g5ZCN56ew5ZCr57yW56CB55qE6aG577yI5YmNODDvvIk9PT0nKQpsZXQgY250ID0gMApmb3IgKGNvbnN0IHNwIG9mIHBhcnNlZC5zaW5nbGVQcm9qZWN0cykgZm9yIChjb25zdCB1IG9mIHNwLnVuaXRzKSBmb3IgKGNvbnN0IHMgb2YgdS5zZWN0aW9ucykgZm9yIChjb25zdCBpdCBvZiBzLml0ZW1zKSB7CiAgaWYgKGl0Lm5hbWUgJiYgL15ccypbMC05QS1aYS16XHU0ZTAwLVx1OWZhNV17MCw0fVxkezYsfS8udGVzdChpdC5uYW1lKSB8fCAoaXQubmFtZSAmJiAvXlxkezYsfS8udGVzdChpdC5uYW1lKSkpIHsKICAgIGlmIChjbnQrKyA8IDgwKSBjb25zb2xlLmxvZyhgY29kZT1bJHtpdC5jb2RlfV0gbmFtZT1bJHtpdC5uYW1lLnNsaWNlKDAsNjApfV0gdW5pdD1bJHt1Lm5hbWV9XSBzZWM9WyR7cy5uYW1lfV0gcD0ke2l0LnBhZ2V9YCkKICB9Cn0KY29uc29sZS5sb2coJ+WQjeensOWQq+e8lueggemhueaAu+aVsCcsIGNudCkKd3JpdGVGaWxlU3luYyhgJHtST09UfS9zY3JpcHRzL19tZWFzdXJlc19zZWMuanNvbmAsIEpTT04uc3RyaW5naWZ5KHNlY0xpc3QsIG51bGwsIDIpKQo=
+import { readFileSync, writeFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pdfPath = 'E:/APP/工程管理相机/批量测试用PDF/返乡创业园-新能源核心零部件产业园A区建设项目-结算（按财审价调整汇总2024.7.20）-打印版.pdf'
+const data = new Uint8Array(readFileSync(pdfPath))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  const c = await (await pdf.getPage(i)).getTextContent()
+  const rs = imp.pdfItemsToRows(c.items)
+  for (const r of rs) rows.push({ ...r, page: i })
+}
+const parsed = imp.parsePdfSemanticV2(rows, pdfPath.split('/').pop())
+console.log('projectName', parsed.projectName, 'singles', parsed.singleProjects.length)
+let totalItems = 0
+const secList = []
+for (const sp of parsed.singleProjects) {
+  for (const u of sp.units) {
+    for (const s of u.sections) {
+      totalItems += s.items.length
+      secList.push({ single: sp.name, unit: u.name, sec: s.name, n: s.items.length,
+        firstCodes: s.items.slice(0,3).map(i=>i.code).join('|'),
+        firstNames: s.items.slice(0,2).map(i=>i.name).join('|') })
+    }
+  }
+}
+console.log('totalItems', totalItems, 'sections', secList.length)
+// 找出措施相关分部
+console.log('\n=== 措施相关分部 ===')
+for (const s of secList) if (/措施/.test(s.sec) || /措施/.test(s.unit)) console.log(JSON.stringify(s))
+// 找出编码异常/名称含编码的项
+console.log('\n=== 名称含编码的项（前80）===')
+let cnt = 0
+for (const sp of parsed.singleProjects) for (const u of sp.units) for (const s of u.sections) for (const it of s.items) {
+  if (it.name && /^\s*[0-9A-Za-z\u4e00-\u9fa5]{0,4}\d{6,}/.test(it.name) || (it.name && /^\d{6,}/.test(it.name))) {
+    if (cnt++ < 80) console.log(`code=[${it.code}] name=[${it.name.slice(0,60)}] unit=[${u.name}] sec=[${s.name}] p=${it.page}`)
+  }
+}
+console.log('名称含编码项总数', cnt)
+writeFileSync(`${ROOT}/scripts/_measures_sec.json`, JSON.stringify(secList, null, 2))

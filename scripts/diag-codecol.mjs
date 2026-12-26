@@ -1,1 +1,41 @@
-LyoqIOagoemqjO+8muaUtue0p+e8lueggeinhOWImeWQju+8jOe8lueggeWIlyB4IOS9jee9ruaYr+WQpuacieOAjOaXp+inhOWImeWMuemFjeOAgeaWsOinhOWImeS4jeWMuemFjeOAjeeahOaWh+acrO+8iOWNs+aYr+WQpuivr+adgOecn+Wunue8luegge+8iSAqLwppbXBvcnQgeyByZWFkRmlsZVN5bmMgfSBmcm9tICdub2RlOmZzJwppbXBvcnQgeyBwYXRoVG9GaWxlVVJMIH0gZnJvbSAnbm9kZTp1cmwnCmltcG9ydCAqIGFzIHBkZmpzTGliIGZyb20gJ3BkZmpzLWRpc3QvbGVnYWN5L2J1aWxkL3BkZi5tanMnCmNvbnN0IFJPT1QgPSBwcm9jZXNzLmN3ZCgpCmNvbnN0IGltcCA9IGF3YWl0IGltcG9ydChwYXRoVG9GaWxlVVJMKGAke1JPT1R9L3NyYy91dGlscy9pbXBvcnRlci5qc2ApLmhyZWYpCmNvbnN0IHRibCA9IGF3YWl0IGltcG9ydChwYXRoVG9GaWxlVVJMKGAke1JPT1R9L3NyYy91dGlscy9wZGZUYWJsZS5qc2ApLmhyZWYpCgpjb25zdCBTQU1QTEVTID0gWwogIFsn5rGf5rC4JywgJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+axn+awuOWtpuagoe+8iOaZuuiDveWMluWuieijheW3peeoi++8iSgyKS5QREYnXSwKICBbJ+mTheWxsScsICdFOi9BUFAv5bel56iL566h55CG55u45py6L+WPguiAg+aWh+S7ti/pk4XlsbHljr/lt6XkuJrlm63ljLrmlrDotKjnlJ/kuqflipvmoIflh4bljoLmiL/lj4rphY3lpZfpobnnm64o5LiA5pyf5bel56iLKS/pk4XlsbHljr/lt6XkuJrlm63ljLrmlrDotKjnlJ/kuqflipvmoIflh4bljoLmiL/lj4rphY3lpZfpobnnm64o5LiA5pyf5bel56iLKS5QREYnXSwKICBbJ+S/oeW3nicsICdFOi9BUFAv5bel56iL566h55CG55u45py6L+WPguiAg+aWh+S7ti/kv6Hlt57ljLrluILmn5Pnu4fljoLlrr/oiI3lnLDlnZflronnva7lsI/ljLrlu7rorr7pobnnm64o56ysMTDmnJ8pLnBkZiddLAogIFsn55S15qKvJywgJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+mTheWxseWfjuWNl+aWsOiLkeeUteair+WxgumXqOa8j+awtOino+WGs+aWueahiOS4juaKpeS7ty5QREYnXQpdCmNvbnN0IGxvb3NlID0gcyA9PiB7IHMgPSB0YmwuY2xlYW4ocyk7IHJldHVybiAvXlswLTlBLVphLXpdezYsMTR9JC8udGVzdChzKSAmJiAvXGQvLnRlc3QocykgJiYgIS9eXGR7MSw1fSQvLnRlc3QocykgfQoKZm9yIChjb25zdCBbbGFiZWwsIHBdIG9mIFNBTVBMRVMpIHsKICBjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKHApKQogIGNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUgfSkucHJvbWlzZQogIGNvbnN0IHJvd3MgPSBbXQogIGZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgICBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpCiAgICByb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpKQogIH0KICBjb25zdCBtb2RlbCA9IHRibC5idWlsZFRhYmxlTW9kZWwocm93cykKICBpZiAoIW1vZGVsKSB7IGNvbnNvbGUubG9nKGxhYmVsLCAn5peg5qih5Z6LJyk7IGNvbnRpbnVlIH0KICBjb25zdCBjb2xzID0gbW9kZWwuY29kZUNvbHMgfHwgW21vZGVsLmNvZGVYXQogIGNvbnN0IHRvbCA9IG1vZGVsLmNvZGVUb2wgfHwgNDAKICBjb25zdCBtaXNzZWQgPSBuZXcgTWFwKCkKICBsZXQgbG9vc2VDb3VudCA9IDAsIHN0cmljdENvdW50ID0gMAogIGZvciAoY29uc3QgciBvZiByb3dzKSBmb3IgKGNvbnN0IGMgb2YgKHIuY2VsbHMgfHwgW10pKSB7CiAgICBpZiAoIWNvbHMuc29tZShjeCA9PiBNYXRoLmFicyhjLnggLSBjeCkgPD0gdG9sKSkgY29udGludWUKICAgIGNvbnN0IHMgPSB0YmwuY2xlYW4oYy5zKQogICAgaWYgKGxvb3NlKHMpKSBsb29zZUNvdW50KysKICAgIGlmICh0YmwuaXNDb2RlQ2VsbChzKSkgc3RyaWN0Q291bnQrKwogICAgZWxzZSBpZiAobG9vc2UocykpIG1pc3NlZC5zZXQocywgKG1pc3NlZC5nZXQocykgfHwgMCkgKyAxKQogIH0KICBjb25zb2xlLmxvZyhgXG49PT0gJHtsYWJlbH0gPT09IGNvZGVDb2xzPSR7Y29scy5tYXAoeCA9PiB4LnRvRml4ZWQoMCkpLmpvaW4oJywnKX0g5pWw5o2u6KGMPSR7bW9kZWwuZGF0YVJvd3Muc2l6ZX1gKQogIGNvbnNvbGUubG9nKGAgIOe8lueggeWIl+WGhSBsb29zZT0ke2xvb3NlQ291bnR9IHN0cmljdD0ke3N0cmljdENvdW50fWApCiAgY29uc29sZS5sb2coYCAg6KKr5paw6KeE5YiZ5o6S6Zmk55qEOiAke21pc3NlZC5zaXplID8gWy4uLm1pc3NlZC5lbnRyaWVzKCldLm1hcCgoW3MsIG5dKSA9PiBgJHtzfcOXJHtufWApLmpvaW4oJyAnKSA6ICfml6AnfWApCn0K
+/** 校验：收紧编码规则后，编码列 x 位置是否有「旧规则匹配、新规则不匹配」的文本（即是否误杀真实编码） */
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+
+const SAMPLES = [
+  ['江永', 'E:/APP/工程管理相机/参考文件/江永学校（智能化安装工程）(2).PDF'],
+  ['铅山', 'E:/APP/工程管理相机/参考文件/铅山县工业园区新质生产力标准厂房及配套项目(一期工程)/铅山县工业园区新质生产力标准厂房及配套项目(一期工程).PDF'],
+  ['信州', 'E:/APP/工程管理相机/参考文件/信州区市染织厂宿舍地块安置小区建设项目(第10期).pdf'],
+  ['电梯', 'E:/APP/工程管理相机/参考文件/铅山城南新苑电梯层门漏水解决方案与报价.PDF']
+]
+const loose = s => { s = tbl.clean(s); return /^[0-9A-Za-z]{6,14}$/.test(s) && /\d/.test(s) && !/^\d{1,5}$/.test(s) }
+
+for (const [label, p] of SAMPLES) {
+  const data = new Uint8Array(readFileSync(p))
+  const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+  const rows = []
+  for (let i = 1; i <= pdf.numPages; i++) {
+    const c = await (await pdf.getPage(i)).getTextContent()
+    rows.push(...imp.pdfItemsToRows(c.items))
+  }
+  const model = tbl.buildTableModel(rows)
+  if (!model) { console.log(label, '无模型'); continue }
+  const cols = model.codeCols || [model.codeX]
+  const tol = model.codeTol || 40
+  const missed = new Map()
+  let looseCount = 0, strictCount = 0
+  for (const r of rows) for (const c of (r.cells || [])) {
+    if (!cols.some(cx => Math.abs(c.x - cx) <= tol)) continue
+    const s = tbl.clean(c.s)
+    if (loose(s)) looseCount++
+    if (tbl.isCodeCell(s)) strictCount++
+    else if (loose(s)) missed.set(s, (missed.get(s) || 0) + 1)
+  }
+  console.log(`\n=== ${label} === codeCols=${cols.map(x => x.toFixed(0)).join(',')} 数据行=${model.dataRows.size}`)
+  console.log(`  编码列内 loose=${looseCount} strict=${strictCount}`)
+  console.log(`  被新规则排除的: ${missed.size ? [...missed.entries()].map(([s, n]) => `${s}×${n}`).join(' ') : '无'}`)
+}

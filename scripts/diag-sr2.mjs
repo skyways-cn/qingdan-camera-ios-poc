@@ -1,1 +1,21 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFkZGlyU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgZGlyPSdFOi9BUFAv5bel56iL566h55CG55u45py6L+aJuemHj+a1i+ivleeUqFBERicKY29uc3QgZj1yZWFkZGlyU3luYyhkaXIpLmZpbmQoeD0+eD09PSfkuIrppbbmn5DljZXkvY3lgaXouqvmiL/mlLnpgKAuUERGJykKY29uc3QgZGF0YT1uZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7ZGlyfS8ke2Z9YCkpCmNvbnN0IHBkZj1hd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7ZGF0YSx1c2VTeXN0ZW1Gb250czp0cnVlLHZlcmJvc2l0eTowfSkucHJvbWlzZQpjb25zdCByb3dzPVtdCmZvcihsZXQgaT0xO2k8PXBkZi5udW1QYWdlcztpKyspe3RyeXtjb25zdCBjPWF3YWl0KGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpO3Jvd3MucHVzaCguLi5pbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykubWFwKHI9Pih7Li4ucixwYWdlOml9KSkpfWNhdGNoe319CmNvbnNvbGUubG9nKCdleHRyYWN0UHJvamVjdE5hbWU6JyxpbXAuZXh0cmFjdFByb2plY3ROYW1lKHJvd3MpKQpmb3IobGV0IGk9MDtpPHJvd3MubGVuZ3RoO2krKyl7CiAgY29uc3QgY2VsbHM9cm93c1tpXS5jZWxsc3x8W10KICBpZihjZWxscy5zb21lKGM9Pi/lt6XnqIvlkI3np7AvLnRlc3QoYy5zKSkpewogICAgY29uc3Qgbnc9aW1wLnBhcnNlTmFtZUxpbmVBdChyb3dzLGkpCiAgICBjb25zb2xlLmxvZyhgUCR7cm93c1tpXS5wYWdlfSAjJHtpfSA9PuOAjCR7bnd944CNfCDmnKzooYw6ICR7Y2VsbHMubWFwKGM9PmAke2Muc31AJHtNYXRoLnJvdW5kKGMueCl9YCkuam9pbignIHwgJyl9YCkKICAgIGZvcihsZXQgaj1pKzE7ajw9TWF0aC5taW4ocm93cy5sZW5ndGgtMSxpKzQpO2orKykgY29uc29sZS5sb2coYCAgICske2otaX06ICR7KHJvd3Nbal0uY2VsbHN8fFtdKS5tYXAoYz0+YCR7Yy5zfUAke01hdGgucm91bmQoYy54KX1gKS5qb2luKCcgfCAnKX1gKQogICAgCiAgfQp9Cg==
+import { readFileSync, readdirSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const dir='E:/APP/工程管理相机/批量测试用PDF'
+const f=readdirSync(dir).find(x=>x==='上饶某单位健身房改造.PDF')
+const data=new Uint8Array(readFileSync(`${dir}/${f}`))
+const pdf=await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+const rows=[]
+for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+console.log('extractProjectName:',imp.extractProjectName(rows))
+for(let i=0;i<rows.length;i++){
+  const cells=rows[i].cells||[]
+  if(cells.some(c=>/工程名称/.test(c.s))){
+    const nw=imp.parseNameLineAt(rows,i)
+    console.log(`P${rows[i].page} #${i} =>「${nw}」| 本行: ${cells.map(c=>`${c.s}@${Math.round(c.x)}`).join(' | ')}`)
+    for(let j=i+1;j<=Math.min(rows.length-1,i+4);j++) console.log(`   +${j-i}: ${(rows[j].cells||[]).map(c=>`${c.s}@${Math.round(c.x)}`).join(' | ')}`)
+    
+  }
+}

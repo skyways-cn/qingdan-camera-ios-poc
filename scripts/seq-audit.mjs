@@ -1,1 +1,106 @@
-LyoqCiAqIOeUqOOAjOe8lueggeWJjeeahOW6j+WPt+OAjeaguOmqjOa4heWNlemhueecn+WunuaVsOmHj+OAggogKiDmgJ3ot6/vvJrlnKjnvJbnoIHliJflt6bkvqfmib7ov57nu63mlbTmlbDluo/lj7fliJfvvIzmjInluo/lj7fov57nu63mrrXvvIjmr4/ooajku44x6YeN5o6S77yJ57uf6K6h55yf5a6e6aG55pWw5LiO6Lez5Y+377ybCiAqIOS4juivhuWIq+mhueaVsOavlOWvue+8jOWIpOaWreW3rumineaYr+WQpuecn+a8j+mhueOAggogKi8KaW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFkZGlyU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgdGJsID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL3BkZlRhYmxlLmpzYCkuaHJlZikKCmNvbnN0IENBQ0hFX0RJUiA9IGAke1JPT1R9L3NjcmlwdHMvX3NlcV9jYWNoZWAKaW1wb3J0IHsgZXhpc3RzU3luYywgbWtkaXJTeW5jIH0gZnJvbSAnbm9kZTpmcycKaWYgKCFleGlzdHNTeW5jKENBQ0hFX0RJUikpIG1rZGlyU3luYyhDQUNIRV9ESVIsIHsgcmVjdXJzaXZlOiB0cnVlIH0pCgphc3luYyBmdW5jdGlvbiBnZXRSb3dzKHAsIGYpIHsKICBjb25zdCBjZiA9IGAke0NBQ0hFX0RJUn0vJHtmLnJlcGxhY2UoL1teXHdcdTRlMDAtXHU5ZmE1XS9nLCAnXycpfS5qc29uYAogIGlmIChleGlzdHNTeW5jKGNmKSkgcmV0dXJuIEpTT04ucGFyc2UocmVhZEZpbGVTeW5jKGNmLCAndXRmOCcpKQogIGNvbnN0IGQgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7cH0vJHtmfWApKQogIGNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YTogZCwgdXNlU3lzdGVtRm9udHM6IHRydWUgfSkucHJvbWlzZQogIGNvbnN0IHJvd3MgPSBbXQogIGZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgICB0cnkgeyBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpOyByb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyID0+ICh7IC4uLnIsIHBhZ2U6IGkgfSkpKSB9IGNhdGNoIHt9CiAgfQogIGNvbnN0IHBhcnNlZCA9IGltcC5wYXJzZVBkZlNlbWFudGljVjIocm93cywgZikKICBsZXQgaXRlbUNvdW50ID0gMAogIGZvciAoY29uc3Qgc3Agb2YgcGFyc2VkLnNpbmdsZVByb2plY3RzKSBmb3IgKGNvbnN0IHUgb2Ygc3AudW5pdHMpIGZvciAoY29uc3QgcyBvZiB1LnNlY3Rpb25zKSBpdGVtQ291bnQgKz0gcy5pdGVtcy5sZW5ndGgKICBjb25zdCBvdXQgPSB7IHJvd3MsIGl0ZW1Db3VudCwgcGFnZXM6IHBkZi5udW1QYWdlcyB9CiAgLy8g5aSn5paH5Lu25omN57yT5a2YCiAgaWYgKHJvd3MubGVuZ3RoID4gODAwMCkgd3JpdGVGaWxlU3luYyhjZiwgSlNPTi5zdHJpbmdpZnkob3V0KSkKICByZXR1cm4gb3V0Cn0KaW1wb3J0IHsgd3JpdGVGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCgovKiog5Zyo57uZ5a6a57yW56CB5YiX5bem5L6n5a6a5L2N5bqP5Y+35YiX77yIeCA8IGNvZGVY77yM5LiU6K+l5YiX5LiKIDEuLk4g6L+e57ut5pW05pWw5Y2g5q+U6auY77yJICovCmZ1bmN0aW9uIGxvY2F0ZVNlcUNvbChyb3dzLCBtb2RlbCkgewogIGNvbnN0IGNvZGVYID0gbW9kZWwuY29kZVgKICAvLyDmlLbpm4bmiYDmnIkgeDxjb2RlWC04IOeahOaVtOaVsCBjZWxsIOWAmemAiSB477yI5oyJIHgg6IGa57G777yJCiAgY29uc3QgYnVja2V0cyA9IG5ldyBNYXAoKQogIGZvciAobGV0IGkgPSAwOyBpIDwgcm93cy5sZW5ndGg7IGkrKykgewogICAgZm9yIChjb25zdCBjIG9mIChyb3dzW2ldLmNlbGxzIHx8IFtdKSkgewogICAgICBpZiAoYy54ID49IGNvZGVYIC0gOCkgY29udGludWUKICAgICAgaWYgKC9eXGR7MSwzfSQvLnRlc3QoYy5zLnRyaW0oKSkpIHsKICAgICAgICBjb25zdCBrID0gTWF0aC5yb3VuZChjLnggLyA4KSAqIDgKICAgICAgICBpZiAoIWJ1Y2tldHMuaGFzKGspKSBidWNrZXRzLnNldChrLCBbXSkKICAgICAgICBidWNrZXRzLmdldChrKS5wdXNoKHsgaSwgdjogK2Mucy50cmltKCksIHg6IGMueCB9KQogICAgICB9CiAgICB9CiAgfQogIGxldCBiZXN0ID0gbnVsbAogIGZvciAoY29uc3QgW2ssIGFycl0gb2YgYnVja2V0cykgewogICAgaWYgKGFyci5sZW5ndGggPCAxMCkgY29udGludWUKICAgIC8vIOWcqOe8lueggeihjOS4iu+8jOW6j+WPt+aYr+WQpue0p+mCu+e8lueggeWIl+W3puS+pwogICAgbGV0IGhpdCA9IDAKICAgIGZvciAoY29uc3QgZSBvZiBhcnIpIGlmIChtb2RlbC5kYXRhUm93cy5oYXMoZS5pKSkgaGl0KysKICAgIGNvbnN0IHNjb3JlID0gaGl0IC8gYXJyLmxlbmd0aAogICAgY29uc3QgYXZnWCA9IGFyci5yZWR1Y2UoKGEsIGIpID0+IGEgKyBiLngsIDApIC8gYXJyLmxlbmd0aAogICAgY29uc3QgZGlzdCA9IGNvZGVYIC0gYXZnWAogICAgaWYgKGRpc3QgPCAxNSB8fCBkaXN0ID4gOTApIGNvbnRpbnVlCiAgICBpZiAoIWJlc3QgfHwgc2NvcmUgPiBiZXN0LnNjb3JlKSBiZXN0ID0geyB4OiBhdmdYLCBzY29yZTogaGl0LCB0b3RhbDogYXJyLmxlbmd0aCwgYnVja2V0OiBrIH0KICB9CiAgcmV0dXJuIGJlc3QKfQoKLyoqIOe7n+iuoeW6j+WPt+i/nue7reaute+8iOavj+mBhyAxIOmHjeW8gOS4gOaute+8m+auteWGheW6lOmAkuWinjHvvIkgKi8KZnVuY3Rpb24gc2VxU2VnbWVudHMocm93cywgbW9kZWwsIHNlcUNvbCkgewogIGNvbnN0IHNlcXMgPSBbXQogIGZvciAoY29uc3QgaSBvZiBtb2RlbC5kYXRhUm93cykgewogICAgY29uc3QgY3MgPSByb3dzW2ldLmNlbGxzIHx8IFtdCiAgICBjb25zdCBjID0gY3MuZmluZCh4ID0+IE1hdGguYWJzKHgueCAtIHNlcUNvbC54KSA8PSA4ICYmIC9eXGR7MSwzfSQvLnRlc3QoeC5zLnRyaW0oKSkpCiAgICBpZiAoYykgc2Vxcy5wdXNoKHsgaSwgcGFnZTogcm93c1tpXS5wYWdlLCB2OiArYy5zLnRyaW0oKSB9KQogIH0KICBjb25zdCBzZWdzID0gW10KICBsZXQgY3VyID0gW10KICBmb3IgKGNvbnN0IHMgb2Ygc2VxcykgewogICAgaWYgKHMudiA9PT0gMSAmJiBjdXIubGVuZ3RoKSB7IHNlZ3MucHVzaChjdXIpOyBjdXIgPSBbXSB9CiAgICBjdXIucHVzaChzKQogIH0KICBpZiAoY3VyLmxlbmd0aCkgc2Vncy5wdXNoKGN1cikKICByZXR1cm4gc2Vncwp9Cgpjb25zdCBkaXIgPSBwcm9jZXNzLmFyZ3ZbMl0gfHwgJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGJwpjb25zdCBvbmx5ID0gcHJvY2Vzcy5hcmd2WzNdCmNvbnN0IGZpbGVzID0gcmVhZGRpclN5bmMoZGlyKS5maWx0ZXIoZiA9PiAvXC4ocGRmfFBERikkLy50ZXN0KGYpKS5zb3J0KCkKY29uc3QgcmVzdWx0cyA9IFtdCmZvciAoY29uc3QgZiBvZiBmaWxlcykgewogIGlmIChvbmx5ICYmICFmLmluY2x1ZGVzKG9ubHkpKSBjb250aW51ZQogIGNvbnN0IHsgcm93cywgaXRlbUNvdW50LCBwYWdlcyB9ID0gYXdhaXQgZ2V0Um93cyhkaXIsIGYpCiAgY29uc3QgbW9kZWwgPSB0YmwuYnVpbGRUYWJsZU1vZGVsKHJvd3MpCiAgY29uc3Qgc2VxQ29sID0gbW9kZWwgPyBsb2NhdGVTZXFDb2wocm93cywgbW9kZWwpIDogbnVsbAogIGxldCBzZWdJbmZvID0gbnVsbAogIGlmIChzZXFDb2wpIHsKICAgIGNvbnN0IHNlZ3MgPSBzZXFTZWdtZW50cyhyb3dzLCBtb2RlbCwgc2VxQ29sKQogICAgY29uc3Qgd2l0aFNlcSA9IHNlZ3MucmVkdWNlKChhLCBzKSA9PiBhICsgcy5sZW5ndGgsIDApCiAgICBjb25zdCBtYXhTdW0gPSBzZWdzLnJlZHVjZSgoYSwgcykgPT4gYSArIE1hdGgubWF4KC4uLnMubWFwKHggPT4geC52KSksIDApCiAgICBjb25zdCBnYXBzID0gW10KICAgIGZvciAoY29uc3QgcyBvZiBzZWdzKSBmb3IgKGxldCBrID0gMTsgayA8IHMubGVuZ3RoOyBrKyspIGlmIChzW2tdLnYgIT09IHNbayAtIDFdLnYgKyAxKSBnYXBzLnB1c2goeyBwYWdlOiBzW2tdLnBhZ2UsIGZyb206IHNbayAtIDFdLnYsIHRvOiBzW2tdLnYgfSkKICAgIHNlZ0luZm8gPSB7IHNlcVg6IE1hdGgucm91bmQoc2VxQ29sLngpLCBjb2RlWDogTWF0aC5yb3VuZChtb2RlbC5jb2RlWCksIHNlZ3M6IHNlZ3MubGVuZ3RoLCB3aXRoU2VxLCBtYXhTdW0sIGdhcHM6IGdhcHMubGVuZ3RoLCBnYXBTYW1wbGU6IGdhcHMuc2xpY2UoMCwgOCkgfQogIH0KICBjb25zdCByID0geyBmaWxlOiBmLCBwYWdlcywgaXRlbUNvdW50LCBkYXRhUm93czogbW9kZWw/LmRhdGFSb3dzPy5zaXplIHx8IDAsIHNlcTogc2VnSW5mbyB9CiAgcmVzdWx0cy5wdXNoKHIpCiAgY29uc29sZS5sb2coYCR7Zi5zbGljZSgwLCAzNCkucGFkRW5kKDM2KX0gfCDor4bliKske1N0cmluZyhpdGVtQ291bnQpLnBhZFN0YXJ0KDUpfSDmqKHlnovooYwke1N0cmluZyhyLmRhdGFSb3dzKS5wYWRTdGFydCg1KX0gfCDluo/lj7fliJcke3Iuc2VxID8gJ0AnICsgci5zZXEuc2VxWCArICcg5q61JyArIHIuc2VxLnNlZ3MgKyAnIOW4puW6j+WPtycgKyByLnNlcS53aXRoU2VxICsgJyDluo/lj7flkownICsgci5zZXEubWF4U3VtICsgJyDot7Plj7cnICsgci5zZXEuZ2FwcyA6ICfmnKrlrprkvY0nfWApCn0Kd3JpdGVGaWxlU3luYyhgJHtST09UfS9zY3JpcHRzL19zZXFfYXVkaXQuanNvbmAsIEpTT04uc3RyaW5naWZ5KHJlc3VsdHMsIG51bGwsIDIpKQo=
+/**
+ * 用「编码前的序号」核验清单项真实数量。
+ * 思路：在编码列左侧找连续整数序号列，按序号连续段（每表从1重排）统计真实项数与跳号；
+ * 与识别项数比对，判断差额是否真漏项。
+ */
+import { readFileSync, readdirSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+
+const CACHE_DIR = `${ROOT}/scripts/_seq_cache`
+import { existsSync, mkdirSync } from 'node:fs'
+if (!existsSync(CACHE_DIR)) mkdirSync(CACHE_DIR, { recursive: true })
+
+async function getRows(p, f) {
+  const cf = `${CACHE_DIR}/${f.replace(/[^\w\u4e00-\u9fa5]/g, '_')}.json`
+  if (existsSync(cf)) return JSON.parse(readFileSync(cf, 'utf8'))
+  const d = new Uint8Array(readFileSync(`${p}/${f}`))
+  const pdf = await pdfjsLib.getDocument({ data: d, useSystemFonts: true }).promise
+  const rows = []
+  for (let i = 1; i <= pdf.numPages; i++) {
+    try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {}
+  }
+  const parsed = imp.parsePdfSemanticV2(rows, f)
+  let itemCount = 0
+  for (const sp of parsed.singleProjects) for (const u of sp.units) for (const s of u.sections) itemCount += s.items.length
+  const out = { rows, itemCount, pages: pdf.numPages }
+  // 大文件才缓存
+  if (rows.length > 8000) writeFileSync(cf, JSON.stringify(out))
+  return out
+}
+import { writeFileSync } from 'node:fs'
+
+/** 在给定编码列左侧定位序号列（x < codeX，且该列上 1..N 连续整数占比高） */
+function locateSeqCol(rows, model) {
+  const codeX = model.codeX
+  // 收集所有 x<codeX-8 的整数 cell 候选 x（按 x 聚类）
+  const buckets = new Map()
+  for (let i = 0; i < rows.length; i++) {
+    for (const c of (rows[i].cells || [])) {
+      if (c.x >= codeX - 8) continue
+      if (/^\d{1,3}$/.test(c.s.trim())) {
+        const k = Math.round(c.x / 8) * 8
+        if (!buckets.has(k)) buckets.set(k, [])
+        buckets.get(k).push({ i, v: +c.s.trim(), x: c.x })
+      }
+    }
+  }
+  let best = null
+  for (const [k, arr] of buckets) {
+    if (arr.length < 10) continue
+    // 在编码行上，序号是否紧邻编码列左侧
+    let hit = 0
+    for (const e of arr) if (model.dataRows.has(e.i)) hit++
+    const score = hit / arr.length
+    const avgX = arr.reduce((a, b) => a + b.x, 0) / arr.length
+    const dist = codeX - avgX
+    if (dist < 15 || dist > 90) continue
+    if (!best || score > best.score) best = { x: avgX, score: hit, total: arr.length, bucket: k }
+  }
+  return best
+}
+
+/** 统计序号连续段（每遇 1 重开一段；段内应递增1） */
+function seqSegments(rows, model, seqCol) {
+  const seqs = []
+  for (const i of model.dataRows) {
+    const cs = rows[i].cells || []
+    const c = cs.find(x => Math.abs(x.x - seqCol.x) <= 8 && /^\d{1,3}$/.test(x.s.trim()))
+    if (c) seqs.push({ i, page: rows[i].page, v: +c.s.trim() })
+  }
+  const segs = []
+  let cur = []
+  for (const s of seqs) {
+    if (s.v === 1 && cur.length) { segs.push(cur); cur = [] }
+    cur.push(s)
+  }
+  if (cur.length) segs.push(cur)
+  return segs
+}
+
+const dir = process.argv[2] || 'E:/APP/工程管理相机/批量测试用PDF'
+const only = process.argv[3]
+const files = readdirSync(dir).filter(f => /\.(pdf|PDF)$/.test(f)).sort()
+const results = []
+for (const f of files) {
+  if (only && !f.includes(only)) continue
+  const { rows, itemCount, pages } = await getRows(dir, f)
+  const model = tbl.buildTableModel(rows)
+  const seqCol = model ? locateSeqCol(rows, model) : null
+  let segInfo = null
+  if (seqCol) {
+    const segs = seqSegments(rows, model, seqCol)
+    const withSeq = segs.reduce((a, s) => a + s.length, 0)
+    const maxSum = segs.reduce((a, s) => a + Math.max(...s.map(x => x.v)), 0)
+    const gaps = []
+    for (const s of segs) for (let k = 1; k < s.length; k++) if (s[k].v !== s[k - 1].v + 1) gaps.push({ page: s[k].page, from: s[k - 1].v, to: s[k].v })
+    segInfo = { seqX: Math.round(seqCol.x), codeX: Math.round(model.codeX), segs: segs.length, withSeq, maxSum, gaps: gaps.length, gapSample: gaps.slice(0, 8) }
+  }
+  const r = { file: f, pages, itemCount, dataRows: model?.dataRows?.size || 0, seq: segInfo }
+  results.push(r)
+  console.log(`${f.slice(0, 34).padEnd(36)} | 识别${String(itemCount).padStart(5)} 模型行${String(r.dataRows).padStart(5)} | 序号列${r.seq ? '@' + r.seq.seqX + ' 段' + r.seq.segs + ' 带序号' + r.seq.withSeq + ' 序号和' + r.seq.maxSum + ' 跳号' + r.seq.gaps : '未定位'}`)
+}
+writeFileSync(`${ROOT}/scripts/_seq_audit.json`, JSON.stringify(results, null, 2))

@@ -1,1 +1,80 @@
-IyDmuIXljZXnm7jmnLogwrcgaU9TIOesrOS4gOmYtuautSBQb0PvvIgwIOWFgyAvIOWFjSBBcHBsZSDku5jotLnotKblj7fvvIkKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyDnm67moIfvvJrlnKggR2l0SHViIOaJmOeuoSBtYWNPUyBydW5uZXIg5LiK5p6E5bu65Ye644CM5pyq562+5ZCNIElQQeOAje+8jAojICAgICAgIOS4i+i9veWIsCBXaW5kb3dzIOWQjueUqCBTaWRlbG9hZGx5ICsg5YWN6LS5IEFwcGxlIElEIOetvuWQjeijheWIsOiHquW3seeahCBpUGhvbmXvvIwKIyAgICAgICDpqozor4HnjrDmnIkgZGlzdCDlnKggV0tXZWJWaWV3IOS4reeahOa4suafk+OAgUluZGV4ZWREQuOAgXBkZi5qc+OAgURXRyB3YXNtIOWFvOWuueaAp+OAggojCiMg6LS555So77ya5YWs5byA5LuT5bqT5qCH5YeGIG1hY09TIHJ1bm5lciDlhY3otLnvvIzkuI3mtojogJcgQWN0aW9ucyDpop3luqbvvJvnp4HmnInku5PlupPkvJrmjInmnIjpop3luqborqHotLnjgIIKIyDml6DpnIDku7vkvZUgU2VjcmV0c+OAgeaXoOmcgCBBcHBsZSDor4HkuabjgIHml6DpnIDku5jotLnlvIDlj5HogIXotKblj7fjgIIKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KbmFtZTogaU9TIFBvQyAodW5zaWduZWQgSVBBKQoKb246CiAgd29ya2Zsb3dfZGlzcGF0Y2g6Cgpqb2JzOgogIHBvYzoKICAgIHJ1bnMtb246IG1hY29zLWxhdGVzdAogICAgdGltZW91dC1taW51dGVzOiA0NQogICAgc3RlcHM6CiAgICAgIC0gbmFtZTogQ2hlY2tvdXQKICAgICAgICB1c2VzOiBhY3Rpb25zL2NoZWNrb3V0QHY0CgogICAgICAtIG5hbWU6IFNldHVwIE5vZGUKICAgICAgICB1c2VzOiBhY3Rpb25zL3NldHVwLW5vZGVAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgbm9kZS12ZXJzaW9uOiAnMjAnCiAgICAgICAgICBjYWNoZTogbnBtCiAgICAgICAgICBjYWNoZS1kZXBlbmRlbmN5LXBhdGg6ICcqKi9wYWNrYWdlLWxvY2suanNvbicKCiAgICAgIC0gbmFtZTogTG9jYXRlIENhcGFjaXRvciBzb3VyY2UgZGlyCiAgICAgICAgaWQ6IHNyYwogICAgICAgIHJ1bjogfAogICAgICAgICAgUk9PVD0kKGZpbmQgLiAtbWF4ZGVwdGggNCAtbmFtZSBjYXBhY2l0b3IuY29uZmlnLmpzb24gLW5vdCAtcGF0aCAnKi9ub2RlX21vZHVsZXMvKicgfCBoZWFkIC1uIDEgfCB4YXJncyBkaXJuYW1lKQogICAgICAgICAgaWYgWyAteiAiJFJPT1QiIF07IHRoZW4gZWNobyAiOjplcnJvcjo65pyq5om+5YiwIGNhcGFjaXRvci5jb25maWcuanNvbiI7IGV4aXQgMTsgZmkKICAgICAgICAgIGVjaG8gImRpcj0kUk9PVCIgPj4gIiRHSVRIVUJfT1VUUFVUIgogICAgICAgICAgZWNobyAi5rqQ56CB55uu5b2VOiAkUk9PVCIKCiAgICAgIC0gbmFtZTogSW5zdGFsbCB3ZWIgZGVwcyAmIGJ1aWxkIGRpc3QKICAgICAgICB3b3JraW5nLWRpcmVjdG9yeTogJHt7IHN0ZXBzLnNyYy5vdXRwdXRzLmRpciB9fQogICAgICAgIHJ1bjogfAogICAgICAgICAgbnBtIGNpCiAgICAgICAgICBucG0gcnVuIGJ1aWxkCgogICAgICAtIG5hbWU6IEFkZCBDYXBhY2l0b3IgaU9TIHBsYXRmb3JtCiAgICAgICAgd29ya2luZy1kaXJlY3Rvcnk6ICR7eyBzdGVwcy5zcmMub3V0cHV0cy5kaXIgfX0KICAgICAgICBydW46IHwKICAgICAgICAgIG5wbSBpbnN0YWxsIC0tbm8tc2F2ZSBAY2FwYWNpdG9yL2lvc0BeNi4yLjQKICAgICAgICAgIGlmIFsgISAtZCBpb3MgXTsgdGhlbiBucHggY2FwIGFkZCBpb3M7IGZpCiAgICAgICAgICBucHggY2FwIHN5bmMgaW9zCgogICAgICAtIG5hbWU6IEluc3RhbGwgQ29jb2FQb2RzCiAgICAgICAgd29ya2luZy1kaXJlY3Rvcnk6ICR7eyBzdGVwcy5zcmMub3V0cHV0cy5kaXIgfX0vaW9zL0FwcAogICAgICAgIHJ1bjogcG9kIGluc3RhbGwKCiAgICAgIC0gbmFtZTogQnVpbGQgdW5zaWduZWQgLmFwcCBmb3IgaVBob25lCiAgICAgICAgd29ya2luZy1kaXJlY3Rvcnk6ICR7eyBzdGVwcy5zcmMub3V0cHV0cy5kaXIgfX0vaW9zL0FwcAogICAgICAgIHJ1bjogfAogICAgICAgICAgeGNvZGVidWlsZCAtd29ya3NwYWNlIEFwcC54Y3dvcmtzcGFjZSAtc2NoZW1lIEFwcCBcCiAgICAgICAgICAgIC1jb25maWd1cmF0aW9uIERlYnVnIC1zZGsgaXBob25lb3MgXAogICAgICAgICAgICAtZGVzdGluYXRpb24gJ2dlbmVyaWMvcGxhdGZvcm09aU9TJyBcCiAgICAgICAgICAgIENPREVfU0lHTklOR19BTExPV0VEPU5PIENPREVfU0lHTklOR19SRVFVSVJFRD1OTyBcCiAgICAgICAgICAgIGJ1aWxkCgogICAgICAtIG5hbWU6IFBhY2sgdW5zaWduZWQgSVBBCiAgICAgICAgd29ya2luZy1kaXJlY3Rvcnk6ICR7eyBzdGVwcy5zcmMub3V0cHV0cy5kaXIgfX0vaW9zL0FwcAogICAgICAgIHJ1bjogfAogICAgICAgICAgc2V0IC1lCiAgICAgICAgICBBUFA9JChmaW5kIGJ1aWxkL0RlYnVnLWlwaG9uZW9zIC1tYXhkZXB0aCAxIC1uYW1lICcqLmFwcCcgfCBoZWFkIC1uIDEpCiAgICAgICAgICBpZiBbIC16ICIkQVBQIiBdOyB0aGVuIGVjaG8gIjo6ZXJyb3I6OuacquaJvuWIsCAuYXBwIOS6p+eJqSI7IGV4aXQgMTsgZmkKICAgICAgICAgIG1rZGlyIC1wICIkUlVOTkVSX1RFTVAvUGF5bG9hZCIKICAgICAgICAgIGNwIC1SICIkQVBQIiAiJFJVTk5FUl9URU1QL1BheWxvYWQvIgogICAgICAgICAgKGNkICIkUlVOTkVSX1RFTVAiICYmIHppcCAtcXJ5ICIkR0lUSFVCX1dPUktTUEFDRS9FbmdpbmVlcmluZ0NhbWVyYS1Qb0MtdW5zaWduZWQuaXBhIiBQYXlsb2FkKQogICAgICAgICAgbHMgLWxoICIkR0lUSFVCX1dPUktTUEFDRS9FbmdpbmVlcmluZ0NhbWVyYS1Qb0MtdW5zaWduZWQuaXBhIgoKICAgICAgLSBuYW1lOiBVcGxvYWQgdW5zaWduZWQgSVBBCiAgICAgICAgdXNlczogYWN0aW9ucy91cGxvYWQtYXJ0aWZhY3RAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgbmFtZTogRW5naW5lZXJpbmdDYW1lcmEtUG9DLXVuc2lnbmVkCiAgICAgICAgICBwYXRoOiBFbmdpbmVlcmluZ0NhbWVyYS1Qb0MtdW5zaWduZWQuaXBhCiAgICAgICAgICByZXRlbnRpb24tZGF5czogMTQK
+# 清单相机 · iOS 第一阶段 PoC（0 元 / 免 Apple 付费账号）
+# ------------------------------------------------------------------
+# 目标：在 GitHub 托管 macOS runner 上构建出「未签名 IPA」，
+#       下载到 Windows 后用 Sideloadly + 免费 Apple ID 签名装到自己的 iPhone，
+#       验证现有 dist 在 WKWebView 中的渲染、IndexedDB、pdf.js、DWG wasm 兼容性。
+#
+# 费用：公开仓库标准 macOS runner 免费，不消耗 Actions 额度；私有仓库会按月额度计费。
+# 无需任何 Secrets、无需 Apple 证书、无需付费开发者账号。
+# ------------------------------------------------------------------
+name: iOS PoC (unsigned IPA)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  poc:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: '**/package-lock.json'
+
+      - name: Locate Capacitor source dir
+        id: src
+        run: |
+          ROOT=$(find . -maxdepth 4 -name capacitor.config.json -not -path '*/node_modules/*' | head -n 1 | xargs dirname)
+          if [ -z "$ROOT" ]; then echo "::error::未找到 capacitor.config.json"; exit 1; fi
+          echo "dir=$ROOT" >> "$GITHUB_OUTPUT"
+          echo "源码目录: $ROOT"
+
+      - name: Install web deps & build dist
+        working-directory: ${{ steps.src.outputs.dir }}
+        run: |
+          npm ci
+          npm run build
+
+      - name: Add Capacitor iOS platform
+        working-directory: ${{ steps.src.outputs.dir }}
+        run: |
+          npm install --no-save @capacitor/ios@^6.2.4
+          if [ ! -d ios ]; then npx cap add ios; fi
+          npx cap sync ios
+
+      - name: Install CocoaPods
+        working-directory: ${{ steps.src.outputs.dir }}/ios/App
+        run: pod install
+
+      - name: Build unsigned .app for iPhone
+        working-directory: ${{ steps.src.outputs.dir }}/ios/App
+        run: |
+          xcodebuild -workspace App.xcworkspace -scheme App \
+            -configuration Debug -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            build
+
+      - name: Pack unsigned IPA
+        working-directory: ${{ steps.src.outputs.dir }}/ios/App
+        run: |
+          set -e
+          APP=$(find build/Debug-iphoneos -maxdepth 1 -name '*.app' | head -n 1)
+          if [ -z "$APP" ]; then echo "::error::未找到 .app 产物"; exit 1; fi
+          mkdir -p "$RUNNER_TEMP/Payload"
+          cp -R "$APP" "$RUNNER_TEMP/Payload/"
+          (cd "$RUNNER_TEMP" && zip -qry "$GITHUB_WORKSPACE/EngineeringCamera-PoC-unsigned.ipa" Payload)
+          ls -lh "$GITHUB_WORKSPACE/EngineeringCamera-PoC-unsigned.ipa"
+
+      - name: Upload unsigned IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: EngineeringCamera-PoC-unsigned
+          path: EngineeringCamera-PoC-unsigned.ipa
+          retention-days: 14

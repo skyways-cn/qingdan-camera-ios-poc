@@ -1,1 +1,22 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCB0YmwgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBwID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMocCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHtkYXRhLHVzZVN5c3RlbUZvbnRzOnRydWUsdmVyYm9zaXR5OjB9KS5wcm9taXNlCmNvbnN0IHJvd3MgPSBbXQpmb3IobGV0IGk9MTtpPD1wZGYubnVtUGFnZXM7aSsrKXt0cnl7Y29uc3QgYz1hd2FpdChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKTtyb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyPT4oey4uLnIscGFnZTppfSkpKX1jYXRjaHt9fQpjb25zdCBtID0gdGJsLmJ1aWxkVGFibGVNb2RlbChyb3dzKQpjb25zb2xlLmxvZygnTU9ERUwnLCBKU09OLnN0cmluZ2lmeSh7Y29kZVg6bS5jb2RlWCxjb2RlQ29sczptLmNvZGVDb2xzLG5hbWVYOm0ubmFtZVgsZGVzY1g6bS5kZXNjWCx1bml0WDptLnVuaXRYLHRvdGFsWDptLnRvdGFsWCxkYXRhUm93czptLmRhdGFSb3dzLnNpemV9KSkKY29uc3QgcGFyc2VkID0gaW1wLnBhcnNlUGRmU2VtYW50aWNWMihyb3dzLCBwLnNwbGl0KCcvJykucG9wKCkpCmxldCB0b3RhbD0wLCBlbXB0eT0wLCBsb3c9MCwgbWF4TGVuPTAKY29uc3Qgc2FtcGxlcz1bXQpmb3IoY29uc3Qgc3Agb2YgcGFyc2VkLnNpbmdsZVByb2plY3RzKWZvcihjb25zdCB1IG9mIHNwLnVuaXRzKWZvcihjb25zdCBzIG9mIHUuc2VjdGlvbnMpZm9yKGNvbnN0IGl0IG9mIHMuaXRlbXMpewogIHRvdGFsKys7IGlmKCFpdC5uYW1lKWVtcHR5Kys7IGlmKGl0LmNvbmZpZGVuY2U9PT0nbG93Jylsb3crKzsgbWF4TGVuPU1hdGgubWF4KG1heExlbixpdC5uYW1lLmxlbmd0aCkKICBpZihzYW1wbGVzLmxlbmd0aDw4ICYmIGl0Lm5hbWUpIHNhbXBsZXMucHVzaChgJHtpdC5jb2RlfXwke2l0Lm5hbWV9fCR7aXQuZGVzY3JpcHRpb24uc2xpY2UoMCwzMCl9YCkKfQpjb25zb2xlLmxvZyhg6aG5PSR7dG90YWx9IOepuuWQjT0ke2VtcHR5fSBsb3c9JHtsb3d9IOacgOmVv+WQjT0ke21heExlbn1gKQpjb25zb2xlLmxvZygn5qC35L6LOicsIHNhbXBsZXMuam9pbignXG4gICcpKQo=
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const p = process.argv[2]
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+const rows = []
+for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+const m = tbl.buildTableModel(rows)
+console.log('MODEL', JSON.stringify({codeX:m.codeX,codeCols:m.codeCols,nameX:m.nameX,descX:m.descX,unitX:m.unitX,totalX:m.totalX,dataRows:m.dataRows.size}))
+const parsed = imp.parsePdfSemanticV2(rows, p.split('/').pop())
+let total=0, empty=0, low=0, maxLen=0
+const samples=[]
+for(const sp of parsed.singleProjects)for(const u of sp.units)for(const s of u.sections)for(const it of s.items){
+  total++; if(!it.name)empty++; if(it.confidence==='low')low++; maxLen=Math.max(maxLen,it.name.length)
+  if(samples.length<8 && it.name) samples.push(`${it.code}|${it.name}|${it.description.slice(0,30)}`)
+}
+console.log(`项=${total} 空名=${empty} low=${low} 最长名=${maxLen}`)
+console.log('样例:', samples.join('\n  '))

@@ -1,1 +1,39 @@
-LyoqCiAqIFdvcmtlciDkvZznlKjln5/lhoXnmoTml6flhoXmoLggQVBJIOWeq+eJh+OAggogKiDkuLvnur/nqIvnmoQgc3JjL3BvbHlmaWxscy5qcyDkuI3kvJrkvZznlKjkuo4gV29ya2Vy77yM6L+Z6YeM6KGl6b2QIGFjYWQtdHMg5Y+v6IO955So5Yiw55qE6L6D5pawIEFQSeOAggogKi8KaWYgKHR5cGVvZiBBcnJheS5wcm90b3R5cGUuYXQgIT09ICdmdW5jdGlvbicpIHsKICBjb25zdCBhdCA9IGZ1bmN0aW9uIGF0KGluZGV4KSB7CiAgICBjb25zdCBsZW4gPSB0aGlzLmxlbmd0aCA+Pj4gMAogICAgY29uc3QgbiA9IE1hdGgudHJ1bmMoTnVtYmVyKGluZGV4KSkgfHwgMAogICAgcmV0dXJuIHRoaXNbbiA8IDAgPyBsZW4gKyBuIDogbl0KICB9CiAgQXJyYXkucHJvdG90eXBlLmF0ID0gYXQKICBpZiAodHlwZW9mIFN0cmluZy5wcm90b3R5cGUuYXQgIT09ICdmdW5jdGlvbicpIHsKICAgIFN0cmluZy5wcm90b3R5cGUuYXQgPSBmdW5jdGlvbiAoaW5kZXgpIHsgcmV0dXJuIGF0LmNhbGwodGhpcywgaW5kZXgpIH0KICB9Cn0KCmlmICh0eXBlb2YgT2JqZWN0Lmhhc093biAhPT0gJ2Z1bmN0aW9uJykgewogIE9iamVjdC5oYXNPd24gPSBmdW5jdGlvbiBoYXNPd24ob2JqLCBrZXkpIHsKICAgIHJldHVybiBvYmogIT0gbnVsbCAmJiBPYmplY3QucHJvdG90eXBlLmhhc093blByb3BlcnR5LmNhbGwoT2JqZWN0KG9iaiksIGtleSkKICB9Cn0KCmlmICh0eXBlb2YgUHJvbWlzZS5hbGxTZXR0bGVkICE9PSAnZnVuY3Rpb24nKSB7CiAgUHJvbWlzZS5hbGxTZXR0bGVkID0gZnVuY3Rpb24gYWxsU2V0dGxlZChsaXN0KSB7CiAgICByZXR1cm4gUHJvbWlzZS5hbGwoQXJyYXkuZnJvbShsaXN0IHx8IFtdLCBpdGVtID0+IFByb21pc2UucmVzb2x2ZShpdGVtKS50aGVuKAogICAgICB2YWx1ZSA9PiAoeyBzdGF0dXM6ICdmdWxmaWxsZWQnLCB2YWx1ZSB9KSwKICAgICAgcmVhc29uID0+ICh7IHN0YXR1czogJ3JlamVjdGVkJywgcmVhc29uIH0pCiAgICApKSkKICB9Cn0KCmlmICh0eXBlb2YgUHJvbWlzZS53aXRoUmVzb2x2ZXJzICE9PSAnZnVuY3Rpb24nKSB7CiAgUHJvbWlzZS53aXRoUmVzb2x2ZXJzID0gZnVuY3Rpb24gd2l0aFJlc29sdmVycygpIHsKICAgIGxldCByZXNvbHZlCiAgICBsZXQgcmVqZWN0CiAgICBjb25zdCBwcm9taXNlID0gbmV3IHRoaXMoKHJlcywgcmVqKSA9PiB7IHJlc29sdmUgPSByZXM7IHJlamVjdCA9IHJlaiB9KQogICAgcmV0dXJuIHsgcHJvbWlzZSwgcmVzb2x2ZSwgcmVqZWN0IH0KICB9Cn0K
+/**
+ * Worker 作用域内的旧内核 API 垫片。
+ * 主线程的 src/polyfills.js 不会作用于 Worker，这里补齐 acad-ts 可能用到的较新 API。
+ */
+if (typeof Array.prototype.at !== 'function') {
+  const at = function at(index) {
+    const len = this.length >>> 0
+    const n = Math.trunc(Number(index)) || 0
+    return this[n < 0 ? len + n : n]
+  }
+  Array.prototype.at = at
+  if (typeof String.prototype.at !== 'function') {
+    String.prototype.at = function (index) { return at.call(this, index) }
+  }
+}
+
+if (typeof Object.hasOwn !== 'function') {
+  Object.hasOwn = function hasOwn(obj, key) {
+    return obj != null && Object.prototype.hasOwnProperty.call(Object(obj), key)
+  }
+}
+
+if (typeof Promise.allSettled !== 'function') {
+  Promise.allSettled = function allSettled(list) {
+    return Promise.all(Array.from(list || [], item => Promise.resolve(item).then(
+      value => ({ status: 'fulfilled', value }),
+      reason => ({ status: 'rejected', reason })
+    )))
+  }
+}
+
+if (typeof Promise.withResolvers !== 'function') {
+  Promise.withResolvers = function withResolvers() {
+    let resolve
+    let reject
+    const promise = new this((res, rej) => { resolve = res; reject = rej })
+    return { promise, resolve, reject }
+  }
+}

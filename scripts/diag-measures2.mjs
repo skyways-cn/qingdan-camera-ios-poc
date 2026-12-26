@@ -1,1 +1,27 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwZGZQYXRoID0gJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5om56YeP5rWL6K+V55SoUERGL+i/lOS5oeWIm+S4muWbrS3mlrDog73mupDmoLjlv4Ppm7bpg6jku7bkuqfkuJrlm61B5Yy65bu66K6+6aG555uuLee7k+eul++8iOaMiei0ouWuoeS7t+iwg+aVtOaxh+aAuzIwMjQuNy4yMO+8iS3miZPljbDniYgucGRmJwpjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKHBkZlBhdGgpKQpjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlIH0pLnByb21pc2UKY29uc3Qgcm93cyA9IFtdCmZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKQogIGNvbnN0IHJzID0gaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpCiAgZm9yIChjb25zdCByIG9mIHJzKSByb3dzLnB1c2goeyAuLi5yLCBwYWdlOiBpIH0pCn0KY29uc3QgbGluZVRleHQgPSByID0+IHIuY2VsbHMubWFwKGMgPT4gYy5zKS5qb2luKCcgJykKLy8g5om+5ZCrICIo57yW56CBIiDmiJYgIuWNleS7t+aOquaWvemhueebrui0ueihqCIg55qE6aG1CmNvbnN0IHBhZ2VzID0gbmV3IFNldCgpCmZvciAoY29uc3QgciBvZiByb3dzKSBpZiAoL+WNleS7t+aOquaWvemhueebrui0ueihqHxcKOe8luegge+8mi8udGVzdChsaW5lVGV4dChyKSkpIHBhZ2VzLmFkZChyLnBhZ2UpCmNvbnNvbGUubG9nKCfnm7jlhbPpobUnLCBbLi4ucGFnZXNdLnNsaWNlKDAsIDMwKSkKLy8g5omT5Y2w5YmNIDMg6aG15a6M5pW05Y2V5YWD5qC8CmZvciAoY29uc3QgcCBvZiBbLi4ucGFnZXNdLnNsaWNlKDAsIDMpKSB7CiAgY29uc29sZS5sb2coYFxuPT09PT0gUEFHRSAke3B9ID09PT09YCkKICBmb3IgKGNvbnN0IHIgb2Ygcm93cy5maWx0ZXIociA9PiByLnBhZ2UgPT09IHApKSB7CiAgICBjb25zdCBjcyA9IHIuY2VsbHMubWFwKGMgPT4gYCR7Yy54LnRvRml4ZWQoMSl9OiR7Yy5zfWApLmpvaW4oJyB8ICcpCiAgICBjb25zb2xlLmxvZyhgeT0ke3IueS50b0ZpeGVkKDEpfSAgJHtjc31gKQogIH0KfQo=
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pdfPath = 'E:/APP/工程管理相机/批量测试用PDF/返乡创业园-新能源核心零部件产业园A区建设项目-结算（按财审价调整汇总2024.7.20）-打印版.pdf'
+const data = new Uint8Array(readFileSync(pdfPath))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  const c = await (await pdf.getPage(i)).getTextContent()
+  const rs = imp.pdfItemsToRows(c.items)
+  for (const r of rs) rows.push({ ...r, page: i })
+}
+const lineText = r => r.cells.map(c => c.s).join(' ')
+// 找含 "(编码" 或 "单价措施项目费表" 的页
+const pages = new Set()
+for (const r of rows) if (/单价措施项目费表|\(编码：/.test(lineText(r))) pages.add(r.page)
+console.log('相关页', [...pages].slice(0, 30))
+// 打印前 3 页完整单元格
+for (const p of [...pages].slice(0, 3)) {
+  console.log(`\n===== PAGE ${p} =====`)
+  for (const r of rows.filter(r => r.page === p)) {
+    const cs = r.cells.map(c => `${c.x.toFixed(1)}:${c.s}`).join(' | ')
+    console.log(`y=${r.y.toFixed(1)}  ${cs}`)
+  }
+}

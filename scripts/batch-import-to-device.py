@@ -1,1 +1,164 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiLmiormibnph4/mtYvor5XnlKhQREbpgJDku73lr7zlhaXnnJ/mnLrkuIrnmoTjgIzlt6XnqIvnrqHnkIbnm7jmnLrjgI1BUFDjgIIKCuacuuWItu+8mmFkYiBwdXNoIOWIsCAvZGF0YS9sb2NhbC90bXAg4oaSIHJ1bi1hcyDlpI3liLbliLAgQVBQIOengeaciSBjYWNoZS90bXBfaW1wb3J0Lzzljp/lkI0+CuKGkiBhbSBzdGFydCBBQ1RJT05fVklFVyhmaWxlOi8vLCBVUkznvJbnoIEpIOKGkiBNYWluQWN0aXZpdHkg5aSN5Yi25YiwIGNhY2hlL2luY29taW5nCuKGkiDnvZHpobUgY2hlY2tJbmNvbWluZ0ZpbGUg6K+75Y+W5bm26Ieq5Yqo6K+G5Yir5bu65bel56iL77yI5YaZ5YWlIEluZGV4ZWREQu+8ieOAggoK6YCQ5Lu9562J5b6F572R6aG156uv5YaZ5YWl5a6M5oiQ5YaN5oqV5LiL5LiA5Lu977yM6YG/5YWNIHBlbmRpbmdJbmNvbWluZ0pzb24g6KKr6KaG55uW44CCCiIiIgppbXBvcnQgb3MKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHRpbWUKaW1wb3J0IHVybGxpYi5wYXJzZQoKQURCID0gciJFOlxBUFBc5bel56iL566h55CG55u45py6XC53b3JrYnVkZHlcdG1wXHNldHVwXGFuZHJvaWQtc2RrXHBsYXRmb3JtLXRvb2xzXGFkYi5leGUiClBERl9ESVIgPSByIkU6XEFQUFzlt6XnqIvnrqHnkIbnm7jmnLpc5om56YeP5rWL6K+V55SoUERGIgpQS0cgPSAiY29tLmdjeGMucHJvIgpJREIgPSAiYXBwX3dlYnZpZXcvRGVmYXVsdC9JbmRleGVkREIvaHR0cHNfbG9jYWxob3N0XzAuaW5kZXhlZGRiLmxldmVsZGIiClRNUF9JTVBPUlQgPSAiY2FjaGUvdG1wX2ltcG9ydCIKCgpkZWYgcnVuKGFyZ3MpOgogICAgciA9IHN1YnByb2Nlc3MucnVuKGFyZ3MsIGNhcHR1cmVfb3V0cHV0PVRydWUpCiAgICByZXR1cm4gci5zdGRvdXQuZGVjb2RlKCJ1dGYtOCIsICJyZXBsYWNlIiksIHIuc3RkZXJyLmRlY29kZSgidXRmLTgiLCAicmVwbGFjZSIpLCByLnJldHVybmNvZGUKCgpkZWYgYWRiKCphcmdzKToKICAgIHJldHVybiBydW4oW0FEQiwgKmFyZ3NdKQoKCmRlZiBzaChjbWQpOgogICAgIiIi5oqK5pW05p2h6K6+5aSH5ZG95Luk5L2c5Li65Y2V5Liq5Y+C5pWw5Lqk57uZIGFkYiBzaGVsbO+8iOmBv+WFjeWkmuWxguW8leWPt+ino+aekO+8iSIiIgogICAgcmV0dXJuIGFkYigic2hlbGwiLCBjbWQpCgoKZGVmIGRxKHMpOgogICAgcmV0dXJuICciJyArIHMgKyAnIicKCgpkZWYgaWRiX3NpemUoKToKICAgIG91dCwgXywgXyA9IHNoKGYicnVuLWFzIHtQS0d9IHNoIC1jICdjYXQge0lEQn0vKiAyPi9kZXYvbnVsbCB8IHdjIC1jJyIpCiAgICB0cnk6CiAgICAgICAgcmV0dXJuIGludChvdXQuc3RyaXAoKSkKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgcmV0dXJuIDAKCgpkZWYgaW5jb21pbmdfY291bnQoKToKICAgIG91dCwgXywgXyA9IHNoKGYicnVuLWFzIHtQS0d9IHNoIC1jICdscyAtMSBjYWNoZS9pbmNvbWluZyAyPi9kZXYvbnVsbCB8IHdjIC1sJyIpCiAgICB0cnk6CiAgICAgICAgcmV0dXJuIGludChvdXQuc3RyaXAoKSkKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgcmV0dXJuIDAKCgpkZWYgcGlkKCk6CiAgICBvdXQsIF8sIF8gPSBzaCgicGlkb2YgIiArIFBLRykKICAgIHJldHVybiBvdXQuc3RyaXAoKQoKCmRlZiBjcmFzaF9saW5lcygpOgogICAgb3V0LCBfLCBfID0gc2goImxvZ2NhdCAtZCAtdCAyMDAiKQogICAgcmV0dXJuIFtsIGZvciBsIGluIG91dC5zcGxpdGxpbmVzKCkKICAgICAgICAgICAgaWYgIkZBVEFMIEVYQ0VQVElPTiIgaW4gbCBvciAiQW5kcm9pZFJ1bnRpbWUiIGluIGwgb3IgImNvcHlJbmNvbWluZ0ZpbGUgZmFpbGVkIiBpbiBsXQoKCmRlZiBlbnN1cmVfYXBwKCk6CiAgICBpZiBwaWQoKToKICAgICAgICByZXR1cm4gVHJ1ZQogICAgc2goIm1vbmtleSAtcCAiICsgUEtHICsgIiAtYyBhbmRyb2lkLmludGVudC5jYXRlZ29yeS5MQVVOQ0hFUiAxIikKICAgIHRpbWUuc2xlZXAoMykKICAgIHJldHVybiBib29sKHBpZCgpKQoKCmRlZiBtYWluKCk6CiAgICBmaWxlcyA9IHNvcnRlZChmIGZvciBmIGluIG9zLmxpc3RkaXIoUERGX0RJUikgaWYgZi5sb3dlcigpLmVuZHN3aXRoKCIucGRmIikpCiAgICBwcmludChmIuWFsSB7bGVuKGZpbGVzKX0g5Lu9IFBERu+8jOmAkOS7veWvvOWFpSB7UEtHfSIsIGZsdXNoPVRydWUpCgogICAgcmVzdWx0cyA9IFtdCiAgICBmb3IgaWR4LCBuYW1lIGluIGVudW1lcmF0ZShmaWxlcywgMSk6CiAgICAgICAgcGF0aCA9IG9zLnBhdGguam9pbihQREZfRElSLCBuYW1lKQogICAgICAgIHNpemUgPSBvcy5wYXRoLmdldHNpemUocGF0aCkKICAgICAgICB0aW1lb3V0ID0gMzAwIGlmIHNpemUgPiAxMCAqIDEwMjQgKiAxMDI0IGVsc2UgKDkwIGlmIHNpemUgPiAyICogMTAyNCAqIDEwMjQgZWxzZSA0NSkKICAgICAgICBzaCgibG9nY2F0IC1jIikKICAgICAgICBiZWZvcmVfaWRiID0gaWRiX3NpemUoKQogICAgICAgIGJlZm9yZV9pbmMgPSBpbmNvbWluZ19jb3VudCgpCiAgICAgICAgdGFnID0gZiJbe2lkeH0ve2xlbihmaWxlcyl9XSB7bmFtZVs6MzZdfSAoe3NpemUvMTAyNC8xMDI0Oi4xZn1NQikiCgogICAgICAgIGlmIG5vdCBlbnN1cmVfYXBwKCk6CiAgICAgICAgICAgIHByaW50KGYie3RhZ30gfCDlpLHotKXvvJpBUFAg5peg5rOV5ZCv5YqoIiwgZmx1c2g9VHJ1ZSkKICAgICAgICAgICAgcmVzdWx0cy5hcHBlbmQoKG5hbWUsICJGQUlMX0FQUCIpKQogICAgICAgICAgICBjb250aW51ZQoKICAgICAgICAjIDEpIHB1c2gg5YiwIC9kYXRhL2xvY2FsL3RtcAogICAgICAgIF8sIGVyciwgcmMgPSBhZGIoInB1c2giLCBwYXRoLCAiL2RhdGEvbG9jYWwvdG1wL2djeGNfYmF0Y2gucGRmIikKICAgICAgICBpZiByYyAhPSAwOgogICAgICAgICAgICBwcmludChmInt0YWd9IHwg5aSx6LSl77yacHVzaCB7ZXJyLnN0cmlwKCl9IiwgZmx1c2g9VHJ1ZSkKICAgICAgICAgICAgcmVzdWx0cy5hcHBlbmQoKG5hbWUsICJGQUlMX1BVU0giKSkKICAgICAgICAgICAgY29udGludWUKCiAgICAgICAgIyAyKSDlpI3liLbliLAgQVBQIOengeaciSBjYWNoZS90bXBfaW1wb3J0Lzzljp/lkI0+77yI5Y+M5byV5Y+35YyF5paH5Lu25ZCN77yM5Y2V5byV5Y+35YyFIHNoIC1j77yJCiAgICAgICAgY3BfY21kID0gZiJydW4tYXMge1BLR30gc2ggLWMgJ21rZGlyIC1wIHtUTVBfSU1QT1JUfSAmJiBjcCAvZGF0YS9sb2NhbC90bXAvZ2N4Y19iYXRjaC5wZGYge1RNUF9JTVBPUlR9L3tkcShuYW1lKX0nIgogICAgICAgIG91dCwgXywgcmMgPSBzaChjcF9jbWQpCiAgICAgICAgaWYgcmMgIT0gMCBvciAiTm8gc3VjaCBmaWxlIiBpbiBvdXQgb3IgImVycm9yIiBpbiBvdXQubG93ZXIoKToKICAgICAgICAgICAgcHJpbnQoZiJ7dGFnfSB8IOWksei0pe+8mmNwIHtvdXQuc3RyaXAoKX0iLCBmbHVzaD1UcnVlKQogICAgICAgICAgICByZXN1bHRzLmFwcGVuZCgobmFtZSwgIkZBSUxfQ1AiKSkKICAgICAgICAgICAgY29udGludWUKCiAgICAgICAgIyAzKSDmipXpgJIgVklFVyBpbnRlbnTvvIhVUkwg57yW56CB77yJCiAgICAgICAgdXJpID0gImZpbGU6Ly8vZGF0YS9kYXRhLyIgKyBQS0cgKyAiLyIgKyBUTVBfSU1QT1JUICsgIi8iICsgdXJsbGliLnBhcnNlLnF1b3RlKG5hbWUsIHNhZmU9IiIpCiAgICAgICAgb3V0LCBfLCByYyA9IGFkYigic2hlbGwiLCAiYW0iLCAic3RhcnQiLCAiLWEiLCAiYW5kcm9pZC5pbnRlbnQuYWN0aW9uLlZJRVciLAogICAgICAgICAgICAgICAgICAgICAgICAgIi1kIiwgdXJpLCAiLXQiLCAiYXBwbGljYXRpb24vcGRmIiwKICAgICAgICAgICAgICAgICAgICAgICAgICItbiIsIFBLRyArICIvLk1haW5BY3Rpdml0eSIpCiAgICAgICAgaWYgcmMgIT0gMCBvciAiRXJyb3IiIGluIG91dDoKICAgICAgICAgICAgcHJpbnQoZiJ7dGFnfSB8IOWksei0pe+8mmFtIHN0YXJ0IHtvdXQuc3RyaXAoKX0iLCBmbHVzaD1UcnVlKQogICAgICAgICAgICByZXN1bHRzLmFwcGVuZCgobmFtZSwgIkZBSUxfSU5URU5UIikpCiAgICAgICAgICAgIGNvbnRpbnVlCgogICAgICAgICMgNCkg6L2u6K+i562J5b6F77yaaW5jb21pbmcg5aKe5YqgICsgSW5kZXhlZERCIOeos+WumuWinumVvwogICAgICAgIHQwID0gdGltZS50aW1lKCkKICAgICAgICBzdGFibGUgPSAwCiAgICAgICAgbGFzdF9pZGIgPSBiZWZvcmVfaWRiCiAgICAgICAgaW5jX3NlZW4gPSBGYWxzZQogICAgICAgIHN0YXR1cyA9ICJUSU1FT1VUIgogICAgICAgIHdoaWxlIHRpbWUudGltZSgpIC0gdDAgPCB0aW1lb3V0OgogICAgICAgICAgICB0aW1lLnNsZWVwKDIpCiAgICAgICAgICAgIGlmIG5vdCBwaWQoKToKICAgICAgICAgICAgICAgIHN0YXR1cyA9ICJDUkFTSCIKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgIGN1cl9pZGIgPSBpZGJfc2l6ZSgpCiAgICAgICAgICAgIGN1cl9pbmMgPSBpbmNvbWluZ19jb3VudCgpCiAgICAgICAgICAgIGlmIGN1cl9pbmMgPiBiZWZvcmVfaW5jOgogICAgICAgICAgICAgICAgaW5jX3NlZW4gPSBUcnVlCiAgICAgICAgICAgIGlmIGluY19zZWVuIGFuZCBjdXJfaWRiID4gYmVmb3JlX2lkYjoKICAgICAgICAgICAgICAgIGlmIGN1cl9pZGIgPT0gbGFzdF9pZGI6CiAgICAgICAgICAgICAgICAgICAgc3RhYmxlICs9IDEKICAgICAgICAgICAgICAgICAgICBpZiBzdGFibGUgPj0gMzogICMg6L+e57utIDZzIOWkp+Wwj+S4jeWPmAogICAgICAgICAgICAgICAgICAgICAgICBzdGF0dXMgPSAiT0siCiAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgICAgIHN0YWJsZSA9IDAKICAgICAgICAgICAgbGFzdF9pZGIgPSBjdXJfaWRiCgogICAgICAgICMg5riF55CG5Li05pe25paH5Lu2CiAgICAgICAgc2goZiJydW4tYXMge1BLR30gc2ggLWMgJ3JtIC1mIHtUTVBfSU1QT1JUfS97ZHEobmFtZSl9JyIpCiAgICAgICAgY3Jhc2hlcyA9IGNyYXNoX2xpbmVzKCkKICAgICAgICBkdCA9IHRpbWUudGltZSgpIC0gdDAKICAgICAgICBkZWx0YSA9IGlkYl9zaXplKCkgLSBiZWZvcmVfaWRiCiAgICAgICAgbm90ZSA9ICgiIOW0qea6gzoiICsgY3Jhc2hlc1stMV1bOjEwMF0pIGlmIGNyYXNoZXMgZWxzZSAiIgogICAgICAgIHByaW50KGYie3RhZ30gfCB7c3RhdHVzfSDnlKjml7Z7ZHQ6LjBmfXMgSURCK3tkZWx0YX0gaW5jb21pbmcre2luY29taW5nX2NvdW50KCktYmVmb3JlX2luY317bm90ZX0iLCBmbHVzaD1UcnVlKQogICAgICAgIHJlc3VsdHMuYXBwZW5kKChuYW1lLCBzdGF0dXMsIGRlbHRhLCBkdCkpCgogICAgcHJpbnQoIlxuPT09IOaxh+aAuyA9PT0iLCBmbHVzaD1UcnVlKQogICAgb2sgPSBzdW0oMSBmb3IgciBpbiByZXN1bHRzIGlmIHJbMV0gPT0gIk9LIikKICAgIHByaW50KGYi5oiQ5YqfIHtva30ve2xlbihyZXN1bHRzKX0iLCBmbHVzaD1UcnVlKQogICAgZm9yIHIgaW4gcmVzdWx0czoKICAgICAgICBpZiByWzFdICE9ICJPSyI6CiAgICAgICAgICAgIHByaW50KCIgIOacquaIkOWKnzoiLCByWzBdLCByWzFdLCBmbHVzaD1UcnVlKQogICAgcHJpbnQoIuacgOe7iCBJbmRleGVkREIg5aSn5bCPOiIsIGlkYl9zaXplKCksICJpbmNvbWluZyDmlofku7bmlbA6IiwgaW5jb21pbmdfY291bnQoKSwgIui/m+eoizoiLCBwaWQoKSwgZmx1c2g9VHJ1ZSkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""把批量测试用PDF逐份导入真机上的「工程管理相机」APP。
+
+机制：adb push 到 /data/local/tmp → run-as 复制到 APP 私有 cache/tmp_import/<原名>
+→ am start ACTION_VIEW(file://, URL编码) → MainActivity 复制到 cache/incoming
+→ 网页 checkIncomingFile 读取并自动识别建工程（写入 IndexedDB）。
+
+逐份等待网页端写入完成再投下一份，避免 pendingIncomingJson 被覆盖。
+"""
+import os
+import subprocess
+import time
+import urllib.parse
+
+ADB = r"E:\APP\工程管理相机\.workbuddy\tmp\setup\android-sdk\platform-tools\adb.exe"
+PDF_DIR = r"E:\APP\工程管理相机\批量测试用PDF"
+PKG = "com.gcxc.pro"
+IDB = "app_webview/Default/IndexedDB/https_localhost_0.indexeddb.leveldb"
+TMP_IMPORT = "cache/tmp_import"
+
+
+def run(args):
+    r = subprocess.run(args, capture_output=True)
+    return r.stdout.decode("utf-8", "replace"), r.stderr.decode("utf-8", "replace"), r.returncode
+
+
+def adb(*args):
+    return run([ADB, *args])
+
+
+def sh(cmd):
+    """把整条设备命令作为单个参数交给 adb shell（避免多层引号解析）"""
+    return adb("shell", cmd)
+
+
+def dq(s):
+    return '"' + s + '"'
+
+
+def idb_size():
+    out, _, _ = sh(f"run-as {PKG} sh -c 'cat {IDB}/* 2>/dev/null | wc -c'")
+    try:
+        return int(out.strip())
+    except Exception:
+        return 0
+
+
+def incoming_count():
+    out, _, _ = sh(f"run-as {PKG} sh -c 'ls -1 cache/incoming 2>/dev/null | wc -l'")
+    try:
+        return int(out.strip())
+    except Exception:
+        return 0
+
+
+def pid():
+    out, _, _ = sh("pidof " + PKG)
+    return out.strip()
+
+
+def crash_lines():
+    out, _, _ = sh("logcat -d -t 200")
+    return [l for l in out.splitlines()
+            if "FATAL EXCEPTION" in l or "AndroidRuntime" in l or "copyIncomingFile failed" in l]
+
+
+def ensure_app():
+    if pid():
+        return True
+    sh("monkey -p " + PKG + " -c android.intent.category.LAUNCHER 1")
+    time.sleep(3)
+    return bool(pid())
+
+
+def main():
+    files = sorted(f for f in os.listdir(PDF_DIR) if f.lower().endswith(".pdf"))
+    print(f"共 {len(files)} 份 PDF，逐份导入 {PKG}", flush=True)
+
+    results = []
+    for idx, name in enumerate(files, 1):
+        path = os.path.join(PDF_DIR, name)
+        size = os.path.getsize(path)
+        timeout = 300 if size > 10 * 1024 * 1024 else (90 if size > 2 * 1024 * 1024 else 45)
+        sh("logcat -c")
+        before_idb = idb_size()
+        before_inc = incoming_count()
+        tag = f"[{idx}/{len(files)}] {name[:36]} ({size/1024/1024:.1f}MB)"
+
+        if not ensure_app():
+            print(f"{tag} | 失败：APP 无法启动", flush=True)
+            results.append((name, "FAIL_APP"))
+            continue
+
+        # 1) push 到 /data/local/tmp
+        _, err, rc = adb("push", path, "/data/local/tmp/gcxc_batch.pdf")
+        if rc != 0:
+            print(f"{tag} | 失败：push {err.strip()}", flush=True)
+            results.append((name, "FAIL_PUSH"))
+            continue
+
+        # 2) 复制到 APP 私有 cache/tmp_import/<原名>（双引号包文件名，单引号包 sh -c）
+        cp_cmd = f"run-as {PKG} sh -c 'mkdir -p {TMP_IMPORT} && cp /data/local/tmp/gcxc_batch.pdf {TMP_IMPORT}/{dq(name)}'"
+        out, _, rc = sh(cp_cmd)
+        if rc != 0 or "No such file" in out or "error" in out.lower():
+            print(f"{tag} | 失败：cp {out.strip()}", flush=True)
+            results.append((name, "FAIL_CP"))
+            continue
+
+        # 3) 投递 VIEW intent（URL 编码）
+        uri = "file:///data/data/" + PKG + "/" + TMP_IMPORT + "/" + urllib.parse.quote(name, safe="")
+        out, _, rc = adb("shell", "am", "start", "-a", "android.intent.action.VIEW",
+                         "-d", uri, "-t", "application/pdf",
+                         "-n", PKG + "/.MainActivity")
+        if rc != 0 or "Error" in out:
+            print(f"{tag} | 失败：am start {out.strip()}", flush=True)
+            results.append((name, "FAIL_INTENT"))
+            continue
+
+        # 4) 轮询等待：incoming 增加 + IndexedDB 稳定增长
+        t0 = time.time()
+        stable = 0
+        last_idb = before_idb
+        inc_seen = False
+        status = "TIMEOUT"
+        while time.time() - t0 < timeout:
+            time.sleep(2)
+            if not pid():
+                status = "CRASH"
+                break
+            cur_idb = idb_size()
+            cur_inc = incoming_count()
+            if cur_inc > before_inc:
+                inc_seen = True
+            if inc_seen and cur_idb > before_idb:
+                if cur_idb == last_idb:
+                    stable += 1
+                    if stable >= 3:  # 连续 6s 大小不变
+                        status = "OK"
+                        break
+                else:
+                    stable = 0
+            last_idb = cur_idb
+
+        # 清理临时文件
+        sh(f"run-as {PKG} sh -c 'rm -f {TMP_IMPORT}/{dq(name)}'")
+        crashes = crash_lines()
+        dt = time.time() - t0
+        delta = idb_size() - before_idb
+        note = (" 崩溃:" + crashes[-1][:100]) if crashes else ""
+        print(f"{tag} | {status} 用时{dt:.0f}s IDB+{delta} incoming+{incoming_count()-before_inc}{note}", flush=True)
+        results.append((name, status, delta, dt))
+
+    print("\n=== 汇总 ===", flush=True)
+    ok = sum(1 for r in results if r[1] == "OK")
+    print(f"成功 {ok}/{len(results)}", flush=True)
+    for r in results:
+        if r[1] != "OK":
+            print("  未成功:", r[0], r[1], flush=True)
+    print("最终 IndexedDB 大小:", idb_size(), "incoming 文件数:", incoming_count(), "进程:", pid(), flush=True)
+
+
+if __name__ == "__main__":
+    main()

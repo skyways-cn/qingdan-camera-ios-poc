@@ -1,1 +1,20 @@
-ew0KICAiYXBwSWQiOiAiY29tLmdjeGMucHJvIiwNCiAgImFwcE5hbWUiOiAi5riF5Y2V55u45py6IiwNCiAgIndlYkRpciI6ICJkaXN0IiwNCiAgImJ1bmRsZWRXZWJSdW50aW1lIjogZmFsc2UsDQogICJzZXJ2ZXIiOiB7DQogICAgImFuZHJvaWRTY2hlbWUiOiAiaHR0cHMiDQogIH0sDQogICJwbHVnaW5zIjogew0KICAgICJDYW1lcmEiOiB7DQogICAgICAicXVhbGl0eSI6IDg1LA0KICAgICAgInNhdmVUb0dhbGxlcnkiOiBmYWxzZSwNCiAgICAgICJhbGxvd0VkaXRpbmciOiBmYWxzZQ0KICAgIH0NCiAgfSwNCiAgImFuZHJvaWQiOiB7DQogICAgImFsbG93TWl4ZWRDb250ZW50IjogdHJ1ZSwNCiAgICAiY2FwdHVyZUlucHV0IjogdHJ1ZQ0KICB9DQp9DQo=
+{
+  "appId": "com.gcxc.pro",
+  "appName": "清单相机",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "Camera": {
+      "quality": 85,
+      "saveToGallery": false,
+      "allowEditing": false
+    }
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true
+  }
+}

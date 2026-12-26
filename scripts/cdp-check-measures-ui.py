@@ -1,1 +1,123 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiLpgJrov4cgV2ViVmlldyBDRFAg5qCh6aqM55yf5py65Y2V5L2N5bel56iL6aG144CM5o6q5pa96aG555uuIOKGkiDlj6/mipjlj6DlrZDliIbpg6gg4oaSIOa4heWNlemhueOAjeeahOW1jOWll+a4suafk+OAggoK5rWB56iL77ya5om+5Yiw5oyH5a6a5bel56iL5Lit5ZCN56ew5Yy56YWN55qE5Y2V5L2N5bel56iLIOKGkiDot7PovazlhbbpobXpnaIg4oaSIOWumuS9jeOAjOaOquaWvemhueebruOAjeeItuWIhumDqOWNoeeJhyDihpIK54K55Ye75bGV5byAIOKGkiDmlq3oqIDlrZDliIbpg6jmipjlj6DlpLTlh7rnjrAg4oaSIOWxleW8gOmmluS4quOAjOWQq+a4heWNlemhueOAjeeahOaZrumAmuWIhumDqO+8iOmdnuaOquaWve+8ieWvueavlCDihpIg5bGV5byA6aaW5Liq5a2Q5YiG6YOo5qCh6aqM5riF5Y2V6aG544CCCueUqOazle+8mnB5dGhvbiBzY3JpcHRzL2NkcC1jaGVjay1tZWFzdXJlcy11aS5weSBb5bel56iL5YWz6ZSu5a2XXSBb5Y2V5L2N5YWz6ZSu5a2XXQoiIiIKaW1wb3J0IGFzeW5jaW8KaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHVybGxpYi5yZXF1ZXN0CmltcG9ydCB3ZWJzb2NrZXRzCgpBREIgPSByIkU6XEFQUFzlt6XnqIvnrqHnkIbnm7jmnLpcLndvcmtidWRkeVx0bXBcc2V0dXBcYW5kcm9pZC1zZGtccGxhdGZvcm0tdG9vbHNcYWRiLmV4ZSIKZW52ID0gb3MuZW52aXJvbi5jb3B5KCkKZW52WyJOT19QUk9YWSJdID0gIjEyNy4wLjAuMSxsb2NhbGhvc3QiCmVudlsibm9fcHJveHkiXSA9ICIxMjcuMC4wLjEsbG9jYWxob3N0IgoKS0VZID0gc3lzLmFyZ3ZbMV0gaWYgbGVuKHN5cy5hcmd2KSA+IDEgZWxzZSAi6L+U5LmhIgpVTklUX0tFWSA9IHN5cy5hcmd2WzJdIGlmIGxlbihzeXMuYXJndikgPiAyIGVsc2UgIumjn+WggiIKCgpkZWYgc2goY21kKToKICAgIHJldHVybiBzdWJwcm9jZXNzLnJ1bihjbWQsIGNhcHR1cmVfb3V0cHV0PVRydWUsIHRleHQ9VHJ1ZSkuc3Rkb3V0LnN0cmlwKCkKCgpkZWYgbWFpbigpOgogICAgcGlkID0gc2goW0FEQiwgInNoZWxsIiwgInBpZG9mIiwgImNvbS5nY3hjLnBybyJdKQogICAgaWYgbm90IHBpZDoKICAgICAgICBwcmludCgiQVBQIOacqui/kOihjCIpCiAgICAgICAgcmV0dXJuCiAgICBzdWJwcm9jZXNzLnJ1bihbQURCLCAiZm9yd2FyZCIsICJ0Y3A6OTIyMiIsICJsb2NhbGFic3RyYWN0OndlYnZpZXdfZGV2dG9vbHNfcmVtb3RlXyIgKyBwaWRdLAogICAgICAgICAgICAgICAgICAgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSkKICAgIHRhYnMgPSBqc29uLmxvYWQodXJsbGliLnJlcXVlc3QudXJsb3BlbigiaHR0cDovLzEyNy4wLjAuMTo5MjIyL2pzb24vbGlzdCIpKQogICAgcGFnZSA9IG5leHQodCBmb3IgdCBpbiB0YWJzIGlmIHQuZ2V0KCJ0eXBlIikgPT0gInBhZ2UiKQogICAgd3MgPSBwYWdlWyJ3ZWJTb2NrZXREZWJ1Z2dlclVybCJdCgogICAganMgPSByJycnKGFzeW5jKCk9PnsKICAgICAgY29uc3QgS0VZID0gJXMsIFVOSVRfS0VZID0gJXM7CiAgICAgIGNvbnN0IHNsZWVwID0gbXMgPT4gbmV3IFByb21pc2UociA9PiBzZXRUaW1lb3V0KHIsIG1zKSk7CiAgICAgIGNvbnN0IHJlcSA9IGluZGV4ZWREQi5vcGVuKCdFbmdpbmVlcmluZ0NhbWVyYURCJyk7CiAgICAgIGNvbnN0IGRiID0gYXdhaXQgbmV3IFByb21pc2UoKHJlcywgcmVqKSA9PiB7IHJlcS5vbnN1Y2Nlc3MgPSAoKSA9PiByZXMocmVxLnJlc3VsdCk7IHJlcS5vbmVycm9yID0gKCkgPT4gcmVqKHJlcS5lcnJvcikgfSk7CiAgICAgIGNvbnN0IGFsbCA9IGF3YWl0IG5ldyBQcm9taXNlKChyZXMsIHJlaikgPT4geyBjb25zdCBxID0gZGIudHJhbnNhY3Rpb24oJ3Byb2plY3RzJywncmVhZG9ubHknKS5vYmplY3RTdG9yZSgncHJvamVjdHMnKS5nZXRBbGwoKTsgcS5vbnN1Y2Nlc3MgPSAoKSA9PiByZXMocS5yZXN1bHQpOyBxLm9uZXJyb3IgPSAoKSA9PiByZWoocS5lcnJvcikgfSk7CiAgICAgIGNvbnN0IHAgPSBhbGwuZmluZCh4ID0+ICh4Lm5hbWUgfHwgJycpLmluY2x1ZGVzKEtFWSkpOwogICAgICBpZiAoIXApIHJldHVybiB7IGVycjogJ3Byb2plY3Qgbm90IGZvdW5kJyB9OwogICAgICBsZXQgc2lkID0gJycsIHVpZCA9ICcnLCB1bmFtZSA9ICcnLCBzaW5nbGVOYW1lID0gJyc7CiAgICAgIG91dGVyOgogICAgICBmb3IgKGNvbnN0IHNwIG9mIChwLnNpbmdsZXMgfHwgW10pKSBmb3IgKGNvbnN0IHUgb2YgKHNwLnVuaXRzIHx8IFtdKSkgewogICAgICAgIGlmICgodS5uYW1lIHx8ICcnKS5pbmNsdWRlcyhVTklUX0tFWSkpIHsgc2lkID0gc3AuaWQ7IHVpZCA9IHUuaWQ7IHVuYW1lID0gdS5uYW1lOyBzaW5nbGVOYW1lID0gc3AubmFtZTsgYnJlYWsgb3V0ZXIgfQogICAgICB9CiAgICAgIGlmICghdWlkKSByZXR1cm4geyBlcnI6ICd1bml0IG5vdCBmb3VuZCcgfTsKICAgICAgbG9jYXRpb24uaGFzaCA9ICcjL3Byb2plY3QvJyArIHAuaWQgKyAnL3NpbmdsZS8nICsgc2lkICsgJy91bml0LycgKyB1aWQ7CiAgICAgIGF3YWl0IHNsZWVwKDE2MDApOwogICAgICBjb25zdCBzZWN0aW9ucyA9IFsuLi5kb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKCcudHJlZSA+IC5zZWN0aW9uJyldOwogICAgICBjb25zdCBtZWFzdXJlID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvcignLnRyZWUgPiAuc2VjdGlvbi5zZWN0aW9uLW1lYXN1cmUnKTsKICAgICAgY29uc3QgaW5mbyA9IHsKICAgICAgICBoYXNoOiBsb2NhdGlvbi5oYXNoLAogICAgICAgIHVuaXROYW1lOiB1bmFtZSwKICAgICAgICBzaW5nbGVOYW1lLAogICAgICAgIHNlY3Rpb25Db3VudDogc2VjdGlvbnMubGVuZ3RoLAogICAgICAgIGhhc01lYXN1cmVDYXJkOiAhIW1lYXN1cmUsCiAgICAgICAgbWVhc3VyZUJhZGdlOiBtZWFzdXJlID8gKG1lYXN1cmUucXVlcnlTZWxlY3RvcignLnNlY3Rpb24taGVhZGVyIC50YWctbWVhc3VyZScpPy50ZXh0Q29udGVudCB8fCAnJykgOiAnJywKICAgICAgICBtZWFzdXJlVGl0bGU6IG1lYXN1cmUgPyAobWVhc3VyZS5xdWVyeVNlbGVjdG9yKCcuc2VjdGlvbi1oZWFkZXIgLm5vZGUtdGl0bGUnKT8udGV4dENvbnRlbnQgfHwgJycpIDogJycsCiAgICAgICAgc3ViQmVmb3JlQ2xpY2s6IG1lYXN1cmUgPyBtZWFzdXJlLnF1ZXJ5U2VsZWN0b3JBbGwoJy5zdWItaGVhZGVyJykubGVuZ3RoIDogLTEKICAgICAgfTsKICAgICAgaWYgKCFtZWFzdXJlKSByZXR1cm4gaW5mbzsKICAgICAgLy8g57uf5LiA5LuO44CM5oqY5Y+g44CN54q25oCB5byA5aeL5rWL6K+V77yI6aG16Z2i54q25oCB5Y+v6IO95rK/55So5LiK5qyh5Lya6K+d55qE5bGV5byA54q25oCB77yJCiAgICAgIGlmIChpbmZvLnN1YkJlZm9yZUNsaWNrID4gMCkgewogICAgICAgIG1lYXN1cmUucXVlcnlTZWxlY3RvcignLnNlY3Rpb24taGVhZGVyJykuY2xpY2soKTsKICAgICAgICBhd2FpdCBzbGVlcCg0MDApOwogICAgICB9CiAgICAgIGluZm8uc3ViQWZ0ZXJDbG9zZSA9IG1lYXN1cmUucXVlcnlTZWxlY3RvckFsbCgnLnN1Yi1oZWFkZXInKS5sZW5ndGg7CiAgICAgIG1lYXN1cmUucXVlcnlTZWxlY3RvcignLnNlY3Rpb24taGVhZGVyJykuY2xpY2soKTsKICAgICAgYXdhaXQgc2xlZXAoNDAwKTsKICAgICAgY29uc3Qgc3ViSGVhZGVycyA9IFsuLi5tZWFzdXJlLnF1ZXJ5U2VsZWN0b3JBbGwoJy5zdWItaGVhZGVyJyldOwogICAgICBpbmZvLnN1YkFmdGVyQ2xpY2sgPSBzdWJIZWFkZXJzLmxlbmd0aDsKICAgICAgaW5mby5zdWJUaXRsZXMgPSBzdWJIZWFkZXJzLm1hcChoID0+IChoLnF1ZXJ5U2VsZWN0b3IoJy5ub2RlLXRpdGxlJyk/LnRleHRDb250ZW50IHx8ICcnKSArICcgfCAnICsgKFsuLi5oLnF1ZXJ5U2VsZWN0b3JBbGwoJy50YWcnKV0ubWFwKHQgPT4gdC50ZXh0Q29udGVudCkuam9pbignLCcpKSk7CiAgICAgIGluZm8uaXRlbXNWaXNpYmxlQmVmb3JlU3ViQ2xpY2sgPSBbLi4ubWVhc3VyZS5xdWVyeVNlbGVjdG9yQWxsKCcuaXRlbS1saXN0JyldLmZpbHRlcihlbCA9PiBlbC5vZmZzZXRQYXJlbnQgIT09IG51bGwpLmxlbmd0aDsKICAgICAgLy8g5bGV5byA56ys5LiA5Liq5a2Q5YiG6YOoCiAgICAgIGNvbnN0IGZpcnN0U3ViID0gc3ViSGVhZGVyc1swXTsKICAgICAgaWYgKGZpcnN0U3ViKSB7CiAgICAgICAgZmlyc3RTdWIuY2xpY2soKTsKICAgICAgICBhd2FpdCBzbGVlcCg0MDApOwogICAgICAgIGNvbnN0IHN1Ykl0ZW1MaXN0ID0gZmlyc3RTdWIubmV4dEVsZW1lbnRTaWJsaW5nOwogICAgICAgIGNvbnN0IGlzT3Blbkxpc3QgPSAhIXN1Ykl0ZW1MaXN0ICYmIHN1Ykl0ZW1MaXN0LmNsYXNzTGlzdCAmJiBzdWJJdGVtTGlzdC5jbGFzc0xpc3QuY29udGFpbnMoJ2l0ZW0tbGlzdCcpICYmIHN1Ykl0ZW1MaXN0Lm9mZnNldFBhcmVudCAhPT0gbnVsbDsKICAgICAgICBpbmZvLmZpcnN0U3ViRXhwYW5kZWQgPSBpc09wZW5MaXN0OwogICAgICAgIGluZm8uZmlyc3RTdWJJdGVtQ291bnQgPSBpc09wZW5MaXN0ID8gc3ViSXRlbUxpc3QucXVlcnlTZWxlY3RvckFsbCgnLml0ZW0tcm93JykubGVuZ3RoIDogMDsKICAgICAgICBpbmZvLmZpcnN0U3ViRmlyc3RJdGVtID0gaXNPcGVuTGlzdCA/ICgoc3ViSXRlbUxpc3QucXVlcnlTZWxlY3RvcignLml0ZW0tbmFtZScpIHx8IHN1Ykl0ZW1MaXN0LnF1ZXJ5U2VsZWN0b3IoJy5scy1uYW1lJykpPy50ZXh0Q29udGVudCB8fCAnJykudHJpbSgpIDogJyc7CiAgICAgICAgaW5mby5oYXNBZGRJdGVtQnRuID0gaXNPcGVuTGlzdCA/ICEhc3ViSXRlbUxpc3QucXVlcnlTZWxlY3RvcignLmFkZC1idG4nKSA6IGZhbHNlOwogICAgICAgIGluZm8ubGFuZHNjYXBlID0gaXNPcGVuTGlzdCA/ICEhc3ViSXRlbUxpc3QucXVlcnlTZWxlY3RvcignLmxzLWhlYWQnKSA6IGZhbHNlOwogICAgICAgIC8vIOWGjeasoeeCueWHu+aKmOWPoO+8mua4heWNlemhueWIl+ihqOW6lOS7jiBET00g6ZqQ6JePCiAgICAgICAgZmlyc3RTdWIuY2xpY2soKTsKICAgICAgICBhd2FpdCBzbGVlcCgzMDApOwogICAgICAgIGluZm8uZmlyc3RTdWJDb2xsYXBzZWRBZ2FpbiA9IG1lYXN1cmUucXVlcnlTZWxlY3RvckFsbCgnLml0ZW0tcm93JykubGVuZ3RoID09PSAwOwogICAgICB9CiAgICAgIHJldHVybiBpbmZvOwogICAgfSkoKScnJyAlIChqc29uLmR1bXBzKEtFWSwgZW5zdXJlX2FzY2lpPUZhbHNlKSwganNvbi5kdW1wcyhVTklUX0tFWSwgZW5zdXJlX2FzY2lpPUZhbHNlKSkKCiAgICBhc3luYyBkZWYgcnVuKCk6CiAgICAgICAgYXN5bmMgd2l0aCB3ZWJzb2NrZXRzLmNvbm5lY3Qod3MsIG1heF9zaXplPTUwICogMTAyNCAqIDEwMjQpIGFzIGM6CiAgICAgICAgICAgIGF3YWl0IGMuc2VuZChqc29uLmR1bXBzKHsKICAgICAgICAgICAgICAgICJpZCI6IDEsICJtZXRob2QiOiAiUnVudGltZS5ldmFsdWF0ZSIsCiAgICAgICAgICAgICAgICAicGFyYW1zIjogeyJleHByZXNzaW9uIjoganMsICJhd2FpdFByb21pc2UiOiBUcnVlLCAicmV0dXJuQnlWYWx1ZSI6IFRydWV9CiAgICAgICAgICAgIH0pKQogICAgICAgICAgICB3aGlsZSBUcnVlOgogICAgICAgICAgICAgICAgciA9IGpzb24ubG9hZHMoYXdhaXQgYy5yZWN2KCkpCiAgICAgICAgICAgICAgICBpZiByLmdldCgiaWQiKSA9PSAxOgogICAgICAgICAgICAgICAgICAgIHJlcyA9IHIuZ2V0KCJyZXN1bHQiLCB7fSkKICAgICAgICAgICAgICAgICAgICBpZiAiZXhjZXB0aW9uRGV0YWlscyIgaW4gcmVzOgogICAgICAgICAgICAgICAgICAgICAgICBwcmludCgiRVhDIiwganNvbi5kdW1wcyhyZXNbImV4Y2VwdGlvbkRldGFpbHMiXSwgZW5zdXJlX2FzY2lpPUZhbHNlKVs6ODAwXSkKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIE5vbmUKICAgICAgICAgICAgICAgICAgICByZXR1cm4gcmVzWyJyZXN1bHQiXS5nZXQoInZhbHVlIikKCiAgICB2ID0gYXN5bmNpby5ydW4ocnVuKCkpCiAgICBpZiB2IGlzIG5vdCBOb25lOgogICAgICAgIHByaW50KGpzb24uZHVtcHModiwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""通过 WebView CDP 校验真机单位工程页「措施项目 → 可折叠子分部 → 清单项」的嵌套渲染。
+
+流程：找到指定工程中名称匹配的单位工程 → 跳转其页面 → 定位「措施项目」父分部卡片 →
+点击展开 → 断言子分部折叠头出现 → 展开首个「含清单项」的普通分部（非措施）对比 → 展开首个子分部校验清单项。
+用法：python scripts/cdp-check-measures-ui.py [工程关键字] [单位关键字]
+"""
+import asyncio
+import json
+import os
+import subprocess
+import sys
+import urllib.request
+import websockets
+
+ADB = r"E:\APP\工程管理相机\.workbuddy\tmp\setup\android-sdk\platform-tools\adb.exe"
+env = os.environ.copy()
+env["NO_PROXY"] = "127.0.0.1,localhost"
+env["no_proxy"] = "127.0.0.1,localhost"
+
+KEY = sys.argv[1] if len(sys.argv) > 1 else "返乡"
+UNIT_KEY = sys.argv[2] if len(sys.argv) > 2 else "食堂"
+
+
+def sh(cmd):
+    return subprocess.run(cmd, capture_output=True, text=True).stdout.strip()
+
+
+def main():
+    pid = sh([ADB, "shell", "pidof", "com.gcxc.pro"])
+    if not pid:
+        print("APP 未运行")
+        return
+    subprocess.run([ADB, "forward", "tcp:9222", "localabstract:webview_devtools_remote_" + pid],
+                   capture_output=True)
+    tabs = json.load(urllib.request.urlopen("http://127.0.0.1:9222/json/list"))
+    page = next(t for t in tabs if t.get("type") == "page")
+    ws = page["webSocketDebuggerUrl"]
+
+    js = r'''(async()=>{
+      const KEY = %s, UNIT_KEY = %s;
+      const sleep = ms => new Promise(r => setTimeout(r, ms));
+      const req = indexedDB.open('EngineeringCameraDB');
+      const db = await new Promise((res, rej) => { req.onsuccess = () => res(req.result); req.onerror = () => rej(req.error) });
+      const all = await new Promise((res, rej) => { const q = db.transaction('projects','readonly').objectStore('projects').getAll(); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error) });
+      const p = all.find(x => (x.name || '').includes(KEY));
+      if (!p) return { err: 'project not found' };
+      let sid = '', uid = '', uname = '', singleName = '';
+      outer:
+      for (const sp of (p.singles || [])) for (const u of (sp.units || [])) {
+        if ((u.name || '').includes(UNIT_KEY)) { sid = sp.id; uid = u.id; uname = u.name; singleName = sp.name; break outer }
+      }
+      if (!uid) return { err: 'unit not found' };
+      location.hash = '#/project/' + p.id + '/single/' + sid + '/unit/' + uid;
+      await sleep(1600);
+      const sections = [...document.querySelectorAll('.tree > .section')];
+      const measure = document.querySelector('.tree > .section.section-measure');
+      const info = {
+        hash: location.hash,
+        unitName: uname,
+        singleName,
+        sectionCount: sections.length,
+        hasMeasureCard: !!measure,
+        measureBadge: measure ? (measure.querySelector('.section-header .tag-measure')?.textContent || '') : '',
+        measureTitle: measure ? (measure.querySelector('.section-header .node-title')?.textContent || '') : '',
+        subBeforeClick: measure ? measure.querySelectorAll('.sub-header').length : -1
+      };
+      if (!measure) return info;
+      // 统一从「折叠」状态开始测试（页面状态可能沿用上次会话的展开状态）
+      if (info.subBeforeClick > 0) {
+        measure.querySelector('.section-header').click();
+        await sleep(400);
+      }
+      info.subAfterClose = measure.querySelectorAll('.sub-header').length;
+      measure.querySelector('.section-header').click();
+      await sleep(400);
+      const subHeaders = [...measure.querySelectorAll('.sub-header')];
+      info.subAfterClick = subHeaders.length;
+      info.subTitles = subHeaders.map(h => (h.querySelector('.node-title')?.textContent || '') + ' | ' + ([...h.querySelectorAll('.tag')].map(t => t.textContent).join(',')));
+      info.itemsVisibleBeforeSubClick = [...measure.querySelectorAll('.item-list')].filter(el => el.offsetParent !== null).length;
+      // 展开第一个子分部
+      const firstSub = subHeaders[0];
+      if (firstSub) {
+        firstSub.click();
+        await sleep(400);
+        const subItemList = firstSub.nextElementSibling;
+        const isOpenList = !!subItemList && subItemList.classList && subItemList.classList.contains('item-list') && subItemList.offsetParent !== null;
+        info.firstSubExpanded = isOpenList;
+        info.firstSubItemCount = isOpenList ? subItemList.querySelectorAll('.item-row').length : 0;
+        info.firstSubFirstItem = isOpenList ? ((subItemList.querySelector('.item-name') || subItemList.querySelector('.ls-name'))?.textContent || '').trim() : '';
+        info.hasAddItemBtn = isOpenList ? !!subItemList.querySelector('.add-btn') : false;
+        info.landscape = isOpenList ? !!subItemList.querySelector('.ls-head') : false;
+        // 再次点击折叠：清单项列表应从 DOM 隐藏
+        firstSub.click();
+        await sleep(300);
+        info.firstSubCollapsedAgain = measure.querySelectorAll('.item-row').length === 0;
+      }
+      return info;
+    })()''' % (json.dumps(KEY, ensure_ascii=False), json.dumps(UNIT_KEY, ensure_ascii=False))
+
+    async def run():
+        async with websockets.connect(ws, max_size=50 * 1024 * 1024) as c:
+            await c.send(json.dumps({
+                "id": 1, "method": "Runtime.evaluate",
+                "params": {"expression": js, "awaitPromise": True, "returnByValue": True}
+            }))
+            while True:
+                r = json.loads(await c.recv())
+                if r.get("id") == 1:
+                    res = r.get("result", {})
+                    if "exceptionDetails" in res:
+                        print("EXC", json.dumps(res["exceptionDetails"], ensure_ascii=False)[:800])
+                        return None
+                    return res["result"].get("value")
+
+    v = asyncio.run(run())
+    if v is not None:
+        print(json.dumps(v, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

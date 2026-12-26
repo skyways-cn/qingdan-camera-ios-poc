@@ -1,1 +1,91 @@
-LyoqIEwyIOihqOagvOe7k+aehOWxgua1i+ivle+8muecn+Wunuagt+acrOmqjOivgeWIl+aooeWeiyArIOWQjeensOi3qOihjOWQiOW5tiAqLwppbXBvcnQgeyByZWFkRmlsZVN5bmMgfSBmcm9tICdub2RlOmZzJwppbXBvcnQgeyBwYXRoVG9GaWxlVVJMIH0gZnJvbSAnbm9kZTp1cmwnCmltcG9ydCAqIGFzIHBkZmpzTGliIGZyb20gJ3BkZmpzLWRpc3QvbGVnYWN5L2J1aWxkL3BkZi5tanMnCmNvbnN0IFJPT1QgPSBwcm9jZXNzLmN3ZCgpCmNvbnN0IGltcCA9IGF3YWl0IGltcG9ydChwYXRoVG9GaWxlVVJMKGAke1JPT1R9L3NyYy91dGlscy9pbXBvcnRlci5qc2ApLmhyZWYpCmNvbnN0IHRibCA9IGF3YWl0IGltcG9ydChwYXRoVG9GaWxlVVJMKGAke1JPT1R9L3NyYy91dGlscy9wZGZUYWJsZS5qc2ApLmhyZWYpCgpsZXQgcGFzcyA9IDAsIGZhaWwgPSAwCmZ1bmN0aW9uIG9rKGNvbmQsIG1zZykgeyBpZiAoY29uZCkgeyBwYXNzKys7IGNvbnNvbGUubG9nKCcgIOKckyAnICsgbXNnKSB9IGVsc2UgeyBmYWlsKys7IGNvbnNvbGUubG9nKCcgIOKclyAnICsgbXNnKSB9IH0KCmFzeW5jIGZ1bmN0aW9uIGV4dHJhY3RSb3dzKHBhdGgpIHsKICBjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKHBhdGgpKQogIGNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUgfSkucHJvbWlzZQogIGNvbnN0IGFsbFJvd3MgPSBbXQogIGZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgICBjb25zdCBjID0gYXdhaXQgKGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpCiAgICBhbGxSb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpKQogIH0KICByZXR1cm4gYWxsUm93cwp9Cgpjb25zdCBDQVNFUyA9IFsKICB7CiAgICBuYW1lOiAn5rGf5rC4JywgcGF0aDogJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+axn+awuOWtpuagoe+8iOaZuuiDveWMluWuieijheW3peeoi++8iSgyKS5QREYnLAogICAgY2hlY2tzOiBbCiAgICAgIHsga3c6ICcwM0IwMDknLCBuYW1lSGFzOiAn5oql6K2m5p+xJywgdW5pdDogJ+S4qicsIHF0eTogMiB9LAogICAgICB7IGt3OiAnMDMwNTA3MDA4MDE5JywgbmFtZUhhczogJ+ebkeaOpycsIHVuaXQ6ICflj7AnIH0KICAgIF0KICB9LAogIHsKICAgIG5hbWU6ICfpk4XlsbEnLCBwYXRoOiAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/lj4LogIPmlofku7Yv6ZOF5bGx5Y6/5bel5Lia5Zut5Yy65paw6LSo55Sf5Lqn5Yqb5qCH5YeG5Y6C5oi/5Y+K6YWN5aWX6aG555uuKOS4gOacn+W3peeoiykv6ZOF5bGx5Y6/5bel5Lia5Zut5Yy65paw6LSo55Sf5Lqn5Yqb5qCH5YeG5Y6C5oi/5Y+K6YWN5aWX6aG555uuKOS4gOacn+W3peeoiykuUERGJywKICAgIGNoZWNrczogWwogICAgICB7IGt3OiAnMDEwMTAzMDAyMDAxJywgbmFtZUhhczogJ+S9meaWueW8g+e9ricsIHVuaXQ6ICdtMycgfSwKICAgICAgeyBrdzogJzAxMDMwMjAwNDAwMScsIG5hbWVIYXM6ICfmiqTnrZInLCB1bml0OiAnbScsIHF0eTogNzg3MCB9CiAgICBdCiAgfSwKICB7CiAgICBuYW1lOiAn5L+h5beeJywgcGF0aDogJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+S/oeW3nuWMuuW4guafk+e7h+WOguWuv+iIjeWcsOWdl+Wuiee9ruWwj+WMuuW7uuiuvumhueebrijnrKwxMOacnykucGRmJywKICAgIGNoZWNrczogWwogICAgICB7IGt3OiAnMDEwNDAxMDAxMDAxJywgbmFtZUhhczogJ+egluWfuuehgCcsIHVuaXQ6ICdtMycsIHF0eTogMy44NjggfSwKICAgICAgeyBrdzogJzAxMDQwMTAwNDAwMScsIG5hbWVIYXM6ICflpJrlrZTnoJblopknLCB1bml0OiAnbTMnIH0KICAgIF0KICB9Cl0KCmZvciAoY29uc3QgYyBvZiBDQVNFUykgewogIGNvbnNvbGUubG9nKCdcbj09PSAnICsgYy5uYW1lICsgJyA9PT0nKQogIGNvbnN0IGFsbFJvd3MgPSBhd2FpdCBleHRyYWN0Um93cyhjLnBhdGgpCiAgY29uc3QgbW9kZWwgPSB0YmwuYnVpbGRUYWJsZU1vZGVsKGFsbFJvd3MpCiAgb2soISFtb2RlbCwgJ+WIl+aooeWei+W7uueri+aIkOWKnycpCiAgaWYgKCFtb2RlbCkgY29udGludWUKICBjb25zb2xlLmxvZyhgICDliJfkuK3lv4M6IGNvZGU9JHttb2RlbC5jb2RlWC50b0ZpeGVkKDApfSBuYW1lPSR7bW9kZWwubmFtZVgudG9GaXhlZCgwKX0gZGVzYz0ke21vZGVsLmRlc2NYID8gbW9kZWwuZGVzY1gudG9GaXhlZCgwKSA6ICctJ30gdW5pdD0ke21vZGVsLnVuaXRYLnRvRml4ZWQoMCl9IHF0eT0ke21vZGVsLnF0eVgudG9GaXhlZCgwKX0gcHJpY2U9JHttb2RlbC5wcmljZVgudG9GaXhlZCgwKX0gdG90YWw9JHttb2RlbC50b3RhbFgudG9GaXhlZCgwKX1gKQogIGNvbnNvbGUubG9nKGAgIOaVsOaNruihjDogJHttb2RlbC5kYXRhUm93cy5zaXplfWApCiAgZm9yIChjb25zdCBjaGsgb2YgYy5jaGVja3MpIHsKICAgIC8vIOaJvue8lueggeaJgOWcqOihjAogICAgbGV0IHJvd0lkeCA9IC0xCiAgICBmb3IgKGNvbnN0IGkgb2YgbW9kZWwuZGF0YVJvd3MpIHsKICAgICAgaWYgKChhbGxSb3dzW2ldLmNlbGxzIHx8IFtdKS5zb21lKHggPT4gdGJsLmNsZWFuKHgucykgPT09IGNoay5rdykpIHsgcm93SWR4ID0gaTsgYnJlYWsgfQogICAgfQogICAgaWYgKHJvd0lkeCA8IDApIHsgb2soZmFsc2UsIGAke2Noay5rd30g6KGM5pyq5om+5YiwYCk7IGNvbnRpbnVlIH0KICAgIGNvbnN0IHIgPSB0YmwucGFyc2VSb3dDZWxscyhhbGxSb3dzLCByb3dJZHgsIG1vZGVsKQogICAgb2soISFyLCBgJHtjaGsua3d9IOino+aekOaIkOWKn2ApCiAgICBpZiAoIXIpIGNvbnRpbnVlCiAgICBvayhyLm5hbWUuaW5jbHVkZXMoY2hrLm5hbWVIYXMpLCBgJHtjaGsua3d9IOWQjeensOOAjCR7ci5uYW1lfeOAjeWQq+OAjCR7Y2hrLm5hbWVIYXN944CNYCkKICAgIGlmIChjaGsudW5pdCkgb2soci51bml0ID09PSBjaGsudW5pdCwgYCR7Y2hrLmt3fSDljZXkvY09JHtyLnVuaXR977yI5pyf5pybICR7Y2hrLnVuaXR977yJYCkKICAgIGlmIChjaGsucXR5ICE9IG51bGwpIG9rKE1hdGguYWJzKHIucXVhbnRpdHkgLSBjaGsucXR5KSA8IDAuMDEsIGAke2Noay5rd30g5bel56iL6YePPSR7ci5xdWFudGl0eX3vvIjmnJ/mnJsgJHtjaGsucXR5fe+8iWApCiAgICBjb25zb2xlLmxvZyhgICAgICDnibnlvoE6ICR7U3RyaW5nKHIuZGVzY3JpcHRpb24pLnNsaWNlKDAsIDQwKX1gKQogIH0KfQoKY29uc29sZS5sb2coJ1xuPT09IOeJueW+geeijueJh+S4jeW+l+ivhuWIq+S4uua4heWNlemhue+8iHY2LjnvvIkgPT09JykKb2soIXRibC5pc0NvZGVDZWxsKCc2eDMzbW0nKSAmJiAhdGJsLmlzQ29kZUNlbGwoJzkwME1IeicpICYmICF0YmwuaXNDb2RlQ2VsbCgnMTA1MGtnJykgJiYgIXRibC5pc0NvZGVDZWxsKCd4MTIxbW0nKSwgJ+iuvuWkh+inhOagvOeijueJh+S4jeaYr+e8lueggScpCnsKICBjb25zdCB5Um93cyA9IGF3YWl0IGV4dHJhY3RSb3dzKCdFOi9BUFAv5bel56iL566h55CG55u45py6L+WPguiAg+aWh+S7ti/msZ/msLjlrabmoKHvvIjmmbrog73ljJblronoo4Xlt6XnqIvvvIkoMikuUERGJykKICBjb25zdCB5TW9kZWwgPSB0YmwuYnVpbGRUYWJsZU1vZGVsKHlSb3dzKQogIGNvbnN0IGlkeDEgPSB5Um93cy5maW5kSW5kZXgociA9PiAoci5jZWxscyB8fCBbXSkuc29tZShjID0+IHRibC5jbGVhbihjLnMpID09PSAnNngzM21tJykpCiAgY29uc3QgaWR4MiA9IHlSb3dzLmZpbmRJbmRleChyID0+IChyLmNlbGxzIHx8IFtdKS5zb21lKGMgPT4gdGJsLmNsZWFuKGMucykgPT09ICc5MDBNSHonKSkKICBvayhpZHgxID49IDAgJiYgIXlNb2RlbC5kYXRhUm93cy5oYXMoaWR4MSksICfmsZ/msLjjgIw2eDMzbW3jgI3ooYzvvIjnibnlvoHliJfvvInkuI3nrpfmlbDmja7ooYwnKQogIG9rKGlkeDIgPj0gMCAmJiAheU1vZGVsLmRhdGFSb3dzLmhhcyhpZHgyKSwgJ+axn+awuOOAjDkwME1IeuOAjeihjO+8iOeJueW+geWIl++8ieS4jeeul+aVsOaNruihjCcpCgogIGNvbnN0IHFSb3dzID0gYXdhaXQgZXh0cmFjdFJvd3MoJ0U6L0FQUC/lt6XnqIvnrqHnkIbnm7jmnLov5Y+C6ICD5paH5Lu2L+mTheWxseWOv+W3peS4muWbreWMuuaWsOi0qOeUn+S6p+WKm+agh+WHhuWOguaIv+WPiumFjeWll+mhueebrijkuIDmnJ/lt6XnqIspL+mTheWxseWOv+W3peS4muWbreWMuuaWsOi0qOeUn+S6p+WKm+agh+WHhuWOguaIv+WPiumFjeWll+mhueebrijkuIDmnJ/lt6XnqIspLlBERicpCiAgY29uc3QgcU1vZGVsID0gdGJsLmJ1aWxkVGFibGVNb2RlbChxUm93cykKICBjb25zdCBpZHgzID0gcVJvd3MuZmluZEluZGV4KHIgPT4gKHIuY2VsbHMgfHwgW10pLnNvbWUoYyA9PiB0YmwuY2xlYW4oYy5zKSA9PT0gJzE0SjkzNicpKQogIG9rKGlkeDMgPj0gMCAmJiAhcU1vZGVsLmRhdGFSb3dzLmhhcyhpZHgzKSwgJ+mTheWxseOAjDE0SjkzNuOAjeWbvumbhuWPt+ihjO+8iOeJueW+geWIl++8ieS4jeeul+aVsOaNruihjCcpCiAgY29uc3QgaWR4NCA9IHFSb3dzLmZpbmRJbmRleChyID0+IChyLmNlbGxzIHx8IFtdKS5zb21lKGMgPT4gdGJsLmNsZWFuKGMucykgPT09ICcwMDAxMDEwNCcpKQogIG9rKGlkeDQgPj0gMCAmJiAhcU1vZGVsLmRhdGFSb3dzLmhhcyhpZHg0KSwgJ+mTheWxseOAjDAwMDEwMTA044CN77yI5Lq65p2Q5py66KGoIDgg5L2N57yW56CB77yJ5LiN566X5pWw5o2u6KGMJykKfQoKY29uc29sZS5sb2coYFxu57uT5p6c77yaJHtwYXNzfSDpgJrov4cgLyAke2ZhaWx9IOWksei0pWApCnByb2Nlc3MuZXhpdChmYWlsID8gMSA6IDApCg==
+/** L2 表格结构层测试：真实样本验证列模型 + 名称跨行合并 */
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+
+let pass = 0, fail = 0
+function ok(cond, msg) { if (cond) { pass++; console.log('  ✓ ' + msg) } else { fail++; console.log('  ✗ ' + msg) } }
+
+async function extractRows(path) {
+  const data = new Uint8Array(readFileSync(path))
+  const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+  const allRows = []
+  for (let i = 1; i <= pdf.numPages; i++) {
+    const c = await (await pdf.getPage(i)).getTextContent()
+    allRows.push(...imp.pdfItemsToRows(c.items))
+  }
+  return allRows
+}
+
+const CASES = [
+  {
+    name: '江永', path: 'E:/APP/工程管理相机/参考文件/江永学校（智能化安装工程）(2).PDF',
+    checks: [
+      { kw: '03B009', nameHas: '报警柱', unit: '个', qty: 2 },
+      { kw: '030507008019', nameHas: '监控', unit: '台' }
+    ]
+  },
+  {
+    name: '铅山', path: 'E:/APP/工程管理相机/参考文件/铅山县工业园区新质生产力标准厂房及配套项目(一期工程)/铅山县工业园区新质生产力标准厂房及配套项目(一期工程).PDF',
+    checks: [
+      { kw: '010103002001', nameHas: '余方弃置', unit: 'm3' },
+      { kw: '010302004001', nameHas: '护筒', unit: 'm', qty: 7870 }
+    ]
+  },
+  {
+    name: '信州', path: 'E:/APP/工程管理相机/参考文件/信州区市染织厂宿舍地块安置小区建设项目(第10期).pdf',
+    checks: [
+      { kw: '010401001001', nameHas: '砖基础', unit: 'm3', qty: 3.868 },
+      { kw: '010401004001', nameHas: '多孔砖墙', unit: 'm3' }
+    ]
+  }
+]
+
+for (const c of CASES) {
+  console.log('\n=== ' + c.name + ' ===')
+  const allRows = await extractRows(c.path)
+  const model = tbl.buildTableModel(allRows)
+  ok(!!model, '列模型建立成功')
+  if (!model) continue
+  console.log(`  列中心: code=${model.codeX.toFixed(0)} name=${model.nameX.toFixed(0)} desc=${model.descX ? model.descX.toFixed(0) : '-'} unit=${model.unitX.toFixed(0)} qty=${model.qtyX.toFixed(0)} price=${model.priceX.toFixed(0)} total=${model.totalX.toFixed(0)}`)
+  console.log(`  数据行: ${model.dataRows.size}`)
+  for (const chk of c.checks) {
+    // 找编码所在行
+    let rowIdx = -1
+    for (const i of model.dataRows) {
+      if ((allRows[i].cells || []).some(x => tbl.clean(x.s) === chk.kw)) { rowIdx = i; break }
+    }
+    if (rowIdx < 0) { ok(false, `${chk.kw} 行未找到`); continue }
+    const r = tbl.parseRowCells(allRows, rowIdx, model)
+    ok(!!r, `${chk.kw} 解析成功`)
+    if (!r) continue
+    ok(r.name.includes(chk.nameHas), `${chk.kw} 名称「${r.name}」含「${chk.nameHas}」`)
+    if (chk.unit) ok(r.unit === chk.unit, `${chk.kw} 单位=${r.unit}（期望 ${chk.unit}）`)
+    if (chk.qty != null) ok(Math.abs(r.quantity - chk.qty) < 0.01, `${chk.kw} 工程量=${r.quantity}（期望 ${chk.qty}）`)
+    console.log(`     特征: ${String(r.description).slice(0, 40)}`)
+  }
+}
+
+console.log('\n=== 特征碎片不得识别为清单项（v6.9） ===')
+ok(!tbl.isCodeCell('6x33mm') && !tbl.isCodeCell('900MHz') && !tbl.isCodeCell('1050kg') && !tbl.isCodeCell('x121mm'), '设备规格碎片不是编码')
+{
+  const yRows = await extractRows('E:/APP/工程管理相机/参考文件/江永学校（智能化安装工程）(2).PDF')
+  const yModel = tbl.buildTableModel(yRows)
+  const idx1 = yRows.findIndex(r => (r.cells || []).some(c => tbl.clean(c.s) === '6x33mm'))
+  const idx2 = yRows.findIndex(r => (r.cells || []).some(c => tbl.clean(c.s) === '900MHz'))
+  ok(idx1 >= 0 && !yModel.dataRows.has(idx1), '江永「6x33mm」行（特征列）不算数据行')
+  ok(idx2 >= 0 && !yModel.dataRows.has(idx2), '江永「900MHz」行（特征列）不算数据行')
+
+  const qRows = await extractRows('E:/APP/工程管理相机/参考文件/铅山县工业园区新质生产力标准厂房及配套项目(一期工程)/铅山县工业园区新质生产力标准厂房及配套项目(一期工程).PDF')
+  const qModel = tbl.buildTableModel(qRows)
+  const idx3 = qRows.findIndex(r => (r.cells || []).some(c => tbl.clean(c.s) === '14J936'))
+  ok(idx3 >= 0 && !qModel.dataRows.has(idx3), '铅山「14J936」图集号行（特征列）不算数据行')
+  const idx4 = qRows.findIndex(r => (r.cells || []).some(c => tbl.clean(c.s) === '00010104'))
+  ok(idx4 >= 0 && !qModel.dataRows.has(idx4), '铅山「00010104」（人材机表 8 位编码）不算数据行')
+}
+
+console.log(`\n结果：${pass} 通过 / ${fail} 失败`)
+process.exit(fail ? 1 : 0)

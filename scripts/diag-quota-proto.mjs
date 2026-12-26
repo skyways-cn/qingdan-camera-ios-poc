@@ -1,1 +1,50 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKY29uc3Qgcm93cyA9IEpTT04ucGFyc2UocmVhZEZpbGVTeW5jKCdzY3JpcHRzL190eDExOV9yb3dzLmpzb24nLCAndXRmOCcpKQoKLy8g5a6a6aKd6KGo6KGo5aS054m55b6B77ya5ZCrIuW3pei1hCLmiJYi5a6a6aKdIisi57yW5Y+3Iu+8m+W3peeoi+WQjeensOihjO+8m+eroOiKguihjApsZXQgd2FnZUhkciA9IDAsIGNoYXB0ZXJDbnQgPSAwLCBlbmdIZHIgPSAwCmNvbnN0IGNoYXB0ZXJTYW1wbGVzID0gW10KY29uc3QgZW5nU2FtcGxlcyA9IFtdCmZvciAobGV0IGkgPSAwOyBpIDwgcm93cy5sZW5ndGg7IGkrKykgewogIGNvbnN0IGNzID0gcm93c1tpXS5jZWxscyB8fCBbXQogIGNvbnN0IHMgPSBjcy5tYXAoYyA9PiBjLnMpLmpvaW4oJ3wnKQogIGlmICgv5bel6LWEQC8udGVzdChzKSAmJiAv57yW5Y+3QC8udGVzdChzKSkgd2FnZUhkcisrCiAgLy8g56ug6IqC6KGM77ya5ZCN56ew5YiXIEAxMjAg5LiU5LulIOesrFjnq6Ag5byA5aS077yM5pW06KGMIGNlbGwg5bCRCiAgY29uc3QgY2ggPSBjcy5maW5kKGMgPT4gYy54ID49IDExMCAmJiBjLnggPD0gMTM1ICYmIC9e56ysW+S4gOS6jOS4ieWbm+S6lOWFreS4g+WFq+S5neWNgVxkXSvnq6AvLnRlc3QoYy5zLnRyaW0oKSkpCiAgaWYgKGNoICYmIGNzLmxlbmd0aCA8PSA0KSB7IGNoYXB0ZXJDbnQrKzsgaWYgKGNoYXB0ZXJTYW1wbGVzLmxlbmd0aCA8IDEyKSBjaGFwdGVyU2FtcGxlcy5wdXNoKCdQJyArIHJvd3NbaV0ucGFnZSArICcgJyArIGNzLm1hcChjID0+IGMucyArICdAJyArIE1hdGgucm91bmQoYy54KSkuam9pbignIHwgJykpIH0KICBjb25zdCBjMCA9IGNzWzBdCiAgaWYgKGMwICYmIC9e5bel56iL5ZCN56ew77yaLy50ZXN0KGMwLnMpKSB7IGVuZ0hkcisrOyBpZiAoZW5nU2FtcGxlcy5sZW5ndGggPCA4KSBlbmdTYW1wbGVzLnB1c2goJ1AnICsgcm93c1tpXS5wYWdlICsgJyAnICsgYzAucykgfQp9CmNvbnNvbGUubG9nKCflt6XotYQr57yW5Y+36KGo5aS06KGM5pWwJywgd2FnZUhkcikKY29uc29sZS5sb2coJ+eroOiKguihjOaVsCcsIGNoYXB0ZXJDbnQpCmZvciAoY29uc3QgcyBvZiBjaGFwdGVyU2FtcGxlcykgY29uc29sZS5sb2coJyAgJywgcykKY29uc29sZS5sb2coJ+W3peeoi+WQjeensOihjOaVsCcsIGVuZ0hkcikKZm9yIChjb25zdCBzIG9mIGVuZ1NhbXBsZXMpIGNvbnNvbGUubG9nKCcgICcsIHMpCgovLyDlrprpop3ooajliJfplJrngrnnu5/orqHvvIjlnKjlkKvlrprpop3nvJblj7fnmoTooYzkuIrvvIkKY29uc3QgY29sWCA9IHsgc2VxOiBbXSwgY29kZTogW10sIG5hbWU6IFtdLCBzcGVjOiBbXSwgdW5pdDogW10sIHF0eTogW10sIHByaWNlOiBbXSwgd2FnZTE6IFtdLCB0b3RhbDogW10sIHdhZ2UyOiBbXSB9CmNvbnN0IFFVT1RBID0gL15bQS1aYS16XT9cZHsxLDN9Wy3vvI3igJRdW0EtWmEtejAtOS5dK3xeW0EtWmEtel1cZCt8XGQr5o2ifFxkK8OXW0EtWmEtel1cZCsvCmxldCBxdW90YURhdGEgPSAwCmZvciAobGV0IGkgPSAwOyBpIDwgcm93cy5sZW5ndGg7IGkrKykgewogIGNvbnN0IGNzID0gcm93c1tpXS5jZWxscyB8fCBbXQogIGNvbnN0IGNvZGUgPSBjcy5maW5kKGMgPT4gYy54ID49IDc0ICYmIGMueCA8PSAxMDAgJiYgUVVPVEEudGVzdChjLnMudHJpbSgpKSkKICBjb25zdCBzZXEgPSBjcy5maW5kKGMgPT4gYy54ID49IDU1ICYmIGMueCA8PSA3MiAmJiAvXlxkezEsM30kLy50ZXN0KGMucy50cmltKCkpKQogIGlmICghY29kZSB8fCAhc2VxKSBjb250aW51ZQogIHF1b3RhRGF0YSsrCiAgZm9yIChjb25zdCBjIG9mIGNzKSB7CiAgICBjb25zdCB4ID0gYy54CiAgICBpZiAoeCA+PSA1OCAmJiB4IDw9IDcyICYmIC9eXGR7MSwzfSQvLnRlc3QoYy5zLnRyaW0oKSkpIGNvbFguc2VxLnB1c2goeCkKICAgIGVsc2UgaWYgKHggPj0gNzQgJiYgeCA8PSAxMDApIGNvbFguY29kZS5wdXNoKHgpCiAgICBlbHNlIGlmICh4ID49IDExMCAmJiB4IDw9IDE1MCAmJiAvW1x1NGUwMC1cdTlmYTVBLVphLXpdLy50ZXN0KGMucykpIGNvbFgubmFtZS5wdXNoKHgpCiAgICBlbHNlIGlmICh4ID49IDE2MCAmJiB4IDw9IDI3MCAmJiAvW1x1NGUwMC1cdTlmYTVBLVphLXpdLy50ZXN0KGMucykpIGNvbFguc3BlYy5wdXNoKHgpCiAgICBlbHNlIGlmICh4ID49IDI3NSAmJiB4IDw9IDMwMCAmJiAvXltBLVphLXowLTnjjqFtwrNtMm0zXSskLy50ZXN0KGMucy50cmltKCkpKSBjb2xYLnVuaXQucHVzaCh4KQogICAgZWxzZSBpZiAoeCA+PSAzMDUgJiYgeCA8PSAzMzUgJiYgL14tP1tcZC5dKyQvLnRlc3QoYy5zLnRyaW0oKSkpIGNvbFgucXR5LnB1c2goeCkKICAgIGVsc2UgaWYgKHggPj0gMzQ1ICYmIHggPD0gMzc1ICYmIC9eLT9bXGQuXSskLy50ZXN0KGMucy50cmltKCkpKSBjb2xYLnByaWNlLnB1c2goeCkKICAgIGVsc2UgaWYgKHggPj0gMzkwICYmIHggPD0gNDE1ICYmIC9eLT9bXGQuXSskLy50ZXN0KGMucy50cmltKCkpKSBjb2xYLndhZ2UxLnB1c2goeCkKICAgIGVsc2UgaWYgKHggPj0gNDI1ICYmIHggPD0gNDUwICYmIC9eLT9bXGQuXSskLy50ZXN0KGMucy50cmltKCkpKSBjb2xYLnRvdGFsLnB1c2goeCkKICAgIGVsc2UgaWYgKHggPj0gNDY1ICYmIHggPD0gNDg1ICYmIC9eLT9bXGQuXSskLy50ZXN0KGMucy50cmltKCkpKSBjb2xYLndhZ2UyLnB1c2goeCkKICB9Cn0KY29uc3QgbWVkID0gYSA9PiB7IGNvbnN0IHMgPSBbLi4uYV0uc29ydCgoeCwgeSkgPT4geCAtIHkpOyByZXR1cm4gcy5sZW5ndGggPyBNYXRoLnJvdW5kKHNbTWF0aC5mbG9vcihzLmxlbmd0aCAvIDIpXSAqIDEwKSAvIDEwIDogbnVsbCB9CmNvbnNvbGUubG9nKCflrprpop3mlbDmja7ooYwnLCBxdW90YURhdGEpCmZvciAoY29uc3QgW2ssIHZdIG9mIE9iamVjdC5lbnRyaWVzKGNvbFgpKSBjb25zb2xlLmxvZygnICcsIGssICdjb3VudCcsIHYubGVuZ3RoLCAnbWVkaWFuWCcsIG1lZCh2KSkK
+import { readFileSync } from 'node:fs'
+const rows = JSON.parse(readFileSync('scripts/_tx119_rows.json', 'utf8'))
+
+// 定额表表头特征：含"工资"或"定额"+"编号"；工程名称行；章节行
+let wageHdr = 0, chapterCnt = 0, engHdr = 0
+const chapterSamples = []
+const engSamples = []
+for (let i = 0; i < rows.length; i++) {
+  const cs = rows[i].cells || []
+  const s = cs.map(c => c.s).join('|')
+  if (/工资@/.test(s) && /编号@/.test(s)) wageHdr++
+  // 章节行：名称列 @120 且以 第X章 开头，整行 cell 少
+  const ch = cs.find(c => c.x >= 110 && c.x <= 135 && /^第[一二三四五六七八九十\d]+章/.test(c.s.trim()))
+  if (ch && cs.length <= 4) { chapterCnt++; if (chapterSamples.length < 12) chapterSamples.push('P' + rows[i].page + ' ' + cs.map(c => c.s + '@' + Math.round(c.x)).join(' | ')) }
+  const c0 = cs[0]
+  if (c0 && /^工程名称：/.test(c0.s)) { engHdr++; if (engSamples.length < 8) engSamples.push('P' + rows[i].page + ' ' + c0.s) }
+}
+console.log('工资+编号表头行数', wageHdr)
+console.log('章节行数', chapterCnt)
+for (const s of chapterSamples) console.log('  ', s)
+console.log('工程名称行数', engHdr)
+for (const s of engSamples) console.log('  ', s)
+
+// 定额表列锚点统计（在含定额编号的行上）
+const colX = { seq: [], code: [], name: [], spec: [], unit: [], qty: [], price: [], wage1: [], total: [], wage2: [] }
+const QUOTA = /^[A-Za-z]?\d{1,3}[-－—][A-Za-z0-9.]+|^[A-Za-z]\d+|\d+换|\d+×[A-Za-z]\d+/
+let quotaData = 0
+for (let i = 0; i < rows.length; i++) {
+  const cs = rows[i].cells || []
+  const code = cs.find(c => c.x >= 74 && c.x <= 100 && QUOTA.test(c.s.trim()))
+  const seq = cs.find(c => c.x >= 55 && c.x <= 72 && /^\d{1,3}$/.test(c.s.trim()))
+  if (!code || !seq) continue
+  quotaData++
+  for (const c of cs) {
+    const x = c.x
+    if (x >= 58 && x <= 72 && /^\d{1,3}$/.test(c.s.trim())) colX.seq.push(x)
+    else if (x >= 74 && x <= 100) colX.code.push(x)
+    else if (x >= 110 && x <= 150 && /[\u4e00-\u9fa5A-Za-z]/.test(c.s)) colX.name.push(x)
+    else if (x >= 160 && x <= 270 && /[\u4e00-\u9fa5A-Za-z]/.test(c.s)) colX.spec.push(x)
+    else if (x >= 275 && x <= 300 && /^[A-Za-z0-9㎡m³m2m3]+$/.test(c.s.trim())) colX.unit.push(x)
+    else if (x >= 305 && x <= 335 && /^-?[\d.]+$/.test(c.s.trim())) colX.qty.push(x)
+    else if (x >= 345 && x <= 375 && /^-?[\d.]+$/.test(c.s.trim())) colX.price.push(x)
+    else if (x >= 390 && x <= 415 && /^-?[\d.]+$/.test(c.s.trim())) colX.wage1.push(x)
+    else if (x >= 425 && x <= 450 && /^-?[\d.]+$/.test(c.s.trim())) colX.total.push(x)
+    else if (x >= 465 && x <= 485 && /^-?[\d.]+$/.test(c.s.trim())) colX.wage2.push(x)
+  }
+}
+const med = a => { const s = [...a].sort((x, y) => x - y); return s.length ? Math.round(s[Math.floor(s.length / 2)] * 10) / 10 : null }
+console.log('定额数据行', quotaData)
+for (const [k, v] of Object.entries(colX)) console.log(' ', k, 'count', v.length, 'medianX', med(v))

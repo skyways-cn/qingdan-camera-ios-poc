@@ -1,1 +1,19 @@
-LyoqCiAqIERXRyAvIERYRiDovazmjaIgV29ya2Vy77yI5pegIEdQTCDkvp3otZbvvIznuq8gSlPvvIzkuI3kvp3otZbnvZHnu5zkuI4gV0FTTe+8ieOAggogKiDlnKjkuLvnur/nqIvkuYvlpJbnmoTni6znq4vnur/nqIvkuK3op6PmnpDlm77nurjvvIzpgb/lhY3lpKflm77nurjop6PmnpDml7bnlYzpnaLljaHpob/jgIIKICovCmltcG9ydCAnLi93b3JrZXJQb2x5ZmlsbHMnCmltcG9ydCB7IGNvbnZlcnREd2dCdWZmZXIsIGNvbnZlcnREeGZCdWZmZXIgfSBmcm9tICcuLi91dGlscy9kd2dDb252ZXJ0ZXInCgpzZWxmLm9ubWVzc2FnZSA9IChldikgPT4gewogIGNvbnN0IGRhdGEgPSBldi5kYXRhIHx8IHt9CiAgY29uc3QgaWQgPSBkYXRhLmlkCiAgdHJ5IHsKICAgIGNvbnN0IG91dCA9IGRhdGEua2luZCA9PT0gJ2R4ZicKICAgICAgPyBjb252ZXJ0RHhmQnVmZmVyKGRhdGEuYnVmZmVyKQogICAgICA6IGNvbnZlcnREd2dCdWZmZXIoZGF0YS5idWZmZXIpCiAgICBzZWxmLnBvc3RNZXNzYWdlKHsgaWQsIG9rOiB0cnVlLCBidWZmZXI6IG91dCB9LCBbb3V0XSkKICB9IGNhdGNoIChlKSB7CiAgICBzZWxmLnBvc3RNZXNzYWdlKHsgaWQsIG9rOiBmYWxzZSwgZXJyb3I6IChlICYmIGUubWVzc2FnZSkgfHwgU3RyaW5nKGUgfHwgJ+Wbvue6uOino+aekOWksei0pScpIH0pCiAgfQp9Cg==
+/**
+ * DWG / DXF 转换 Worker（无 GPL 依赖，纯 JS，不依赖网络与 WASM）。
+ * 在主线程之外的独立线程中解析图纸，避免大图纸解析时界面卡顿。
+ */
+import './workerPolyfills'
+import { convertDwgBuffer, convertDxfBuffer } from '../utils/dwgConverter'
+
+self.onmessage = (ev) => {
+  const data = ev.data || {}
+  const id = data.id
+  try {
+    const out = data.kind === 'dxf'
+      ? convertDxfBuffer(data.buffer)
+      : convertDwgBuffer(data.buffer)
+    self.postMessage({ id, ok: true, buffer: out }, [out])
+  } catch (e) {
+    self.postMessage({ id, ok: false, error: (e && e.message) || String(e || '图纸解析失败') })
+  }
+}

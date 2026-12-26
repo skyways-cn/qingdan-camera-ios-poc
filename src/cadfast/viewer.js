@@ -1,1 +1,576 @@
-LyoqCiAqIOi9u+mHjyBXZWJHTDIg5Zu+57q45p+l55yL5Zmo77yI5b+r6YCf5qih5byP77yJ4oCU4oCU5qC45b+D77ya5Yid5aeL5YyW44CB6K+75Y+W5Yeg5L2V5YyF44CB5oyJ6ZyA5Yqg6L29572R5qC85Y2V5YWD44CB5riy5p+T44CCCiAqIOS6pOS6ku+8iOaLluWKqCAvIOWPjOaMh+e8qeaUviAvIOa1i+i3ne+8ieS4juaWh+Wtl+e7mOWItuingSB2aWV3ZXJJbnB1dC5qc+OAggogKgogKiDmuLLmn5PnrZbnlaXvvJoKICogICAtIOWPquivu+WPluW5tuS4iuS8oOWxj+W5leiMg+WbtOWGheeahOWNleWFg+aVsOaNru+8iOaMiee8qeaUvue6p+WIq+iHquWKqOWQiOW5tuebuOmCu+WNleWFg++8ie+8jOaYvuWtmOacieS4iumZkOW5tuaMieacgOi/keS9v+eUqOa3mOaxsAogKiAgIC0g5ouW5YqoIC8g57yp5pS+5pe255u05o6l6YeN57uY77yb5Y+v6KeB5Zu+5YWD6L+H5aSa5pe25pS55Li64oCc5b+r54Wn5bmz56e757yp5pS+4oCd77yM5p2+5omL5ZCO5YaN6KGl55S7CiAqICAgLSDlnIblvKfmjInlvZPliY3nvKnmlL7nuqfliKvlnKggQ1BVIOS+p+e7huWIhuaIkOe6v+auteWQjuS6pOe7mSBHUFXvvJvnur/lrr3lm7rlrprkuLrlsY/luZXlg4/ntKDvvIzkuI3pmo/nvKnmlL7lj5jnspcKICogICAtIOWcuuaZr+WFiOe7mOWItuWIsOemu+Wxj+e6ueeQhu+8jOWGjeaVtOW5hei0tOWIsOeUu+W4g++8muS6pOS6kuW/q+eFp+WkjeeUqOWQjOS4gOW8oOe6ueeQhgogKi8KaW1wb3J0IHsgTElORV9WUywgTElORV9GUywgVFJJX1ZTLCBUUklfRlMsIEJMSVRfVlMsIEJMSVRfRlMsIEdQVV9CVURHRVQsIFNOQVBTSE9UX0xJTUlULCBNQVhfVklTSUJMRV9DSFVOS1MsIHRlc3NlbGxhdGVBcmNzIH0gZnJvbSAnLi9zaGFkZXJzJwppbXBvcnQgeyBwcm9ncmFtIH0gZnJvbSAnLi9zaGFkZXJzJwppbXBvcnQgeyBQQUNLX01BR0lDIH0gZnJvbSAnLi9wYWNrJwppbXBvcnQgeyBiaW5kSW5wdXQsIGRyYXdPdmVybGF5IH0gZnJvbSAnLi92aWV3ZXJJbnB1dCcKCmNvbnN0IFdFQkdMMl9NU0cgPSAn5b2T5YmN6K6+5aSHIFdlYlZpZXcg5LiN5pSv5oyBIFdlYkdMMiDlm77lvaLmuLLmn5PvvIzml6Dms5XlnKjlupTnlKjlhoXmn6XnnIvlm77nurjvvIzor7fnlKjlpJbpg6jlupTnlKjmiZPlvIAnCmNvbnN0IE1BWF9BQ1RJVkVfTE9BRFMgPSAyCmNvbnN0IGNsYW1wID0gKHYsIGxvLCBoaSkgPT4gKHYgPCBsbyA/IGxvIDogdiA+IGhpID8gaGkgOiB2KQpjb25zdCBDRUxMID0gNwoKZXhwb3J0IGNsYXNzIEZhc3RDYWRWaWV3ZXIgewogIGNvbnN0cnVjdG9yKGNvbnRhaW5lciwgb3B0cyA9IHt9KSB7CiAgICB0aGlzLmNvbnRhaW5lciA9IGNvbnRhaW5lcgogICAgdGhpcy5vcHRzID0gb3B0cyB8fCB7fQogICAgdGhpcy5vblN0YXRlID0gb3B0cy5vblN0YXRlIHx8IG51bGwKICAgIHRoaXMuY2FudmFzID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnY2FudmFzJykKICAgIHRoaXMuY2FudmFzLmNsYXNzTmFtZSA9ICdnY2YtY2FudmFzJwogICAgdGhpcy50ZXh0Q2FudmFzID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnY2FudmFzJykKICAgIHRoaXMudGV4dENhbnZhcy5jbGFzc05hbWUgPSAnZ2NmLXRleHQnCiAgICBjb250YWluZXIuYXBwZW5kQ2hpbGQodGhpcy5jYW52YXMpCiAgICBjb250YWluZXIuYXBwZW5kQ2hpbGQodGhpcy50ZXh0Q2FudmFzKQogICAgY29uc3QgZ2wgPSB0aGlzLmNhbnZhcy5nZXRDb250ZXh0KCd3ZWJnbDInLCB7IGFscGhhOiBmYWxzZSwgYW50aWFsaWFzOiBmYWxzZSwgZGVwdGg6IGZhbHNlLCBzdGVuY2lsOiBmYWxzZSwgcG93ZXJQcmVmZXJlbmNlOiAnaGlnaC1wZXJmb3JtYW5jZScgfSkKICAgIGlmICghZ2wpIHsKICAgICAgdGhpcy5kZXN0cm95KCkKICAgICAgdGhyb3cgbmV3IEVycm9yKFdFQkdMMl9NU0cpCiAgICB9CiAgICB0aGlzLmdsID0gZ2wKICAgIHRoaXMudGN0eCA9IHRoaXMudGV4dENhbnZhcy5nZXRDb250ZXh0KCcyZCcpCiAgICB0aGlzLnByb2dMaW5lID0gcHJvZ3JhbShnbCwgTElORV9WUywgTElORV9GUykKICAgIHRoaXMucHJvZ1RyaSA9IHByb2dyYW0oZ2wsIFRSSV9WUywgVFJJX0ZTKQogICAgdGhpcy5wcm9nQmxpdCA9IHByb2dyYW0oZ2wsIEJMSVRfVlMsIEJMSVRfRlMpCiAgICB0aGlzLmZibyA9IGdsLmNyZWF0ZUZyYW1lYnVmZmVyKCkKICAgIHRoaXMudGV4ID0gZ2wuY3JlYXRlVGV4dHVyZSgpCiAgICB0aGlzLmxheWVyVGV4ID0gZ2wuY3JlYXRlVGV4dHVyZSgpCiAgICB0aGlzLmRwciA9IDEKICAgIHRoaXMuVyA9IDEKICAgIHRoaXMuSCA9IDEKICAgIHRoaXMuY3NzVyA9IDAKICAgIHRoaXMuY3NzSCA9IDAKICAgIHRoaXMudmlldyA9IHsgY3g6IDAsIGN5OiAwLCBzY2FsZTogMSB9CiAgICB0aGlzLnNuYXBWaWV3ID0geyBjeDogMCwgY3k6IDAsIHNjYWxlOiAxIH0KICAgIHRoaXMuZ2VzdHVyZSA9IGZhbHNlCiAgICB0aGlzLnNuYXBzaG90TW9kZSA9IGZhbHNlCiAgICB0aGlzLmxheW91dElkeCA9IDAKICAgIHRoaXMubW9kZWxJZHggPSAwCiAgICB0aGlzLm1lYXN1cmUgPSB7IG9uOiBmYWxzZSwgcHRzOiBbXSwgdGV4dDogJycgfQogICAgdGhpcy5kZXN0cm95ZWQgPSBmYWxzZQogICAgdGhpcy5ibG9iID0gbnVsbAogICAgdGhpcy5sYXllcnMgPSBbXQogICAgdGhpcy5sYXlvdXRzID0gW10KICAgIHRoaXMubGF5ZXJPbiA9IG5ldyBVaW50OEFycmF5KDI1NikKICAgIHRoaXMubGF5ZXJPbi5maWxsKDI1NSkKICAgIHRoaXMuY2FjaGUgPSBuZXcgTWFwKCkKICAgIHRoaXMucGVuZGluZyA9IG5ldyBTZXQoKQogICAgdGhpcy5xdWV1ZSA9IFtdCiAgICB0aGlzLmFjdGl2ZSA9IDAKICAgIHRoaXMuZ3B1Qnl0ZXMgPSAwCiAgICB0aGlzLnRpY2sgPSAwCiAgICB0aGlzLmZyYW1lUHJpbXMgPSAwCiAgICB0aGlzLnRleHRMaXN0cyA9IFtdCiAgICB0aGlzLnRleHROb3RlID0gJycKICAgIHRoaXMucmFmSWQgPSAwCiAgICB0aGlzLnBvaW50ZXJzID0gbmV3IE1hcCgpCiAgICB0aGlzLmdlc3R1cmVTdGFydCA9IG51bGwKICAgIHRoaXMucGluY2ggPSBudWxsCiAgICB0aGlzLmNzc0NhY2hlID0gbmV3IE1hcCgpCiAgICB0aGlzLmZvbnRDYWNoZSA9IG5ldyBNYXAoKQogICAgYmluZElucHV0KHRoaXMpCiAgICB0aGlzLl9yZXNpemUoKQogICAgdGhpcy5fcm8gPSB0eXBlb2YgUmVzaXplT2JzZXJ2ZXIgIT09ICd1bmRlZmluZWQnID8gbmV3IFJlc2l6ZU9ic2VydmVyKCgpID0+IHRoaXMuX3Jlc2l6ZSgpKSA6IG51bGwKICAgIGlmICh0aGlzLl9ybykgdGhpcy5fcm8ub2JzZXJ2ZShjb250YWluZXIpCiAgICB0aGlzLl9vbkxvc3QgPSAoZSkgPT4geyBlLnByZXZlbnREZWZhdWx0KCk7IGlmICh0aGlzLm9wdHMub25FcnJvcikgdGhpcy5vcHRzLm9uRXJyb3IobmV3IEVycm9yKCflm77lvaLmuLLmn5PkuK3mlq3vvIzor7fph43mlrDmiZPlvIDlm77nurgnKSkgfQogICAgdGhpcy5jYW52YXMuYWRkRXZlbnRMaXN0ZW5lcignd2ViZ2xjb250ZXh0bG9zdCcsIHRoaXMuX29uTG9zdCkKICB9CgogIC8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSDnlLvluIPkuI7lm77lsYIKICBfcmVzaXplKCkgewogICAgaWYgKHRoaXMuZGVzdHJveWVkKSByZXR1cm4KICAgIGNvbnN0IHcgPSBNYXRoLm1heCgxLCBNYXRoLnJvdW5kKHRoaXMuY29udGFpbmVyLmNsaWVudFdpZHRoIHx8IDEpKQogICAgY29uc3QgaCA9IE1hdGgubWF4KDEsIE1hdGgucm91bmQodGhpcy5jb250YWluZXIuY2xpZW50SGVpZ2h0IHx8IDEpKQogICAgY29uc3QgZHByID0gTWF0aC5taW4oMiwgd2luZG93LmRldmljZVBpeGVsUmF0aW8gfHwgMSkKICAgIGlmICh3ID09PSB0aGlzLmNzc1cgJiYgaCA9PT0gdGhpcy5jc3NIICYmIGRwciA9PT0gdGhpcy5kcHIpIHJldHVybgogICAgdGhpcy5jc3NXID0gdwogICAgdGhpcy5jc3NIID0gaAogICAgdGhpcy5kcHIgPSBkcHIKICAgIHRoaXMuVyA9IE1hdGgucm91bmQodyAqIGRwcikKICAgIHRoaXMuSCA9IE1hdGgucm91bmQoaCAqIGRwcikKICAgIHRoaXMuY2FudmFzLndpZHRoID0gdGhpcy5XCiAgICB0aGlzLmNhbnZhcy5oZWlnaHQgPSB0aGlzLkgKICAgIHRoaXMudGV4dENhbnZhcy53aWR0aCA9IHRoaXMuVwogICAgdGhpcy50ZXh0Q2FudmFzLmhlaWdodCA9IHRoaXMuSAogICAgY29uc3QgZ2wgPSB0aGlzLmdsCiAgICBnbC5iaW5kVGV4dHVyZShnbC5URVhUVVJFXzJELCB0aGlzLnRleCkKICAgIGdsLnRleEltYWdlMkQoZ2wuVEVYVFVSRV8yRCwgMCwgZ2wuUkdCQSwgdGhpcy5XLCB0aGlzLkgsIDAsIGdsLlJHQkEsIGdsLlVOU0lHTkVEX0JZVEUsIG51bGwpCiAgICBnbC50ZXhQYXJhbWV0ZXJpKGdsLlRFWFRVUkVfMkQsIGdsLlRFWFRVUkVfTUlOX0ZJTFRFUiwgZ2wuTElORUFSKQogICAgZ2wudGV4UGFyYW1ldGVyaShnbC5URVhUVVJFXzJELCBnbC5URVhUVVJFX01BR19GSUxURVIsIGdsLkxJTkVBUikKICAgIGdsLnRleFBhcmFtZXRlcmkoZ2wuVEVYVFVSRV8yRCwgZ2wuVEVYVFVSRV9XUkFQX1MsIGdsLkNMQU1QX1RPX0VER0UpCiAgICBnbC50ZXhQYXJhbWV0ZXJpKGdsLlRFWFRVUkVfMkQsIGdsLlRFWFRVUkVfV1JBUF9ULCBnbC5DTEFNUF9UT19FREdFKQogICAgZ2wuYmluZEZyYW1lYnVmZmVyKGdsLkZSQU1FQlVGRkVSLCB0aGlzLmZibykKICAgIGdsLmZyYW1lYnVmZmVyVGV4dHVyZTJEKGdsLkZSQU1FQlVGRkVSLCBnbC5DT0xPUl9BVFRBQ0hNRU5UMCwgZ2wuVEVYVFVSRV8yRCwgdGhpcy50ZXgsIDApCiAgICBnbC5iaW5kRnJhbWVidWZmZXIoZ2wuRlJBTUVCVUZGRVIsIG51bGwpCiAgICBpZiAodGhpcy5ibG9iKSB0aGlzLl9yZXF1ZXN0RnJhbWUoKQogIH0KCiAgX3VwbG9hZExheWVyVGV4KCkgewogICAgY29uc3QgZ2wgPSB0aGlzLmdsCiAgICBnbC5hY3RpdmVUZXh0dXJlKGdsLlRFWFRVUkUwKQogICAgZ2wuYmluZFRleHR1cmUoZ2wuVEVYVFVSRV8yRCwgdGhpcy5sYXllclRleCkKICAgIGdsLnRleEltYWdlMkQoZ2wuVEVYVFVSRV8yRCwgMCwgZ2wuUjgsIHRoaXMubGF5ZXJPbi5sZW5ndGgsIDEsIDAsIGdsLlJFRCwgZ2wuVU5TSUdORURfQllURSwgdGhpcy5sYXllck9uKQogICAgZ2wudGV4UGFyYW1ldGVyaShnbC5URVhUVVJFXzJELCBnbC5URVhUVVJFX01JTl9GSUxURVIsIGdsLk5FQVJFU1QpCiAgICBnbC50ZXhQYXJhbWV0ZXJpKGdsLlRFWFRVUkVfMkQsIGdsLlRFWFRVUkVfTUFHX0ZJTFRFUiwgZ2wuTkVBUkVTVCkKICAgIGdsLnRleFBhcmFtZXRlcmkoZ2wuVEVYVFVSRV8yRCwgZ2wuVEVYVFVSRV9XUkFQX1MsIGdsLkNMQU1QX1RPX0VER0UpCiAgICBnbC50ZXhQYXJhbWV0ZXJpKGdsLlRFWFRVUkVfMkQsIGdsLlRFWFRVUkVfV1JBUF9ULCBnbC5DTEFNUF9UT19FREdFKQogIH0KCiAgLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIOaJk+W8gOWHoOS9leWMhQogIGFzeW5jIG9wZW4oYmxvYikgewogICAgdGhpcy5ibG9iID0gYmxvYgogICAgY29uc3QgaGVhZCA9IG5ldyBEYXRhVmlldyhhd2FpdCBibG9iLnNsaWNlKDAsIDE2KS5hcnJheUJ1ZmZlcigpKQogICAgaWYgKGhlYWQuZ2V0VWludDMyKDAsIHRydWUpICE9PSBQQUNLX01BR0lDKSB0aHJvdyBuZXcgRXJyb3IoJ+WHoOS9leWMheagvOW8j+S4jeato+ehricpCiAgICBjb25zdCBqc29uTGVuID0gaGVhZC5nZXRVaW50MzIoOCwgdHJ1ZSkKICAgIGNvbnN0IGhlYWRBYiA9IGF3YWl0IGJsb2Iuc2xpY2UoMCwgMTYgKyBqc29uTGVuICsgNCkuYXJyYXlCdWZmZXIoKQogICAgY29uc3QgbiA9IG5ldyBVaW50MzJBcnJheShoZWFkQWIsIDE2ICsganNvbkxlbiwgMSlbMF0KICAgIGNvbnN0IHRhYiA9IG5ldyBVaW50MzJBcnJheShhd2FpdCBibG9iLnNsaWNlKDE2ICsganNvbkxlbiArIDQsIDE2ICsganNvbkxlbiArIDQgKyBuICogNDApLmFycmF5QnVmZmVyKCkpCiAgICBjb25zdCB0YWJGID0gbmV3IEZsb2F0MzJBcnJheSh0YWIuYnVmZmVyKQogICAgY29uc3QgbWV0YSA9IEpTT04ucGFyc2UobmV3IFRleHREZWNvZGVyKCkuZGVjb2RlKG5ldyBVaW50OEFycmF5KGhlYWRBYiwgMTYsIGpzb25MZW4pKSkKICAgIHRoaXMubGF5ZXJzID0gbWV0YS5sYXllcnMgfHwgW10KICAgIHRoaXMubGF5ZXJPbiA9IG5ldyBVaW50OEFycmF5KE1hdGgubWF4KDI1NiwgdGhpcy5sYXllcnMubGVuZ3RoKSkKICAgIC8vIOe6ueeQhuS4uuaXoOespuWPt+W9kuS4gOWMlu+8iDEg5a2X6IqCID0gMS8yNTXvvInvvIzlj6/op4Hlv4XpobvlhpkgMjU1CiAgICB0aGlzLmxheWVycy5mb3JFYWNoKChsLCBpKSA9PiB7IHRoaXMubGF5ZXJPbltpXSA9IGxbMl0gPyAyNTUgOiAwIH0pCiAgICB0aGlzLmxheW91dHMgPSBtZXRhLmxheW91dHMubWFwKChsbSwgaSkgPT4gKHsKICAgICAgbmFtZTogbG0ubmFtZSwgbW9kZWw6ICEhbG0ubW9kZWwsIGV4dDogbG0uZXh0LCB2aWV3cG9ydHM6IGxtLnZpZXdwb3J0cyB8fCBbXSwgY291bnRzOiBsbS5jb3VudHMgfHwge30sCiAgICAgIGRpck9mZjogdGFiW2kgKiAxMF0sIGRhdGFPZmY6IHRhYltpICogMTAgKyAxXSwgY29sczogdGFiW2kgKiAxMCArIDJdLCByb3dzOiB0YWJbaSAqIDEwICsgM10sCiAgICAgIGNlbGxzOiB0YWJbaSAqIDEwICsgNF0sIGJ5dGVzOiB0YWJbaSAqIDEwICsgNV0sCiAgICAgIHgwOiB0YWJGW2kgKiAxMCArIDZdLCB5MDogdGFiRltpICogMTAgKyA3XSwgY3c6IHRhYkZbaSAqIDEwICsgOF0sIGNoOiB0YWJGW2kgKiAxMCArIDldLAogICAgICBkaXI6IG51bGwKICAgIH0pKQogICAgZm9yIChjb25zdCBMIG9mIHRoaXMubGF5b3V0cykgTC5kaXIgPSBuZXcgVWludDMyQXJyYXkoYXdhaXQgYmxvYi5zbGljZShMLmRpck9mZiwgTC5kYXRhT2ZmKS5hcnJheUJ1ZmZlcigpKQogICAgbGV0IG1pID0gdGhpcy5sYXlvdXRzLmZpbmRJbmRleChsID0+IGwubW9kZWwpCiAgICBpZiAobWkgPCAwKSBtaSA9IDAKICAgIHRoaXMubW9kZWxJZHggPSBtaQogICAgdGhpcy5fdXBsb2FkTGF5ZXJUZXgoKQogICAgdGhpcy5zZXRMYXlvdXQobWkpCiAgfQoKICBnZXRMYXlvdXRzKCkgeyByZXR1cm4gdGhpcy5sYXlvdXRzLm1hcCgobCwgaSkgPT4gKHsgbmFtZTogbC5uYW1lLCBtb2RlbDogbC5tb2RlbCwgaW5kZXg6IGkgfSkpIH0KICBnZXRMYXllcnMoKSB7IHJldHVybiB0aGlzLmxheWVycy5tYXAoKGwsIGkpID0+ICh7IG5hbWU6IGxbMF0sIGNvbG9yOiBsWzFdLCBvbjogISF0aGlzLmxheWVyT25baV0gfSkpIH0KCiAgc2V0TGF5b3V0KGkpIHsKICAgIGlmICghdGhpcy5sYXlvdXRzW2ldKSByZXR1cm4KICAgIHRoaXMubGF5b3V0SWR4ID0gaQogICAgdGhpcy5maXRUbyh0aGlzLmxheW91dHNbaV0uZXh0KQogICAgdGhpcy5fcmVxdWVzdEZyYW1lKCkKICAgIHRoaXMuX2VtaXQoKQogIH0KCiAgZml0VG8oZXh0KSB7CiAgICBjb25zdCB3ID0gTWF0aC5tYXgoZXh0WzJdIC0gZXh0WzBdLCAxZS05KQogICAgY29uc3QgaCA9IE1hdGgubWF4KGV4dFszXSAtIGV4dFsxXSwgMWUtOSkKICAgIGxldCBzID0gTWF0aC5taW4odGhpcy5XIC8gdywgdGhpcy5IIC8gaCkgKiAwLjkyCiAgICBpZiAoIShpc0Zpbml0ZShzKSAmJiBzID4gMCkpIHMgPSAxCiAgICB0aGlzLnZpZXcgPSB7IGN4OiAoZXh0WzBdICsgZXh0WzJdKSAvIDIsIGN5OiAoZXh0WzFdICsgZXh0WzNdKSAvIDIsIHNjYWxlOiBzIH0KICAgIHRoaXMuZml0U2NhbGUgPSBzCiAgfQoKICBmaXQoKSB7CiAgICB0aGlzLmZpdFRvKHRoaXMubGF5b3V0c1t0aGlzLmxheW91dElkeF0uZXh0KQogICAgdGhpcy5fc2V0dGxlKCkKICB9CgogIHNldExheWVyVmlzaWJsZShpLCBvbikgewogICAgaWYgKGkgPCAwIHx8IGkgPj0gdGhpcy5sYXllck9uLmxlbmd0aCkgcmV0dXJuCiAgICB0aGlzLmxheWVyT25baV0gPSBvbiA/IDI1NSA6IDAKICAgIHRoaXMuX3VwbG9hZExheWVyVGV4KCkKICAgIHRoaXMuX3JlcXVlc3RGcmFtZSgpCiAgfQoKICB6b29tQnkoaykgewogICAgY29uc3QgdiA9IHRoaXMudmlldwogICAgdGhpcy52aWV3ID0geyBjeDogdi5jeCwgY3k6IHYuY3ksIHNjYWxlOiB2LnNjYWxlICogayB9CiAgICB0aGlzLl9zZXR0bGUoKQogIH0KCiAgc2V0TWVhc3VyZShvbikgewogICAgdGhpcy5tZWFzdXJlID0geyBvbjogISFvbiwgcHRzOiBbXSwgdGV4dDogJycgfQogICAgdGhpcy5jYW52YXMuc3R5bGUuY3Vyc29yID0gb24gPyAnY3Jvc3NoYWlyJyA6ICcnCiAgICB0aGlzLl9yZXF1ZXN0RnJhbWUoKQogIH0KCiAgX2VtaXQoKSB7CiAgICBpZiAodGhpcy5vblN0YXRlKSB7CiAgICAgIHRyeSB7IHRoaXMub25TdGF0ZSh7IGxvYWRpbmc6IHRoaXMucXVldWUubGVuZ3RoICsgdGhpcy5hY3RpdmUsIHRleHROb3RlOiB0aGlzLnRleHROb3RlLCBsYXlvdXQ6IHRoaXMubGF5b3V0SWR4IH0pIH0gY2F0Y2ggKGUpIHsgLyogaWdub3JlICovIH0KICAgIH0KICB9CgogIC8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSDljZXlhYPliqDovb0KICBfY2VsbEJ5dGVzKGRpciwgZCkgewogICAgY29uc3QgYiA9IGQgKiBDRUxMCiAgICByZXR1cm4gZGlyW2IgKyAxXSAqIDI0ICsgZGlyW2IgKyAyXSAqIDI4ICsgZGlyW2IgKyAzXSAqIDMyICsgZGlyW2IgKyA0XSAqIDE2ICsgZGlyW2IgKyA1XSAqIDMyICsgZGlyW2IgKyA2XQogIH0KCiAgLyoqIOWPluW3sue8k+WtmOeahOWNleWFg+Wdl++8m+acquWKoOi9veWImeaOkumYn++8jOi/lOWbniBudWxsICovCiAgX2NodW5rKGxpLCBsZXZlbCwgYzAsIHIwLCBjMSwgcjEsIGdsb2JhbCkgewogICAgY29uc3Qga2V5ID0gbGkgKyAnOicgKyAoZ2xvYmFsID8gJ2cnIDogbGV2ZWwgKyAnOicgKyBjMCArICcsJyArIHIwICsgJywnICsgYzEgKyAnLCcgKyByMSkKICAgIGNvbnN0IGNoID0gdGhpcy5jYWNoZS5nZXQoa2V5KQogICAgaWYgKGNoKSB7IGNoLmxhc3RVc2UgPSArK3RoaXMudGljazsgcmV0dXJuIGNoIH0KICAgIGlmICghdGhpcy5wZW5kaW5nLmhhcyhrZXkpKSB7CiAgICAgIHRoaXMucGVuZGluZy5hZGQoa2V5KQogICAgICB0aGlzLnF1ZXVlLnB1c2goeyBsaSwgbGV2ZWwsIGMwLCByMCwgYzEsIHIxLCBrZXksIGdsb2JhbCB9KQogICAgICB0aGlzLl9wdW1wKCkKICAgIH0KICAgIHJldHVybiBudWxsCiAgfQoKICBfcHVtcCgpIHsKICAgIHdoaWxlICh0aGlzLmFjdGl2ZSA8IE1BWF9BQ1RJVkVfTE9BRFMgJiYgdGhpcy5xdWV1ZS5sZW5ndGgpIHsKICAgICAgY29uc3Qgam9iID0gdGhpcy5xdWV1ZS5zaGlmdCgpCiAgICAgIHRoaXMuYWN0aXZlKysKICAgICAgdGhpcy5fZW1pdCgpCiAgICAgIHRoaXMuX2xvYWQoam9iKQogICAgICAgIC50aGVuKChjaCkgPT4geyB0aGlzLmFjdGl2ZS0tOyB0aGlzLnBlbmRpbmcuZGVsZXRlKGpvYi5rZXkpOyB0aGlzLl9yZXF1ZXN0RnJhbWUoKTsgdGhpcy5fZW1pdCgpOyB0aGlzLl9wdW1wKCkgfSkKICAgICAgICAuY2F0Y2goKGUpID0+IHsgdGhpcy5hY3RpdmUtLTsgdGhpcy5wZW5kaW5nLmRlbGV0ZShqb2Iua2V5KTsgY29uc29sZS5lcnJvcignW0Zhc3RDYWRWaWV3ZXJdJywgZSk7IHRoaXMuX2VtaXQoKTsgdGhpcy5fcHVtcCgpIH0pCiAgICB9CiAgfQoKICBhc3luYyBfbG9hZChqb2IpIHsKICAgIGNvbnN0IEwgPSB0aGlzLmxheW91dHNbam9iLmxpXQogICAgY29uc3QgZGlyID0gTC5kaXIKICAgIGNvbnN0IG4gPSBMLmNvbHMgKiBMLnJvd3MKICAgIGNvbnN0IGMwID0gam9iLmdsb2JhbCA/IDAgOiBqb2IuYzAsIGMxID0gam9iLmdsb2JhbCA/IEwuY29scyAtIDEgOiBqb2IuYzEKICAgIGNvbnN0IHIwID0gam9iLmdsb2JhbCA/IDAgOiBqb2IucjAsIHIxID0gam9iLmdsb2JhbCA/IEwucm93cyAtIDEgOiBqb2IucjEKICAgIGNvbnN0IHBhcnRzID0gW10KICAgIGxldCBzdGFydCA9IEluZmluaXR5LCBlbmQgPSAtMQogICAgY29uc3Qgc2NhbiA9IChyLCBjKSA9PiB7CiAgICAgIGNvbnN0IGQgPSByICogTC5jb2xzICsgYwogICAgICBpZiAoZCA8IDAgfHwgZCA+PSBuICsgMSkgcmV0dXJuCiAgICAgIGNvbnN0IGxlbiA9IHRoaXMuX2NlbGxCeXRlcyhkaXIsIGQpCiAgICAgIGlmIChsZW4gPD0gMCkgcmV0dXJuCiAgICAgIGNvbnN0IG9mZiA9IGRpcltkICogQ0VMTF0KICAgICAgaWYgKG9mZiA8IHN0YXJ0KSBzdGFydCA9IG9mZgogICAgICBpZiAob2ZmICsgbGVuID4gZW5kKSBlbmQgPSBvZmYgKyBsZW4KICAgICAgcGFydHMucHVzaCh7IGQsIG9mZiB9KQogICAgfQogICAgaWYgKGpvYi5nbG9iYWwpIHNjYW4oMCwgbikKICAgIGVsc2UgZm9yIChsZXQgciA9IHIwOyByIDw9IHIxOyByKyspIGZvciAobGV0IGMgPSBjMDsgYyA8PSBjMTsgYysrKSBzY2FuKHIsIGMpCiAgICBpZiAoZW5kIDwgMCkgcmV0dXJuIHRoaXMuX3VwbG9hZCh7IGtleTogam9iLmtleSwgZW1wdHk6IHRydWUsIG5MaW5lOiAwLCBuQXJjOiAwLCBuVHJpOiAwLCB0ZXh0OiBudWxsLCBieXRlczogMCB9KQoKICAgIC8vIOavj+S4quWNleWFg+acq+WwvumDveacieihpeS9je+8iDQg5a2X6IqC5a+56b2Q77yJ77yM6K+75Y+W6IyD5Zu05oyJ5a+56b2Q5ZCO55qE6L6555WM5Y+W77yM5L+d6K+BIEZsb2F0MzJBcnJheSDop4blm77lkIjms5UKICAgIGNvbnN0IGFiID0gYXdhaXQgdGhpcy5ibG9iLnNsaWNlKEwuZGF0YU9mZiArIHN0YXJ0LCBMLmRhdGFPZmYgKyAoKGVuZCArIDMpICYgfjMpKS5hcnJheUJ1ZmZlcigpCiAgICBjb25zdCBzcmMgPSBuZXcgRmxvYXQzMkFycmF5KGFiKQogICAgY29uc3Qgc3JjVyA9IG5ldyBVaW50MzJBcnJheShhYikKICAgIGxldCBuTGluZSA9IDAsIG5BcmMgPSAwLCBuVHJpID0gMCwgblBvaW50ID0gMCwgblRleHQgPSAwCiAgICBmb3IgKGNvbnN0IHAgb2YgcGFydHMpIHsKICAgICAgY29uc3QgYiA9IHAuZCAqIENFTEwKICAgICAgcC5ubCA9IGRpcltiICsgMV07IHAubmEgPSBkaXJbYiArIDJdOyBwLm50ID0gZGlyW2IgKyAzXTsgcC5ucCA9IGRpcltiICsgNF07IHAubnR4ID0gZGlyW2IgKyA1XQogICAgICBuTGluZSArPSBwLm5sOyBuQXJjICs9IHAubmE7IG5UcmkgKz0gcC5udDsgblBvaW50ICs9IHAubnA7IG5UZXh0ICs9IHAubnR4CiAgICB9CiAgICBjb25zdCBsaW5lcyA9IG5ldyBGbG9hdDMyQXJyYXkoKG5MaW5lICsgblBvaW50KSAqIDYpCiAgICBjb25zdCBhcmNzID0gbmV3IEZsb2F0MzJBcnJheShuQXJjICogNykKICAgIGNvbnN0IHRyaXMgPSBuZXcgRmxvYXQzMkFycmF5KG5UcmkgKiA4KQogICAgY29uc3QgdGV4dCA9IG5ldyBGbG9hdDMyQXJyYXkoblRleHQgKiA4KQogICAgY29uc3Qgc3RycyA9IG5ldyBBcnJheShuVGV4dCkKICAgIGNvbnN0IGRlYyA9IG5ldyBUZXh0RGVjb2RlcigpCiAgICBsZXQgbGkgPSAwLCBhaSA9IDAsIHRpID0gMCwgeGkgPSAwCiAgICBmb3IgKGNvbnN0IHAgb2YgcGFydHMpIHsKICAgICAgbGV0IHEgPSAocC5vZmYgLSBzdGFydCkgLyA0CiAgICAgIGlmIChwLm5sKSB7IGxpbmVzLnNldChzcmMuc3ViYXJyYXkocSwgcSArIHAubmwgKiA2KSwgbGkpOyBsaSArPSBwLm5sICogNjsgcSArPSBwLm5sICogNiB9CiAgICAgIGlmIChwLm5hKSB7IGFyY3Muc2V0KHNyYy5zdWJhcnJheShxLCBxICsgcC5uYSAqIDcpLCBhaSk7IGFpICs9IHAubmEgKiA3OyBxICs9IHAubmEgKiA3IH0KICAgICAgaWYgKHAubnQpIHsgdHJpcy5zZXQoc3JjLnN1YmFycmF5KHEsIHEgKyBwLm50ICogOCksIHRpKTsgdGkgKz0gcC5udCAqIDg7IHEgKz0gcC5udCAqIDggfQogICAgICBpZiAocC5ucCkgewogICAgICAgIGZvciAobGV0IGsgPSAwOyBrIDwgcC5ucDsgaysrLCBxICs9IDQpIHsgbGluZXNbbGkrK10gPSBzcmNbcV07IGxpbmVzW2xpKytdID0gc3JjW3EgKyAxXTsgbGluZXNbbGkrK10gPSBzcmNbcV07IGxpbmVzW2xpKytdID0gc3JjW3EgKyAxXTsgbGluZXNbbGkrK10gPSBzcmNXW3EgKyAyXTsgbGluZXNbbGkrK10gPSBzcmNXW3EgKyAzXSB9CiAgICAgIH0KICAgICAgaWYgKHAubnR4KSB7CiAgICAgICAgdGV4dC5zZXQoc3JjLnN1YmFycmF5KHEsIHEgKyBwLm50eCAqIDgpLCB4aSkKICAgICAgICBjb25zdCBzQnl0ZXMgPSBxICsgcC5udHggKiA4CiAgICAgICAgY29uc3QgYmFzZSA9IHhpIC8gOAogICAgICAgIGxldCBieXRlT2ZmID0gc0J5dGVzICogNAogICAgICAgIGZvciAobGV0IGsgPSAwOyBrIDwgcC5udHg7IGsrKykgewogICAgICAgICAgY29uc3QgbGVuID0gc3JjV1txICsgayAqIDggKyA2XQogICAgICAgICAgbGV0IHN0ciA9ICcnCiAgICAgICAgICB0cnkgeyBzdHIgPSBkZWMuZGVjb2RlKG5ldyBVaW50OEFycmF5KGFiLCBieXRlT2ZmLCBsZW4pKSB9IGNhdGNoIChlKSB7IHN0ciA9ICcnIH0KICAgICAgICAgIHN0cnNbYmFzZSArIGtdID0gc3RyCiAgICAgICAgICBieXRlT2ZmICs9IGxlbgogICAgICAgIH0KICAgICAgICB4aSArPSBwLm50eCAqIDgKICAgICAgICBxID0gc0J5dGVzICsgKChkaXJbcC5kICogQ0VMTCArIDZdICsgMykgPj4gMikKICAgICAgfQogICAgfQogICAgcmV0dXJuIHRoaXMuX3VwbG9hZCh7IGtleTogam9iLmtleSwgbkxpbmU6IG5MaW5lICsgblBvaW50LCBuQXJjLCBuVHJpLCBsaW5lcywgYXJjcywgdHJpcywgdGV4dCwgdGV4dFc6IG5ldyBVaW50MzJBcnJheSh0ZXh0LmJ1ZmZlciksIHN0cnMsIGJ5dGVzOiAwIH0pCiAgfQoKICBfZGVsZXRlQ2h1bmsoY2gpIHsKICAgIGNvbnN0IGdsID0gdGhpcy5nbAogICAgZm9yIChjb25zdCBrIG9mIFsnbGluZVZCTycsICd0cmlWQk8nLCAnYXJjVkJPJ10pIGlmIChjaFtrXSkgeyBnbC5kZWxldGVCdWZmZXIoY2hba10pOyBjaFtrXSA9IG51bGwgfQogICAgZm9yIChjb25zdCBrIG9mIFsnbGluZVZBTycsICd0cmlWQU8nLCAnYXJjVkFPJ10pIGlmIChjaFtrXSkgeyBnbC5kZWxldGVWZXJ0ZXhBcnJheShjaFtrXSk7IGNoW2tdID0gbnVsbCB9CiAgICB0aGlzLmdwdUJ5dGVzIC09IGNoLmJ5dGVzIHx8IDAKICAgIGlmICh0aGlzLmdwdUJ5dGVzIDwgMCkgdGhpcy5ncHVCeXRlcyA9IDAKICB9CgogIF91cGxvYWQoY2gpIHsKICAgIGNvbnN0IGdsID0gdGhpcy5nbAogICAgY2gubGFzdFVzZSA9ICsrdGhpcy50aWNrCiAgICBjaC5hcmNTY2FsZSA9IDAKICAgIGNoLmFyY04gPSAwCiAgICBpZiAoIWNoLmVtcHR5KSB7CiAgICAgIGNoLmxpbmVWQk8gPSBnbC5jcmVhdGVCdWZmZXIoKQogICAgICBnbC5iaW5kQnVmZmVyKGdsLkFSUkFZX0JVRkZFUiwgY2gubGluZVZCTykKICAgICAgZ2wuYnVmZmVyRGF0YShnbC5BUlJBWV9CVUZGRVIsIGNoLmxpbmVzLCBnbC5TVEFUSUNfRFJBVykKICAgICAgY2gubGluZVZBTyA9IGdsLmNyZWF0ZVZlcnRleEFycmF5KCkKICAgICAgZ2wuYmluZFZlcnRleEFycmF5KGNoLmxpbmVWQU8pCiAgICAgIHRoaXMuX2xpbmVBdHRyaWJzKCkKICAgICAgaWYgKGNoLm5UcmkpIHsKICAgICAgICBjaC50cmlWQk8gPSBnbC5jcmVhdGVCdWZmZXIoKQogICAgICAgIGdsLmJpbmRCdWZmZXIoZ2wuQVJSQVlfQlVGRkVSLCBjaC50cmlWQk8pCiAgICAgICAgZ2wuYnVmZmVyRGF0YShnbC5BUlJBWV9CVUZGRVIsIGNoLnRyaXMsIGdsLlNUQVRJQ19EUkFXKQogICAgICAgIGNoLnRyaVZBTyA9IGdsLmNyZWF0ZVZlcnRleEFycmF5KCkKICAgICAgICBnbC5iaW5kVmVydGV4QXJyYXkoY2gudHJpVkFPKQogICAgICAgIGZvciAobGV0IGEgPSAwOyBhIDwgNDsgYSsrKSB7CiAgICAgICAgICBnbC5lbmFibGVWZXJ0ZXhBdHRyaWJBcnJheShhKQogICAgICAgICAgZ2wuYmluZEJ1ZmZlcihnbC5BUlJBWV9CVUZGRVIsIGNoLnRyaVZCTykKICAgICAgICAgIGdsLnZlcnRleEF0dHJpYlBvaW50ZXIoYSwgMiwgZ2wuRkxPQVQsIGZhbHNlLCAzMiwgYSAqIDgpCiAgICAgICAgICBnbC52ZXJ0ZXhBdHRyaWJEaXZpc29yKGEsIDEpCiAgICAgICAgfQogICAgICB9CiAgICAgIGNoLmFyY1ZCTyA9IGdsLmNyZWF0ZUJ1ZmZlcigpCiAgICAgIGNoLmFyY1ZBTyA9IGdsLmNyZWF0ZVZlcnRleEFycmF5KCkKICAgICAgZ2wuYmluZFZlcnRleEFycmF5KGNoLmFyY1ZBTykKICAgICAgdGhpcy5fbGluZUF0dHJpYnMoY2guYXJjVkJPKQogICAgICBjaC5ieXRlcyA9IGNoLmxpbmVzLmJ5dGVMZW5ndGggKyBjaC50cmlzLmJ5dGVMZW5ndGggKyBjaC5hcmNzLmJ5dGVMZW5ndGgKICAgICAgY2gubGluZXMgPSBudWxsCiAgICAgIGNoLnRyaXMgPSBudWxsCiAgICAgIGdsLmJpbmRWZXJ0ZXhBcnJheShudWxsKQogICAgfQogICAgdGhpcy5jYWNoZS5zZXQoY2gua2V5LCBjaCkKICAgIHRoaXMuX2V2aWN0KCkKICAgIHJldHVybiBjaAogIH0KCiAgX2xpbmVBdHRyaWJzKHZibykgewogICAgY29uc3QgZ2wgPSB0aGlzLmdsCiAgICBpZiAodmJvKSBnbC5iaW5kQnVmZmVyKGdsLkFSUkFZX0JVRkZFUiwgdmJvKQogICAgZ2wuZW5hYmxlVmVydGV4QXR0cmliQXJyYXkoMCkKICAgIGdsLnZlcnRleEF0dHJpYlBvaW50ZXIoMCwgNCwgZ2wuRkxPQVQsIGZhbHNlLCAyNCwgMCkKICAgIGdsLnZlcnRleEF0dHJpYkRpdmlzb3IoMCwgMSkKICAgIGdsLmVuYWJsZVZlcnRleEF0dHJpYkFycmF5KDEpCiAgICBnbC52ZXJ0ZXhBdHRyaWJQb2ludGVyKDEsIDIsIGdsLkZMT0FULCBmYWxzZSwgMjQsIDE2KQogICAgZ2wudmVydGV4QXR0cmliRGl2aXNvcigxLCAxKQogIH0KCiAgX2V2aWN0KCkgewogICAgaWYgKHRoaXMuZ3B1Qnl0ZXMgPD0gR1BVX0JVREdFVCkgcmV0dXJuCiAgICBjb25zdCBrZWVwID0gbmV3IFNldCgpCiAgICBmb3IgKGNvbnN0IHQgb2YgdGhpcy50ZXh0TGlzdHMpIGZvciAoY29uc3QgY2ggb2YgdC5saXN0KSBrZWVwLmFkZChjaC5rZXkpCiAgICB3aGlsZSAodGhpcy5ncHVCeXRlcyA+IEdQVV9CVURHRVQpIHsKICAgICAgbGV0IG9sZGVzdCA9IG51bGwKICAgICAgZm9yIChjb25zdCBjaCBvZiB0aGlzLmNhY2hlLnZhbHVlcygpKSB7IGlmICgha2VlcC5oYXMoY2gua2V5KSAmJiAoIW9sZGVzdCB8fCBjaC5sYXN0VXNlIDwgb2xkZXN0Lmxhc3RVc2UpKSBvbGRlc3QgPSBjaCB9CiAgICAgIGlmICghb2xkZXN0KSBicmVhawogICAgICB0aGlzLmNhY2hlLmRlbGV0ZShvbGRlc3Qua2V5KQogICAgICB0aGlzLl9kZWxldGVDaHVuayhvbGRlc3QpCiAgICB9CiAgfQoKICBfc3luY0FyY3MoY2gsIHNjYWxlKSB7CiAgICBpZiAoIWNoLmFyY3MgfHwgIWNoLm5BcmMpIHJldHVybgogICAgY29uc3QgcmF0aW8gPSBzY2FsZSAvIChjaC5hcmNTY2FsZSB8fCAwKQogICAgaWYgKGNoLmFyY1NjYWxlICYmIHJhdGlvIDwgMS4zICYmIHJhdGlvID4gMC43NykgcmV0dXJuCiAgICBjb25zdCBzZWdzID0gdGVzc2VsbGF0ZUFyY3MoY2guYXJjcywgc2NhbGUsIDEuNCkKICAgIGNvbnN0IGdsID0gdGhpcy5nbAogICAgZ2wuYmluZEJ1ZmZlcihnbC5BUlJBWV9CVUZGRVIsIGNoLmFyY1ZCTykKICAgIGdsLmJ1ZmZlckRhdGEoZ2wuQVJSQVlfQlVGRkVSLCBzZWdzLCBnbC5EWU5BTUlDX0RSQVcpCiAgICBjaC5hcmNOID0gc2Vncy5sZW5ndGggLyA2CiAgICBjaC5hcmNTY2FsZSA9IHNjYWxlCiAgfQoKICAvLyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g5riy5p+TCiAgX3JlcXVlc3RGcmFtZSgpIHsKICAgIGlmICh0aGlzLnJhZklkIHx8IHRoaXMuZGVzdHJveWVkKSByZXR1cm4KICAgIHRoaXMucmFmSWQgPSByZXF1ZXN0QW5pbWF0aW9uRnJhbWUoKCkgPT4geyB0aGlzLnJhZklkID0gMDsgdGhpcy5fZnJhbWUoKSB9KQogIH0KCiAgX3NldHRsZSgpIHsKICAgIHRoaXMuZ2VzdHVyZSA9IGZhbHNlCiAgICBmb3IgKGNvbnN0IGNoIG9mIHRoaXMuY2FjaGUudmFsdWVzKCkpIGNoLmFyY1NjYWxlID0gMAogICAgdGhpcy5fcmVxdWVzdEZyYW1lKCkKICB9CgogIF9mcmFtZSgpIHsKICAgIGlmICh0aGlzLmRlc3Ryb3llZCB8fCAhdGhpcy5ibG9iKSByZXR1cm4KICAgIGlmICh0aGlzLmdlc3R1cmUgJiYgdGhpcy5zbmFwc2hvdE1vZGUpIHsKICAgICAgdGhpcy5fYmxpdCh0cnVlKQogICAgICBjb25zdCBjdHggPSB0aGlzLnRjdHgKICAgICAgY3R4LmNsZWFyUmVjdCgwLCAwLCB0aGlzLlcsIHRoaXMuSCkKICAgICAgcmV0dXJuCiAgICB9CiAgICB0aGlzLl9yZW5kZXJTY2VuZSgpCiAgICB0aGlzLl9ibGl0KGZhbHNlKQogICAgZHJhd092ZXJsYXkodGhpcykKICB9CgogIF9yZW5kZXJTY2VuZSgpIHsKICAgIGNvbnN0IGdsID0gdGhpcy5nbAogICAgZ2wuYmluZEZyYW1lYnVmZmVyKGdsLkZSQU1FQlVGRkVSLCB0aGlzLmZibykKICAgIGdsLnZpZXdwb3J0KDAsIDAsIHRoaXMuVywgdGhpcy5IKQogICAgZ2wuY2xlYXJDb2xvcigwLCAwLCAwLCAxKQogICAgZ2wuY2xlYXIoZ2wuQ09MT1JfQlVGRkVSX0JJVCkKICAgIGdsLmVuYWJsZShnbC5CTEVORCkKICAgIGdsLmJsZW5kRnVuYyhnbC5PTkUsIGdsLk9ORV9NSU5VU19TUkNfQUxQSEEpCiAgICBnbC5kaXNhYmxlKGdsLlNDSVNTT1JfVEVTVCkKICAgIGdsLmFjdGl2ZVRleHR1cmUoZ2wuVEVYVFVSRTApCiAgICBnbC5iaW5kVGV4dHVyZShnbC5URVhUVVJFXzJELCB0aGlzLmxheWVyVGV4KQogICAgdGhpcy5mcmFtZVByaW1zID0gMAogICAgdGhpcy50ZXh0TGlzdHMgPSBbXQogICAgdGhpcy5fZHJhd0xheW91dCh0aGlzLmxheW91dElkeCwgdGhpcy52aWV3LCBudWxsKQogICAgY29uc3QgTCA9IHRoaXMubGF5b3V0c1t0aGlzLmxheW91dElkeF0KICAgIGlmICghTC5tb2RlbCAmJiBMLnZpZXdwb3J0cy5sZW5ndGgpIHsKICAgICAgY29uc3QgcyA9IHRoaXMudmlldy5zY2FsZQogICAgICBmb3IgKGNvbnN0IHZwIG9mIEwudmlld3BvcnRzKSB7CiAgICAgICAgaWYgKCEodnBbNl0gPiAwKSB8fCAhKHZwWzNdID4gMCkpIGNvbnRpbnVlCiAgICAgICAgY29uc3QgbGVmdCA9ICh2cFswXSAtIHZwWzJdIC8gMiAtIHRoaXMudmlldy5jeCkgKiBzICsgdGhpcy5XIC8gMgogICAgICAgIGNvbnN0IHJpZ2h0ID0gKHZwWzBdICsgdnBbMl0gLyAyIC0gdGhpcy52aWV3LmN4KSAqIHMgKyB0aGlzLlcgLyAyCiAgICAgICAgY29uc3QgYm90dG9tID0gdGhpcy5IIC8gMiAtICh2cFsxXSArIHZwWzNdIC8gMiAtIHRoaXMudmlldy5jeSkgKiBzCiAgICAgICAgY29uc3QgdG9wID0gdGhpcy5IIC8gMiAtICh2cFsxXSAtIHZwWzNdIC8gMiAtIHRoaXMudmlldy5jeSkgKiBzCiAgICAgICAgY29uc3QgcmVjdCA9IFtNYXRoLnJvdW5kKGxlZnQpLCBNYXRoLnJvdW5kKGJvdHRvbSksIE1hdGgucm91bmQocmlnaHQgLSBsZWZ0KSwgTWF0aC5yb3VuZCh0b3AgLSBib3R0b20pXQogICAgICAgIGlmIChyZWN0WzJdIDw9IDAgfHwgcmVjdFszXSA8PSAwKSBjb250aW51ZQogICAgICAgIGNvbnN0IHNjYWxlID0gKHMgKiB2cFszXSkgLyB2cFs2XQogICAgICAgIHRoaXMuX2RyYXdMYXlvdXQodGhpcy5tb2RlbElkeCwgeyBjeDogdnBbNF0sIGN5OiB2cFs1XSwgc2NhbGUgfSwgcmVjdCkKICAgICAgfQogICAgfQogICAgZ2wuZGlzYWJsZShnbC5TQ0lTU09SX1RFU1QpCiAgICB0aGlzLnNuYXBWaWV3ID0geyBjeDogdGhpcy52aWV3LmN4LCBjeTogdGhpcy52aWV3LmN5LCBzY2FsZTogdGhpcy52aWV3LnNjYWxlIH0KICB9CgogIF9kcmF3TGF5b3V0KGxpLCB2aWV3LCByZWN0KSB7CiAgICBjb25zdCBMID0gdGhpcy5sYXlvdXRzW2xpXQogICAgY29uc3QgbGlzdCA9IHRoaXMuX3Zpc2libGVDaHVua3MobGksIHZpZXcsIHJlY3QpCiAgICBpZiAoIWxpc3QubGVuZ3RoKSByZXR1cm4KICAgIGNvbnN0IGdsID0gdGhpcy5nbAogICAgY29uc3Qgc2V0VmlldyA9IChwcikgPT4gewogICAgICBjb25zdCBoeCA9IE1hdGguZnJvdW5kKHZpZXcuY3gpLCBoeSA9IE1hdGguZnJvdW5kKHZpZXcuY3kpCiAgICAgIGdsLnVuaWZvcm0yZihwci51Q2VudGVySGksIGh4LCBoeSkKICAgICAgZ2wudW5pZm9ybTJmKHByLnVDZW50ZXJMbywgdmlldy5jeCAtIGh4LCB2aWV3LmN5IC0gaHkpCiAgICAgIGdsLnVuaWZvcm0yZihwci51U2NhbGUsIHZpZXcuc2NhbGUsIHZpZXcuc2NhbGUpCiAgICAgIGdsLnVuaWZvcm0yZihwci51Vmlld3BvcnQsIHRoaXMuVywgdGhpcy5IKQogICAgICBnbC51bmlmb3JtMWkocHIudUxheWVyVGV4LCAwKQogICAgfQogICAgaWYgKHJlY3QpIHsgZ2wuZW5hYmxlKGdsLlNDSVNTT1JfVEVTVCk7IGdsLnNjaXNzb3IocmVjdFswXSwgcmVjdFsxXSwgcmVjdFsyXSwgcmVjdFszXSkgfQogICAgY29uc3QgVCA9IHRoaXMucHJvZ1RyaQogICAgZ2wudXNlUHJvZ3JhbShULnApCiAgICBzZXRWaWV3KFQudSkKICAgIGdsLnVuaWZvcm0xZihULnUudUFscGhhLCAwLjYpCiAgICBmb3IgKGNvbnN0IGNoIG9mIGxpc3QpIHsKICAgICAgaWYgKGNoLm5UcmkpIHsgZ2wuYmluZFZlcnRleEFycmF5KGNoLnRyaVZBTyk7IGdsLmRyYXdBcnJheXNJbnN0YW5jZWQoZ2wuVFJJQU5HTEVTLCAwLCAzLCBjaC5uVHJpKSB9CiAgICB9CiAgICBjb25zdCBQID0gdGhpcy5wcm9nTGluZQogICAgZ2wudXNlUHJvZ3JhbShQLnApCiAgICBzZXRWaWV3KFAudSkKICAgIGdsLnVuaWZvcm0xZihQLnUudUhhbGYsIDAuNjIgKiB0aGlzLmRwcikKICAgIGdsLnVuaWZvcm0xZihQLnUudVBvaW50LCAxLjUgKiB0aGlzLmRwcikKICAgIGZvciAoY29uc3QgY2ggb2YgbGlzdCkgewogICAgICB0aGlzLmZyYW1lUHJpbXMgKz0gY2gubkxpbmUgKyBjaC5uVHJpCiAgICAgIGlmIChjaC5uTGluZSkgeyBnbC5iaW5kVmVydGV4QXJyYXkoY2gubGluZVZBTyk7IGdsLmRyYXdBcnJheXNJbnN0YW5jZWQoZ2wuVFJJQU5HTEVTLCAwLCA2LCBjaC5uTGluZSkgfQogICAgICBpZiAoY2gubkFyYykgewogICAgICAgIHRoaXMuX3N5bmNBcmNzKGNoLCB2aWV3LnNjYWxlKQogICAgICAgIGlmIChjaC5hcmNOKSB7IGdsLmJpbmRWZXJ0ZXhBcnJheShjaC5hcmNWQU8pOyBnbC5kcmF3QXJyYXlzSW5zdGFuY2VkKGdsLlRSSUFOR0xFUywgMCwgNiwgY2guYXJjTik7IHRoaXMuZnJhbWVQcmltcyArPSBjaC5hcmNOIH0KICAgICAgfQogICAgfQogICAgZ2wuYmluZFZlcnRleEFycmF5KG51bGwpCiAgICBpZiAocmVjdCkgZ2wuZGlzYWJsZShnbC5TQ0lTU09SX1RFU1QpCiAgICB0aGlzLnRleHRMaXN0cy5wdXNoKHsgbGlzdCwgdmlldywgcmVjdCB9KQogIH0KCiAgLyoqIOiuoeeul+W9k+WJjeinhumHjumcgOimgeeahOWNleWFg+Wdl++8iOWFqOWxgOWdlyArIOWPr+ingee9keagvO+8ie+8jOi/lOWbnuW3sue8k+WtmOeahOmDqOWIhu+8jOWFtuS9meaOkumYn+WKoOi9vSAqLwogIF92aXNpYmxlQ2h1bmtzKGxpLCB2aWV3LCByZWN0KSB7CiAgICBjb25zdCBMID0gdGhpcy5sYXlvdXRzW2xpXQogICAgY29uc3QgcyA9IHZpZXcuc2NhbGUKICAgIGxldCBodyA9IHRoaXMuVyAvICgyICogcyksIGhoID0gdGhpcy5IIC8gKDIgKiBzKSwgY3ggPSB2aWV3LmN4LCBjeSA9IHZpZXcuY3kKICAgIGlmIChyZWN0KSB7CiAgICAgIGh3ID0gcmVjdFsyXSAvICgyICogcykKICAgICAgaGggPSByZWN0WzNdIC8gKDIgKiBzKQogICAgICBjeCA9IHZpZXcuY3ggKyAocmVjdFswXSArIHJlY3RbMl0gLyAyIC0gdGhpcy5XIC8gMikgLyBzCiAgICAgIGN5ID0gdmlldy5jeSAtIChyZWN0WzFdICsgcmVjdFszXSAvIDIgLSB0aGlzLkggLyAyKSAvIHMKICAgIH0KICAgIGNvbnN0IG91dCA9IFtdCiAgICBjb25zdCBnID0gdGhpcy5fY2h1bmsobGksIDAsIDAsIDAsIDAsIDAsIHRydWUpCiAgICBpZiAoZykgb3V0LnB1c2goZykKICAgIGlmICghKEwuY29scyA+IDApIHx8ICEoTC5yb3dzID4gMCkpIHJldHVybiBvdXQKICAgIGNvbnN0IHgwID0gY3ggLSBodywgeDEgPSBjeCArIGh3LCB5MCA9IGN5IC0gaGgsIHkxID0gY3kgKyBoaAogICAgaWYgKHgxIDwgTC54MCB8fCB4MCA+IEwueDAgKyBMLmN3ICogTC5jb2xzIHx8IHkxIDwgTC55MCB8fCB5MCA+IEwueTAgKyBMLmNoICogTC5yb3dzKSByZXR1cm4gb3V0CiAgICBjb25zdCBjb2xPZiA9ICh4KSA9PiBjbGFtcChNYXRoLmZsb29yKCh4IC0gTC54MCkgLyBMLmN3KSwgMCwgTC5jb2xzIC0gMSkKICAgIGNvbnN0IHJvd09mID0gKHkpID0+IGNsYW1wKE1hdGguZmxvb3IoKHkgLSBMLnkwKSAvIEwuY2gpLCAwLCBMLnJvd3MgLSAxKQogICAgY29uc3QgY0EgPSBjb2xPZih4MCksIGNCID0gY29sT2YoeDEpLCByQSA9IHJvd09mKHkwKSwgckIgPSByb3dPZih5MSkKICAgIC8vIOmAieaLqeWQiOmAgueahOWQiOW5tue6p+WIq++8jOS9v+WPr+ingeWNleWFg+Wdl+aVsOmHj+S4jei2hei/hyBNQVhfVklTSUJMRV9DSFVOS1MKICAgIGxldCBsZXZlbCA9IDAKICAgIHdoaWxlIChsZXZlbCA8IDYpIHsKICAgICAgY29uc3QgdCA9IDEgPDwgbGV2ZWwKICAgICAgaWYgKChNYXRoLmZsb29yKGNCIC8gdCkgLSBNYXRoLmZsb29yKGNBIC8gdCkgKyAxKSAqIChNYXRoLmZsb29yKHJCIC8gdCkgLSBNYXRoLmZsb29yKHJBIC8gdCkgKyAxKSA8PSBNQVhfVklTSUJMRV9DSFVOS1MpIGJyZWFrCiAgICAgIGxldmVsKysKICAgIH0KICAgIGNvbnN0IHQgPSAxIDw8IGxldmVsCiAgICBjb25zdCBDMCA9IE1hdGguZmxvb3IoY0EgLyB0KSAqIHQKICAgIGNvbnN0IEMxID0gTWF0aC5taW4oQzAgKyAoTWF0aC5mbG9vcihjQiAvIHQpIC0gTWF0aC5mbG9vcihjQSAvIHQpKSAqIHQgKyB0IC0gMSwgTC5jb2xzIC0gMSkKICAgIGNvbnN0IFIwID0gTWF0aC5mbG9vcihyQSAvIHQpICogdAogICAgY29uc3QgUjEgPSBNYXRoLm1pbihSMCArIChNYXRoLmZsb29yKHJCIC8gdCkgLSBNYXRoLmZsb29yKHJBIC8gdCkpICogdCArIHQgLSAxLCBMLnJvd3MgLSAxKQogICAgZm9yIChsZXQgciA9IFIwOyByIDw9IFIxOyByICs9IHQpIHsKICAgICAgZm9yIChsZXQgYyA9IEMwOyBjIDw9IEMxOyBjICs9IHQpIHsKICAgICAgICBjb25zdCBjaCA9IHRoaXMuX2NodW5rKGxpLCBsZXZlbCwgYywgciwgTWF0aC5taW4oYyArIHQgLSAxLCBMLmNvbHMgLSAxKSwgTWF0aC5taW4ociArIHQgLSAxLCBMLnJvd3MgLSAxKSwgZmFsc2UpCiAgICAgICAgaWYgKGNoKSBvdXQucHVzaChjaCkKICAgICAgfQogICAgfQogICAgcmV0dXJuIG91dAogIH0KCiAgX2JsaXQoc25hcHNob3QpIHsKICAgIGNvbnN0IGdsID0gdGhpcy5nbAogICAgZ2wuYmluZEZyYW1lYnVmZmVyKGdsLkZSQU1FQlVGRkVSLCBudWxsKQogICAgZ2wudmlld3BvcnQoMCwgMCwgdGhpcy5XLCB0aGlzLkgpCiAgICBnbC5kaXNhYmxlKGdsLlNDSVNTT1JfVEVTVCkKICAgIGdsLmRpc2FibGUoZ2wuQkxFTkQpCiAgICBjb25zdCBCID0gdGhpcy5wcm9nQmxpdAogICAgZ2wudXNlUHJvZ3JhbShCLnApCiAgICBnbC5hY3RpdmVUZXh0dXJlKGdsLlRFWFRVUkUwKQogICAgZ2wuYmluZFRleHR1cmUoZ2wuVEVYVFVSRV8yRCwgdGhpcy50ZXgpCiAgICBnbC51bmlmb3JtMWkoQi51LnVUZXgsIDApCiAgICBnbC51bmlmb3JtMmYoQi51LnVTaXplLCB0aGlzLlcsIHRoaXMuSCkKICAgIGlmIChzbmFwc2hvdCkgewogICAgICBjb25zdCBzMCA9IHRoaXMuc25hcFZpZXcsIHMxID0gdGhpcy52aWV3CiAgICAgIGdsLnVuaWZvcm0yZihCLnUudU9mZiwgKHMwLmN4IC0gczEuY3gpICogczEuc2NhbGUsIChzMC5jeSAtIHMxLmN5KSAqIHMxLnNjYWxlKQogICAgICBnbC51bmlmb3JtMWYoQi51LnVab29tLCBzMS5zY2FsZSAvIHMwLnNjYWxlKQogICAgICBnbC51bmlmb3JtMWYoQi51LnVTbmFwLCAxKQogICAgfSBlbHNlIHsKICAgICAgZ2wudW5pZm9ybTFmKEIudS51U25hcCwgMCkKICAgIH0KICAgIGdsLmJpbmRWZXJ0ZXhBcnJheShudWxsKQogICAgZ2wuZHJhd0FycmF5cyhnbC5UUklBTkdMRVMsIDAsIDMpCiAgfQoKICBkZXN0cm95KCkgewogICAgdGhpcy5kZXN0cm95ZWQgPSB0cnVlCiAgICBpZiAodGhpcy5yYWZJZCkgY2FuY2VsQW5pbWF0aW9uRnJhbWUodGhpcy5yYWZJZCkKICAgIHRoaXMucmFmSWQgPSAwCiAgICBpZiAodGhpcy5fcm8pIHsgdHJ5IHsgdGhpcy5fcm8uZGlzY29ubmVjdCgpIH0gY2F0Y2ggKGUpIHsgLyogaWdub3JlICovIH0gfQogICAgdGhpcy5fcm8gPSBudWxsCiAgICBpZiAodGhpcy5faGFuZGxlcnMpIGZvciAoY29uc3QgW3QsIHR5cGUsIGZuLCBvXSBvZiB0aGlzLl9oYW5kbGVycykgdC5yZW1vdmVFdmVudExpc3RlbmVyKHR5cGUsIGZuLCBvKQogICAgdGhpcy5faGFuZGxlcnMgPSBudWxsCiAgICBpZiAodGhpcy5jYW52YXMgJiYgdGhpcy5fb25Mb3N0KSB0aGlzLmNhbnZhcy5yZW1vdmVFdmVudExpc3RlbmVyKCd3ZWJnbGNvbnRleHRsb3N0JywgdGhpcy5fb25Mb3N0KQogICAgY29uc3QgZ2wgPSB0aGlzLmdsCiAgICBpZiAoZ2wpIHsKICAgICAgdHJ5IHsKICAgICAgICBmb3IgKGNvbnN0IGNoIG9mIHRoaXMuY2FjaGUudmFsdWVzKCkpIHRoaXMuX2RlbGV0ZUNodW5rKGNoKQogICAgICAgIGdsLmRlbGV0ZUZyYW1lYnVmZmVyKHRoaXMuZmJvKQogICAgICAgIGdsLmRlbGV0ZVRleHR1cmUodGhpcy50ZXgpCiAgICAgICAgZ2wuZGVsZXRlVGV4dHVyZSh0aGlzLmxheWVyVGV4KQogICAgICAgIGdsLmRlbGV0ZVByb2dyYW0odGhpcy5wcm9nTGluZS5wKQogICAgICAgIGdsLmRlbGV0ZVByb2dyYW0odGhpcy5wcm9nVHJpLnApCiAgICAgICAgZ2wuZGVsZXRlUHJvZ3JhbSh0aGlzLnByb2dCbGl0LnApCiAgICAgICAgY29uc3QgbG9zZSA9IGdsLmdldEV4dGVuc2lvbignV0VCR0xfbG9zZV9jb250ZXh0JykKICAgICAgICBpZiAobG9zZSkgbG9zZS5sb3NlQ29udGV4dCgpCiAgICAgIH0gY2F0Y2ggKGUpIHsgLyogaWdub3JlICovIH0KICAgIH0KICAgIHRoaXMuY2FjaGUuY2xlYXIoKQogICAgdGhpcy5xdWV1ZS5sZW5ndGggPSAwCiAgICB0aGlzLmJsb2IgPSBudWxsCiAgICBpZiAodGhpcy5jYW52YXMgJiYgdGhpcy5jYW52YXMucGFyZW50Tm9kZSkgdGhpcy5jYW52YXMucGFyZW50Tm9kZS5yZW1vdmVDaGlsZCh0aGlzLmNhbnZhcykKICAgIGlmICh0aGlzLnRleHRDYW52YXMgJiYgdGhpcy50ZXh0Q2FudmFzLnBhcmVudE5vZGUpIHRoaXMudGV4dENhbnZhcy5wYXJlbnROb2RlLnJlbW92ZUNoaWxkKHRoaXMudGV4dENhbnZhcykKICB9Cn0K
+/**
+ * 轻量 WebGL2 图纸查看器（快速模式）——核心：初始化、读取几何包、按需加载网格单元、渲染。
+ * 交互（拖动 / 双指缩放 / 测距）与文字绘制见 viewerInput.js。
+ *
+ * 渲染策略：
+ *   - 只读取并上传屏幕范围内的单元数据（按缩放级别自动合并相邻单元），显存有上限并按最近使用淘汰
+ *   - 拖动 / 缩放时直接重绘；可见图元过多时改为“快照平移缩放”，松手后再补画
+ *   - 圆弧按当前缩放级别在 CPU 侧细分成线段后交给 GPU；线宽固定为屏幕像素，不随缩放变粗
+ *   - 场景先绘制到离屏纹理，再整幅贴到画布：交互快照复用同一张纹理
+ */
+import { LINE_VS, LINE_FS, TRI_VS, TRI_FS, BLIT_VS, BLIT_FS, GPU_BUDGET, SNAPSHOT_LIMIT, MAX_VISIBLE_CHUNKS, tessellateArcs } from './shaders'
+import { program } from './shaders'
+import { PACK_MAGIC } from './pack'
+import { bindInput, drawOverlay } from './viewerInput'
+
+const WEBGL2_MSG = '当前设备 WebView 不支持 WebGL2 图形渲染，无法在应用内查看图纸，请用外部应用打开'
+const MAX_ACTIVE_LOADS = 2
+const clamp = (v, lo, hi) => (v < lo ? lo : v > hi ? hi : v)
+const CELL = 7
+
+export class FastCadViewer {
+  constructor(container, opts = {}) {
+    this.container = container
+    this.opts = opts || {}
+    this.onState = opts.onState || null
+    this.canvas = document.createElement('canvas')
+    this.canvas.className = 'gcf-canvas'
+    this.textCanvas = document.createElement('canvas')
+    this.textCanvas.className = 'gcf-text'
+    container.appendChild(this.canvas)
+    container.appendChild(this.textCanvas)
+    const gl = this.canvas.getContext('webgl2', { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'high-performance' })
+    if (!gl) {
+      this.destroy()
+      throw new Error(WEBGL2_MSG)
+    }
+    this.gl = gl
+    this.tctx = this.textCanvas.getContext('2d')
+    this.progLine = program(gl, LINE_VS, LINE_FS)
+    this.progTri = program(gl, TRI_VS, TRI_FS)
+    this.progBlit = program(gl, BLIT_VS, BLIT_FS)
+    this.fbo = gl.createFramebuffer()
+    this.tex = gl.createTexture()
+    this.layerTex = gl.createTexture()
+    this.dpr = 1
+    this.W = 1
+    this.H = 1
+    this.cssW = 0
+    this.cssH = 0
+    this.view = { cx: 0, cy: 0, scale: 1 }
+    this.snapView = { cx: 0, cy: 0, scale: 1 }
+    this.gesture = false
+    this.snapshotMode = false
+    this.layoutIdx = 0
+    this.modelIdx = 0
+    this.measure = { on: false, pts: [], text: '' }
+    this.destroyed = false
+    this.blob = null
+    this.layers = []
+    this.layouts = []
+    this.layerOn = new Uint8Array(256)
+    this.layerOn.fill(255)
+    this.cache = new Map()
+    this.pending = new Set()
+    this.queue = []
+    this.active = 0
+    this.gpuBytes = 0
+    this.tick = 0
+    this.framePrims = 0
+    this.textLists = []
+    this.textNote = ''
+    this.rafId = 0
+    this.pointers = new Map()
+    this.gestureStart = null
+    this.pinch = null
+    this.cssCache = new Map()
+    this.fontCache = new Map()
+    bindInput(this)
+    this._resize()
+    this._ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => this._resize()) : null
+    if (this._ro) this._ro.observe(container)
+    this._onLost = (e) => { e.preventDefault(); if (this.opts.onError) this.opts.onError(new Error('图形渲染中断，请重新打开图纸')) }
+    this.canvas.addEventListener('webglcontextlost', this._onLost)
+  }
+
+  // ------------------------------------------------------------------ 画布与图层
+  _resize() {
+    if (this.destroyed) return
+    const w = Math.max(1, Math.round(this.container.clientWidth || 1))
+    const h = Math.max(1, Math.round(this.container.clientHeight || 1))
+    const dpr = Math.min(2, window.devicePixelRatio || 1)
+    if (w === this.cssW && h === this.cssH && dpr === this.dpr) return
+    this.cssW = w
+    this.cssH = h
+    this.dpr = dpr
+    this.W = Math.round(w * dpr)
+    this.H = Math.round(h * dpr)
+    this.canvas.width = this.W
+    this.canvas.height = this.H
+    this.textCanvas.width = this.W
+    this.textCanvas.height = this.H
+    const gl = this.gl
+    gl.bindTexture(gl.TEXTURE_2D, this.tex)
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, this.W, this.H, 0, gl.RGBA, gl.UNSIGNED_BYTE, null)
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR)
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR)
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE)
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE)
+    gl.bindFramebuffer(gl.FRAMEBUFFER, this.fbo)
+    gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, this.tex, 0)
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null)
+    if (this.blob) this._requestFrame()
+  }
+
+  _uploadLayerTex() {
+    const gl = this.gl
+    gl.activeTexture(gl.TEXTURE0)
+    gl.bindTexture(gl.TEXTURE_2D, this.layerTex)
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.R8, this.layerOn.length, 1, 0, gl.RED, gl.UNSIGNED_BYTE, this.layerOn)
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST)
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST)
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE)
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE)
+  }
+
+  // ------------------------------------------------------------------ 打开几何包
+  async open(blob) {
+    this.blob = blob
+    const head = new DataView(await blob.slice(0, 16).arrayBuffer())
+    if (head.getUint32(0, true) !== PACK_MAGIC) throw new Error('几何包格式不正确')
+    const jsonLen = head.getUint32(8, true)
+    const headAb = await blob.slice(0, 16 + jsonLen + 4).arrayBuffer()
+    const n = new Uint32Array(headAb, 16 + jsonLen, 1)[0]
+    const tab = new Uint32Array(await blob.slice(16 + jsonLen + 4, 16 + jsonLen + 4 + n * 40).arrayBuffer())
+    const tabF = new Float32Array(tab.buffer)
+    const meta = JSON.parse(new TextDecoder().decode(new Uint8Array(headAb, 16, jsonLen)))
+    this.layers = meta.layers || []
+    this.layerOn = new Uint8Array(Math.max(256, this.layers.length))
+    // 纹理为无符号归一化（1 字节 = 1/255），可见必须写 255
+    this.layers.forEach((l, i) => { this.layerOn[i] = l[2] ? 255 : 0 })
+    this.layouts = meta.layouts.map((lm, i) => ({
+      name: lm.name, model: !!lm.model, ext: lm.ext, viewports: lm.viewports || [], counts: lm.counts || {},
+      dirOff: tab[i * 10], dataOff: tab[i * 10 + 1], cols: tab[i * 10 + 2], rows: tab[i * 10 + 3],
+      cells: tab[i * 10 + 4], bytes: tab[i * 10 + 5],
+      x0: tabF[i * 10 + 6], y0: tabF[i * 10 + 7], cw: tabF[i * 10 + 8], ch: tabF[i * 10 + 9],
+      dir: null
+    }))
+    for (const L of this.layouts) L.dir = new Uint32Array(await blob.slice(L.dirOff, L.dataOff).arrayBuffer())
+    let mi = this.layouts.findIndex(l => l.model)
+    if (mi < 0) mi = 0
+    this.modelIdx = mi
+    this._uploadLayerTex()
+    this.setLayout(mi)
+  }
+
+  getLayouts() { return this.layouts.map((l, i) => ({ name: l.name, model: l.model, index: i })) }
+  getLayers() { return this.layers.map((l, i) => ({ name: l[0], color: l[1], on: !!this.layerOn[i] })) }
+
+  setLayout(i) {
+    if (!this.layouts[i]) return
+    this.layoutIdx = i
+    this.fitTo(this.layouts[i].ext)
+    this._requestFrame()
+    this._emit()
+  }
+
+  fitTo(ext) {
+    const w = Math.max(ext[2] - ext[0], 1e-9)
+    const h = Math.max(ext[3] - ext[1], 1e-9)
+    let s = Math.min(this.W / w, this.H / h) * 0.92
+    if (!(isFinite(s) && s > 0)) s = 1
+    this.view = { cx: (ext[0] + ext[2]) / 2, cy: (ext[1] + ext[3]) / 2, scale: s }
+    this.fitScale = s
+  }
+
+  fit() {
+    this.fitTo(this.layouts[this.layoutIdx].ext)
+    this._settle()
+  }
+
+  setLayerVisible(i, on) {
+    if (i < 0 || i >= this.layerOn.length) return
+    this.layerOn[i] = on ? 255 : 0
+    this._uploadLayerTex()
+    this._requestFrame()
+  }
+
+  zoomBy(k) {
+    const v = this.view
+    this.view = { cx: v.cx, cy: v.cy, scale: v.scale * k }
+    this._settle()
+  }
+
+  setMeasure(on) {
+    this.measure = { on: !!on, pts: [], text: '' }
+    this.canvas.style.cursor = on ? 'crosshair' : ''
+    this._requestFrame()
+  }
+
+  _emit() {
+    if (this.onState) {
+      try { this.onState({ loading: this.queue.length + this.active, textNote: this.textNote, layout: this.layoutIdx }) } catch (e) { /* ignore */ }
+    }
+  }
+
+  // ------------------------------------------------------------------ 单元加载
+  _cellBytes(dir, d) {
+    const b = d * CELL
+    return dir[b + 1] * 24 + dir[b + 2] * 28 + dir[b + 3] * 32 + dir[b + 4] * 16 + dir[b + 5] * 32 + dir[b + 6]
+  }
+
+  /** 取已缓存的单元块；未加载则排队，返回 null */
+  _chunk(li, level, c0, r0, c1, r1, global) {
+    const key = li + ':' + (global ? 'g' : level + ':' + c0 + ',' + r0 + ',' + c1 + ',' + r1)
+    const ch = this.cache.get(key)
+    if (ch) { ch.lastUse = ++this.tick; return ch }
+    if (!this.pending.has(key)) {
+      this.pending.add(key)
+      this.queue.push({ li, level, c0, r0, c1, r1, key, global })
+      this._pump()
+    }
+    return null
+  }
+
+  _pump() {
+    while (this.active < MAX_ACTIVE_LOADS && this.queue.length) {
+      const job = this.queue.shift()
+      this.active++
+      this._emit()
+      this._load(job)
+        .then((ch) => { this.active--; this.pending.delete(job.key); this._requestFrame(); this._emit(); this._pump() })
+        .catch((e) => { this.active--; this.pending.delete(job.key); console.error('[FastCadViewer]', e); this._emit(); this._pump() })
+    }
+  }
+
+  async _load(job) {
+    const L = this.layouts[job.li]
+    const dir = L.dir
+    const n = L.cols * L.rows
+    const c0 = job.global ? 0 : job.c0, c1 = job.global ? L.cols - 1 : job.c1
+    const r0 = job.global ? 0 : job.r0, r1 = job.global ? L.rows - 1 : job.r1
+    const parts = []
+    let start = Infinity, end = -1
+    const scan = (r, c) => {
+      const d = r * L.cols + c
+      if (d < 0 || d >= n + 1) return
+      const len = this._cellBytes(dir, d)
+      if (len <= 0) return
+      const off = dir[d * CELL]
+      if (off < start) start = off
+      if (off + len > end) end = off + len
+      parts.push({ d, off })
+    }
+    if (job.global) scan(0, n)
+    else for (let r = r0; r <= r1; r++) for (let c = c0; c <= c1; c++) scan(r, c)
+    if (end < 0) return this._upload({ key: job.key, empty: true, nLine: 0, nArc: 0, nTri: 0, text: null, bytes: 0 })
+
+    // 每个单元末尾都有补位（4 字节对齐），读取范围按对齐后的边界取，保证 Float32Array 视图合法
+    const ab = await this.blob.slice(L.dataOff + start, L.dataOff + ((end + 3) & ~3)).arrayBuffer()
+    const src = new Float32Array(ab)
+    const srcW = new Uint32Array(ab)
+    let nLine = 0, nArc = 0, nTri = 0, nPoint = 0, nText = 0
+    for (const p of parts) {
+      const b = p.d * CELL
+      p.nl = dir[b + 1]; p.na = dir[b + 2]; p.nt = dir[b + 3]; p.np = dir[b + 4]; p.ntx = dir[b + 5]
+      nLine += p.nl; nArc += p.na; nTri += p.nt; nPoint += p.np; nText += p.ntx
+    }
+    const lines = new Float32Array((nLine + nPoint) * 6)
+    const arcs = new Float32Array(nArc * 7)
+    const tris = new Float32Array(nTri * 8)
+    const text = new Float32Array(nText * 8)
+    const strs = new Array(nText)
+    const dec = new TextDecoder()
+    let li = 0, ai = 0, ti = 0, xi = 0
+    for (const p of parts) {
+      let q = (p.off - start) / 4
+      if (p.nl) { lines.set(src.subarray(q, q + p.nl * 6), li); li += p.nl * 6; q += p.nl * 6 }
+      if (p.na) { arcs.set(src.subarray(q, q + p.na * 7), ai); ai += p.na * 7; q += p.na * 7 }
+      if (p.nt) { tris.set(src.subarray(q, q + p.nt * 8), ti); ti += p.nt * 8; q += p.nt * 8 }
+      if (p.np) {
+        for (let k = 0; k < p.np; k++, q += 4) { lines[li++] = src[q]; lines[li++] = src[q + 1]; lines[li++] = src[q]; lines[li++] = src[q + 1]; lines[li++] = srcW[q + 2]; lines[li++] = srcW[q + 3] }
+      }
+      if (p.ntx) {
+        text.set(src.subarray(q, q + p.ntx * 8), xi)
+        const sBytes = q + p.ntx * 8
+        const base = xi / 8
+        let byteOff = sBytes * 4
+        for (let k = 0; k < p.ntx; k++) {
+          const len = srcW[q + k * 8 + 6]
+          let str = ''
+          try { str = dec.decode(new Uint8Array(ab, byteOff, len)) } catch (e) { str = '' }
+          strs[base + k] = str
+          byteOff += len
+        }
+        xi += p.ntx * 8
+        q = sBytes + ((dir[p.d * CELL + 6] + 3) >> 2)
+      }
+    }
+    return this._upload({ key: job.key, nLine: nLine + nPoint, nArc, nTri, lines, arcs, tris, text, textW: new Uint32Array(text.buffer), strs, bytes: 0 })
+  }
+
+  _deleteChunk(ch) {
+    const gl = this.gl
+    for (const k of ['lineVBO', 'triVBO', 'arcVBO']) if (ch[k]) { gl.deleteBuffer(ch[k]); ch[k] = null }
+    for (const k of ['lineVAO', 'triVAO', 'arcVAO']) if (ch[k]) { gl.deleteVertexArray(ch[k]); ch[k] = null }
+    this.gpuBytes -= ch.bytes || 0
+    if (this.gpuBytes < 0) this.gpuBytes = 0
+  }
+
+  _upload(ch) {
+    const gl = this.gl
+    ch.lastUse = ++this.tick
+    ch.arcScale = 0
+    ch.arcN = 0
+    if (!ch.empty) {
+      ch.lineVBO = gl.createBuffer()
+      gl.bindBuffer(gl.ARRAY_BUFFER, ch.lineVBO)
+      gl.bufferData(gl.ARRAY_BUFFER, ch.lines, gl.STATIC_DRAW)
+      ch.lineVAO = gl.createVertexArray()
+      gl.bindVertexArray(ch.lineVAO)
+      this._lineAttribs()
+      if (ch.nTri) {
+        ch.triVBO = gl.createBuffer()
+        gl.bindBuffer(gl.ARRAY_BUFFER, ch.triVBO)
+        gl.bufferData(gl.ARRAY_BUFFER, ch.tris, gl.STATIC_DRAW)
+        ch.triVAO = gl.createVertexArray()
+        gl.bindVertexArray(ch.triVAO)
+        for (let a = 0; a < 4; a++) {
+          gl.enableVertexAttribArray(a)
+          gl.bindBuffer(gl.ARRAY_BUFFER, ch.triVBO)
+          gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 32, a * 8)
+          gl.vertexAttribDivisor(a, 1)
+        }
+      }
+      ch.arcVBO = gl.createBuffer()
+      ch.arcVAO = gl.createVertexArray()
+      gl.bindVertexArray(ch.arcVAO)
+      this._lineAttribs(ch.arcVBO)
+      ch.bytes = ch.lines.byteLength + ch.tris.byteLength + ch.arcs.byteLength
+      ch.lines = null
+      ch.tris = null
+      gl.bindVertexArray(null)
+    }
+    this.cache.set(ch.key, ch)
+    this._evict()
+    return ch
+  }
+
+  _lineAttribs(vbo) {
+    const gl = this.gl
+    if (vbo) gl.bindBuffer(gl.ARRAY_BUFFER, vbo)
+    gl.enableVertexAttribArray(0)
+    gl.vertexAttribPointer(0, 4, gl.FLOAT, false, 24, 0)
+    gl.vertexAttribDivisor(0, 1)
+    gl.enableVertexAttribArray(1)
+    gl.vertexAttribPointer(1, 2, gl.FLOAT, false, 24, 16)
+    gl.vertexAttribDivisor(1, 1)
+  }
+
+  _evict() {
+    if (this.gpuBytes <= GPU_BUDGET) return
+    const keep = new Set()
+    for (const t of this.textLists) for (const ch of t.list) keep.add(ch.key)
+    while (this.gpuBytes > GPU_BUDGET) {
+      let oldest = null
+      for (const ch of this.cache.values()) { if (!keep.has(ch.key) && (!oldest || ch.lastUse < oldest.lastUse)) oldest = ch }
+      if (!oldest) break
+      this.cache.delete(oldest.key)
+      this._deleteChunk(oldest)
+    }
+  }
+
+  _syncArcs(ch, scale) {
+    if (!ch.arcs || !ch.nArc) return
+    const ratio = scale / (ch.arcScale || 0)
+    if (ch.arcScale && ratio < 1.3 && ratio > 0.77) return
+    const segs = tessellateArcs(ch.arcs, scale, 1.4)
+    const gl = this.gl
+    gl.bindBuffer(gl.ARRAY_BUFFER, ch.arcVBO)
+    gl.bufferData(gl.ARRAY_BUFFER, segs, gl.DYNAMIC_DRAW)
+    ch.arcN = segs.length / 6
+    ch.arcScale = scale
+  }
+
+  // ------------------------------------------------------------------ 渲染
+  _requestFrame() {
+    if (this.rafId || this.destroyed) return
+    this.rafId = requestAnimationFrame(() => { this.rafId = 0; this._frame() })
+  }
+
+  _settle() {
+    this.gesture = false
+    for (const ch of this.cache.values()) ch.arcScale = 0
+    this._requestFrame()
+  }
+
+  _frame() {
+    if (this.destroyed || !this.blob) return
+    if (this.gesture && this.snapshotMode) {
+      this._blit(true)
+      const ctx = this.tctx
+      ctx.clearRect(0, 0, this.W, this.H)
+      return
+    }
+    this._renderScene()
+    this._blit(false)
+    drawOverlay(this)
+  }
+
+  _renderScene() {
+    const gl = this.gl
+    gl.bindFramebuffer(gl.FRAMEBUFFER, this.fbo)
+    gl.viewport(0, 0, this.W, this.H)
+    gl.clearColor(0, 0, 0, 1)
+    gl.clear(gl.COLOR_BUFFER_BIT)
+    gl.enable(gl.BLEND)
+    gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA)
+    gl.disable(gl.SCISSOR_TEST)
+    gl.activeTexture(gl.TEXTURE0)
+    gl.bindTexture(gl.TEXTURE_2D, this.layerTex)
+    this.framePrims = 0
+    this.textLists = []
+    this._drawLayout(this.layoutIdx, this.view, null)
+    const L = this.layouts[this.layoutIdx]
+    if (!L.model && L.viewports.length) {
+      const s = this.view.scale
+      for (const vp of L.viewports) {
+        if (!(vp[6] > 0) || !(vp[3] > 0)) continue
+        const left = (vp[0] - vp[2] / 2 - this.view.cx) * s + this.W / 2
+        const right = (vp[0] + vp[2] / 2 - this.view.cx) * s + this.W / 2
+        const bottom = this.H / 2 - (vp[1] + vp[3] / 2 - this.view.cy) * s
+        const top = this.H / 2 - (vp[1] - vp[3] / 2 - this.view.cy) * s
+        const rect = [Math.round(left), Math.round(bottom), Math.round(right - left), Math.round(top - bottom)]
+        if (rect[2] <= 0 || rect[3] <= 0) continue
+        const scale = (s * vp[3]) / vp[6]
+        this._drawLayout(this.modelIdx, { cx: vp[4], cy: vp[5], scale }, rect)
+      }
+    }
+    gl.disable(gl.SCISSOR_TEST)
+    this.snapView = { cx: this.view.cx, cy: this.view.cy, scale: this.view.scale }
+  }
+
+  _drawLayout(li, view, rect) {
+    const L = this.layouts[li]
+    const list = this._visibleChunks(li, view, rect)
+    if (!list.length) return
+    const gl = this.gl
+    const setView = (pr) => {
+      const hx = Math.fround(view.cx), hy = Math.fround(view.cy)
+      gl.uniform2f(pr.uCenterHi, hx, hy)
+      gl.uniform2f(pr.uCenterLo, view.cx - hx, view.cy - hy)
+      gl.uniform2f(pr.uScale, view.scale, view.scale)
+      gl.uniform2f(pr.uViewport, this.W, this.H)
+      gl.uniform1i(pr.uLayerTex, 0)
+    }
+    if (rect) { gl.enable(gl.SCISSOR_TEST); gl.scissor(rect[0], rect[1], rect[2], rect[3]) }
+    const T = this.progTri
+    gl.useProgram(T.p)
+    setView(T.u)
+    gl.uniform1f(T.u.uAlpha, 0.6)
+    for (const ch of list) {
+      if (ch.nTri) { gl.bindVertexArray(ch.triVAO); gl.drawArraysInstanced(gl.TRIANGLES, 0, 3, ch.nTri) }
+    }
+    const P = this.progLine
+    gl.useProgram(P.p)
+    setView(P.u)
+    gl.uniform1f(P.u.uHalf, 0.62 * this.dpr)
+    gl.uniform1f(P.u.uPoint, 1.5 * this.dpr)
+    for (const ch of list) {
+      this.framePrims += ch.nLine + ch.nTri
+      if (ch.nLine) { gl.bindVertexArray(ch.lineVAO); gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, ch.nLine) }
+      if (ch.nArc) {
+        this._syncArcs(ch, view.scale)
+        if (ch.arcN) { gl.bindVertexArray(ch.arcVAO); gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, ch.arcN); this.framePrims += ch.arcN }
+      }
+    }
+    gl.bindVertexArray(null)
+    if (rect) gl.disable(gl.SCISSOR_TEST)
+    this.textLists.push({ list, view, rect })
+  }
+
+  /** 计算当前视野需要的单元块（全局块 + 可见网格），返回已缓存的部分，其余排队加载 */
+  _visibleChunks(li, view, rect) {
+    const L = this.layouts[li]
+    const s = view.scale
+    let hw = this.W / (2 * s), hh = this.H / (2 * s), cx = view.cx, cy = view.cy
+    if (rect) {
+      hw = rect[2] / (2 * s)
+      hh = rect[3] / (2 * s)
+      cx = view.cx + (rect[0] + rect[2] / 2 - this.W / 2) / s
+      cy = view.cy - (rect[1] + rect[3] / 2 - this.H / 2) / s
+    }
+    const out = []
+    const g = this._chunk(li, 0, 0, 0, 0, 0, true)
+    if (g) out.push(g)
+    if (!(L.cols > 0) || !(L.rows > 0)) return out
+    const x0 = cx - hw, x1 = cx + hw, y0 = cy - hh, y1 = cy + hh
+    if (x1 < L.x0 || x0 > L.x0 + L.cw * L.cols || y1 < L.y0 || y0 > L.y0 + L.ch * L.rows) return out
+    const colOf = (x) => clamp(Math.floor((x - L.x0) / L.cw), 0, L.cols - 1)
+    const rowOf = (y) => clamp(Math.floor((y - L.y0) / L.ch), 0, L.rows - 1)
+    const cA = colOf(x0), cB = colOf(x1), rA = rowOf(y0), rB = rowOf(y1)
+    // 选择合适的合并级别，使可见单元块数量不超过 MAX_VISIBLE_CHUNKS
+    let level = 0
+    while (level < 6) {
+      const t = 1 << level
+      if ((Math.floor(cB / t) - Math.floor(cA / t) + 1) * (Math.floor(rB / t) - Math.floor(rA / t) + 1) <= MAX_VISIBLE_CHUNKS) break
+      level++
+    }
+    const t = 1 << level
+    const C0 = Math.floor(cA / t) * t
+    const C1 = Math.min(C0 + (Math.floor(cB / t) - Math.floor(cA / t)) * t + t - 1, L.cols - 1)
+    const R0 = Math.floor(rA / t) * t
+    const R1 = Math.min(R0 + (Math.floor(rB / t) - Math.floor(rA / t)) * t + t - 1, L.rows - 1)
+    for (let r = R0; r <= R1; r += t) {
+      for (let c = C0; c <= C1; c += t) {
+        const ch = this._chunk(li, level, c, r, Math.min(c + t - 1, L.cols - 1), Math.min(r + t - 1, L.rows - 1), false)
+        if (ch) out.push(ch)
+      }
+    }
+    return out
+  }
+
+  _blit(snapshot) {
+    const gl = this.gl
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null)
+    gl.viewport(0, 0, this.W, this.H)
+    gl.disable(gl.SCISSOR_TEST)
+    gl.disable(gl.BLEND)
+    const B = this.progBlit
+    gl.useProgram(B.p)
+    gl.activeTexture(gl.TEXTURE0)
+    gl.bindTexture(gl.TEXTURE_2D, this.tex)
+    gl.uniform1i(B.u.uTex, 0)
+    gl.uniform2f(B.u.uSize, this.W, this.H)
+    if (snapshot) {
+      const s0 = this.snapView, s1 = this.view
+      gl.uniform2f(B.u.uOff, (s0.cx - s1.cx) * s1.scale, (s0.cy - s1.cy) * s1.scale)
+      gl.uniform1f(B.u.uZoom, s1.scale / s0.scale)
+      gl.uniform1f(B.u.uSnap, 1)
+    } else {
+      gl.uniform1f(B.u.uSnap, 0)
+    }
+    gl.bindVertexArray(null)
+    gl.drawArrays(gl.TRIANGLES, 0, 3)
+  }
+
+  destroy() {
+    this.destroyed = true
+    if (this.rafId) cancelAnimationFrame(this.rafId)
+    this.rafId = 0
+    if (this._ro) { try { this._ro.disconnect() } catch (e) { /* ignore */ } }
+    this._ro = null
+    if (this._handlers) for (const [t, type, fn, o] of this._handlers) t.removeEventListener(type, fn, o)
+    this._handlers = null
+    if (this.canvas && this._onLost) this.canvas.removeEventListener('webglcontextlost', this._onLost)
+    const gl = this.gl
+    if (gl) {
+      try {
+        for (const ch of this.cache.values()) this._deleteChunk(ch)
+        gl.deleteFramebuffer(this.fbo)
+        gl.deleteTexture(this.tex)
+        gl.deleteTexture(this.layerTex)
+        gl.deleteProgram(this.progLine.p)
+        gl.deleteProgram(this.progTri.p)
+        gl.deleteProgram(this.progBlit.p)
+        const lose = gl.getExtension('WEBGL_lose_context')
+        if (lose) lose.loseContext()
+      } catch (e) { /* ignore */ }
+    }
+    this.cache.clear()
+    this.queue.length = 0
+    this.blob = null
+    if (this.canvas && this.canvas.parentNode) this.canvas.parentNode.removeChild(this.canvas)
+    if (this.textCanvas && this.textCanvas.parentNode) this.textCanvas.parentNode.removeChild(this.textCanvas)
+  }
+}

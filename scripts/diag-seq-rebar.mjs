@@ -1,1 +1,22 @@
-aW1wb3J0IHsgcmVhZGRpclN5bmMsIHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgcHQgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvcGRmVGFibGUuanNgKS5ocmVmKQpjb25zdCBESVIgPSAnRTovQVBQL+W3peeoi+euoeeQhuebuOacui/mibnph4/mtYvor5XnlKhQREYnCmNvbnN0IGYgPSByZWFkZGlyU3luYyhESVIpLmZpbmQoeD0+eC5pbmNsdWRlcygn6L+U5Lmh5Yib5Lia5ZutJykpCmNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7RElSfS8ke2Z9YCkpCmNvbnN0IHBkZiA9IGF3YWl0IHBkZmpzTGliLmdldERvY3VtZW50KHsgZGF0YSwgdXNlU3lzdGVtRm9udHM6IHRydWUsIHZlcmJvc2l0eTogMCB9KS5wcm9taXNlCmNvbnN0IHJvd3M9W10KZm9yKGxldCBpPTE7aTw9cGRmLm51bVBhZ2VzO2krKyl7dHJ5e2NvbnN0IGM9YXdhaXQoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCk7cm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKS5tYXAocj0+KHsuLi5yLHBhZ2U6aX0pKSl9Y2F0Y2h7fX0KY29uc3QgbW9kZWwgPSBwdC5idWlsZFRhYmxlTW9kZWwocm93cykKLy8g5om+IDAxMDUxNTAwMTAwNSDmiJbnm7TlvoQobW0p4omkMTAKZm9yKGxldCBpPTA7aTxyb3dzLmxlbmd0aDtpKyspewogIGNvbnN0IGZ1bGw9cm93c1tpXS5jZWxscy5tYXAoYz0+Yy5zKS5qb2luKCcnKQogIGlmKC8wMTA1MTUwMDEwMDV855u05b6EXChtbVwp4omkMTAvLnRlc3QoZnVsbCkpewogICAgY29uc29sZS5sb2coYFxu5ZG95LitIGk9JHtpfSBwPSR7cm93c1tpXS5wYWdlfSBbRF09JHttb2RlbC5kYXRhUm93cy5oYXMoaSl9YCkKICAgIGZvcihsZXQgaz1pLTY7azw9aSs2O2srKykgY29uc29sZS5sb2coYCAgJHtrfSR7bW9kZWwuZGF0YVJvd3MuaGFzKGspPydbRF0nOicgICAnfTogJHtyb3dzW2tdLmNlbGxzLm1hcCh6PT5gJHt6LngudG9GaXhlZCgxKX06JHt6LnN9YCkuam9pbignIHwgJyl9YCkKICAgIGJyZWFrCiAgfQp9Cg==
+import { readdirSync, readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pt = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const DIR = 'E:/APP/工程管理相机/批量测试用PDF'
+const f = readdirSync(DIR).find(x=>x.includes('返乡创业园'))
+const data = new Uint8Array(readFileSync(`${DIR}/${f}`))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true, verbosity: 0 }).promise
+const rows=[]
+for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+const model = pt.buildTableModel(rows)
+// 找 010515001005 或直径(mm)≤10
+for(let i=0;i<rows.length;i++){
+  const full=rows[i].cells.map(c=>c.s).join('')
+  if(/010515001005|直径\(mm\)≤10/.test(full)){
+    console.log(`\n命中 i=${i} p=${rows[i].page} [D]=${model.dataRows.has(i)}`)
+    for(let k=i-6;k<=i+6;k++) console.log(`  ${k}${model.dataRows.has(k)?'[D]':'   '}: ${rows[k].cells.map(z=>`${z.x.toFixed(1)}:${z.s}`).join(' | ')}`)
+    break
+  }
+}

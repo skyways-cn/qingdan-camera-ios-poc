@@ -1,1 +1,41 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwdCA9IGF3YWl0IGltcG9ydChwYXRoVG9GaWxlVVJMKGAke1JPT1R9L3NyYy91dGlscy9wZGZUYWJsZS5qc2ApLmhyZWYpCmNvbnN0IFBERiA9ICdFOi9BUFAv5bel56iL566h55CG55u45py6L+aJuemHj+a1i+ivleeUqFBERi/ov5TkuaHliJvkuJrlm60t5paw6IO95rqQ5qC45b+D6Zu26YOo5Lu25Lqn5Lia5ZutQeWMuuW7uuiuvumhueebri3nu5PnrpfvvIjmjInotKLlrqHku7fosIPmlbTmsYfmgLsyMDI0LjcuMjDvvIkt5omT5Y2w54mILnBkZicKY29uc3QgZGF0YSA9IG5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhQREYpKQpjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlIH0pLnByb21pc2UKY29uc3Qgcm93cyA9IFtdCmZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKQogIGZvciAoY29uc3QgciBvZiBpbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykpIHJvd3MucHVzaCh7IC4uLnIsIHBhZ2U6IGkgfSkKfQpjb25zdCBtb2RlbCA9IHB0LmJ1aWxkVGFibGVNb2RlbChyb3dzKQpjb25zdCBzZXFPZiA9IG1vZGVsLnNlcUluZGV4LnJvd1NlcQpjb25zdCBkYXRhSWR4ID0gbW9kZWwuc2VxSW5kZXguZGF0YUlkeAoKY29uc29sZS5sb2coJz09PSDmkJzntKIgc2VxPTEwOS8xMTAg6ZmE6L+R5omA5pyJ5pWw5o2u6KGMID09PScpCmZvciAobGV0IGsgPSAwOyBrIDwgZGF0YUlkeC5sZW5ndGg7IGsrKykgewogIGNvbnN0IGQgPSBkYXRhSWR4W2tdCiAgY29uc3Qgc2VxID0gc2VxT2YuZ2V0KGQpCiAgaWYgKHNlcSAhPT0gMTA5ICYmIHNlcSAhPT0gMTEwKSBjb250aW51ZQogIGNvbnN0IGl0ID0gcHQucGFyc2VSb3dDZWxscyhyb3dzLCBkLCBtb2RlbCkKICBjb25zb2xlLmxvZyhgXG4+Pj4gc2VxPSR7c2VxfSBpPSR7ZH0gcD0ke3Jvd3NbZF0ucGFnZX0gY29kZT0ke2l0Py5jb2RlfSBuYW1lPSR7aXQ/Lm5hbWV9YCkKICBjb25zb2xlLmxvZyhgICAgIGRlc2M9JHtpdD8uZGVzY3JpcHRpb259YCkKICBmb3IgKGxldCBqID0gZCAtIDg7IGogPD0gZCArIDg7IGorKykgewogICAgaWYgKGogPCAwIHx8IGogPj0gcm93cy5sZW5ndGgpIGNvbnRpbnVlCiAgICBjb25zdCBtYXJrID0gbW9kZWwuZGF0YVJvd3MuaGFzKGopID8gYFtEIHNlcT0ke3NlcU9mLmdldChqKX1dYCA6ICcgICAgJwogICAgY29uc29sZS5sb2coYCAgJHtqfSR7bWFya30gcD0ke3Jvd3Nbal0ucGFnZX06ICR7cm93c1tqXS5jZWxscy5tYXAoej0+YCR7ei54LnRvRml4ZWQoMSl9OiR7ei5zfWApLmpvaW4oJyB8ICcpfWApCiAgfQp9Cgpjb25zb2xlLmxvZygnXG49PT0g5pCc57Si5ZCN56ew5ZCr44CM56CM562R6auY5bqm44CN5oiW44CM56CW5Z2X5YaF5aKZ6ISa5omL5p6244CN55qE6Kej5p6Q6aG5ID09PScpCmZvciAoY29uc3Qgc3Agb2YgaW1wLnBhcnNlUGRmU2VtYW50aWNWMihyb3dzLCAneC5wZGYnKS5zaW5nbGVQcm9qZWN0cykgewogIGZvciAoY29uc3QgdSBvZiBzcC51bml0cykgZm9yIChjb25zdCBzIG9mIHUuc2VjdGlvbnMpIGZvciAoY29uc3QgaXQgb2Ygcy5pdGVtcykgewogICAgaWYgKC/noIznrZHpq5jluqZ856CW5Z2X5YaF5aKZ6ISa5omL5p62fOiEmuaJi+aeti8udGVzdChpdC5uYW1lfHwnJykgfHwgL+egjOetkemrmOW6puWcqDNcLjZt5Lul5aSWLy50ZXN0KGl0LmRlc2NyaXB0aW9ufHwnJykpIHsKICAgICAgY29uc29sZS5sb2coYCAgWyR7dS5uYW1lfSAvICR7cy5uYW1lfV0gJHtpdC5jb2RlfSB8IG5hbWU9JHtpdC5uYW1lfSB8IGRlc2M9JHsoaXQuZGVzY3JpcHRpb258fCcnKS5zbGljZSgwLDkwKX1gKQogICAgfQogIH0KfQo=
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const pt = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const PDF = 'E:/APP/工程管理相机/批量测试用PDF/返乡创业园-新能源核心零部件产业园A区建设项目-结算（按财审价调整汇总2024.7.20）-打印版.pdf'
+const data = new Uint8Array(readFileSync(PDF))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  const c = await (await pdf.getPage(i)).getTextContent()
+  for (const r of imp.pdfItemsToRows(c.items)) rows.push({ ...r, page: i })
+}
+const model = pt.buildTableModel(rows)
+const seqOf = model.seqIndex.rowSeq
+const dataIdx = model.seqIndex.dataIdx
+
+console.log('=== 搜索 seq=109/110 附近所有数据行 ===')
+for (let k = 0; k < dataIdx.length; k++) {
+  const d = dataIdx[k]
+  const seq = seqOf.get(d)
+  if (seq !== 109 && seq !== 110) continue
+  const it = pt.parseRowCells(rows, d, model)
+  console.log(`\n>>> seq=${seq} i=${d} p=${rows[d].page} code=${it?.code} name=${it?.name}`)
+  console.log(`    desc=${it?.description}`)
+  for (let j = d - 8; j <= d + 8; j++) {
+    if (j < 0 || j >= rows.length) continue
+    const mark = model.dataRows.has(j) ? `[D seq=${seqOf.get(j)}]` : '    '
+    console.log(`  ${j}${mark} p=${rows[j].page}: ${rows[j].cells.map(z=>`${z.x.toFixed(1)}:${z.s}`).join(' | ')}`)
+  }
+}
+
+console.log('\n=== 搜索名称含「砌筑高度」或「砖块内墙脚手架」的解析项 ===')
+for (const sp of imp.parsePdfSemanticV2(rows, 'x.pdf').singleProjects) {
+  for (const u of sp.units) for (const s of u.sections) for (const it of s.items) {
+    if (/砌筑高度|砖块内墙脚手架|脚手架/.test(it.name||'') || /砌筑高度在3\.6m以外/.test(it.description||'')) {
+      console.log(`  [${u.name} / ${s.name}] ${it.code} | name=${it.name} | desc=${(it.description||'').slice(0,90)}`)
+    }
+  }
+}

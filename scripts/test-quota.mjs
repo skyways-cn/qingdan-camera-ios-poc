@@ -1,1 +1,56 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBxdCA9IGF3YWl0IGltcG9ydChwYXRoVG9GaWxlVVJMKGAke1JPT1R9L3NyYy91dGlscy9xdW90YVRhYmxlLmpzYCkuaHJlZikKbGV0IHBhc3MgPSAwLCBmYWlsID0gMApjb25zdCBvayA9IChtc2csIGNvbmQpID0+IHsgaWYgKGNvbmQpIHsgcGFzcysrOyBjb25zb2xlLmxvZygnICDinJMnLCBtc2cpIH0gZWxzZSB7IGZhaWwrKzsgY29uc29sZS5sb2coJyAg4pyXJywgbXNnKSB9IH0KY29uc3QgZXEgPSAobXNnLCBhLCBiKSA9PiBvayhtc2cgKyBgICg9ICR7Yn0pYCwgYSA9PT0gYikKCmNvbnN0IHJvd3MgPSBKU09OLnBhcnNlKHJlYWRGaWxlU3luYyhgJHtST09UfS9zY3JpcHRzL190eDExOV9yb3dzLmpzb25gLCAndXRmOCcpKQpjb25zb2xlLmxvZygn5a6a6aKd6K6h5Lu36K+G5Yir772c5ZCM5b+D5pmv6IuRMS0xOeWPt+alvCcpCmNvbnN0IG1vZGVsID0gcXQuYnVpbGRRdW90YU1vZGVsKHJvd3MpCm9rKCfliJfmqKHlnovlrZjlnKgnLCAhIW1vZGVsKQplcSgn5a6a6aKd5pWw5o2u6KGM5pWwIDE4NjcnLCBtb2RlbC5kYXRhUm93cy5zaXplLCAxODY3KQpvaygn5a6a6aKd57yW5Y+35YiXIEA4MycsIE1hdGguYWJzKG1vZGVsLmNvZGVYIC0gODMuNDUpIDwgMykKb2soJ+mhueebruWQjeensOWIlyBAMTIwJywgTWF0aC5hYnMobW9kZWwubmFtZVggLSAxMjAuMykgPCAzKQpvaygn5Y2V5Lu35YiXIEAzNTMnLCBNYXRoLmFicyhtb2RlbC5wcmljZVggLSAzNTMuMSkgPCAzKQpvaygn5oC75Lu35YiXIEA0MjknLCBNYXRoLmFicyhtb2RlbC50b3RhbFggLSA0MjkuMDUpIDwgMykKb2soJ+W3pei1hOWIlyBANDY5JywgTWF0aC5hYnMobW9kZWwud2FnZVggLSA0NjkuMTUpIDwgMykKb2soJ2lzUXVvdGFDb2RlIOaOpeWPlyBBMS0xMzAnLCBxdC5pc1F1b3RhQ29kZSgnQTEtMTMwJykpCm9rKCdpc1F1b3RhQ29kZSDmjqXlj5cgMTjDl2oyJywgcXQuaXNRdW90YUNvZGUoJzE4w5dqMicpKQpvaygnaXNRdW90YUNvZGUg5o6l5Y+XIEEyLTU15o2iJywgcXQuaXNRdW90YUNvZGUoJ0EyLTU15o2iJykpCm9rKCdpc1F1b3RhQ29kZSDmi5Lnu50gMTLkvY3lm73moIfnoIEnLCAhcXQuaXNRdW90YUNvZGUoJzAxMDQwMTAwNDAwMScpKQpvaygnaXNRdW90YUNvZGUg5ouS57udIOe6r+S4reaWhycsICFxdC5pc1F1b3RhQ29kZSgn5YW25Lit5Lq65bel6LS5JykpCgpjb25zdCBwYXJzZWQgPSBpbXAucGFyc2VQZGZTZW1hbnRpY1YyKHJvd3MsICflkIzlv4Pmma/oi5ExLTE55Y+35qW8JykKY29uc3QgcXNwID0gcGFyc2VkLnNpbmdsZVByb2plY3RzLmZpbmQocyA9PiBzLm5hbWUuaW5jbHVkZXMoJ+WumumineiuoeS7tycpKQpvaygn5a6a6aKd5Y2V6aG55bel56iL5a2Y5ZyoJywgISFxc3ApCmVxKCflrprpop3ljZXkvY3lt6XnqIsgMjUnLCBxc3AudW5pdHMubGVuZ3RoLCAyNSkKbGV0IHFJdGVtcyA9IFtdLCBzZWN0aW9ucyA9IDAKZm9yIChjb25zdCB1IG9mIHFzcC51bml0cykgZm9yIChjb25zdCBzIG9mIHUuc2VjdGlvbnMpIHsgc2VjdGlvbnMrKzsgZm9yIChjb25zdCBpdCBvZiBzLml0ZW1zKSBxSXRlbXMucHVzaCh7IGl0LCB1LCBzIH0pIH0KZXEoJ+WumuminemhuSAxODY3JywgcUl0ZW1zLmxlbmd0aCwgMTg2NykKb2soJ+eroOiKguaVsCA+IDE1MCcsIHNlY3Rpb25zID4gMTUwKQplcSgn5a6a6aKd6aG55peg6aG555uu54m55b6BIGRlc2NyaXB0aW9uJywgcUl0ZW1zLmZpbHRlcih4ID0+IHguaXQuZGVzY3JpcHRpb24pLmxlbmd0aCwgMCkKZXEoJ+WumuminemhueaXoOepuuWQjScsIHFJdGVtcy5maWx0ZXIoeCA9PiAheC5pdC5uYW1lKS5sZW5ndGgsIDApCi8vIOmmlumhueaguOWvuQplcSgn6aaW6aG55a6a6aKd57yW5Y+3JywgcUl0ZW1zWzBdLml0LmNvZGUsICdBMS0xMzAnKQplcSgn6aaW6aG55ZCN56ewJywgcUl0ZW1zWzBdLml0Lm5hbWUsICflnLrlnLDlubPmlbQzMGNt5YaFJykKZXEoJ+mmlumhueWNleS9jScsIHFJdGVtc1swXS5pdC51bml0LCAnMTAwMG0nKQplcSgn6aaW6aG55Y2V5Lu3JywgcUl0ZW1zWzBdLml0LnVuaXRQcmljZSwgMzM5LjE2KQplcSgn6aaW6aG55oC75Lu3JywgcUl0ZW1zWzBdLml0LnRvdGFsUHJpY2UsIDcwNC43NykKZXEoJ+mmlumhueW3pei1hCcsIHFJdGVtc1swXS5pdC53YWdlLCA0OC44MykKLy8g5riF5Y2V5L6n5LiN6YeN5aSN6K6h5pWw5a6a6aKd57yW5Y+3CmNvbnN0IGJpbGwgPSBwYXJzZWQuc2luZ2xlUHJvamVjdHMuZmlsdGVyKHMgPT4gIXMubmFtZS5pbmNsdWRlcygn5a6a6aKd6K6h5Lu3JykpCmxldCBiaWxsQSA9IDAKZm9yIChjb25zdCBzcCBvZiBiaWxsKSBmb3IgKGNvbnN0IHUgb2Ygc3AudW5pdHMpIGZvciAoY29uc3QgcyBvZiB1LnNlY3Rpb25zKSBmb3IgKGNvbnN0IGl0IG9mIHMuaXRlbXMpIGlmICgvXkFcZCstLy50ZXN0KGl0LmNvZGUpKSBiaWxsQSsrCmVxKCfmuIXljZXkvqcgQSog5a6a6aKd57yW5Y+3IDDvvIjml6Dph43lpI3vvIknLCBiaWxsQSwgMCkKLy8g5riF5Y2V6aG55pWw5L+d5oyBIDQzOTkKY29uc3QgYmlsbENvdW50ID0gYmlsbC5yZWR1Y2UoKGEsIHNwKSA9PiBhICsgc3AudW5pdHMucmVkdWNlKChiLCB1KSA9PiBiICsgdS5zZWN0aW9ucy5yZWR1Y2UoKGMsIHMpID0+IGMgKyBzLml0ZW1zLmxlbmd0aCwgMCksIDApLCAwKQplcSgn5riF5Y2V6aG55pWw5LiN5Y+YIDQzOTknLCBiaWxsQ291bnQsIDQzOTkpCgovLyDmuIXljZXorqHku7cgUERGIOS4jeW6lOinpuWPkeWumumineivhuWIqwpjb25zdCBiaWxsUGRmID0gYCR7Uk9PVH0vc2NyaXB0cy9fc2VxX2NhY2hlLzFf5ruo5rGf54mH5Yy65Z+O5Lmh5LiA5L2T5YyW5pW05L2T5bu66K6+6aG555uu5LiA5pyfX+S4reW/g+WcsOS4i+WBnOi9puWcuuWbm+acn1/lkIjlkIzku7dfX+aJo+mZpOaaguWIl+mHkV8uanNvbmAKLy8g5peg57yT5a2Y5pe255SoIDnjgIExMOWPt+alvOWIpOaWre+8iOWumumineS4uuecn+WunuWtmOWcqO+8iQpjb25zb2xlLmxvZyhgXG7nu5PmnpzvvJoke3Bhc3N9IOmAmui/hyAvICR7ZmFpbH0g5aSx6LSlYCkKcHJvY2Vzcy5leGl0KGZhaWwgPyAxIDogMCkK
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const qt = await import(pathToFileURL(`${ROOT}/src/utils/quotaTable.js`).href)
+let pass = 0, fail = 0
+const ok = (msg, cond) => { if (cond) { pass++; console.log('  ✓', msg) } else { fail++; console.log('  ✗', msg) } }
+const eq = (msg, a, b) => ok(msg + ` (= ${b})`, a === b)
+
+const rows = JSON.parse(readFileSync(`${ROOT}/scripts/_tx119_rows.json`, 'utf8'))
+console.log('定额计价识别｜同心景苑1-19号楼')
+const model = qt.buildQuotaModel(rows)
+ok('列模型存在', !!model)
+eq('定额数据行数 1867', model.dataRows.size, 1867)
+ok('定额编号列 @83', Math.abs(model.codeX - 83.45) < 3)
+ok('项目名称列 @120', Math.abs(model.nameX - 120.3) < 3)
+ok('单价列 @353', Math.abs(model.priceX - 353.1) < 3)
+ok('总价列 @429', Math.abs(model.totalX - 429.05) < 3)
+ok('工资列 @469', Math.abs(model.wageX - 469.15) < 3)
+ok('isQuotaCode 接受 A1-130', qt.isQuotaCode('A1-130'))
+ok('isQuotaCode 接受 18×j2', qt.isQuotaCode('18×j2'))
+ok('isQuotaCode 接受 A2-55换', qt.isQuotaCode('A2-55换'))
+ok('isQuotaCode 拒绝 12位国标码', !qt.isQuotaCode('010401004001'))
+ok('isQuotaCode 拒绝 纯中文', !qt.isQuotaCode('其中人工费'))
+
+const parsed = imp.parsePdfSemanticV2(rows, '同心景苑1-19号楼')
+const qsp = parsed.singleProjects.find(s => s.name.includes('定额计价'))
+ok('定额单项工程存在', !!qsp)
+eq('定额单位工程 25', qsp.units.length, 25)
+let qItems = [], sections = 0
+for (const u of qsp.units) for (const s of u.sections) { sections++; for (const it of s.items) qItems.push({ it, u, s }) }
+eq('定额项 1867', qItems.length, 1867)
+ok('章节数 > 150', sections > 150)
+eq('定额项无项目特征 description', qItems.filter(x => x.it.description).length, 0)
+eq('定额项无空名', qItems.filter(x => !x.it.name).length, 0)
+// 首项核对
+eq('首项定额编号', qItems[0].it.code, 'A1-130')
+eq('首项名称', qItems[0].it.name, '场地平整30cm内')
+eq('首项单位', qItems[0].it.unit, '1000m')
+eq('首项单价', qItems[0].it.unitPrice, 339.16)
+eq('首项总价', qItems[0].it.totalPrice, 704.77)
+eq('首项工资', qItems[0].it.wage, 48.83)
+// 清单侧不重复计数定额编号
+const bill = parsed.singleProjects.filter(s => !s.name.includes('定额计价'))
+let billA = 0
+for (const sp of bill) for (const u of sp.units) for (const s of u.sections) for (const it of s.items) if (/^A\d+-/.test(it.code)) billA++
+eq('清单侧 A* 定额编号 0（无重复）', billA, 0)
+// 清单项数保持 4399
+const billCount = bill.reduce((a, sp) => a + sp.units.reduce((b, u) => b + u.sections.reduce((c, s) => c + s.items.length, 0), 0), 0)
+eq('清单项数不变 4399', billCount, 4399)
+
+// 清单计价 PDF 不应触发定额识别
+const billPdf = `${ROOT}/scripts/_seq_cache/1_滨江片区城乡一体化整体建设项目一期_中心地下停车场四期_合同价__扣除暂列金_.json`
+// 无缓存时用 9、10号楼判断（定额为真实存在）
+console.log(`\n结果：${pass} 通过 / ${fail} 失败`)
+process.exit(fail ? 1 : 0)

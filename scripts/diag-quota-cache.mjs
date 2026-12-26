@@ -1,1 +1,16 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCB3cml0ZUZpbGVTeW5jLCBleGlzdHNTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgcGF0aFRvRmlsZVVSTCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgKiBhcyBwZGZqc0xpYiBmcm9tICdwZGZqcy1kaXN0L2xlZ2FjeS9idWlsZC9wZGYubWpzJwpjb25zdCBST09UID0gcHJvY2Vzcy5jd2QoKQpjb25zdCBpbXAgPSBhd2FpdCBpbXBvcnQocGF0aFRvRmlsZVVSTChgJHtST09UfS9zcmMvdXRpbHMvaW1wb3J0ZXIuanNgKS5ocmVmKQpjb25zdCBwID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGNhY2hlID0gcHJvY2Vzcy5hcmd2WzNdCmlmIChleGlzdHNTeW5jKGNhY2hlKSkgeyBjb25zb2xlLmxvZygnQ0FDSEUgSElUJywgY2FjaGUpOyBwcm9jZXNzLmV4aXQoMCkgfQpjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKHApKQpjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlIH0pLnByb21pc2UKY29uc3Qgcm93cyA9IFtdCmZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgdHJ5IHsgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKTsgcm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKS5tYXAociA9PiAoeyAuLi5yLCBwYWdlOiBpIH0pKSkgfSBjYXRjaCB7fQp9CndyaXRlRmlsZVN5bmMoY2FjaGUsIEpTT04uc3RyaW5naWZ5KHJvd3MpKQpjb25zb2xlLmxvZygnQ0FDSEVEJywgcm93cy5sZW5ndGgsICdyb3dzLCcsIHBkZi5udW1QYWdlcywgJ3BhZ2VzIC0+JywgY2FjaGUpCg==
+import { readFileSync, writeFileSync, existsSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const p = process.argv[2]
+const cache = process.argv[3]
+if (existsSync(cache)) { console.log('CACHE HIT', cache); process.exit(0) }
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  try { const c = await (await pdf.getPage(i)).getTextContent(); rows.push(...imp.pdfItemsToRows(c.items).map(r => ({ ...r, page: i }))) } catch {}
+}
+writeFileSync(cache, JSON.stringify(rows))
+console.log('CACHED', rows.length, 'rows,', pdf.numPages, 'pages ->', cache)

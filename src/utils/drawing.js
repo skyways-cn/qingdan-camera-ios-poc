@@ -1,1 +1,237 @@
-aW1wb3J0IHsgRmlsZXN5c3RlbSwgRGlyZWN0b3J5IH0gZnJvbSAnQGNhcGFjaXRvci9maWxlc3lzdGVtJwppbXBvcnQgZGF5anMgZnJvbSAnZGF5anMnCmltcG9ydCB7CiAgdWlkLCBzYXZlRHJhd2luZywgZ2V0RHJhd2luZ0RhdGEKfSBmcm9tICcuL2RiJwppbXBvcnQgewogIGlzTmF0aXZlLCByZWFkRmlsZUFzQXJyYXlCdWZmZXIsCiAgb3BlbkRyYXdpbmdOYXRpdmUsIHNoYXJlRmlsZU5hdGl2ZSwKICBpc0hhcm1vbnlSdW50aW1lLCB3cml0ZUhhcm1vbnlFeHBvcnRGaWxlCn0gZnJvbSAnLi9jYW1lcmEnCgovLyA9PT09PT09PT09PT09PT09PT09PSBEV0cgLyBEWEYg5Zu+57q45pSv5oyBID09PT09PT09PT09PT09PT09PT09Ci8vIOWvvOWFpeaXtuagoemqjOaWh+S7tue7k+aehOOAgeivhuWIq+Wbvue6uOeJiOacrOW5tuW9kuaho+WIsOW3peeoiy/ljZXpobnlt6XnqIvvvJsKLy8g5p+l55yL5pe25Zyo5bqU55So5YaF55u05o6l5riy5p+T77yIQ2FkVmlld2VyVmlld++8mm1saWdodGNhZCDmn6XnnIvlmaggKyBhY2FkLXRzKE1JVCkg5bCGIERXRyDovazkuLogRFhGIOWQjuino+aekO+8ie+8jAovLyBvcGVuRHJhd2luZ0V4dGVybmFsIC8gc2hhcmVEcmF3aW5nRXh0ZXJuYWwg5L+d55WZ5Li644CM5aSW6YOo5omT5byA44CN77yI6LCD55So5omL5py65bey5a6J6KOF55qEIENBRCDlupTnlKjvvInkuI7liIbkuqvjgIIKCi8qKiBEV0cg5paH5Lu25aS054mI5pys5Y+35a+554Wn77yIQXV0b0NBRCAyMDAwIOi1t+W4uOingeeJiOacrO+8jOWFvOWuueabtOaXqeeJiOacrO+8iSAqLwpleHBvcnQgY29uc3QgRFdHX1ZFUlNJT05TID0gewogIEFDMTAwNjogJ0F1dG9DQUQgUjEwJywKICBBQzEwMDk6ICdBdXRvQ0FEIFIxMS9SMTInLAogIEFDMTAxMjogJ0F1dG9DQUQgUjEzJywKICBBQzEwMTQ6ICdBdXRvQ0FEIFIxNCcsCiAgQUMxMDE1OiAnQXV0b0NBRCAyMDAwJywKICBBQzEwMTg6ICdBdXRvQ0FEIDIwMDQnLAogIEFDMTAyMTogJ0F1dG9DQUQgMjAwNycsCiAgQUMxMDI0OiAnQXV0b0NBRCAyMDEwJywKICBBQzEwMjc6ICdBdXRvQ0FEIDIwMTMnLAogIEFDMTAzMjogJ0F1dG9DQUQgMjAxOCcKfQoKY29uc3QgTUFYX0RSQVdJTkdfU0laRSA9IDIwMCAqIDEwMjQgKiAxMDI0IC8vIOWNleW8oOWbvue6uOS4iumZkCAyMDBNQu+8jOmBv+WFjeaJi+acuuWGheWtmOS4jei2swoKZnVuY3Rpb24gcmVhZEFzY2lpKGJ5dGVzLCBzdGFydCwgbGVuKSB7CiAgbGV0IHMgPSAnJwogIGNvbnN0IGVuZCA9IE1hdGgubWluKGJ5dGVzLmxlbmd0aCwgc3RhcnQgKyBsZW4pCiAgZm9yIChsZXQgaSA9IHN0YXJ0OyBpIDwgZW5kOyBpKyspIHMgKz0gU3RyaW5nLmZyb21DaGFyQ29kZShieXRlc1tpXSkKICByZXR1cm4gcwp9CgovKioKICog5oyJ5paH5Lu25YaF5a656K+G5Yir5Zu+57q45qC85byP5LiO54mI5pys77yI5LiN5L6d6LWW5ZCO57yA77yM6IGK5aSp6L2v5Lu25pS55ZCN5ZCO5Lmf6IO96K+G5Yir77yJ44CCCiAqIOi/lOWbniB7IGV4dCwgbWltZSwgdmVyc2lvbkNvZGUsIHZlcnNpb25MYWJlbCwgZm9ybWF0TGFiZWwgfQogKi8KZXhwb3J0IGZ1bmN0aW9uIGRldGVjdERyYXdpbmcoYnl0ZXMsIGZpbGVOYW1lID0gJycpIHsKICBpZiAoIWJ5dGVzIHx8IGJ5dGVzLmxlbmd0aCA8IDYpIHsKICAgIHRocm93IG5ldyBFcnJvcign5Zu+57q45paH5Lu25YaF5a655Li656m65oiW5bey5o2f5Z2PJykKICB9CiAgY29uc3QgaGVhZCA9IHJlYWRBc2NpaShieXRlcywgMCwgNikudHJpbSgpCiAgaWYgKC9eQUNcZHs0fSQvLnRlc3QoaGVhZCkpIHsKICAgIGNvbnN0IGxhYmVsID0gRFdHX1ZFUlNJT05TW2hlYWRdIHx8IGBEV0fvvIgke2hlYWR977yJYAogICAgcmV0dXJuIHsKICAgICAgZXh0OiAnZHdnJywKICAgICAgbWltZTogJ2ltYWdlL3ZuZC5kd2cnLAogICAgICB2ZXJzaW9uQ29kZTogaGVhZCwKICAgICAgdmVyc2lvbkxhYmVsOiBsYWJlbCwKICAgICAgZm9ybWF0TGFiZWw6ICdEV0cg5Zu+57q4JwogICAgfQogIH0KCiAgLy8g6Z2eIERXRyDmlofku7blpLTvvJrlsJ3or5XmjIkgRFhG77yI5paH5pysIC8g5LqM6L+b5Yi277yJ6K+G5YirCiAgY29uc3Qgc2FtcGxlTGVuID0gTWF0aC5taW4oYnl0ZXMubGVuZ3RoLCA4MTkyKQogIGNvbnN0IHNhbXBsZSA9IHJlYWRBc2NpaShieXRlcywgMCwgc2FtcGxlTGVuKQogIGNvbnN0IHRyaW1tZWQgPSBzYW1wbGUucmVwbGFjZSgvXlx1RkVGRi8sICcnKS50cmltU3RhcnQoKQogIGNvbnN0IGlzQmluYXJ5RHhmID0gL15BdXRvQ0FEIEJpbmFyeSBEWEYvaS50ZXN0KHRyaW1tZWQpCiAgY29uc3QgaXNBc2NpaUR4ZiA9IC9eMFxzKltcclxuXStTRUNUSU9OXGIvaS50ZXN0KHRyaW1tZWQpCiAgaWYgKGlzQmluYXJ5RHhmIHx8IGlzQXNjaWlEeGYpIHsKICAgIGNvbnN0IG0gPSBzYW1wbGUubWF0Y2goL1wkQUNBRFZFUltcc1xTXXswLDgwfT8oQUNcZHs0fSkvKQogICAgY29uc3QgY29kZSA9IG0gPyBtWzFdIDogJycKICAgIGNvbnN0IGxhYmVsID0gY29kZQogICAgICA/IChEV0dfVkVSU0lPTlNbY29kZV0gPyBgJHtEV0dfVkVSU0lPTlNbY29kZV19IERYRmAgOiBgRFhG77yIJHtjb2Rlfe+8iWApCiAgICAgIDogKGlzQmluYXJ5RHhmID8gJ0RYRiDkuozov5vliLblm77nurgnIDogJ0RYRiDlm77nurgnKQogICAgcmV0dXJuIHsKICAgICAgZXh0OiAnZHhmJywKICAgICAgbWltZTogJ2ltYWdlL3ZuZC5keGYnLAogICAgICB2ZXJzaW9uQ29kZTogY29kZSwKICAgICAgdmVyc2lvbkxhYmVsOiBsYWJlbCwKICAgICAgZm9ybWF0TGFiZWw6IGlzQmluYXJ5RHhmID8gJ0RYRiDkuozov5vliLblm77nurgnIDogJ0RYRiDlm77nurgnCiAgICB9CiAgfQoKICBjb25zdCBleHQgPSBTdHJpbmcoZmlsZU5hbWUgfHwgJycpLnRvTG93ZXJDYXNlKCkKICBpZiAoZXh0LmVuZHNXaXRoKCcuZHdnJykpIHsKICAgIHRocm93IG5ldyBFcnJvcign5LiN5piv5pyJ5pWI55qEIERXRyDlm77nurjmlofku7bvvIjmnKror4bliKvliLAgQXV0b0NBRCBEV0cg5paH5Lu25aS077yM6K+356Gu6K6k5paH5Lu25pyq5o2f5Z2P77yJJykKICB9CiAgaWYgKGV4dC5lbmRzV2l0aCgnLmR4ZicpKSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoJ+S4jeaYr+acieaViOeahCBEWEYg5Zu+57q45paH5Lu277yI5pyq6K+G5Yir5YiwIERYRiDnu5PmnoTvvIzor7fnoa7orqTmlofku7bmnKrmjZ/lnY/vvIknKQogIH0KICB0aHJvdyBuZXcgRXJyb3IoJ+ivpeaWh+S7tuS4jeaYr+acieaViOeahCBEV0cgLyBEWEYg5Zu+57q477yI5pyq6K+G5Yir5Yiw5Zu+57q45YaF5a6577yJJykKfQoKLyoqIOagoemqjOW5tuivu+WPluWbvue6uOaWh+S7tuWktOS/oeaBr++8iOS4jeivu+WPluaVtOS4quaWh+S7tu+8jOS4jeiQveW6k++8iSAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gaW5zcGVjdERyYXdpbmdGaWxlKGZpbGUpIHsKICBpZiAoIWZpbGUpIHRocm93IG5ldyBFcnJvcign5pyq6YCJ5oup5Zu+57q45paH5Lu2JykKICBpZiAoZmlsZS5zaXplID09PSAwKSB0aHJvdyBuZXcgRXJyb3IoJ+Wbvue6uOaWh+S7tuWGheWuueS4uuepuicpCiAgaWYgKGZpbGUuc2l6ZSA+IE1BWF9EUkFXSU5HX1NJWkUpIHRocm93IG5ldyBFcnJvcign5Zu+57q45paH5Lu26L+H5aSn77yI6LaF6L+HIDIwME1C77yJ77yM6K+357K+566A5Zu+57q45ZCO5YaN5a+85YWlJykKICBjb25zdCBoZWFkQmxvYiA9IHR5cGVvZiBmaWxlLnNsaWNlID09PSAnZnVuY3Rpb24nID8gZmlsZS5zbGljZSgwLCA4MTkyKSA6IGZpbGUKICBjb25zdCBidWYgPSBhd2FpdCByZWFkRmlsZUFzQXJyYXlCdWZmZXIoaGVhZEJsb2IpCiAgY29uc3QgaW5mbyA9IGRldGVjdERyYXdpbmcobmV3IFVpbnQ4QXJyYXkoYnVmKSwgZmlsZS5uYW1lIHx8ICcnKQogIHJldHVybiB7CiAgICAuLi5pbmZvLAogICAgbmFtZTogU3RyaW5nKGZpbGUubmFtZSB8fCBg5Zu+57q4LiR7aW5mby5leHR9YCksCiAgICBzaXplOiBOdW1iZXIoZmlsZS5zaXplKSB8fCAwCiAgfQp9CgovKiog5qC85byP5YyW5paH5Lu25aSn5bCP77yaMi4zIE1CIC8gMzU2IEtCICovCmV4cG9ydCBmdW5jdGlvbiBmb3JtYXREcmF3aW5nU2l6ZShieXRlcykgewogIGNvbnN0IG4gPSBOdW1iZXIoYnl0ZXMpIHx8IDAKICBpZiAobiA8PSAwKSByZXR1cm4gJzAgS0InCiAgaWYgKG4gPCAxMDI0KSByZXR1cm4gYCR7bn0gQmAKICBpZiAobiA8IDEwMjQgKiAxMDI0KSByZXR1cm4gYCR7KG4gLyAxMDI0KS50b0ZpeGVkKDEpfSBLQmAKICByZXR1cm4gYCR7KG4gLyAxMDI0IC8gMTAyNCkudG9GaXhlZCgyKX0gTUJgCn0KCmV4cG9ydCBmdW5jdGlvbiBmb3JtYXREcmF3aW5nVGltZShtcykgewogIGlmICghbXMpIHJldHVybiAnJwogIGNvbnN0IGQgPSBkYXlqcyhOdW1iZXIobXMpKQogIHJldHVybiBkLmlzVmFsaWQoKSA/IGQuZm9ybWF0KCdZWVlZLU1NLUREIEhIOm1tJykgOiAnJwp9CgovKioKICog5a+85YWl5Zu+57q45paH5Lu25Yiw5oyH5a6a5bel56iL77yI5Y+v5b2S5bGe5Yiw5Y2V6aG55bel56iLIC8g5Y2V5L2N5bel56iL77yJ44CCCiAqIOagoemqjCDihpIg6K+75Y+W5Y6f5aeL5a2X6IqCIOKGkiDku6UgQXJyYXlCdWZmZXIg5YaZ5YWlIGRyYXdpbmdzIC8gZHJhd2luZ0ZpbGVzIOS4pOW8oOihqOOAggogKiB1bml0SWQg6Z2e56m65pe26KGo56S66K+l5Zu+57q45b2S5bGe5p+Q5Y2V5L2N5bel56iL77yMc2luZ2xlSWQg5LuN5L+d55WZ5YW254i25Y2V6aG55bel56iLIGlk77yI5L6/5LqO5Y2V6aG55bel56iL6aG157Si5byV77yJ44CCCiAqIOi/lOWbnuWFg+aVsOaNru+8iOWMheWQqyBpZCAvIHByb2plY3RJZCAvIHNpbmdsZUlkIC8gdW5pdElkIC8gdmVyc2lvbiAvIHNpemUg562J77yJ44CCCiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gaW1wb3J0RHJhd2luZ0ZpbGUoZmlsZSwgeyBwcm9qZWN0SWQsIHNpbmdsZUlkID0gJycsIHVuaXRJZCA9ICcnIH0gPSB7fSkgewogIGlmICghcHJvamVjdElkKSB0aHJvdyBuZXcgRXJyb3IoJ+ivt+WFiOmAieaLqeWbvue6uOaJgOWxnuW3peeoiycpCiAgaWYgKCFmaWxlKSB0aHJvdyBuZXcgRXJyb3IoJ+acqumAieaLqeWbvue6uOaWh+S7ticpCiAgaWYgKGZpbGUuc2l6ZSA9PT0gMCkgdGhyb3cgbmV3IEVycm9yKCflm77nurjmlofku7blhoXlrrnkuLrnqbonKQogIGlmIChmaWxlLnNpemUgPiBNQVhfRFJBV0lOR19TSVpFKSB0aHJvdyBuZXcgRXJyb3IoJ+Wbvue6uOaWh+S7tui/h+Wkp++8iOi2hei/hyAyMDBNQu+8ie+8jOivt+eyvueugOWbvue6uOWQjuWGjeWvvOWFpScpCiAgY29uc3QgYnl0ZXMgPSBuZXcgVWludDhBcnJheShhd2FpdCByZWFkRmlsZUFzQXJyYXlCdWZmZXIoZmlsZSkpCiAgY29uc3QgaW5mbyA9IGRldGVjdERyYXdpbmcoYnl0ZXMsIGZpbGUubmFtZSB8fCAnJykKICBjb25zdCBtZXRhID0gewogICAgaWQ6IHVpZCgpLAogICAgcHJvamVjdElkLAogICAgc2luZ2xlSWQ6IHNpbmdsZUlkIHx8ICcnLAogICAgdW5pdElkOiB1bml0SWQgfHwgJycsCiAgICBuYW1lOiBTdHJpbmcoZmlsZS5uYW1lIHx8IGDlm77nurguJHtpbmZvLmV4dH1gKSwKICAgIGV4dDogaW5mby5leHQsCiAgICBtaW1lOiBpbmZvLm1pbWUsCiAgICB2ZXJzaW9uOiBpbmZvLnZlcnNpb25MYWJlbCwKICAgIHZlcnNpb25Db2RlOiBpbmZvLnZlcnNpb25Db2RlLAogICAgZm9ybWF0OiBpbmZvLmZvcm1hdExhYmVsLAogICAgc2l6ZTogTnVtYmVyKGZpbGUuc2l6ZSkgfHwgYnl0ZXMubGVuZ3RoLAogICAgaW1wb3J0ZWRBdDogRGF0ZS5ub3coKQogIH0KICBhd2FpdCBzYXZlRHJhd2luZyhtZXRhLCBieXRlcy5idWZmZXIpCiAgcmV0dXJuIG1ldGEKfQoKZnVuY3Rpb24gc2FuaXRpemVGaWxlQmFzZShyYXcsIGZhbGxiYWNrID0gJ2RyYXdpbmcnKSB7CiAgbGV0IHMgPSBTdHJpbmcocmF3ID09IG51bGwgPyAnJyA6IHJhdykudHJpbSgpCiAgcyA9IHMucmVwbGFjZSgvXC5bXi5dKyQvLCAnJykgLy8g5Y675omp5bGV5ZCN77yI56iN5ZCO5oyJ5a6e6ZmF5qC85byP6KGl77yJCiAgcyA9IHMucmVwbGFjZSgvW1xcLzoqPyI8PnxcclxuXHRdL2csICdfJykucmVwbGFjZSgvXHMrL2csICcgJykudHJpbSgpCiAgd2hpbGUgKHMuc3RhcnRzV2l0aCgnLicpKSBzID0gcy5zbGljZSgxKQogIGlmICghcykgcyA9IGZhbGxiYWNrCiAgaWYgKHMubGVuZ3RoID4gNDgpIHMgPSBzLnNsaWNlKDAsIDQ4KQogIHJldHVybiBzCn0KCmZ1bmN0aW9uIGJhc2U2NFRvQnl0ZXMoYjY0KSB7CiAgY29uc3QgcmF3ID0gYXRvYihTdHJpbmcoYjY0IHx8ICcnKS5yZXBsYWNlKC9ccy9nLCAnJykpCiAgY29uc3QgYnl0ZXMgPSBuZXcgVWludDhBcnJheShyYXcubGVuZ3RoKQogIGZvciAobGV0IGkgPSAwOyBpIDwgcmF3Lmxlbmd0aDsgaSsrKSBieXRlc1tpXSA9IHJhdy5jaGFyQ29kZUF0KGkpCiAgcmV0dXJuIGJ5dGVzCn0KCi8qKiDmiorlm77nurjlhpnlhaXnvJPlrZjnm67lvZXvvIzov5Tlm54gRmlsZVByb3ZpZGVyIOWPr+eUqOeahCBmaWxlOi8vIFVSSSDkuI7lronlhajmlofku7blkI0gKi8KYXN5bmMgZnVuY3Rpb24gY2FjaGVEcmF3aW5nRmlsZShkcmF3aW5nKSB7CiAgY29uc3QgZGF0YSA9IGF3YWl0IGdldERyYXdpbmdEYXRhKGRyYXdpbmcuaWQpCiAgaWYgKCFkYXRhKSB0aHJvdyBuZXcgRXJyb3IoJ+Wbvue6uOaWh+S7tuaVsOaNruS4jeWtmOWcqO+8jOWPr+iDveW3suiiq+a4heeQhu+8jOivt+mHjeaWsOWvvOWFpScpCiAgY29uc3QgZXh0ID0gKGRyYXdpbmcuZXh0IHx8ICdkd2cnKS50b0xvd2VyQ2FzZSgpCiAgY29uc3QgYmFzZSA9IHNhbml0aXplRmlsZUJhc2UoZHJhd2luZy5uYW1lLCAnZHJhd2luZycpCiAgY29uc3Qgc3VmZml4ID0gU3RyaW5nKGRyYXdpbmcuaWQgfHwgJycpLnNsaWNlKC00KQogIGNvbnN0IHNhZmVOYW1lID0gYCR7YmFzZX1fJHtzdWZmaXh9LiR7ZXh0fWAKICAvLyDpuL/okpnnq6/vvJrnu4/lkIzmupAgUE9TVCDokL3nm5jliLDmspnnrrHmi7/nnJ/lrp4gZmlsZTovLyBVUknvvIjml6AgQ2FwYWNpdG9yIOWOn+eUnyBGaWxlc3lzdGVt77yJCiAgbGV0IHVyaQogIGlmIChpc0hhcm1vbnlSdW50aW1lKCkpIHsKICAgIHVyaSA9IGF3YWl0IHdyaXRlSGFybW9ueUV4cG9ydEZpbGUoc2FmZU5hbWUsIGJhc2U2NFRvQnl0ZXMoZGF0YSkpCiAgfSBlbHNlIHsKICAgIGNvbnN0IHJlbFBhdGggPSBgZHJhd2luZ3MvJHtEYXRlLm5vdygpfV8ke3NhZmVOYW1lfWAKICAgIGNvbnN0IHJlcyA9IGF3YWl0IEZpbGVzeXN0ZW0ud3JpdGVGaWxlKHsKICAgICAgcGF0aDogcmVsUGF0aCwKICAgICAgZGF0YSwKICAgICAgZGlyZWN0b3J5OiBEaXJlY3RvcnkuQ2FjaGUsCiAgICAgIHJlY3Vyc2l2ZTogdHJ1ZQogICAgfSkKICAgIHVyaSA9IHJlcyAmJiByZXMudXJpCiAgfQogIGlmICghdXJpKSB0aHJvdyBuZXcgRXJyb3IoJ+WGmeWFpeWbvue6uOe8k+WtmOWksei0pScpCiAgcmV0dXJuIHsgdXJpLCBkYXRhLCBleHQsIHNhZmVOYW1lIH0KfQoKZnVuY3Rpb24gYnJvd3NlckRvd25sb2FkKGRhdGFCYXNlNjQsIGZpbGVOYW1lLCBtaW1lKSB7CiAgdHJ5IHsKICAgIGNvbnN0IGJ5dGVzID0gYmFzZTY0VG9CeXRlcyhkYXRhQmFzZTY0KQogICAgY29uc3QgYmxvYiA9IG5ldyBCbG9iKFtieXRlc10sIHsgdHlwZTogbWltZSB8fCAnYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtJyB9KQogICAgY29uc3QgdXJsID0gVVJMLmNyZWF0ZU9iamVjdFVSTChibG9iKQogICAgY29uc3QgYSA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ2EnKQogICAgYS5ocmVmID0gdXJsCiAgICBhLmRvd25sb2FkID0gZmlsZU5hbWUKICAgIGRvY3VtZW50LmJvZHkuYXBwZW5kQ2hpbGQoYSkKICAgIGEuY2xpY2soKQogICAgYS5yZW1vdmUoKQogICAgc2V0VGltZW91dCgoKSA9PiBVUkwucmV2b2tlT2JqZWN0VVJMKHVybCksIDgwMDApCiAgfSBjYXRjaCAoZSkgewogICAgdGhyb3cgbmV3IEVycm9yKCfkv53lrZjlm77nurjmlofku7blpLHotKXvvJonICsgKChlICYmIGUubWVzc2FnZSkgfHwgZSkpCiAgfQp9CgovKiog6LCD55So57O757uf5bey5a6J6KOF55qEIENBRCDlupTnlKjmiZPlvIDlm77nurjvvJvmtY/op4jlmajnjq/looPpmY3nuqfkuLrkuIvovb3mlofku7YgKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIG9wZW5EcmF3aW5nRXh0ZXJuYWwoZHJhd2luZykgewogIGlmICghZHJhd2luZykgdGhyb3cgbmV3IEVycm9yKCflm77nurjkuI3lrZjlnKgnKQogIGNvbnN0IHsgdXJpLCBkYXRhLCBleHQsIHNhZmVOYW1lIH0gPSBhd2FpdCBjYWNoZURyYXdpbmdGaWxlKGRyYXdpbmcpCiAgaWYgKGlzTmF0aXZlKSB7CiAgICB0cnkgewogICAgICByZXR1cm4gYXdhaXQgb3BlbkRyYXdpbmdOYXRpdmUodXJpLCBkcmF3aW5nLm1pbWUgfHwgKGV4dCA9PT0gJ2R4ZicgPyAnaW1hZ2Uvdm5kLmR4ZicgOiAnaW1hZ2Uvdm5kLmR3ZycpLCBkcmF3aW5nLm5hbWUgfHwgc2FmZU5hbWUpCiAgICB9IGNhdGNoIChlKSB7CiAgICAgIC8vIOWOn+eUn+i/lOWbnuaYjuehrumUmeivr+eggeaXtuWOn+agt+aKm+WHuu+8iOWmguacquWuieijhSBDQUQg5bqU55So77yJ77yb5qGl57y65aSx5pe257uZ5Ye65o+Q56S6CiAgICAgIHRocm93IGUKICAgIH0KICB9CiAgYnJvd3NlckRvd25sb2FkKGRhdGEsIHNhZmVOYW1lLCBkcmF3aW5nLm1pbWUgfHwgJ2FwcGxpY2F0aW9uL29jdGV0LXN0cmVhbScpCiAgcmV0dXJuIHsgb2s6IHRydWUsIGRvd25sb2FkZWQ6IHRydWUgfQp9CgovKiog5YiG5Lqr5Zu+57q477yIUVEgLyDlvq7kv6EgLyDmlofku7bnrqHnkIbvvInvvJvmtY/op4jlmajnjq/looPpmY3nuqfkuLrkuIvovb0gKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHNoYXJlRHJhd2luZ0V4dGVybmFsKGRyYXdpbmcpIHsKICBpZiAoIWRyYXdpbmcpIHRocm93IG5ldyBFcnJvcign5Zu+57q45LiN5a2Y5ZyoJykKICBjb25zdCB7IHVyaSwgZGF0YSwgc2FmZU5hbWUgfSA9IGF3YWl0IGNhY2hlRHJhd2luZ0ZpbGUoZHJhd2luZykKICBpZiAoaXNOYXRpdmUpIHsKICAgIHJldHVybiBhd2FpdCBzaGFyZUZpbGVOYXRpdmUodXJpLCAnYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtJywgJ+WIhuS6q+Wbvue6uCcpCiAgfQogIGJyb3dzZXJEb3dubG9hZChkYXRhLCBzYWZlTmFtZSwgJ2FwcGxpY2F0aW9uL29jdGV0LXN0cmVhbScpCiAgcmV0dXJuIHsgb2s6IHRydWUsIHNoYXJlZDogZmFsc2UsIGZpbGVOYW1lOiBzYWZlTmFtZSB9Cn0K
+import { Filesystem, Directory } from '@capacitor/filesystem'
+import dayjs from 'dayjs'
+import {
+  uid, saveDrawing, getDrawingData
+} from './db'
+import {
+  isNative, readFileAsArrayBuffer,
+  openDrawingNative, shareFileNative,
+  isHarmonyRuntime, writeHarmonyExportFile
+} from './camera'
+
+// ==================== DWG / DXF 图纸支持 ====================
+// 导入时校验文件结构、识别图纸版本并归档到工程/单项工程；
+// 查看时在应用内直接渲染（CadViewerView：mlightcad 查看器 + acad-ts(MIT) 将 DWG 转为 DXF 后解析），
+// openDrawingExternal / shareDrawingExternal 保留为「外部打开」（调用手机已安装的 CAD 应用）与分享。
+
+/** DWG 文件头版本号对照（AutoCAD 2000 起常见版本，兼容更早版本） */
+export const DWG_VERSIONS = {
+  AC1006: 'AutoCAD R10',
+  AC1009: 'AutoCAD R11/R12',
+  AC1012: 'AutoCAD R13',
+  AC1014: 'AutoCAD R14',
+  AC1015: 'AutoCAD 2000',
+  AC1018: 'AutoCAD 2004',
+  AC1021: 'AutoCAD 2007',
+  AC1024: 'AutoCAD 2010',
+  AC1027: 'AutoCAD 2013',
+  AC1032: 'AutoCAD 2018'
+}
+
+const MAX_DRAWING_SIZE = 200 * 1024 * 1024 // 单张图纸上限 200MB，避免手机内存不足
+
+function readAscii(bytes, start, len) {
+  let s = ''
+  const end = Math.min(bytes.length, start + len)
+  for (let i = start; i < end; i++) s += String.fromCharCode(bytes[i])
+  return s
+}
+
+/**
+ * 按文件内容识别图纸格式与版本（不依赖后缀，聊天软件改名后也能识别）。
+ * 返回 { ext, mime, versionCode, versionLabel, formatLabel }
+ */
+export function detectDrawing(bytes, fileName = '') {
+  if (!bytes || bytes.length < 6) {
+    throw new Error('图纸文件内容为空或已损坏')
+  }
+  const head = readAscii(bytes, 0, 6).trim()
+  if (/^AC\d{4}$/.test(head)) {
+    const label = DWG_VERSIONS[head] || `DWG（${head}）`
+    return {
+      ext: 'dwg',
+      mime: 'image/vnd.dwg',
+      versionCode: head,
+      versionLabel: label,
+      formatLabel: 'DWG 图纸'
+    }
+  }
+
+  // 非 DWG 文件头：尝试按 DXF（文本 / 二进制）识别
+  const sampleLen = Math.min(bytes.length, 8192)
+  const sample = readAscii(bytes, 0, sampleLen)
+  const trimmed = sample.replace(/^\uFEFF/, '').trimStart()
+  const isBinaryDxf = /^AutoCAD Binary DXF/i.test(trimmed)
+  const isAsciiDxf = /^0\s*[\r\n]+SECTION\b/i.test(trimmed)
+  if (isBinaryDxf || isAsciiDxf) {
+    const m = sample.match(/\$ACADVER[\s\S]{0,80}?(AC\d{4})/)
+    const code = m ? m[1] : ''
+    const label = code
+      ? (DWG_VERSIONS[code] ? `${DWG_VERSIONS[code]} DXF` : `DXF（${code}）`)
+      : (isBinaryDxf ? 'DXF 二进制图纸' : 'DXF 图纸')
+    return {
+      ext: 'dxf',
+      mime: 'image/vnd.dxf',
+      versionCode: code,
+      versionLabel: label,
+      formatLabel: isBinaryDxf ? 'DXF 二进制图纸' : 'DXF 图纸'
+    }
+  }
+
+  const ext = String(fileName || '').toLowerCase()
+  if (ext.endsWith('.dwg')) {
+    throw new Error('不是有效的 DWG 图纸文件（未识别到 AutoCAD DWG 文件头，请确认文件未损坏）')
+  }
+  if (ext.endsWith('.dxf')) {
+    throw new Error('不是有效的 DXF 图纸文件（未识别到 DXF 结构，请确认文件未损坏）')
+  }
+  throw new Error('该文件不是有效的 DWG / DXF 图纸（未识别到图纸内容）')
+}
+
+/** 校验并读取图纸文件头信息（不读取整个文件，不落库） */
+export async function inspectDrawingFile(file) {
+  if (!file) throw new Error('未选择图纸文件')
+  if (file.size === 0) throw new Error('图纸文件内容为空')
+  if (file.size > MAX_DRAWING_SIZE) throw new Error('图纸文件过大（超过 200MB），请精简图纸后再导入')
+  const headBlob = typeof file.slice === 'function' ? file.slice(0, 8192) : file
+  const buf = await readFileAsArrayBuffer(headBlob)
+  const info = detectDrawing(new Uint8Array(buf), file.name || '')
+  return {
+    ...info,
+    name: String(file.name || `图纸.${info.ext}`),
+    size: Number(file.size) || 0
+  }
+}
+
+/** 格式化文件大小：2.3 MB / 356 KB */
+export function formatDrawingSize(bytes) {
+  const n = Number(bytes) || 0
+  if (n <= 0) return '0 KB'
+  if (n < 1024) return `${n} B`
+  if (n < 1024 * 1024) return `${(n / 1024).toFixed(1)} KB`
+  return `${(n / 1024 / 1024).toFixed(2)} MB`
+}
+
+export function formatDrawingTime(ms) {
+  if (!ms) return ''
+  const d = dayjs(Number(ms))
+  return d.isValid() ? d.format('YYYY-MM-DD HH:mm') : ''
+}
+
+/**
+ * 导入图纸文件到指定工程（可归属到单项工程 / 单位工程）。
+ * 校验 → 读取原始字节 → 以 ArrayBuffer 写入 drawings / drawingFiles 两张表。
+ * unitId 非空时表示该图纸归属某单位工程，singleId 仍保留其父单项工程 id（便于单项工程页索引）。
+ * 返回元数据（包含 id / projectId / singleId / unitId / version / size 等）。
+ */
+export async function importDrawingFile(file, { projectId, singleId = '', unitId = '' } = {}) {
+  if (!projectId) throw new Error('请先选择图纸所属工程')
+  if (!file) throw new Error('未选择图纸文件')
+  if (file.size === 0) throw new Error('图纸文件内容为空')
+  if (file.size > MAX_DRAWING_SIZE) throw new Error('图纸文件过大（超过 200MB），请精简图纸后再导入')
+  const bytes = new Uint8Array(await readFileAsArrayBuffer(file))
+  const info = detectDrawing(bytes, file.name || '')
+  const meta = {
+    id: uid(),
+    projectId,
+    singleId: singleId || '',
+    unitId: unitId || '',
+    name: String(file.name || `图纸.${info.ext}`),
+    ext: info.ext,
+    mime: info.mime,
+    version: info.versionLabel,
+    versionCode: info.versionCode,
+    format: info.formatLabel,
+    size: Number(file.size) || bytes.length,
+    importedAt: Date.now()
+  }
+  await saveDrawing(meta, bytes.buffer)
+  return meta
+}
+
+function sanitizeFileBase(raw, fallback = 'drawing') {
+  let s = String(raw == null ? '' : raw).trim()
+  s = s.replace(/\.[^.]+$/, '') // 去扩展名（稍后按实际格式补）
+  s = s.replace(/[\\/:*?"<>|\r\n\t]/g, '_').replace(/\s+/g, ' ').trim()
+  while (s.startsWith('.')) s = s.slice(1)
+  if (!s) s = fallback
+  if (s.length > 48) s = s.slice(0, 48)
+  return s
+}
+
+function base64ToBytes(b64) {
+  const raw = atob(String(b64 || '').replace(/\s/g, ''))
+  const bytes = new Uint8Array(raw.length)
+  for (let i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i)
+  return bytes
+}
+
+/** 把图纸写入缓存目录，返回 FileProvider 可用的 file:// URI 与安全文件名 */
+async function cacheDrawingFile(drawing) {
+  const data = await getDrawingData(drawing.id)
+  if (!data) throw new Error('图纸文件数据不存在，可能已被清理，请重新导入')
+  const ext = (drawing.ext || 'dwg').toLowerCase()
+  const base = sanitizeFileBase(drawing.name, 'drawing')
+  const suffix = String(drawing.id || '').slice(-4)
+  const safeName = `${base}_${suffix}.${ext}`
+  // 鸿蒙端：经同源 POST 落盘到沙箱拿真实 file:// URI（无 Capacitor 原生 Filesystem）
+  let uri
+  if (isHarmonyRuntime()) {
+    uri = await writeHarmonyExportFile(safeName, base64ToBytes(data))
+  } else {
+    const relPath = `drawings/${Date.now()}_${safeName}`
+    const res = await Filesystem.writeFile({
+      path: relPath,
+      data,
+      directory: Directory.Cache,
+      recursive: true
+    })
+    uri = res && res.uri
+  }
+  if (!uri) throw new Error('写入图纸缓存失败')
+  return { uri, data, ext, safeName }
+}
+
+function browserDownload(dataBase64, fileName, mime) {
+  try {
+    const bytes = base64ToBytes(dataBase64)
+    const blob = new Blob([bytes], { type: mime || 'application/octet-stream' })
+    const url = URL.createObjectURL(blob)
+    const a = document.createElement('a')
+    a.href = url
+    a.download = fileName
+    document.body.appendChild(a)
+    a.click()
+    a.remove()
+    setTimeout(() => URL.revokeObjectURL(url), 8000)
+  } catch (e) {
+    throw new Error('保存图纸文件失败：' + ((e && e.message) || e))
+  }
+}
+
+/** 调用系统已安装的 CAD 应用打开图纸；浏览器环境降级为下载文件 */
+export async function openDrawingExternal(drawing) {
+  if (!drawing) throw new Error('图纸不存在')
+  const { uri, data, ext, safeName } = await cacheDrawingFile(drawing)
+  if (isNative) {
+    try {
+      return await openDrawingNative(uri, drawing.mime || (ext === 'dxf' ? 'image/vnd.dxf' : 'image/vnd.dwg'), drawing.name || safeName)
+    } catch (e) {
+      // 原生返回明确错误码时原样抛出（如未安装 CAD 应用）；桥缺失时给出提示
+      throw e
+    }
+  }
+  browserDownload(data, safeName, drawing.mime || 'application/octet-stream')
+  return { ok: true, downloaded: true }
+}
+
+/** 分享图纸（QQ / 微信 / 文件管理）；浏览器环境降级为下载 */
+export async function shareDrawingExternal(drawing) {
+  if (!drawing) throw new Error('图纸不存在')
+  const { uri, data, safeName } = await cacheDrawingFile(drawing)
+  if (isNative) {
+    return await shareFileNative(uri, 'application/octet-stream', '分享图纸')
+  }
+  browserDownload(data, safeName, 'application/octet-stream')
+  return { ok: true, shared: false, fileName: safeName }
+}

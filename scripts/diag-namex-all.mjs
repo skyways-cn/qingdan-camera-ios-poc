@@ -1,1 +1,34 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFkZGlyU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgdGJsID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL3BkZlRhYmxlLmpzYCkuaHJlZikKY29uc3QgZGlyID0gcHJvY2Vzcy5hcmd2WzJdCmNvbnN0IGZpbGVzID0gcmVhZGRpclN5bmMoZGlyKS5maWx0ZXIoZiA9PiAvXC4ocGRmfFBERikkLy50ZXN0KGYpKS5zb3J0KCkKZnVuY3Rpb24gY2x1c3RlclhXaXRoQ291bnQoeHMsIHRvbCkgewogIGlmKCF4cy5sZW5ndGgpIHJldHVybiBbXQogIGNvbnN0IHNvcnRlZCA9IFsuLi54c10uc29ydCgoYSxiKT0+YS1iKTsgY29uc3QgZ3JvdXBzPVtdOyBsZXQgY3VyPVtzb3J0ZWRbMF1dCiAgZm9yKGxldCBpPTE7aTxzb3J0ZWQubGVuZ3RoO2krKyl7IGlmKHNvcnRlZFtpXS1jdXJbY3VyLmxlbmd0aC0xXTw9dG9sKWN1ci5wdXNoKHNvcnRlZFtpXSk7IGVsc2Uge2dyb3Vwcy5wdXNoKGN1cik7Y3VyPVtzb3J0ZWRbaV1dfSB9CiAgZ3JvdXBzLnB1c2goY3VyKTsgcmV0dXJuIGdyb3Vwcy5tYXAoZz0+KHt4OmdbTWF0aC5mbG9vcihnLmxlbmd0aC8yKV0sY291bnQ6Zy5sZW5ndGh9KSkKfQpjb25zdCBIRUFERVJfV09SRFMgPSBbJ+W6j+WPtycsJ+mhueebrue8lueggScsJ+a4heWNlee8luWPtycsJ+Wumuminee8luWPtycsJ+mhueebruWQjeensCcsJ+mhueebrueJueW+gScsJ+eJueW+geaPj+i/sCcsJ+inhOagvOWei+WPtycsJ+iuoemHj+WNleS9jScsJ+W3peeoi+mHjycsJ+e7vOWQiOWNleS7tycsJ+e7vOWQiOWQiOS7tycsJ+WNleS7tycsJ+WQiOS7tycsJ+mHkeminScsJ+iuoeeul+WfuuehgCcsJ+i0ueeOhycsJ+Wkh+azqCcsJ+esrDPmnJ8nXQpjb25zdCBpc0hlYWRlclRleHQgPSBzID0+IEhFQURFUl9XT1JEUy5zb21lKHcgPT4gcy5pbmNsdWRlcyh3KSkKY29uc3QgaGFzQ24gPSBzID0+IC9bXHU0ZTAwLVx1OWZhNV0vLnRlc3QocykKZm9yIChjb25zdCBmIG9mIGZpbGVzKSB7CiAgdHJ5IHsKICAgIGNvbnN0IGRhdGEgPSBuZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7ZGlyfS8ke2Z9YCkpCiAgICBjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7ZGF0YSx1c2VTeXN0ZW1Gb250czp0cnVlLHZlcmJvc2l0eTowfSkucHJvbWlzZQogICAgY29uc3Qgcm93cyA9IFtdCiAgICBmb3IobGV0IGk9MTtpPD1wZGYubnVtUGFnZXM7aSsrKXt0cnl7Y29uc3QgYz1hd2FpdChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKTtyb3dzLnB1c2goLi4uaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpLm1hcChyPT4oey4uLnIscGFnZTppfSkpKX1jYXRjaHt9fQogICAgY29uc3QgbSA9IHRibC5idWlsZFRhYmxlTW9kZWwocm93cykKICAgIGlmKCFtKXtjb25zb2xlLmxvZyhmLnNsaWNlKDAsNDApLCdOTyBNT0RFTCcpO2NvbnRpbnVlfQogICAgY29uc3QgbmFtZUNhbmRzPVtdCiAgICBmb3IoY29uc3QgaSBvZiBtLmRhdGFSb3dzKSBmb3IoY29uc3QgYyBvZiAocm93c1tpXS5jZWxsc3x8W10pKXsKICAgICAgY29uc3Qgcz10YmwuY2xlYW4oYy5zKQogICAgICBpZihoYXNDbihzKSYmIXRibC5pc1VuaXRDZWxsKHMpJiYhaXNIZWFkZXJUZXh0KHMpJiZjLng+bS5jb2RlWCs4JiZjLng8bS51bml0WC04KSBuYW1lQ2FuZHMucHVzaChjLngpCiAgICB9CiAgICBjb25zdCBjbCA9IGNsdXN0ZXJYV2l0aENvdW50KG5hbWVDYW5kcywyNikuc29ydCgoYSxiKT0+Yi5jb3VudC1hLmNvdW50KQogICAgY29uc29sZS5sb2coYCR7Zi5zbGljZSgwLDQwKS5wYWRFbmQoNDIpfSDlvZPliY1uYW1lWD0ke20ubmFtZVgudG9GaXhlZCgxKX0g5a+G5bqmVG9wMz0ke2NsLnNsaWNlKDAsMykubWFwKGM9PmMueC50b0ZpeGVkKDEpKycoJytjLmNvdW50KycpJykuam9pbignLCcpfWApCiAgfSBjYXRjaChlKXsgY29uc29sZS5sb2coZi5zbGljZSgwLDQwKSwnRVJSJyxlLm1lc3NhZ2UpIH0KfQo=
+import { readFileSync, readdirSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const dir = process.argv[2]
+const files = readdirSync(dir).filter(f => /\.(pdf|PDF)$/.test(f)).sort()
+function clusterXWithCount(xs, tol) {
+  if(!xs.length) return []
+  const sorted = [...xs].sort((a,b)=>a-b); const groups=[]; let cur=[sorted[0]]
+  for(let i=1;i<sorted.length;i++){ if(sorted[i]-cur[cur.length-1]<=tol)cur.push(sorted[i]); else {groups.push(cur);cur=[sorted[i]]} }
+  groups.push(cur); return groups.map(g=>({x:g[Math.floor(g.length/2)],count:g.length}))
+}
+const HEADER_WORDS = ['序号','项目编码','清单编号','定额编号','项目名称','项目特征','特征描述','规格型号','计量单位','工程量','综合单价','综合合价','单价','合价','金额','计算基础','费率','备注','第3期']
+const isHeaderText = s => HEADER_WORDS.some(w => s.includes(w))
+const hasCn = s => /[\u4e00-\u9fa5]/.test(s)
+for (const f of files) {
+  try {
+    const data = new Uint8Array(readFileSync(`${dir}/${f}`))
+    const pdf = await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+    const rows = []
+    for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+    const m = tbl.buildTableModel(rows)
+    if(!m){console.log(f.slice(0,40),'NO MODEL');continue}
+    const nameCands=[]
+    for(const i of m.dataRows) for(const c of (rows[i].cells||[])){
+      const s=tbl.clean(c.s)
+      if(hasCn(s)&&!tbl.isUnitCell(s)&&!isHeaderText(s)&&c.x>m.codeX+8&&c.x<m.unitX-8) nameCands.push(c.x)
+    }
+    const cl = clusterXWithCount(nameCands,26).sort((a,b)=>b.count-a.count)
+    console.log(`${f.slice(0,40).padEnd(42)} 当前nameX=${m.nameX.toFixed(1)} 密度Top3=${cl.slice(0,3).map(c=>c.x.toFixed(1)+'('+c.count+')').join(',')}`)
+  } catch(e){ console.log(f.slice(0,40),'ERR',e.message) }
+}

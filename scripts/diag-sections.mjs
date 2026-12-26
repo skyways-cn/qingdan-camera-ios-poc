@@ -1,1 +1,50 @@
-Ly8g6K+K5pat77ya5o+Q5Y+WIFBERiDkuK3nnJ/lrp7nmoTliIbpg6jmoIfpopjooYzvvIjlkI3np7DliJfmlofmnKwgKyDlkIjku7fliJfmlbDlrZfvvIzml6DnvJbnoIHvvInvvIzlubblr7nmr5TlvZPliY0gVjIg55qE5YiG6YOo57uT5p6cCmltcG9ydCB7IHJlYWRGaWxlU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgdGJsID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL3BkZlRhYmxlLmpzYCkuaHJlZikKY29uc3QgcCA9IHByb2Nlc3MuYXJndlsyXQpjb25zdCBkYXRhID0gbmV3IFVpbnQ4QXJyYXkocmVhZEZpbGVTeW5jKHApKQpjb25zdCBwZGYgPSBhd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7IGRhdGEsIHVzZVN5c3RlbUZvbnRzOiB0cnVlIH0pLnByb21pc2UKY29uc3Qgcm93cyA9IFtdCmNvbnN0IHBhZ2VPZiA9IFtdCmZvciAobGV0IGkgPSAxOyBpIDw9IHBkZi5udW1QYWdlczsgaSsrKSB7CiAgY29uc3QgYyA9IGF3YWl0IChhd2FpdCBwZGYuZ2V0UGFnZShpKSkuZ2V0VGV4dENvbnRlbnQoKQogIGNvbnN0IHJzID0gaW1wLnBkZkl0ZW1zVG9Sb3dzKGMuaXRlbXMpCiAgZm9yIChjb25zdCByIG9mIHJzKSB7IHJvd3MucHVzaChyKTsgcGFnZU9mLnB1c2goaSkgfQp9CmNvbnN0IG1vZGVsID0gdGJsLmJ1aWxkVGFibGVNb2RlbChyb3dzKQpjb25zb2xlLmxvZygn5oC76KGMJywgcm93cy5sZW5ndGgsICfmlbDmja7ooYwnLCBtb2RlbCA/IG1vZGVsLmRhdGFSb3dzLnNpemUgOiAwLCAnbmFtZVgnLCBtb2RlbCAmJiBNYXRoLnJvdW5kKG1vZGVsLm5hbWVYKSwgJ3VuaXRYJywgbW9kZWwgJiYgTWF0aC5yb3VuZChtb2RlbC51bml0WCksICd0b3RhbFgnLCBtb2RlbCAmJiBNYXRoLnJvdW5kKG1vZGVsLnRvdGFsWCkpCgovLyDlgJnpgInliIbpg6jmoIfpopjvvJrpnZ7mlbDmja7ooYzvvJvmnInkuK3mlofmlofmnKzokL3lnKjlkI3np7DliJfpmYTov5HvvJvkuJTmnInmlbDlrZfvvIjlkIjku7fvvInvvJvml6DnvJbnoIHvvJvml6DljZXkvY0KY29uc3QgaGVhZHMgPSBbXQpmb3IgKGxldCBpID0gMDsgaSA8IHJvd3MubGVuZ3RoOyBpKyspIHsKICBpZiAobW9kZWwgJiYgbW9kZWwuZGF0YVJvd3MuaGFzKGkpKSBjb250aW51ZQogIGNvbnN0IGNlbGxzID0gcm93c1tpXS5jZWxscyB8fCBbXQogIGlmICghY2VsbHMubGVuZ3RoKSBjb250aW51ZQogIGlmIChjZWxscy5zb21lKGMgPT4gdGJsLmlzQ29kZUNlbGwoYy5zKSkpIGNvbnRpbnVlCiAgY29uc3QgbmFtZUNlbGxzID0gY2VsbHMuZmlsdGVyKGMgPT4gdGJsLmNsZWFuKGMucykgJiYgL1tcdTRlMDAtXHU5ZmE1QS1aYS16XS8udGVzdChjLnMpICYmIE1hdGguYWJzKGMueCAtIG1vZGVsLm5hbWVYKSA8IDMwKQogIGNvbnN0IG51bUNlbGxzID0gY2VsbHMuZmlsdGVyKGMgPT4gdGJsLmlzTnVtQ2VsbChjLnMpICYmIGMueCA+IG1vZGVsLnVuaXRYIC0gMjAgJiYgdGJsLmNsZWFuKGMucykubGVuZ3RoID49IDQpCiAgaWYgKCFuYW1lQ2VsbHMubGVuZ3RoIHx8ICFudW1DZWxscy5sZW5ndGgpIGNvbnRpbnVlCiAgY29uc3QgdHh0ID0gbmFtZUNlbGxzLm1hcChjID0+IHRibC5jbGVhbihjLnMpKS5qb2luKCcnKQogIGlmICgv5rGH5oC76KGofOiuoeS7t+ihqHzmnKzpobXlsI/orqF85ZCI6K6hfOazqO+8mnzlt6XnqIvlkI3np7B85qCH5q61fOWFtuS4rS8udGVzdCh0eHQpKSBjb250aW51ZQogIGlmICh0eHQubGVuZ3RoID4gMjQpIGNvbnRpbnVlCiAgaGVhZHMucHVzaCh7IGksIHBhZ2U6IHBhZ2VPZltpXSwgdHh0LCB4OiBNYXRoLnJvdW5kKG5hbWVDZWxsc1swXS54KSwgbnVtOiB0YmwuY2xlYW4obnVtQ2VsbHNbbnVtQ2VsbHMubGVuZ3RoIC0gMV0ucykgfSkKfQpjb25zb2xlLmxvZygnXG49PT0gUERGIOS4reeWkeS8vOWIhumDqOagh+mimOihjCAoJyArIGhlYWRzLmxlbmd0aCArICcpID09PScpCmZvciAoY29uc3QgaCBvZiBoZWFkcykgY29uc29sZS5sb2coYFAke2gucGFnZX0gIyR7aC5pfSAgeD0ke2gueH0gICIke2gudHh0fSIgID0gJHtoLm51bX1gKQoKLy8g5b2T5YmNIFYyIOe7k+aenApjb25zdCByID0gaW1wLnBhcnNlUGRmU2VtYW50aWNWMihyb3dzLCBwKQpjb25zb2xlLmxvZygnXG49PT0g5b2T5YmNIFYyIOino+aekOe7k+aenCA9PT0nKQpmb3IgKGNvbnN0IHNwIG9mIHIuc2luZ2xlUHJvamVjdHMpIHsKICBjb25zb2xlLmxvZygn5Y2V6aG55bel56iLOicsIHNwLm5hbWUpCiAgZm9yIChjb25zdCB1IG9mIHNwLnVuaXRzKSB7CiAgICBjb25zb2xlLmxvZygnICDljZXkvY3lt6XnqIs6JywgdS5uYW1lLCAnIOWIhumDqOaVsCcsIHUuc2VjdGlvbnMubGVuZ3RoKQogICAgZm9yIChjb25zdCBzIG9mIHUuc2VjdGlvbnMpIHsKICAgICAgY29uc29sZS5sb2coYCAgICAtIFske3MuY29kZX1dICR7cy5uYW1lfSA6ICR7cy5pdGVtcy5sZW5ndGh9IOmhuSAg6aaW6aG5PSR7cy5pdGVtc1swXSAmJiBzLml0ZW1zWzBdLmNvZGV9ICR7cy5pdGVtc1swXSAmJiBzLml0ZW1zWzBdLm5hbWV9YCkKICAgIH0KICB9Cn0K
+// 诊断：提取 PDF 中真实的分部标题行（名称列文本 + 合价列数字，无编码），并对比当前 V2 的分部结果
+import { readFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const tbl = await import(pathToFileURL(`${ROOT}/src/utils/pdfTable.js`).href)
+const p = process.argv[2]
+const data = new Uint8Array(readFileSync(p))
+const pdf = await pdfjsLib.getDocument({ data, useSystemFonts: true }).promise
+const rows = []
+const pageOf = []
+for (let i = 1; i <= pdf.numPages; i++) {
+  const c = await (await pdf.getPage(i)).getTextContent()
+  const rs = imp.pdfItemsToRows(c.items)
+  for (const r of rs) { rows.push(r); pageOf.push(i) }
+}
+const model = tbl.buildTableModel(rows)
+console.log('总行', rows.length, '数据行', model ? model.dataRows.size : 0, 'nameX', model && Math.round(model.nameX), 'unitX', model && Math.round(model.unitX), 'totalX', model && Math.round(model.totalX))
+
+// 候选分部标题：非数据行；有中文文本落在名称列附近；且有数字（合价）；无编码；无单位
+const heads = []
+for (let i = 0; i < rows.length; i++) {
+  if (model && model.dataRows.has(i)) continue
+  const cells = rows[i].cells || []
+  if (!cells.length) continue
+  if (cells.some(c => tbl.isCodeCell(c.s))) continue
+  const nameCells = cells.filter(c => tbl.clean(c.s) && /[\u4e00-\u9fa5A-Za-z]/.test(c.s) && Math.abs(c.x - model.nameX) < 30)
+  const numCells = cells.filter(c => tbl.isNumCell(c.s) && c.x > model.unitX - 20 && tbl.clean(c.s).length >= 4)
+  if (!nameCells.length || !numCells.length) continue
+  const txt = nameCells.map(c => tbl.clean(c.s)).join('')
+  if (/汇总表|计价表|本页小计|合计|注：|工程名称|标段|其中/.test(txt)) continue
+  if (txt.length > 24) continue
+  heads.push({ i, page: pageOf[i], txt, x: Math.round(nameCells[0].x), num: tbl.clean(numCells[numCells.length - 1].s) })
+}
+console.log('\n=== PDF 中疑似分部标题行 (' + heads.length + ') ===')
+for (const h of heads) console.log(`P${h.page} #${h.i}  x=${h.x}  "${h.txt}"  = ${h.num}`)
+
+// 当前 V2 结果
+const r = imp.parsePdfSemanticV2(rows, p)
+console.log('\n=== 当前 V2 解析结果 ===')
+for (const sp of r.singleProjects) {
+  console.log('单项工程:', sp.name)
+  for (const u of sp.units) {
+    console.log('  单位工程:', u.name, ' 分部数', u.sections.length)
+    for (const s of u.sections) {
+      console.log(`    - [${s.code}] ${s.name} : ${s.items.length} 项  首项=${s.items[0] && s.items[0].code} ${s.items[0] && s.items[0].name}`)
+    }
+  }
+}

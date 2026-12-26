@@ -1,1 +1,20 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFkZGlyU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgZGlyPSdFOi9BUFAv5bel56iL566h55CG55u45py6L+aJuemHj+a1i+ivleeUqFBERicKY29uc3QgZj1yZWFkZGlyU3luYyhkaXIpLmZpbmQoeD0+eD09PSfkuIrppbbmn5DljZXkvY3lgaXouqvmiL/mlLnpgKAuUERGJykKY29uc3QgZGF0YT1uZXcgVWludDhBcnJheShyZWFkRmlsZVN5bmMoYCR7ZGlyfS8ke2Z9YCkpCmNvbnN0IHBkZj1hd2FpdCBwZGZqc0xpYi5nZXREb2N1bWVudCh7ZGF0YSx1c2VTeXN0ZW1Gb250czp0cnVlLHZlcmJvc2l0eTowfSkucHJvbWlzZQpjb25zdCByb3dzPVtdCmZvcihsZXQgaT0xO2k8PXBkZi5udW1QYWdlcztpKyspe3RyeXtjb25zdCBjPWF3YWl0KGF3YWl0IHBkZi5nZXRQYWdlKGkpKS5nZXRUZXh0Q29udGVudCgpO3Jvd3MucHVzaCguLi5pbXAucGRmSXRlbXNUb1Jvd3MoYy5pdGVtcykubWFwKHI9Pih7Li4ucixwYWdlOml9KSkpfWNhdGNoe319Ci8vIOaJvuaJgOacieWQqyLlt6XnqIvlkI3np7Ai55qE6KGM5Y+K5YW2IHBhcnNlTmFtZUxpbmUgdnMgcGFyc2VOYW1lTGluZUF0IOW3ruW8ggpmb3IobGV0IGk9MDtpPHJvd3MubGVuZ3RoO2krKyl7CiAgY29uc3QgY2VsbHM9cm93c1tpXS5jZWxsc3x8W10KICBpZihjZWxscy5zb21lKGM9Pi/lt6XnqIvlkI3np7AvLnRlc3QoYy5zKSkpewogICAgY29uc3Qgb2xkPWltcC5wYXJzZU5hbWVMaW5lKGNlbGxzLCByb3dzW2krMV0/LmNlbGxzfHxbXSkKICAgIGNvbnN0IG53PWltcC5wYXJzZU5hbWVMaW5lQXQocm93cyxpKQogICAgaWYob2xkIT09bncpIGNvbnNvbGUubG9nKGBQJHtyb3dzW2ldLnBhZ2V9ICMke2l9IOaXp+OAjCR7b2xkfeOAjeKGkuaWsOOAjCR7bnd944CNfCDljp/ooYw6ICR7Y2VsbHMubWFwKGM9PmAke2Muc31AJHtNYXRoLnJvdW5kKGMueCl9YCkuam9pbignIHwgJyl9IHwg5qyh6KGMOiAkeyhyb3dzW2krMV0/LmNlbGxzfHxbXSkubWFwKGM9PmAke2Muc31AJHtNYXRoLnJvdW5kKGMueCl9YCkuam9pbignIHwgJyl9YCkKICB9Cn0K
+import { readFileSync, readdirSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const dir='E:/APP/工程管理相机/批量测试用PDF'
+const f=readdirSync(dir).find(x=>x==='上饶某单位健身房改造.PDF')
+const data=new Uint8Array(readFileSync(`${dir}/${f}`))
+const pdf=await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+const rows=[]
+for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+// 找所有含"工程名称"的行及其 parseNameLine vs parseNameLineAt 差异
+for(let i=0;i<rows.length;i++){
+  const cells=rows[i].cells||[]
+  if(cells.some(c=>/工程名称/.test(c.s))){
+    const old=imp.parseNameLine(cells, rows[i+1]?.cells||[])
+    const nw=imp.parseNameLineAt(rows,i)
+    if(old!==nw) console.log(`P${rows[i].page} #${i} 旧「${old}」→新「${nw}」| 原行: ${cells.map(c=>`${c.s}@${Math.round(c.x)}`).join(' | ')} | 次行: ${(rows[i+1]?.cells||[]).map(c=>`${c.s}@${Math.round(c.x)}`).join(' | ')}`)
+  }
+}

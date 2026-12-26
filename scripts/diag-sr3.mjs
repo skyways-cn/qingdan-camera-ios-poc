@@ -1,1 +1,16 @@
-aW1wb3J0IHsgcmVhZEZpbGVTeW5jLCByZWFkZGlyU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKaW1wb3J0ICogYXMgcGRmanNMaWIgZnJvbSAncGRmanMtZGlzdC9sZWdhY3kvYnVpbGQvcGRmLm1qcycKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgZGlyPSdFOi9BUFAv5bel56iL566h55CG55u45py6L+aJuemHj+a1i+ivleeUqFBERicKZm9yKGNvbnN0IGYgb2YgWyfkuIrppbbmn5DljZXkvY3lgaXouqvmiL/mlLnpgKAuUERGJywn5Lit5Y2O5Lq65rCR5YWx5ZKM5Zu95Lmd5rGf5Ye65YWl5aKD6L656Ziy5qOA5p+l56uZ57u85ZCI6K6t57uD6aaG56+u55CD5Zy65pyo5Zyw5p2/6ZO66K6+5pS56YCg6aG555uuLlBERiddKXsKICBjb25zdCBkYXRhPW5ldyBVaW50OEFycmF5KHJlYWRGaWxlU3luYyhgJHtkaXJ9LyR7Zn1gKSkKICBjb25zdCBwZGY9YXdhaXQgcGRmanNMaWIuZ2V0RG9jdW1lbnQoe2RhdGEsdXNlU3lzdGVtRm9udHM6dHJ1ZSx2ZXJib3NpdHk6MH0pLnByb21pc2UKICBjb25zdCByb3dzPVtdCiAgZm9yKGxldCBpPTE7aTw9cGRmLm51bVBhZ2VzO2krKyl7dHJ5e2NvbnN0IGM9YXdhaXQoYXdhaXQgcGRmLmdldFBhZ2UoaSkpLmdldFRleHRDb250ZW50KCk7cm93cy5wdXNoKC4uLmltcC5wZGZJdGVtc1RvUm93cyhjLml0ZW1zKS5tYXAocj0+KHsuLi5yLHBhZ2U6aX0pKSl9Y2F0Y2h7fX0KICBmb3IobGV0IGk9MDtpPHJvd3MubGVuZ3RoO2krKyl7CiAgICBjb25zdCB2PWltcC5wYXJzZU5hbWVMaW5lQXQocm93cyxpKQogICAgaWYodil7Y29uc29sZS5sb2coZi5zbGljZSgwLDE0KSwn6aaW5qyh5ZG95LitIFAnK3Jvd3NbaV0ucGFnZSsnICMnK2ksJz0+Jyx2KTtjb25zb2xlLmxvZygnICDmnKzooYw6Jywocm93c1tpXS5jZWxsc3x8W10pLm1hcChjPT5gJHtjLnN9QCR7TWF0aC5yb3VuZChjLngpfWApLmpvaW4oJyB8ICcpKTtmb3IobGV0IGo9aSsxO2o8PU1hdGgubWluKHJvd3MubGVuZ3RoLTEsaSs0KTtqKyspY29uc29sZS5sb2coJyAgKycrKGotaSkrJzonLChyb3dzW2pdLmNlbGxzfHxbXSkubWFwKGM9PmAke2Muc31AJHtNYXRoLnJvdW5kKGMueCl9YCkuam9pbignIHwgJykpO2JyZWFrfQogIH0KfQo=
+import { readFileSync, readdirSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
+import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const dir='E:/APP/工程管理相机/批量测试用PDF'
+for(const f of ['上饶某单位健身房改造.PDF','中华人民共和国九江出入境边防检查站综合训练馆篮球场木地板铺设改造项目.PDF']){
+  const data=new Uint8Array(readFileSync(`${dir}/${f}`))
+  const pdf=await pdfjsLib.getDocument({data,useSystemFonts:true,verbosity:0}).promise
+  const rows=[]
+  for(let i=1;i<=pdf.numPages;i++){try{const c=await(await pdf.getPage(i)).getTextContent();rows.push(...imp.pdfItemsToRows(c.items).map(r=>({...r,page:i})))}catch{}}
+  for(let i=0;i<rows.length;i++){
+    const v=imp.parseNameLineAt(rows,i)
+    if(v){console.log(f.slice(0,14),'首次命中 P'+rows[i].page+' #'+i,'=>',v);console.log('  本行:',(rows[i].cells||[]).map(c=>`${c.s}@${Math.round(c.x)}`).join(' | '));for(let j=i+1;j<=Math.min(rows.length-1,i+4);j++)console.log('  +'+(j-i)+':',(rows[j].cells||[]).map(c=>`${c.s}@${Math.round(c.x)}`).join(' | '));break}
+  }
+}

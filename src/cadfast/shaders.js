@@ -1,1 +1,190 @@
-LyoqIOWbvue6uOafpeeci+WZqO+8iOW/q+mAn+aooeW8j++8ieeahCBXZWJHTDIg552A6Imy5Zmo5LiO5Yeg5L2V5bel5YW35Ye95pWw44CC5LiN5L6d6LWW56ys5LiJ5pa55bqT44CCICovCgpjb25zdCBXRUJHTDJfTVNHID0gJ+W9k+WJjeiuvuWkhyBXZWJWaWV3IOS4jeaUr+aMgSBXZWJHTDIg5Zu+5b2i5riy5p+T77yM5peg5rOV5Zyo5bqU55So5YaF5p+l55yL5Zu+57q477yM6K+355So5aSW6YOo5bqU55So5omT5byAJwpleHBvcnQgY29uc3QgR1BVX0JVREdFVCA9IDk2ICogMTAyNCAqIDEwMjQgLy8g5pi+5a2Y57yT5a2Y5LiK6ZmQCmV4cG9ydCBjb25zdCBTTkFQU0hPVF9MSU1JVCA9IDIyMDAwMCAvLyDlj6/op4Hlm77lhYPotoXov4for6XmlbDph4/ml7bvvIzkuqTkupLmnJ/pl7Tkvb/nlKjlv6vnhacKZXhwb3J0IGNvbnN0IFRFWFRfQ0FQID0gMjAwMCAvLyDljZXluKfmnIDlpJrnu5jliLbnmoTmloflrZfmlbAKZXhwb3J0IGNvbnN0IE1BWF9WSVNJQkxFX0NIVU5LUyA9IDEyCgpleHBvcnQgY29uc3QgTElORV9WUyA9IGAjdmVyc2lvbiAzMDAgZXMKcHJlY2lzaW9uIGhpZ2hwIGZsb2F0OwpsYXlvdXQobG9jYXRpb249MCkgaW4gdmVjNCBhU2VnOwpsYXlvdXQobG9jYXRpb249MSkgaW4gdmVjMiBhTWV0YTsKdW5pZm9ybSB2ZWMyIHVDZW50ZXJIaTsKdW5pZm9ybSB2ZWMyIHVDZW50ZXJMbzsKdW5pZm9ybSB2ZWMyIHVTY2FsZTsKdW5pZm9ybSB2ZWMyIHVWaWV3cG9ydDsKdW5pZm9ybSBmbG9hdCB1SGFsZjsKdW5pZm9ybSBmbG9hdCB1UG9pbnQ7CnVuaWZvcm0gc2FtcGxlcjJEIHVMYXllclRleDsKb3V0IHZlYzIgdlB4OwpmbGF0IG91dCB2ZWMzIHZDb2xvcjsKZmxhdCBvdXQgZmxvYXQgdlBvaW50Owp2b2lkIG1haW4oKSB7CiAgdWludCBtZXRhID0gZmxvYXRCaXRzVG9VaW50KGFNZXRhLnkpOwogIGludCBsYXllciA9IGludChtZXRhICYgNjU1MzV1KTsKICBpbnQgY2xzID0gaW50KG1ldGEgPj4gMTYpOwogIGZsb2F0IHZpcyA9IHRleGVsRmV0Y2godUxheWVyVGV4LCBpdmVjMihsYXllciwgMCksIDApLnI7CiAgdWludCBjID0gZmxvYXRCaXRzVG9VaW50KGFNZXRhLngpOwogIHZDb2xvciA9IHZlYzMoZmxvYXQoYyAmIDI1NXUpLCBmbG9hdCgoYyA+PiA4dSkgJiAyNTV1KSwgZmxvYXQoKGMgPj4gMTZ1KSAmIDI1NXUpKSAvIDI1NS4wOwogIHZlYzIgcDEgPSAoKGFTZWcueHkgLSB1Q2VudGVySGkpIC0gdUNlbnRlckxvKSAqIHVTY2FsZTsKICB2ZWMyIHAyID0gKChhU2VnLnp3IC0gdUNlbnRlckhpKSAtIHVDZW50ZXJMbykgKiB1U2NhbGU7CiAgaW50IHYgPSBnbF9WZXJ0ZXhJRDsKICBmbG9hdCB0ID0gKHYgPT0gMCB8fCB2ID09IDEgfHwgdiA9PSAzKSA/IDAuMCA6IDEuMDsKICBmbG9hdCBzID0gKHYgPT0gMSB8fCB2ID09IDIgfHwgdiA9PSA0KSA/IDEuMCA6IC0xLjA7CiAgdmVjMiBwb3M7CiAgZmxvYXQgaGFsZlc7CiAgaWYgKGNscyA9PSAxKSB7CiAgICBoYWxmVyA9IHVQb2ludDsKICAgIHZQeCA9IHZlYzIocywgdCAqIDIuMCAtIDEuMCkgKiBoYWxmVzsKICAgIHBvcyA9IHAxICsgdlB4OwogIH0gZWxzZSB7CiAgICB2ZWMyIGQgPSBwMiAtIHAxOwogICAgZmxvYXQgbGVuID0gbGVuZ3RoKGQpOwogICAgdmVjMiBkaXIgPSBsZW4gPiAwLjAgPyBkIC8gbGVuIDogdmVjMigxLjAsIDAuMCk7CiAgICB2ZWMyIG5ybSA9IHZlYzIoLWRpci55LCBkaXIueCk7CiAgICBoYWxmVyA9IHVIYWxmOwogICAgdlB4ID0gdmVjMigwLjAsIHMgKiBoYWxmVyk7CiAgICBwb3MgPSBtaXgocDEsIHAyLCB0KSArIG5ybSAqIChzICogaGFsZlcpICsgZGlyICogKCh0ICogMi4wIC0gMS4wKSAqIGhhbGZXKTsKICB9CiAgdlBvaW50ID0gY2xzID09IDEgPyAxLjAgOiAwLjA7CiAgZ2xfUG9zaXRpb24gPSB2ZWM0KHBvcy54IC8gKHVWaWV3cG9ydC54ICogMC41KSwgLXBvcy55IC8gKHVWaWV3cG9ydC55ICogMC41KSwgMC4wLCAxLjApOwogIGlmICh2aXMgPCAwLjUpIGdsX1Bvc2l0aW9uID0gdmVjNCg2LjAsIDYuMCwgNi4wLCAxLjApOwp9YApleHBvcnQgY29uc3QgTElORV9GUyA9IGAjdmVyc2lvbiAzMDAgZXMKcHJlY2lzaW9uIGhpZ2hwIGZsb2F0OwppbiB2ZWMyIHZQeDsKZmxhdCBpbiB2ZWMzIHZDb2xvcjsKZmxhdCBpbiBmbG9hdCB2UG9pbnQ7CnVuaWZvcm0gZmxvYXQgdUhhbGY7Cm91dCB2ZWM0IG91dENvbG9yOwp2b2lkIG1haW4oKSB7CiAgZmxvYXQgYSA9IGNsYW1wKHVIYWxmICsgMC41IC0gYWJzKHZQeC55KSwgMC4wLCAxLjApOwogIGlmICh2UG9pbnQgPiAwLjUpIGEgKj0gY2xhbXAodUhhbGYgKyAwLjUgLSBhYnModlB4LngpLCAwLjAsIDEuMCk7CiAgb3V0Q29sb3IgPSB2ZWM0KHZDb2xvciAqIGEsIGEpOwp9YApleHBvcnQgY29uc3QgVFJJX1ZTID0gYCN2ZXJzaW9uIDMwMCBlcwpwcmVjaXNpb24gaGlnaHAgZmxvYXQ7CmxheW91dChsb2NhdGlvbj0wKSBpbiB2ZWMyIGEwOwpsYXlvdXQobG9jYXRpb249MSkgaW4gdmVjMiBhMTsKbGF5b3V0KGxvY2F0aW9uPTIpIGluIHZlYzIgYTI7CmxheW91dChsb2NhdGlvbj0zKSBpbiB2ZWMyIGFNZXRhOwp1bmlmb3JtIHZlYzIgdUNlbnRlckhpOwp1bmlmb3JtIHZlYzIgdUNlbnRlckxvOwp1bmlmb3JtIHZlYzIgdVNjYWxlOwp1bmlmb3JtIHZlYzIgdVZpZXdwb3J0Owp1bmlmb3JtIHNhbXBsZXIyRCB1TGF5ZXJUZXg7CmZsYXQgb3V0IHZlYzMgdkNvbG9yOwp2b2lkIG1haW4oKSB7CiAgdWludCBtZXRhID0gZmxvYXRCaXRzVG9VaW50KGFNZXRhLnkpOwogIGludCBsYXllciA9IGludChtZXRhICYgNjU1MzV1KTsKICBmbG9hdCB2aXMgPSB0ZXhlbEZldGNoKHVMYXllclRleCwgaXZlYzIobGF5ZXIsIDApLCAwKS5yOwogIHVpbnQgYyA9IGZsb2F0Qml0c1RvVWludChhTWV0YS54KTsKICB2Q29sb3IgPSB2ZWMzKGZsb2F0KGMgJiAyNTV1KSwgZmxvYXQoKGMgPj4gOHUpICYgMjU1dSksIGZsb2F0KChjID4+IDE2dSkgJiAyNTV1KSkgLyAyNTUuMDsKICBpbnQgdiA9IGdsX1ZlcnRleElEOwogIHZlYzIgcCA9IHYgPT0gMCA/IGEwIDogKHYgPT0gMSA/IGExIDogYTIpOwogIHZlYzIgcG9zID0gKChwIC0gdUNlbnRlckhpKSAtIHVDZW50ZXJMbykgKiB1U2NhbGU7CiAgZ2xfUG9zaXRpb24gPSB2ZWM0KHBvcy54IC8gKHVWaWV3cG9ydC54ICogMC41KSwgLXBvcy55IC8gKHVWaWV3cG9ydC55ICogMC41KSwgMC4wLCAxLjApOwogIGlmICh2aXMgPCAwLjUpIGdsX1Bvc2l0aW9uID0gdmVjNCg2LjAsIDYuMCwgNi4wLCAxLjApOwp9YApleHBvcnQgY29uc3QgVFJJX0ZTID0gYCN2ZXJzaW9uIDMwMCBlcwpwcmVjaXNpb24gbWVkaXVtcCBmbG9hdDsKZmxhdCBpbiB2ZWMzIHZDb2xvcjsKdW5pZm9ybSBmbG9hdCB1QWxwaGE7Cm91dCB2ZWM0IG91dENvbG9yOwp2b2lkIG1haW4oKSB7IG91dENvbG9yID0gdmVjNCh2Q29sb3IgKiB1QWxwaGEsIHVBbHBoYSk7IH1gCmV4cG9ydCBjb25zdCBCTElUX1ZTID0gYCN2ZXJzaW9uIDMwMCBlcwp2b2lkIG1haW4oKSB7CiAgdmVjMiBwID0gdmVjMihnbF9WZXJ0ZXhJRCA9PSAxID8gMy4wIDogLTEuMCwgZ2xfVmVydGV4SUQgPT0gMiA/IDMuMCA6IC0xLjApOwogIGdsX1Bvc2l0aW9uID0gdmVjNChwLCAwLjAsIDEuMCk7Cn1gCmV4cG9ydCBjb25zdCBCTElUX0ZTID0gYCN2ZXJzaW9uIDMwMCBlcwpwcmVjaXNpb24gbWVkaXVtcCBmbG9hdDsKdW5pZm9ybSBzYW1wbGVyMkQgdVRleDsKdW5pZm9ybSB2ZWMyIHVTaXplOwp1bmlmb3JtIHZlYzIgdU9mZjsKdW5pZm9ybSBmbG9hdCB1Wm9vbTsKdW5pZm9ybSBmbG9hdCB1U25hcDsKb3V0IHZlYzQgb3V0Q29sb3I7CnZvaWQgbWFpbigpIHsKICB2ZWMyIHAgPSBnbF9GcmFnQ29vcmQueHk7CiAgaWYgKHVTbmFwID4gMC41KSBwID0gKHAgLSB1U2l6ZSAqIDAuNSAtIHVPZmYpIC8gdVpvb20gKyB1U2l6ZSAqIDAuNTsKICBpZiAoYW55KGxlc3NUaGFuKHAsIHZlYzIoMC4wKSkpIHx8IGFueShncmVhdGVyVGhhbkVxdWFsKHAsIHVTaXplKSkpIHsgb3V0Q29sb3IgPSB2ZWM0KDAuMCwgMC4wLCAwLjAsIDEuMCk7IHJldHVybjsgfQogIG91dENvbG9yID0gdGV4dHVyZSh1VGV4LCBwIC8gdVNpemUpOwp9YAoKZnVuY3Rpb24gY29tcGlsZShnbCwgdHlwZSwgc3JjKSB7CiAgY29uc3Qgc2ggPSBnbC5jcmVhdGVTaGFkZXIodHlwZSkKICBnbC5zaGFkZXJTb3VyY2Uoc2gsIHNyYykKICBnbC5jb21waWxlU2hhZGVyKHNoKQogIGlmICghZ2wuZ2V0U2hhZGVyUGFyYW1ldGVyKHNoLCBnbC5DT01QSUxFX1NUQVRVUykpIHsKICAgIGNvbnN0IGxvZyA9IGdsLmdldFNoYWRlckluZm9Mb2coc2gpCiAgICBnbC5kZWxldGVTaGFkZXIoc2gpCiAgICB0aHJvdyBuZXcgRXJyb3IoJ+edgOiJsuWZqOe8luivkeWksei0pe+8micgKyBsb2cpCiAgfQogIHJldHVybiBzaAp9CmV4cG9ydCBmdW5jdGlvbiBwcm9ncmFtKGdsLCB2cywgZnMpIHsKICBjb25zdCBwID0gZ2wuY3JlYXRlUHJvZ3JhbSgpCiAgZ2wuYXR0YWNoU2hhZGVyKHAsIGNvbXBpbGUoZ2wsIGdsLlZFUlRFWF9TSEFERVIsIHZzKSkKICBnbC5hdHRhY2hTaGFkZXIocCwgY29tcGlsZShnbCwgZ2wuRlJBR01FTlRfU0hBREVSLCBmcykpCiAgZ2wubGlua1Byb2dyYW0ocCkKICBpZiAoIWdsLmdldFByb2dyYW1QYXJhbWV0ZXIocCwgZ2wuTElOS19TVEFUVVMpKSB0aHJvdyBuZXcgRXJyb3IoJ+edgOiJsuWZqOmTvuaOpeWksei0pe+8micgKyBnbC5nZXRQcm9ncmFtSW5mb0xvZyhwKSkKICBjb25zdCB1ID0ge30KICBjb25zdCBuID0gZ2wuZ2V0UHJvZ3JhbVBhcmFtZXRlcihwLCBnbC5BQ1RJVkVfVU5JRk9STVMpCiAgZm9yIChsZXQgaSA9IDA7IGkgPCBuOyBpKyspIHsgY29uc3QgaW5mbyA9IGdsLmdldEFjdGl2ZVVuaWZvcm0ocCwgaSk7IHVbaW5mby5uYW1lXSA9IGdsLmdldFVuaWZvcm1Mb2NhdGlvbihwLCBpbmZvLm5hbWUpIH0KICByZXR1cm4geyBwLCB1IH0KfQpjb25zdCBjbGFtcCA9ICh2LCBsbywgaGkpID0+ICh2IDwgbG8gPyBsbyA6IHYgPiBoaSA/IGhpIDogdikKCi8qKiDmiorlnIblvKfmjInlvZPliY3nvKnmlL7nu4bliIbkuLrnur/mrrXvvIg2IOS4quWtl++8mngxLHkxLHgyLHkyLGNvbG9yLG1ldGHvvIkgKi8KZXhwb3J0IGZ1bmN0aW9uIHRlc3NlbGxhdGVBcmNzKGFyY3MsIHNjYWxlLCBtaW5QeCkgewogIGNvbnN0IG4gPSBhcmNzID8gYXJjcy5sZW5ndGggLyA3IDogMAogIGlmICghbikgcmV0dXJuIG51bGwKICBjb25zdCBXID0gbmV3IFVpbnQzMkFycmF5KGFyY3MuYnVmZmVyLCBhcmNzLmJ5dGVPZmZzZXQsIGFyY3MubGVuZ3RoKQogIGxldCBjb3VudCA9IDAKICBjb25zdCBudW1zID0gbmV3IEludDMyQXJyYXkobikKICBmb3IgKGxldCBpID0gMDsgaSA8IG47IGkrKykgewogICAgY29uc3QgUiA9IGFyY3NbaSAqIDcgKyAyXSAqIHNjYWxlCiAgICBpZiAoUiA8IG1pblB4KSB7IG51bXNbaV0gPSAxOyBjb250aW51ZSB9CiAgICBjb25zdCBzdGVwID0gMiAqIE1hdGguYWNvcyhNYXRoLm1heCgtMSwgMSAtIDEgLyBSKSkKICAgIG51bXNbaV0gPSBjbGFtcChNYXRoLmNlaWwoYXJjc1tpICogNyArIDRdIC8gc3RlcCksIDQsIDE2MCkKICAgIGNvdW50ICs9IG51bXNbaV0KICB9CiAgY29uc3Qgb3V0ID0gbmV3IEZsb2F0MzJBcnJheShjb3VudCAqIDYpCiAgY29uc3Qgb3V0VyA9IG5ldyBVaW50MzJBcnJheShvdXQuYnVmZmVyKQogIGxldCBrID0gMAogIGZvciAobGV0IGkgPSAwOyBpIDwgbjsgaSsrKSB7CiAgICBjb25zdCBjeCA9IGFyY3NbaSAqIDddLCBjeSA9IGFyY3NbaSAqIDcgKyAxXSwgciA9IGFyY3NbaSAqIDcgKyAyXSwgYTAgPSBhcmNzW2kgKiA3ICsgM10sIHN3ZWVwID0gYXJjc1tpICogNyArIDRdCiAgICBjb25zdCBjb2xvciA9IFdbaSAqIDcgKyA1XQogICAgbGV0IG1ldGEgPSBXW2kgKiA3ICsgNl0KICAgIGNvbnN0IG0gPSBudW1zW2ldCiAgICBpZiAobSA9PT0gMSkgewogICAgICAvLyDlsY/luZXkuIrlvojlsI/nmoTlnIblvKfnlLvmiJDkuIDkuKrngrnvvIzpgb/lhY3mtojlpLEKICAgICAgb3V0W2tdID0gY3g7IG91dFtrICsgMV0gPSBjeTsgb3V0W2sgKyAyXSA9IGN4OyBvdXRbayArIDNdID0gY3kKICAgICAgb3V0V1trICsgNF0gPSBjb2xvcjsgb3V0V1trICsgNV0gPSAobWV0YSAmIDB4ZmZmZikgfCAoMSA8PCAxNikKICAgICAgayArPSA2CiAgICAgIGNvbnRpbnVlCiAgICB9CiAgICBsZXQgcHggPSBjeCArIHIgKiBNYXRoLmNvcyhhMCksIHB5ID0gY3kgKyByICogTWF0aC5zaW4oYTApCiAgICBmb3IgKGxldCBqID0gMTsgaiA8PSBtOyBqKyspIHsKICAgICAgY29uc3QgYSA9IGEwICsgKHN3ZWVwICogaikgLyBtCiAgICAgIGNvbnN0IHggPSBjeCArIHIgKiBNYXRoLmNvcyhhKSwgeSA9IGN5ICsgciAqIE1hdGguc2luKGEpCiAgICAgIG91dFtrXSA9IHB4OyBvdXRbayArIDFdID0gcHk7IG91dFtrICsgMl0gPSB4OyBvdXRbayArIDNdID0geQogICAgICBvdXRXW2sgKyA0XSA9IGNvbG9yOyBvdXRXW2sgKyA1XSA9IG1ldGEKICAgICAgayArPSA2CiAgICAgIHB4ID0geDsgcHkgPSB5CiAgICB9CiAgfQogIHJldHVybiBvdXQKfQoKZXhwb3J0IGZ1bmN0aW9uIGNzc0NvbG9yKHBhY2tlZCkgewogIHJldHVybiAncmdiKCcgKyAocGFja2VkICYgMjU1KSArICcsJyArICgocGFja2VkID4+IDgpICYgMjU1KSArICcsJyArICgocGFja2VkID4+IDE2KSAmIDI1NSkgKyAnKScKfQpmdW5jdGlvbiBhcHByb3hXaWR0aChzdHIpIHsKICBsZXQgdyA9IDAKICBmb3IgKGxldCBpID0gMDsgaSA8IHN0ci5sZW5ndGg7IGkrKykgdyArPSBzdHIuY2hhckNvZGVBdChpKSA+IDI1NSA/IDEgOiAwLjYyCiAgcmV0dXJuIHcKfQoK
+/** 图纸查看器（快速模式）的 WebGL2 着色器与几何工具函数。不依赖第三方库。 */
+
+const WEBGL2_MSG = '当前设备 WebView 不支持 WebGL2 图形渲染，无法在应用内查看图纸，请用外部应用打开'
+export const GPU_BUDGET = 96 * 1024 * 1024 // 显存缓存上限
+export const SNAPSHOT_LIMIT = 220000 // 可见图元超过该数量时，交互期间使用快照
+export const TEXT_CAP = 2000 // 单帧最多绘制的文字数
+export const MAX_VISIBLE_CHUNKS = 12
+
+export const LINE_VS = `#version 300 es
+precision highp float;
+layout(location=0) in vec4 aSeg;
+layout(location=1) in vec2 aMeta;
+uniform vec2 uCenterHi;
+uniform vec2 uCenterLo;
+uniform vec2 uScale;
+uniform vec2 uViewport;
+uniform float uHalf;
+uniform float uPoint;
+uniform sampler2D uLayerTex;
+out vec2 vPx;
+flat out vec3 vColor;
+flat out float vPoint;
+void main() {
+  uint meta = floatBitsToUint(aMeta.y);
+  int layer = int(meta & 65535u);
+  int cls = int(meta >> 16);
+  float vis = texelFetch(uLayerTex, ivec2(layer, 0), 0).r;
+  uint c = floatBitsToUint(aMeta.x);
+  vColor = vec3(float(c & 255u), float((c >> 8u) & 255u), float((c >> 16u) & 255u)) / 255.0;
+  vec2 p1 = ((aSeg.xy - uCenterHi) - uCenterLo) * uScale;
+  vec2 p2 = ((aSeg.zw - uCenterHi) - uCenterLo) * uScale;
+  int v = gl_VertexID;
+  float t = (v == 0 || v == 1 || v == 3) ? 0.0 : 1.0;
+  float s = (v == 1 || v == 2 || v == 4) ? 1.0 : -1.0;
+  vec2 pos;
+  float halfW;
+  if (cls == 1) {
+    halfW = uPoint;
+    vPx = vec2(s, t * 2.0 - 1.0) * halfW;
+    pos = p1 + vPx;
+  } else {
+    vec2 d = p2 - p1;
+    float len = length(d);
+    vec2 dir = len > 0.0 ? d / len : vec2(1.0, 0.0);
+    vec2 nrm = vec2(-dir.y, dir.x);
+    halfW = uHalf;
+    vPx = vec2(0.0, s * halfW);
+    pos = mix(p1, p2, t) + nrm * (s * halfW) + dir * ((t * 2.0 - 1.0) * halfW);
+  }
+  vPoint = cls == 1 ? 1.0 : 0.0;
+  gl_Position = vec4(pos.x / (uViewport.x * 0.5), -pos.y / (uViewport.y * 0.5), 0.0, 1.0);
+  if (vis < 0.5) gl_Position = vec4(6.0, 6.0, 6.0, 1.0);
+}`
+export const LINE_FS = `#version 300 es
+precision highp float;
+in vec2 vPx;
+flat in vec3 vColor;
+flat in float vPoint;
+uniform float uHalf;
+out vec4 outColor;
+void main() {
+  float a = clamp(uHalf + 0.5 - abs(vPx.y), 0.0, 1.0);
+  if (vPoint > 0.5) a *= clamp(uHalf + 0.5 - abs(vPx.x), 0.0, 1.0);
+  outColor = vec4(vColor * a, a);
+}`
+export const TRI_VS = `#version 300 es
+precision highp float;
+layout(location=0) in vec2 a0;
+layout(location=1) in vec2 a1;
+layout(location=2) in vec2 a2;
+layout(location=3) in vec2 aMeta;
+uniform vec2 uCenterHi;
+uniform vec2 uCenterLo;
+uniform vec2 uScale;
+uniform vec2 uViewport;
+uniform sampler2D uLayerTex;
+flat out vec3 vColor;
+void main() {
+  uint meta = floatBitsToUint(aMeta.y);
+  int layer = int(meta & 65535u);
+  float vis = texelFetch(uLayerTex, ivec2(layer, 0), 0).r;
+  uint c = floatBitsToUint(aMeta.x);
+  vColor = vec3(float(c & 255u), float((c >> 8u) & 255u), float((c >> 16u) & 255u)) / 255.0;
+  int v = gl_VertexID;
+  vec2 p = v == 0 ? a0 : (v == 1 ? a1 : a2);
+  vec2 pos = ((p - uCenterHi) - uCenterLo) * uScale;
+  gl_Position = vec4(pos.x / (uViewport.x * 0.5), -pos.y / (uViewport.y * 0.5), 0.0, 1.0);
+  if (vis < 0.5) gl_Position = vec4(6.0, 6.0, 6.0, 1.0);
+}`
+export const TRI_FS = `#version 300 es
+precision mediump float;
+flat in vec3 vColor;
+uniform float uAlpha;
+out vec4 outColor;
+void main() { outColor = vec4(vColor * uAlpha, uAlpha); }`
+export const BLIT_VS = `#version 300 es
+void main() {
+  vec2 p = vec2(gl_VertexID == 1 ? 3.0 : -1.0, gl_VertexID == 2 ? 3.0 : -1.0);
+  gl_Position = vec4(p, 0.0, 1.0);
+}`
+export const BLIT_FS = `#version 300 es
+precision mediump float;
+uniform sampler2D uTex;
+uniform vec2 uSize;
+uniform vec2 uOff;
+uniform float uZoom;
+uniform float uSnap;
+out vec4 outColor;
+void main() {
+  vec2 p = gl_FragCoord.xy;
+  if (uSnap > 0.5) p = (p - uSize * 0.5 - uOff) / uZoom + uSize * 0.5;
+  if (any(lessThan(p, vec2(0.0))) || any(greaterThanEqual(p, uSize))) { outColor = vec4(0.0, 0.0, 0.0, 1.0); return; }
+  outColor = texture(uTex, p / uSize);
+}`
+
+function compile(gl, type, src) {
+  const sh = gl.createShader(type)
+  gl.shaderSource(sh, src)
+  gl.compileShader(sh)
+  if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+    const log = gl.getShaderInfoLog(sh)
+    gl.deleteShader(sh)
+    throw new Error('着色器编译失败：' + log)
+  }
+  return sh
+}
+export function program(gl, vs, fs) {
+  const p = gl.createProgram()
+  gl.attachShader(p, compile(gl, gl.VERTEX_SHADER, vs))
+  gl.attachShader(p, compile(gl, gl.FRAGMENT_SHADER, fs))
+  gl.linkProgram(p)
+  if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error('着色器链接失败：' + gl.getProgramInfoLog(p))
+  const u = {}
+  const n = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS)
+  for (let i = 0; i < n; i++) { const info = gl.getActiveUniform(p, i); u[info.name] = gl.getUniformLocation(p, info.name) }
+  return { p, u }
+}
+const clamp = (v, lo, hi) => (v < lo ? lo : v > hi ? hi : v)
+
+/** 把圆弧按当前缩放细分为线段（6 个字：x1,y1,x2,y2,color,meta） */
+export function tessellateArcs(arcs, scale, minPx) {
+  const n = arcs ? arcs.length / 7 : 0
+  if (!n) return null
+  const W = new Uint32Array(arcs.buffer, arcs.byteOffset, arcs.length)
+  let count = 0
+  const nums = new Int32Array(n)
+  for (let i = 0; i < n; i++) {
+    const R = arcs[i * 7 + 2] * scale
+    if (R < minPx) { nums[i] = 1; continue }
+    const step = 2 * Math.acos(Math.max(-1, 1 - 1 / R))
+    nums[i] = clamp(Math.ceil(arcs[i * 7 + 4] / step), 4, 160)
+    count += nums[i]
+  }
+  const out = new Float32Array(count * 6)
+  const outW = new Uint32Array(out.buffer)
+  let k = 0
+  for (let i = 0; i < n; i++) {
+    const cx = arcs[i * 7], cy = arcs[i * 7 + 1], r = arcs[i * 7 + 2], a0 = arcs[i * 7 + 3], sweep = arcs[i * 7 + 4]
+    const color = W[i * 7 + 5]
+    let meta = W[i * 7 + 6]
+    const m = nums[i]
+    if (m === 1) {
+      // 屏幕上很小的圆弧画成一个点，避免消失
+      out[k] = cx; out[k + 1] = cy; out[k + 2] = cx; out[k + 3] = cy
+      outW[k + 4] = color; outW[k + 5] = (meta & 0xffff) | (1 << 16)
+      k += 6
+      continue
+    }
+    let px = cx + r * Math.cos(a0), py = cy + r * Math.sin(a0)
+    for (let j = 1; j <= m; j++) {
+      const a = a0 + (sweep * j) / m
+      const x = cx + r * Math.cos(a), y = cy + r * Math.sin(a)
+      out[k] = px; out[k + 1] = py; out[k + 2] = x; out[k + 3] = y
+      outW[k + 4] = color; outW[k + 5] = meta
+      k += 6
+      px = x; py = y
+    }
+  }
+  return out
+}
+
+export function cssColor(packed) {
+  return 'rgb(' + (packed & 255) + ',' + ((packed >> 8) & 255) + ',' + ((packed >> 16) & 255) + ')'
+}
+function approxWidth(str) {
+  let w = 0
+  for (let i = 0; i < str.length; i++) w += str.charCodeAt(i) > 255 ? 1 : 0.62
+  return w
+}
+

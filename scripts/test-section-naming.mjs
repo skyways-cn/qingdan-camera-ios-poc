@@ -1,1 +1,44 @@
-LyoqIOWNleS9jeW3peeoiyAwLzEg5Liq5YiG6YOo5YiG6aG55pe255qE5YiG6YOo5YiG6aG55ZG95ZCN6KeE5YiZ5Zue5b2SICovCmltcG9ydCB7IHBhdGhUb0ZpbGVVUkwgfSBmcm9tICdub2RlOnVybCcKY29uc3QgUk9PVCA9IHByb2Nlc3MuY3dkKCkKY29uc3QgaW1wID0gYXdhaXQgaW1wb3J0KHBhdGhUb0ZpbGVVUkwoYCR7Uk9PVH0vc3JjL3V0aWxzL2ltcG9ydGVyLmpzYCkuaHJlZikKY29uc3QgaXQgPSAobmFtZSwgY29kZSkgPT4gKHsgY29kZSwgbmFtZSwgZGVzY3JpcHRpb246ICcnLCB1bml0OiAn5Y+wJywgcXVhbnRpdHk6IDEsIHVuaXRQcmljZTogMTAsIHRvdGFsUHJpY2U6IDEwIH0pCmxldCBwYXNzID0gMCwgZmFpbCA9IDAKZnVuY3Rpb24gZXEobGFiZWwsIGFjdHVhbCwgZXhwZWN0ZWQpIHsKICBjb25zdCBvayA9IEpTT04uc3RyaW5naWZ5KGFjdHVhbCkgPT09IEpTT04uc3RyaW5naWZ5KGV4cGVjdGVkKQogIGlmIChvaykgcGFzcysrCiAgZWxzZSB7IGZhaWwrKzsgY29uc29sZS5sb2coYOKclyAke2xhYmVsfVxuICDmnJ/mnJs6ICR7SlNPTi5zdHJpbmdpZnkoZXhwZWN0ZWQpfVxuICDlrp7pmYU6ICR7SlNPTi5zdHJpbmdpZnkoYWN0dWFsKX1gKSB9Cn0KY29uc3QgYnVpbGQgPSAodW5pdHMpID0+IGltcC5idWlsZFByb2plY3QoewogIGZpbGVOYW1lOiAneC54bHN4Jywgc291cmNlOiAnZXhjZWwnLCBwcm9qZWN0TmFtZTogJ+a1i+ivlemhueebruWQjeensCcsCiAgc2luZ2xlUHJvamVjdHM6IFt7IG5hbWU6ICfljZXpobnkuIAnLCB1bml0cyB9XQp9LCB7IHByb2plY3ROYW1lOiAn5rWL6K+V6aG555uu5ZCN56ewJyB9KQoKLy8gMSkg5pegIHNlY3Rpb25z77yM5LuF5pyJIGl0ZW1zIOKGkiDljIXkuIDlsYLliIbpg6jliIbpobnvvIzlkI3np7Dot5/pmo/pobnnm67lkI3np7AKbGV0IHAgPSBidWlsZChbeyBuYW1lOiAn5Y2V5L2NQScsIGl0ZW1zOiBbaXQoJ+a4heWNlTEnLCAnMDMwNTA3MDAxMDAxJyldIH1dKQplcSgn5peg5YiG6YOo5YiG6aG54oaS5YiG6YOo5YiG6aG55ZCNPemhueebruWQjScsIHAuc2luZ2xlc1swXS51bml0c1swXS5zZWN0aW9ucy5tYXAocyA9PiBzLm5hbWUpLCBbJ+a1i+ivlemhueebruWQjeensCddKQoKLy8gMikg5Y+q5pyJ5LiA5Liq5YiG6YOo5YiG6aG55LiU5peg5ZCN56ewIOKGkiDot5/pmo/pobnnm67lkI3np7AKcCA9IGJ1aWxkKFt7IG5hbWU6ICfljZXkvY1CJywgc2VjdGlvbnM6IFt7IG5hbWU6ICcnLCBjb2RlOiAnJywgaXRlbXM6IFtpdCgn5riF5Y2VMScsICcwMzA1MDcwMDEwMDEnKV0gfV0gfV0pCmVxKCfllK/kuIDml6DlkI3liIbpg6jihpLpobnnm67lkI0nLCBwLnNpbmdsZXNbMF0udW5pdHNbMF0uc2VjdGlvbnMubWFwKHMgPT4gcy5uYW1lKSwgWyfmtYvor5Xpobnnm67lkI3np7AnXSkKCi8vIDMpIOWPquacieS4gOS4quWIhumDqOWIhumhueS4lOW3suacieWQjeensCDihpIg5L+d5oyB5Y6f5ZCNCnAgPSBidWlsZChbeyBuYW1lOiAn5Y2V5L2NQycsIHNlY3Rpb25zOiBbeyBuYW1lOiAn5pm66IO95YyW5bel56iLJywgY29kZTogJzAzMDUnLCBpdGVtczogW2l0KCfmuIXljZUxJywgJzAzMDUwNzAwMTAwMScpXSB9XSB9XSkKZXEoJ+WUr+S4gOacieWQjeWIhumDqOKGkuS/neaMgeWOn+WQjScsIHAuc2luZ2xlc1swXS51bml0c1swXS5zZWN0aW9ucy5tYXAocyA9PiBzLm5hbWUpLCBbJ+aZuuiDveWMluW3peeoiyddKQoKLy8gNCkg5aSa5Liq5YiG6YOo5YiG6aG577ya5peg5ZCN5YiG6YOo5LiN5aWX55So6aG555uu5ZCN77yI5L+d5oyB56m677yM5Y6f6YC76L6R77yJCnAgPSBidWlsZChbeyBuYW1lOiAn5Y2V5L2NRCcsIHNlY3Rpb25zOiBbCiAgeyBuYW1lOiAn5YiG6YOo5LiAJywgY29kZTogJycsIGl0ZW1zOiBbaXQoJ+a4heWNlTEnLCAnMDMwNTA3MDAxMDAxJyldIH0sCiAgeyBuYW1lOiAnJywgY29kZTogJycsIGl0ZW1zOiBbaXQoJ+a4heWNlTInLCAnMDMwNTA3MDAxMDAyJyldIH0KXSB9XSkKZXEoJ+WkmuWIhumDqOaXtuaXoOWQjeWIhumDqOS4jeaUueWQjScsIHAuc2luZ2xlc1swXS51bml0c1swXS5zZWN0aW9ucy5tYXAocyA9PiBzLm5hbWUpLCBbJ+WIhumDqOS4gCcsICcnXSkKCi8vIDUpIOeUqOaIt+ehruiupOWvvOWFpeaXtuS/ruaUueeahOmhueebruWQjeeUn+aViApwID0gaW1wLmJ1aWxkUHJvamVjdCh7CiAgZmlsZU5hbWU6ICd4Lnhsc3gnLCBzb3VyY2U6ICdleGNlbCcsIHByb2plY3ROYW1lOiAn6Kej5p6Q5pe255qE5ZCN5a2XJywKICBzaW5nbGVQcm9qZWN0czogW3sgbmFtZTogJ+WNlemhueS4gCcsIHVuaXRzOiBbeyBuYW1lOiAn5Y2V5L2NRScsIGl0ZW1zOiBbaXQoJ+a4heWNlTEnLCAnMDMwNTA3MDAxMDAxJyldIH1dIH1dCn0sIHsgcHJvamVjdE5hbWU6ICfmnIDnu4jlt6XnqIvlkI0nIH0pCmVxKCfku6XmnIDnu4jnoa7orqTlt6XnqIvlkI3kuLrlh4YnLCBwLnNpbmdsZXNbMF0udW5pdHNbMF0uc2VjdGlvbnMubWFwKHMgPT4gcy5uYW1lKSwgWyfmnIDnu4jlt6XnqIvlkI0nXSkKCmNvbnNvbGUubG9nKGDnu5PmnpzvvJoke3Bhc3N9IOmAmui/hyAvICR7ZmFpbH0g5aSx6LSlYCkKcHJvY2Vzcy5leGl0KGZhaWwgPyAxIDogMCkK
+/** 单位工程 0/1 个分部分项时的分部分项命名规则回归 */
+import { pathToFileURL } from 'node:url'
+const ROOT = process.cwd()
+const imp = await import(pathToFileURL(`${ROOT}/src/utils/importer.js`).href)
+const it = (name, code) => ({ code, name, description: '', unit: '台', quantity: 1, unitPrice: 10, totalPrice: 10 })
+let pass = 0, fail = 0
+function eq(label, actual, expected) {
+  const ok = JSON.stringify(actual) === JSON.stringify(expected)
+  if (ok) pass++
+  else { fail++; console.log(`✗ ${label}\n  期望: ${JSON.stringify(expected)}\n  实际: ${JSON.stringify(actual)}`) }
+}
+const build = (units) => imp.buildProject({
+  fileName: 'x.xlsx', source: 'excel', projectName: '测试项目名称',
+  singleProjects: [{ name: '单项一', units }]
+}, { projectName: '测试项目名称' })
+
+// 1) 无 sections，仅有 items → 包一层分部分项，名称跟随项目名称
+let p = build([{ name: '单位A', items: [it('清单1', '030507001001')] }])
+eq('无分部分项→分部分项名=项目名', p.singles[0].units[0].sections.map(s => s.name), ['测试项目名称'])
+
+// 2) 只有一个分部分项且无名称 → 跟随项目名称
+p = build([{ name: '单位B', sections: [{ name: '', code: '', items: [it('清单1', '030507001001')] }] }])
+eq('唯一无名分部→项目名', p.singles[0].units[0].sections.map(s => s.name), ['测试项目名称'])
+
+// 3) 只有一个分部分项且已有名称 → 保持原名
+p = build([{ name: '单位C', sections: [{ name: '智能化工程', code: '0305', items: [it('清单1', '030507001001')] }] }])
+eq('唯一有名分部→保持原名', p.singles[0].units[0].sections.map(s => s.name), ['智能化工程'])
+
+// 4) 多个分部分项：无名分部不套用项目名（保持空，原逻辑）
+p = build([{ name: '单位D', sections: [
+  { name: '分部一', code: '', items: [it('清单1', '030507001001')] },
+  { name: '', code: '', items: [it('清单2', '030507001002')] }
+] }])
+eq('多分部时无名分部不改名', p.singles[0].units[0].sections.map(s => s.name), ['分部一', ''])
+
+// 5) 用户确认导入时修改的项目名生效
+p = imp.buildProject({
+  fileName: 'x.xlsx', source: 'excel', projectName: '解析时的名字',
+  singleProjects: [{ name: '单项一', units: [{ name: '单位E', items: [it('清单1', '030507001001')] }] }]
+}, { projectName: '最终工程名' })
+eq('以最终确认工程名为准', p.singles[0].units[0].sections.map(s => s.name), ['最终工程名'])
+
+console.log(`结果：${pass} 通过 / ${fail} 失败`)
+process.exit(fail ? 1 : 0)
