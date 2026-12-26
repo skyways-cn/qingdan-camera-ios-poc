@@ -1,0 +1,59 @@
+# 清单相机 · iOS 第一阶段 PoC（Codemagic 0 元 / 免 Apple 付费账号）
+# ------------------------------------------------------------------
+# 用法：
+#   1. 登录 https://codemagic.io 并用 GitHub 登录，连接仓库 skyways-cn/qingdan-camera-ios-poc。
+#   2. Codemagic 会自动读取本文件（codemagic.yaml），选择 workflow "iOS PoC (unsigned IPA)" 启动构建。
+#   3. 构建完成后在 Build 页 Artifacts 下载 EngineeringCamera-PoC-unsigned.ipa。
+#   4. Windows 端用 Sideloadly + 免费 Apple ID 签名装到自己的 iPhone 验证。
+#
+# 费用：个人账号每月 250 分钟 Mac mini M2 免费，注册无需绑卡；无需任何 Apple 证书/付费账号。
+# ------------------------------------------------------------------
+workflows:
+  ios-poc:
+    name: iOS PoC (unsigned IPA)
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    environment:
+      cocoapods: default
+      vars:
+        BUNDLE_ID: com.gcxc.pro
+    scripts:
+      - name: Locate source & build web
+        script: |
+          set -e
+          ROOT=$(find "$CM_BUILD_DIR" -maxdepth 4 -name capacitor.config.json -not -path '*/node_modules/*' | head -n 1 | xargs dirname)
+          if [ -z "$ROOT" ]; then echo "capacitor.config.json not found"; exit 1; fi
+          echo "SRC_DIR=$ROOT" >> "$CM_ENV"
+          echo "SRC_DIR=$ROOT"
+          cd "$ROOT"
+          npm ci
+          npm run build
+      - name: Add Capacitor iOS platform & sync
+        script: |
+          set -e
+          cd "$SRC_DIR"
+          npm install --no-save @capacitor/ios@^6.2.4
+          if [ ! -d ios ]; then npx cap add ios; fi
+          npx cap sync ios
+      - name: Pod install
+        script: |
+          set -e
+          cd "$SRC_DIR/ios/App"
+          pod install
+      - name: Build unsigned .app & pack IPA
+        script: |
+          set -e
+          cd "$SRC_DIR/ios/App"
+          xcodebuild -workspace App.xcworkspace -scheme App \
+            -configuration Debug -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            build
+          APP=$(find build/Debug-iphoneos -maxdepth 1 -name '*.app' | head -n 1)
+          if [ -z "$APP" ]; then echo ".app not found"; exit 1; fi
+          mkdir -p "$CM_BUILD_DIR/poc_payload/Payload"
+          cp -R "$APP" "$CM_BUILD_DIR/poc_payload/Payload/"
+          (cd "$CM_BUILD_DIR/poc_payload" && zip -qry "$CM_BUILD_DIR/EngineeringCamera-PoC-unsigned.ipa" Payload)
+          ls -lh "$CM_BUILD_DIR/EngineeringCamera-PoC-unsigned.ipa"
+    artifacts:
+      - "$CM_BUILD_DIR/EngineeringCamera-PoC-unsigned.ipa"
