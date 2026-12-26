@@ -50,10 +50,11 @@ workflows:
           xcodebuild -workspace App.xcworkspace -scheme App \
             -configuration Debug -sdk iphoneos \
             -destination 'generic/platform=iOS' \
+            -derivedDataPath "$SRC_DIR/ios/App/build/dd" \
             IPHONEOS_DEPLOYMENT_TARGET=15.0 \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
             build
-          APP=$(find build/Debug-iphoneos -maxdepth 1 -name '*.app' | head -n 1)
+          APP=$(find "$SRC_DIR/ios/App/build/dd/Build/Products/Debug-iphoneos" -maxdepth 1 -name '*.app' | head -n 1)
           if [ -z "$APP" ]; then echo ".app not found"; exit 1; fi
           mkdir -p "$CM_BUILD_DIR/poc_payload/Payload"
           cp -R "$APP" "$CM_BUILD_DIR/poc_payload/Payload/"
