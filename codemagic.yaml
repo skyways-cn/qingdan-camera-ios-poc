@@ -39,6 +39,9 @@ workflows:
         script: |
           set -e
           cd "$SRC_DIR/ios/App"
+          # Xcode 27.x 最低支持 iOS 15.0，Capacitor 6 默认 13.0 会编译报错
+          sed -i '' "s/platform :ios, '13.0'/platform :ios, '15.0'/" Podfile
+          grep -n "platform :ios" Podfile
           pod install
       - name: Build unsigned .app & pack IPA
         script: |
@@ -47,6 +50,7 @@ workflows:
           xcodebuild -workspace App.xcworkspace -scheme App \
             -configuration Debug -sdk iphoneos \
             -destination 'generic/platform=iOS' \
+            IPHONEOS_DEPLOYMENT_TARGET=15.0 \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
             build
           APP=$(find build/Debug-iphoneos -maxdepth 1 -name '*.app' | head -n 1)
